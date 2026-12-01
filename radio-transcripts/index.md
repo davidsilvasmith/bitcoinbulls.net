@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T12:50:43Z.
+Last updated 2026-12-01T13:00:29Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-01T12:50:43Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 13:00Z — Market Pulse
+
+- [13:00:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=41430s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796129999)_
+- [13:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=41443s) **Max:** Bitcoin on our chart is trading at sixty one thousand one hundred fifty eight dollars. Over the past sixty minutes the range is sixty one thousand one hundred seven dollars to sixty one thousand three hundred forty five dollars, and we're down zero point zero seven percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796129999)_
+
+## 2026-12-01 12:52Z — Event Call
+
+- [12:52:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=40998s) **Max:** The price just reached the top of the chart window at sixty one thousand three hundred seventeen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796129569, observed:window_high)_
+- [12:52:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=41003s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796129569, observed:window_high)_
+- [12:53:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=41007s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796129569, observed:window_high)_
 
 ## 2026-12-01 12:45Z — Bitcoin Lounge
 
