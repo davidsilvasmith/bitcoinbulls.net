@@ -7,13 +7,16 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T10:30:38Z.
+Last updated 2026-12-01T10:40:08Z.
 
 
 ## 2026-12-01 10:30Z — Bull vs Bear
 
 - [10:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=32437s) **Miles:** Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796120999)_
 - [10:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=32455s) **Miles:** On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty one thousand thirty two dollars. Over the past sixty minutes the range is sixty thousand eight hundred seventy two dollars to sixty one thousand two hundred thirty three dollars, and we're up zero point two two percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796120999)_
+- [10:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=32475s) **Rocky:** Here's the tape, Compared with our last quarter hour, when it was at sixty thousand nine hundred ninety four dollars, it's up zero point zero six percent. Buy side is fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796120999)_
+- [10:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=32488s) **Victor:** Fair, but zoom out. Since we came on air the high is sixty one thousand two hundred eighteen dollars and the low is sixty thousand two hundred one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796120999)_
+- [10:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=32497s) **Miles:** More ahead, with music in between. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796120999)_
 
 ## 2026-12-01 10:15Z — Beyond the Price
 
