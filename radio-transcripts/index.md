@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T16:00:44Z.
+Last updated 2026-12-01T16:10:23Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,11 @@ Last updated 2026-12-01T16:00:44Z.
 
 - [16:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52240s) **Miles:** Once the debate gloves come off, I keep thinking about how calm the base layer sounds compared to the drama on a swap screen, so where did the chain reach just now? _(sources: producer:omarchy-1796140800-1796137684, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 - [16:00:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52256s) **Nova:** Steady as a metronome, Miles. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred forty five. The observed fee estimate is one point two satoshis per virtual byte. _(sources: producer:omarchy-1796140800-1796137684, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [16:00:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52271s) **Rocky:** You have to admire that contrast, because our wrapped chart swings around like a pendulum in a hurry while the blocks just keep clicking forward. _(sources: producer:omarchy-1796140800-1796137684, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [16:00:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52280s) **Victor:** Even the waiting room looks strangely relaxed for its size. The observed mempool contains about twenty nine thousand four hundred fifty five transactions. _(sources: producer:omarchy-1796140800-1796137684, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [16:01:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52290s) **Victor:** A crowd that size lined up at the door and nobody is elbowing for the front row, which is rare politeness anywhere. _(sources: producer:omarchy-1796140800-1796137684, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [16:01:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52299s) **Miles:** Maybe that is the real quiet hour lesson, letting the noisy ticks pass while the steady rhythm keeps its own counsel. _(sources: producer:omarchy-1796140800-1796137684, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [16:01:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52306s) **Max:** Polite queues, steady blocks, and Victor still refusing to smile at a green number, so call it a balanced hour at the desk. _(sources: producer:omarchy-1796140800-1796137684, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 
 ## 2026-12-01 15:55Z — Event Call
 
