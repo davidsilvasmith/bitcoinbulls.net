@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T04:16:56Z",
+ "generated": "2026-12-01T04:30:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -339,6 +339,85 @@
     "mempool.space:difficulty-adjustment"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9963s"
+  },
+  {
+   "ts": "2026-12-01T04:30:07Z",
+   "segment_id": "20261201T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "This is Bitcoin Bulls Radio. Live charts on screen, live voices on air. It's time for Bull vs Bear.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796099399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10833s"
+  },
+  {
+   "ts": "2026-12-01T04:30:14Z",
+   "segment_id": "20261201T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky leans optimistic, Victor leans skeptical, and both only get to use today's data. Victor, you're up.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796099399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10840s"
+  },
+  {
+   "ts": "2026-12-01T04:30:20Z",
+   "segment_id": "20261201T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sells are still forty nine percent of swap volume. The weight sits on the sell side of the tape.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796099399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10846s"
+  },
+  {
+   "ts": "2026-12-01T04:30:25Z",
+   "segment_id": "20261201T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Across the chart window it's up zero point two three percent.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796099399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10851s"
+  },
+  {
+   "ts": "2026-12-01T04:30:34Z",
+   "segment_id": "20261201T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "We're zero point one eight percent under the window high of sixty thousand five hundred sixty eight dollars. That is the distance left to the high.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796099399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10860s"
+  },
+  {
+   "ts": "2026-12-01T04:30:42Z",
+   "segment_id": "20261201T043034Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at sixty thousand five hundred fifty dollars. That is the highest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796099432",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10868s"
+  },
+  {
+   "ts": "2026-12-01T04:30:50Z",
+   "segment_id": "20261201T043034Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796099432",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10876s"
   }
  ]
 }

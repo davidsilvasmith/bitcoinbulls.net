@@ -7,8 +7,21 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T04:16:56Z.
+Last updated 2026-12-01T04:30:51Z.
 
+
+## 2026-12-01 04:30Z — Event Call
+
+- [04:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10868s) **Max:** The price just reached the top of the chart window at sixty thousand five hundred fifty dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099432, observed:window_high)_
+- [04:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10876s) **Rocky:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099432, observed:window_high)_
+
+## 2026-12-01 04:30Z — Bull vs Bear
+
+- [04:30:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10833s) **Max:** This is Bitcoin Bulls Radio. Live charts on screen, live voices on air. It's time for Bull vs Bear. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099399)_
+- [04:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10840s) **Max:** Rocky leans optimistic, Victor leans skeptical, and both only get to use today's data. Victor, you're up. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099399)_
+- [04:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10846s) **Victor:** Sells are still forty nine percent of swap volume. The weight sits on the sell side of the tape. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099399)_
+- [04:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10851s) **Rocky:** Across the chart window it's up zero point two three percent. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099399)_
+- [04:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10860s) **Victor:** We're zero point one eight percent under the window high of sixty thousand five hundred sixty eight dollars. That is the distance left to the high. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099399)_
 
 ## 2026-12-01 04:15Z — Beyond the Price
 
