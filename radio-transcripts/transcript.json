@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T09:21:04Z",
+ "generated": "2026-12-01T09:41:02Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1841,6 +1841,97 @@
     "evergreen:difficulty (Bitcoin protocol rules)"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27967s"
+  },
+  {
+   "ts": "2026-12-01T09:30:15Z",
+   "segment_id": "20261201T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Market Pulse.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796117399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=28841s"
+  },
+  {
+   "ts": "2026-12-01T09:30:31Z",
+   "segment_id": "20261201T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand nine hundred dollars. Over the past sixty minutes the range is sixty thousand five hundred sixty nine dollars to sixty one thousand one hundred forty two dollars, and we're up zero point five three percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796117399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=28857s"
+  },
+  {
+   "ts": "2026-12-01T09:30:51Z",
+   "segment_id": "20261201T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Let me add some color. Compared with our last quarter hour, when it was at sixty thousand eight hundred eighty two dollars, it's little changed. Buy side is fifty six percent of recent swap volume, compared with about fifty one percent on average since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796117399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=28877s"
+  },
+  {
+   "ts": "2026-12-01T09:31:05Z",
+   "segment_id": "20261201T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is sixty one thousand seventy nine dollars and the low is sixty thousand two hundred one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796117399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=28891s"
+  },
+  {
+   "ts": "2026-12-01T09:31:14Z",
+   "segment_id": "20261201T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Stay with us.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796117399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=28900s"
+  },
+  {
+   "ts": "2026-12-01T09:33:41Z",
+   "segment_id": "20261201T093330Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from sixty thousand eight hundred thirty seven dollars to sixty one thousand one hundred forty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796117609",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29047s"
+  },
+  {
+   "ts": "2026-12-01T09:33:54Z",
+   "segment_id": "20261201T093330Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796117609",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29060s"
+  },
+  {
+   "ts": "2026-12-01T09:33:58Z",
+   "segment_id": "20261201T093330Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796117609",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29064s"
   }
  ]
 }
