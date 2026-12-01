@@ -7,13 +7,16 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T08:30:37Z.
+Last updated 2026-12-01T08:41:04Z.
 
 
 ## 2026-12-01 08:30Z — Bull vs Bear
 
 - [08:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=25235s) **Miles:** Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796113799)_
 - [08:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=25251s) **Miles:** On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand five hundred ninety nine dollars. Over the past sixty minutes the range is sixty thousand four hundred eighty eight dollars to sixty thousand eight hundred fifty eight dollars, and we're up zero point one two percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796113799)_
+- [08:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=25270s) **Rocky:** Here's the tape, Compared with our last quarter hour, when it was at sixty thousand five hundred seventy one dollars, it's little changed. Buy side is forty three percent of recent swap volume, compared with about fifty two percent on average since we came on air. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796113799)_
+- [08:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=25285s) **Victor:** Fair, but zoom out. Since we came on air the high is sixty thousand eight hundred twenty six dollars and the low is sixty thousand two hundred one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796113799)_
+- [08:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=25295s) **Miles:** More ahead, with music in between. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796113799)_
 
 ## 2026-12-01 08:15Z — Beyond the Price
 
