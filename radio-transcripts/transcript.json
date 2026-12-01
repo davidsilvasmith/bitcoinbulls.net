@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T14:20:56Z",
+ "generated": "2026-12-01T14:30:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3347,6 +3347,20 @@
     "market.range"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45989s"
+  },
+  {
+   "ts": "2026-12-01T14:30:11Z",
+   "segment_id": "20261201T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Nova, people often hear that a crowded waiting room means higher prices at the door, so why can a busy transaction queue stay so inexpensive?",
+   "source_ids": [
+    "producer:omarchy-1796135400-1796134097",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=46837s"
   }
  ]
 }
