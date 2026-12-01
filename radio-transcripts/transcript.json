@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T19:20:44Z",
+ "generated": "2026-12-01T19:40:24Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -5533,6 +5533,132 @@
     "market.range"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64041s"
+  },
+  {
+   "ts": "2026-12-01T19:30:12Z",
+   "segment_id": "20261201T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Earlier the base layer fee market felt almost silent, so what changed in the economics of moving coins now that block space has started waking up?",
+   "source_ids": [
+    "producer:omarchy-1796153400-1796152096",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64838s"
+  },
+  {
+   "ts": "2026-12-01T19:30:30Z",
+   "segment_id": "20261201T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Here is the updated base layer picture. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred sixty eight. The observed mempool contains about thirty three thousand five hundred seventy three transactions. The observed fee estimate is two point one satoshis per virtual byte.",
+   "source_ids": [
+    "producer:omarchy-1796153400-1796152096",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64856s"
+  },
+  {
+   "ts": "2026-12-01T19:30:51Z",
+   "segment_id": "20261201T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "In simple arithmetic, jumping from sub satoshi territory up to the current fee estimate multiplies the cost of every byte of transaction data many times over, which may prompt patient senders to pause non urgent housekeeping like combining small coin fragments.",
+   "source_ids": [
+    "producer:omarchy-1796153400-1796152096",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64877s"
+  },
+  {
+   "ts": "2026-12-01T19:31:06Z",
+   "segment_id": "20261201T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Leave it to Victor to treat a couple of satoshis per virtual byte like the landlord just tripled the rent, even though for a normal transfer it still looks like pocket change.",
+   "source_ids": [
+    "producer:omarchy-1796153400-1796152096",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64892s"
+  },
+  {
+   "ts": "2026-12-01T19:31:20Z",
+   "segment_id": "20261201T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "For one large transfer it may still look tiny, Rocky, yet economics lives at the margin, because a batch with dozens of small inputs pays that higher rate on every single byte of signature weight.",
+   "source_ids": [
+    "producer:omarchy-1796153400-1796152096",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64906s"
+  },
+  {
+   "ts": "2026-12-01T19:31:36Z",
+   "segment_id": "20261201T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That weight sensitivity could explain why some participants keep smaller, frequent trades inside wrapped liquidity pools when base layer queues thicken, accepting pool fees and counterparty structure in exchange for skipping block space auctions.",
+   "source_ids": [
+    "producer:omarchy-1796153400-1796152096",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64922s"
+  },
+  {
+   "ts": "2026-12-01T19:31:51Z",
+   "segment_id": "20261201T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "So when fees lift off the floor, the trade off becomes clearer between paying a bit more for direct settlement finality versus staying on a wrapped venue where swaps clear immediately within pool rules.",
+   "source_ids": [
+    "producer:omarchy-1796153400-1796152096",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64937s"
+  },
+  {
+   "ts": "2026-12-01T19:32:04Z",
+   "segment_id": "20261201T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Does a lift off the floor like this actually change behavior for large holders, or is it mostly noise until queues grow far thicker?",
+   "source_ids": [
+    "producer:omarchy-1796153400-1796152096",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64950s"
+  },
+  {
+   "ts": "2026-12-01T19:32:14Z",
+   "segment_id": "20261201T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Large single settlements likely barely notice a modest bump, whereas automated batchers and fee sensitive consolidation scripts may adjust almost immediately whenever the clearing floor rises.",
+   "source_ids": [
+    "producer:omarchy-1796153400-1796152096",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64960s"
   }
  ]
 }

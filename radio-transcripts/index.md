@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T19:20:44Z.
+Last updated 2026-12-01T19:40:24Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,18 @@ Last updated 2026-12-01T19:20:44Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 19:30Z — Bull vs Bear
+
+- [19:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64838s) **Miles:** Earlier the base layer fee market felt almost silent, so what changed in the economics of moving coins now that block space has started waking up? _(sources: producer:omarchy-1796153400-1796152096, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [19:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64856s) **Nova:** Here is the updated base layer picture. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred sixty eight. The observed mempool contains about thirty three thousand five hundred seventy three transactions. The observed fee estimate is two point one satoshis per virtual byte. _(sources: producer:omarchy-1796153400-1796152096, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [19:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64877s) **Victor:** In simple arithmetic, jumping from sub satoshi territory up to the current fee estimate multiplies the cost of every byte of transaction data many times over, which may prompt patient senders to pause non urgent housekeeping like combining small coin fragments. _(sources: producer:omarchy-1796153400-1796152096, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [19:31:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64892s) **Rocky:** Leave it to Victor to treat a couple of satoshis per virtual byte like the landlord just tripled the rent, even though for a normal transfer it still looks like pocket change. _(sources: producer:omarchy-1796153400-1796152096, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [19:31:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64906s) **Victor:** For one large transfer it may still look tiny, Rocky, yet economics lives at the margin, because a batch with dozens of small inputs pays that higher rate on every single byte of signature weight. _(sources: producer:omarchy-1796153400-1796152096, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [19:31:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64922s) **Nova:** That weight sensitivity could explain why some participants keep smaller, frequent trades inside wrapped liquidity pools when base layer queues thicken, accepting pool fees and counterparty structure in exchange for skipping block space auctions. _(sources: producer:omarchy-1796153400-1796152096, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [19:31:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64937s) **Miles:** So when fees lift off the floor, the trade off becomes clearer between paying a bit more for direct settlement finality versus staying on a wrapped venue where swaps clear immediately within pool rules. _(sources: producer:omarchy-1796153400-1796152096, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [19:32:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64950s) **Max:** Does a lift off the floor like this actually change behavior for large holders, or is it mostly noise until queues grow far thicker? _(sources: producer:omarchy-1796153400-1796152096, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [19:32:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64960s) **Nova:** Large single settlements likely barely notice a modest bump, whereas automated batchers and fee sensitive consolidation scripts may adjust almost immediately whenever the clearing floor rises. _(sources: producer:omarchy-1796153400-1796152096, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 
 ## 2026-12-01 19:15Z — Beyond the Price
 
