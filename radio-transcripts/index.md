@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T21:10:34Z.
+Last updated 2026-12-01T21:20:24Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-01T21:10:34Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 21:15Z — Beyond the Price
+
+- [21:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=71135s) **Max:** After three consecutive window low alerts pulled our chart downward, did buyers finally catch their footing or are we still hugging the cellar floor? _(sources: producer:omarchy-1796159700-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=71153s) **Nova:** First let us keep the scope clear. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. Bitcoin on our chart is trading at about sixty thousand two hundred seven dollars. The displayed window runs from sixty thousand two hundred five dollars to sixty thousand six hundred eleven dollars. _(sources: producer:omarchy-1796159700-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=71171s) **Victor:** Looking at the rest of the snapshot, pressure has not disappeared. Across the displayed window the rate is down zero point four five percent. Buys are forty one percent and sells are fifty nine percent of displayed swap volume. _(sources: producer:omarchy-1796159700-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=71186s) **Rocky:** Pausing right above that lower edge after slipping past three earlier alerts might mean patient bids are starting to lean against the selling, since buy share nudged higher from earlier lows, though I admit one pause near the floor is hardly proof of a bounce. _(sources: producer:omarchy-1796159700-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=71200s) **Victor:** A small bump in buy share could just as easily reflect sellers stepping back after chasing the drop, and a tiny cushion above the floor leaves almost no margin if another wave arrives. _(sources: producer:omarchy-1796159700-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:16:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=71212s) **Rocky:** Leave it to Victor to inspect a fresh doorstep with a magnifying glass and declare the whole porch condemned. _(sources: producer:omarchy-1796159700-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:16:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=71221s) **Miles:** Either way, stepping down through three alerts into a lower window shows the slide was real, even if a wrapped pool pause may take longer to sort out. _(sources: producer:omarchy-1796159700-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
 
 ## 2026-12-01 21:06Z — Event Call
 
