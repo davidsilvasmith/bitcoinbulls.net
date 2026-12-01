@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T20:40:39Z",
+ "generated": "2026-12-01T20:50:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -6219,6 +6219,150 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68536s"
+  },
+  {
+   "ts": "2026-12-01T20:45:11Z",
+   "segment_id": "20261201T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky, earlier you argued buyers were willing to step forward, so with sellers back in charge near the bottom of our chart window, is your bull case bruised?",
+   "source_ids": [
+    "producer:omarchy-1796157900-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69337s"
+  },
+  {
+   "ts": "2026-12-01T20:45:25Z",
+   "segment_id": "20261201T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Bruised is fair, Max, though not knocked out yet. Bitcoin on our chart is trading at about sixty thousand four hundred seventy seven dollars. The displayed window runs from sixty thousand four hundred seventy three dollars to sixty thousand eight hundred thirty four dollars.",
+   "source_ids": [
+    "producer:omarchy-1796157900-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69351s"
+  },
+  {
+   "ts": "2026-12-01T20:45:39Z",
+   "segment_id": "20261201T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "When sellers press price right down to four dollars above a window floor without triggering a cascade lower, it might mean resting bids or deep pool liquidity are quietly absorbing the rush, even though I grant that support looks thin.",
+   "source_ids": [
+    "producer:omarchy-1796157900-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69365s"
+  },
+  {
+   "ts": "2026-12-01T20:45:55Z",
+   "segment_id": "20261201T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "You call four dollars of cushion absorption, Rocky, while the flow ratio reads like a one way hallway. Buys are thirty seven percent and sells are sixty three percent of displayed swap volume. Across the displayed window the rate is down zero point four four percent.",
+   "source_ids": [
+    "producer:omarchy-1796157900-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69381s"
+  },
+  {
+   "ts": "2026-12-01T20:46:12Z",
+   "segment_id": "20261201T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Nearly two thirds selling with price pinned near the bottom edge suggests buyers may simply be stepping back to wait for lower prices rather than defending that ledge with conviction.",
+   "source_ids": [
+    "producer:omarchy-1796157900-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69398s"
+  },
+  {
+   "ts": "2026-12-01T20:46:22Z",
+   "segment_id": "20261201T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Victor, you say one way hallway like nobody ever turns around halfway down to check if they forgot their keys.",
+   "source_ids": [
+    "producer:omarchy-1796157900-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69408s"
+  },
+  {
+   "ts": "2026-12-01T20:46:31Z",
+   "segment_id": "20261201T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Checking for forgotten keys is not a bid wall, Rocky, and until buy flow recovers, simple arithmetic suggests caution may outweigh a quick rebound.",
+   "source_ids": [
+    "producer:omarchy-1796157900-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69417s"
+  },
+  {
+   "ts": "2026-12-01T20:46:42Z",
+   "segment_id": "20261201T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Before either side declares a verdict on broad sentiment, remember what this venue actually measures. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796157900-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69428s"
+  },
+  {
+   "ts": "2026-12-01T20:46:56Z",
+   "segment_id": "20261201T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In a wrapped liquidity pool, a sixty three percent sell share can occur simply as automated traders adjust pool balances toward outside prices, so neither the bull nor the bear case here proves what spot order books are doing elsewhere.",
+   "source_ids": [
+    "producer:omarchy-1796157900-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69442s"
   }
  ]
 }

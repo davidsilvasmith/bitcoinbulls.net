@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T20:40:39Z.
+Last updated 2026-12-01T20:50:30Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,18 @@ Last updated 2026-12-01T20:40:39Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 20:45Z — Bitcoin Lounge
+
+- [20:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69337s) **Max:** Rocky, earlier you argued buyers were willing to step forward, so with sellers back in charge near the bottom of our chart window, is your bull case bruised? _(sources: producer:omarchy-1796157900-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69351s) **Rocky:** Bruised is fair, Max, though not knocked out yet. Bitcoin on our chart is trading at about sixty thousand four hundred seventy seven dollars. The displayed window runs from sixty thousand four hundred seventy three dollars to sixty thousand eight hundred thirty four dollars. _(sources: producer:omarchy-1796157900-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69365s) **Rocky:** When sellers press price right down to four dollars above a window floor without triggering a cascade lower, it might mean resting bids or deep pool liquidity are quietly absorbing the rush, even though I grant that support looks thin. _(sources: producer:omarchy-1796157900-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69381s) **Victor:** You call four dollars of cushion absorption, Rocky, while the flow ratio reads like a one way hallway. Buys are thirty seven percent and sells are sixty three percent of displayed swap volume. Across the displayed window the rate is down zero point four four percent. _(sources: producer:omarchy-1796157900-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69398s) **Victor:** Nearly two thirds selling with price pinned near the bottom edge suggests buyers may simply be stepping back to wait for lower prices rather than defending that ledge with conviction. _(sources: producer:omarchy-1796157900-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:46:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69408s) **Rocky:** Victor, you say one way hallway like nobody ever turns around halfway down to check if they forgot their keys. _(sources: producer:omarchy-1796157900-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:46:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69417s) **Victor:** Checking for forgotten keys is not a bid wall, Rocky, and until buy flow recovers, simple arithmetic suggests caution may outweigh a quick rebound. _(sources: producer:omarchy-1796157900-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:46:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69428s) **Nova:** Before either side declares a verdict on broad sentiment, remember what this venue actually measures. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796157900-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:46:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69442s) **Nova:** In a wrapped liquidity pool, a sixty three percent sell share can occur simply as automated traders adjust pool balances toward outside prices, so neither the bull nor the bear case here proves what spot order books are doing elsewhere. _(sources: producer:omarchy-1796157900-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
 
 ## 2026-12-01 20:30Z — Bull vs Bear
 
