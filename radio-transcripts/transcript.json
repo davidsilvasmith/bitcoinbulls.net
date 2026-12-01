@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T23:40:22Z",
+ "generated": "2026-12-01T23:50:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7457,6 +7457,120 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79281s"
+  },
+  {
+   "ts": "2026-12-01T23:43:57Z",
+   "segment_id": "20261201T234354Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand five hundred six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796168634",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80063s"
+  },
+  {
+   "ts": "2026-12-01T23:44:02Z",
+   "segment_id": "20261201T234354Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796168634",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80068s"
+  },
+  {
+   "ts": "2026-12-01T23:44:06Z",
+   "segment_id": "20261201T234354Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796168634",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80072s"
+  },
+  {
+   "ts": "2026-12-01T23:45:06Z",
+   "segment_id": "20261201T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "If extra machines suddenly join the mining race, why does the network not race through a whole month of blocks in a single afternoon?",
+   "source_ids": [
+    "producer:omarchy-1796168700-1796166497",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80132s"
+  },
+  {
+   "ts": "2026-12-01T23:45:13Z",
+   "segment_id": "20261201T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796168700-1796166497",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80139s"
+  },
+  {
+   "ts": "2026-12-01T23:45:21Z",
+   "segment_id": "20261201T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It works a bit like raising the hurdle when runners get faster, so the overall pace might stay steady even when participation swells or shrinks.",
+   "source_ids": [
+    "producer:omarchy-1796168700-1796166497",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80147s"
+  },
+  {
+   "ts": "2026-12-01T23:45:30Z",
+   "segment_id": "20261201T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796168700-1796166497",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80156s"
+  },
+  {
+   "ts": "2026-12-01T23:45:37Z",
+   "segment_id": "20261201T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Even then, ten minutes is only an average target, since individual blocks can still arrive early or late depending on pure luck.",
+   "source_ids": [
+    "producer:omarchy-1796168700-1796166497",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80163s"
+  },
+  {
+   "ts": "2026-12-01T23:45:44Z",
+   "segment_id": "20261201T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "So the clock acts less like a rigid stopwatch and more like a metronome that checks its tempo every fortnight.",
+   "source_ids": [
+    "producer:omarchy-1796168700-1796166497",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80170s"
   }
  ]
 }
