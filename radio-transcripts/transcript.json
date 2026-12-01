@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T19:40:24Z",
+ "generated": "2026-12-01T19:50:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -5659,6 +5659,150 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64960s"
+  },
+  {
+   "ts": "2026-12-01T19:45:07Z",
+   "segment_id": "20261201T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky, you stayed constructive when sellers dominated earlier, so now that buys hold the majority on our chart, are buyers finally steering the tape?",
+   "source_ids": [
+    "producer:omarchy-1796154300-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65733s"
+  },
+  {
+   "ts": "2026-12-01T19:45:17Z",
+   "segment_id": "20261201T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Look at the shift in momentum, Max. Buys are fifty nine percent and sells are forty one percent of displayed swap volume. Across the displayed window the rate is up zero point six eight percent.",
+   "source_ids": [
+    "producer:omarchy-1796154300-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65743s"
+  },
+  {
+   "ts": "2026-12-01T19:45:29Z",
+   "segment_id": "20261201T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Turning a clear seller majority into nearly three fifths buying while recovering into positive territory suggests bidders were willing to step up rather than just sit passively underneath, though I admit one green window does not confirm a lasting breakout.",
+   "source_ids": [
+    "producer:omarchy-1796154300-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65755s"
+  },
+  {
+   "ts": "2026-12-01T19:45:45Z",
+   "segment_id": "20261201T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hold on before calling that steering the tape, because the geometry of the range argues against triumph. Bitcoin on our chart is trading at about sixty thousand seven hundred forty eight dollars. The displayed window runs from sixty thousand two hundred ninety five dollars to sixty thousand nine hundred twenty four dollars.",
+   "source_ids": [
+    "producer:omarchy-1796154300-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65771s"
+  },
+  {
+   "ts": "2026-12-01T19:46:04Z",
+   "segment_id": "20261201T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "An eighteen point gap between buyers and sellers paired with a gain under one percent leaves plenty of room below the top of that window, and it could easily reflect routine mean reversion rather than urgent accumulation.",
+   "source_ids": [
+    "producer:omarchy-1796154300-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65790s"
+  },
+  {
+   "ts": "2026-12-01T19:46:18Z",
+   "segment_id": "20261201T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Victor, you could watch a rainbow appear after a storm and immediately ask whether the spectrum had enough volume behind it.",
+   "source_ids": [
+    "producer:omarchy-1796154300-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65804s"
+  },
+  {
+   "ts": "2026-12-01T19:46:24Z",
+   "segment_id": "20261201T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Only if the rainbow were trading below its recent ceiling on an eighteen point split, Rocky.",
+   "source_ids": [
+    "producer:omarchy-1796154300-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65810s"
+  },
+  {
+   "ts": "2026-12-01T19:46:35Z",
+   "segment_id": "20261201T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Both of those readings assume the swap split reflects broad spot sentiment, yet the venue itself matters here. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796154300-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65821s"
+  },
+  {
+   "ts": "2026-12-01T19:46:48Z",
+   "segment_id": "20261201T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That reminder keeps both arguments grounded, because whether this bounce marks growing confidence or just pool balancing, the numbers only tell us what happened in this specific corner of the market.",
+   "source_ids": [
+    "producer:omarchy-1796154300-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65834s"
   }
  ]
 }

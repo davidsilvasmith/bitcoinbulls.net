@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T19:40:24Z.
+Last updated 2026-12-01T19:50:19Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,18 @@ Last updated 2026-12-01T19:40:24Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 19:45Z — Bitcoin Lounge
+
+- [19:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65733s) **Max:** Rocky, you stayed constructive when sellers dominated earlier, so now that buys hold the majority on our chart, are buyers finally steering the tape? _(sources: producer:omarchy-1796154300-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65743s) **Rocky:** Look at the shift in momentum, Max. Buys are fifty nine percent and sells are forty one percent of displayed swap volume. Across the displayed window the rate is up zero point six eight percent. _(sources: producer:omarchy-1796154300-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65755s) **Rocky:** Turning a clear seller majority into nearly three fifths buying while recovering into positive territory suggests bidders were willing to step up rather than just sit passively underneath, though I admit one green window does not confirm a lasting breakout. _(sources: producer:omarchy-1796154300-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65771s) **Victor:** Hold on before calling that steering the tape, because the geometry of the range argues against triumph. Bitcoin on our chart is trading at about sixty thousand seven hundred forty eight dollars. The displayed window runs from sixty thousand two hundred ninety five dollars to sixty thousand nine hundred twenty four dollars. _(sources: producer:omarchy-1796154300-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65790s) **Victor:** An eighteen point gap between buyers and sellers paired with a gain under one percent leaves plenty of room below the top of that window, and it could easily reflect routine mean reversion rather than urgent accumulation. _(sources: producer:omarchy-1796154300-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65804s) **Rocky:** Victor, you could watch a rainbow appear after a storm and immediately ask whether the spectrum had enough volume behind it. _(sources: producer:omarchy-1796154300-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65810s) **Victor:** Only if the rainbow were trading below its recent ceiling on an eighteen point split, Rocky. _(sources: producer:omarchy-1796154300-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:46:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65821s) **Nova:** Both of those readings assume the swap split reflects broad spot sentiment, yet the venue itself matters here. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796154300-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:46:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65834s) **Miles:** That reminder keeps both arguments grounded, because whether this bounce marks growing confidence or just pool balancing, the numbers only tell us what happened in this specific corner of the market. _(sources: producer:omarchy-1796154300-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
 
 ## 2026-12-01 19:30Z — Bull vs Bear
 
