@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T17:00:38Z.
+Last updated 2026-12-01T17:10:29Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,11 @@ Last updated 2026-12-01T17:00:38Z.
 
 - [17:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55840s) **Miles:** Before we close the hour, please note this scenario is pure fiction, so imagine an independent rare bookshop deciding how to hold a small reserve between native Bitcoin and a wrapped pool. _(sources: producer:omarchy-1796144400-1796141304, bitcoin.fee, market.identity, market.price)_
 - [17:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55852s) **Rocky:** In that imaginary shop, I could see the owner liking a wrapped pool because stepping out into dollars during a sudden price swing might feel faster than waiting on base layer confirmations. _(sources: producer:omarchy-1796144400-1796141304, bitcoin.fee, market.identity, market.price)_
+- [17:00:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55870s) **Nova:** That convenience comes with an extra layer of plumbing to think through, even in fiction. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. Bitcoin on our chart is trading at about sixty thousand nine hundred ninety three dollars. _(sources: producer:omarchy-1796144400-1796141304, bitcoin.fee, market.identity, market.price)_
+- [17:01:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55887s) **Nova:** Holding a wrapped version means trusting the bridge and token custodian behind the wrapper, whereas keeping coins directly on the base layer removes that extra counterparty even if moving them takes a little more planning. _(sources: producer:omarchy-1796144400-1796141304, bitcoin.fee, market.identity, market.price)_
+- [17:01:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55901s) **Victor:** And look at the cost side of that imaginary ledger before assuming native settlement is too pricey. The observed fee estimate is two point one satoshis per virtual byte. _(sources: producer:omarchy-1796144400-1796141304, bitcoin.fee, market.identity, market.price)_
+- [17:01:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55912s) **Victor:** When base layer fees sit that low, a shop that only rebalances its reserve once a month might find direct settlement surprisingly cheap compared with giving up direct key control. _(sources: producer:omarchy-1796144400-1796141304, bitcoin.fee, market.identity, market.price)_
+- [17:01:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55922s) **Miles:** An imaginary bookseller weighing patience against convenience sounds right at home in the quiet hour, where nobody has to rush the shelf. _(sources: producer:omarchy-1796144400-1796141304, bitcoin.fee, market.identity, market.price)_
 
 ## 2026-12-01 16:45Z — Bitcoin Lounge
 

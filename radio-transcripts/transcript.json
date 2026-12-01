@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T17:00:38Z",
+ "generated": "2026-12-01T17:10:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -4470,6 +4470,76 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55852s"
+  },
+  {
+   "ts": "2026-12-01T17:00:44Z",
+   "segment_id": "20261201T170000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "That convenience comes with an extra layer of plumbing to think through, even in fiction. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. Bitcoin on our chart is trading at about sixty thousand nine hundred ninety three dollars.",
+   "source_ids": [
+    "producer:omarchy-1796144400-1796141304",
+    "bitcoin.fee",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55870s"
+  },
+  {
+   "ts": "2026-12-01T17:01:01Z",
+   "segment_id": "20261201T170000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Holding a wrapped version means trusting the bridge and token custodian behind the wrapper, whereas keeping coins directly on the base layer removes that extra counterparty even if moving them takes a little more planning.",
+   "source_ids": [
+    "producer:omarchy-1796144400-1796141304",
+    "bitcoin.fee",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55887s"
+  },
+  {
+   "ts": "2026-12-01T17:01:15Z",
+   "segment_id": "20261201T170000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "And look at the cost side of that imaginary ledger before assuming native settlement is too pricey. The observed fee estimate is two point one satoshis per virtual byte.",
+   "source_ids": [
+    "producer:omarchy-1796144400-1796141304",
+    "bitcoin.fee",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55901s"
+  },
+  {
+   "ts": "2026-12-01T17:01:26Z",
+   "segment_id": "20261201T170000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "When base layer fees sit that low, a shop that only rebalances its reserve once a month might find direct settlement surprisingly cheap compared with giving up direct key control.",
+   "source_ids": [
+    "producer:omarchy-1796144400-1796141304",
+    "bitcoin.fee",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55912s"
+  },
+  {
+   "ts": "2026-12-01T17:01:36Z",
+   "segment_id": "20261201T170000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "An imaginary bookseller weighing patience against convenience sounds right at home in the quiet hour, where nobody has to rush the shelf.",
+   "source_ids": [
+    "producer:omarchy-1796144400-1796141304",
+    "bitcoin.fee",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55922s"
   }
  ]
 }
