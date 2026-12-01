@@ -7,14 +7,22 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T09:00:56Z.
+Last updated 2026-12-01T09:10:49Z.
 
+
+## 2026-12-01 09:02Z — Event Call
+
+- [09:02:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27171s) **Miles:** The price just reached the top of the chart window at sixty thousand nine hundred forty one dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796115738, observed:window_high)_
+- [09:02:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27179s) **Rocky:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796115738, observed:window_high)_
+- [09:02:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27183s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796115738, observed:window_high)_
 
 ## 2026-12-01 09:00Z — Market Pulse
 
 - [09:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27041s) **Miles:** Welcome back to Bitcoin Bulls Radio. It's time for Market Pulse. As always, the hosts here are A I voices reading from live data, not people. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796115599)_
 - [09:00:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27061s) **Miles:** On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand eight hundred thirty seven dollars. Over the past sixty minutes the range is sixty thousand five hundred twenty one dollars to sixty thousand nine hundred thirty two dollars, and we're up zero point three two percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796115599)_
 - [09:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27081s) **Rocky:** Here's the tape, Compared with our last quarter hour, when it was at sixty thousand seven hundred sixty two dollars, it's up zero point one two percent. Buy side is forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796115599)_
+- [09:01:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27094s) **Victor:** Fair, but zoom out. Since we came on air the high is sixty thousand nine hundred sixteen dollars and the low is sixty thousand two hundred one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796115599)_
+- [09:01:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27104s) **Miles:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796115599)_
 
 ## 2026-12-01 08:54Z — Event Call
 
