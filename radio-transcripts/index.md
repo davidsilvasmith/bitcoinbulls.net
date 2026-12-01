@@ -7,8 +7,21 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T07:11:05Z.
+Last updated 2026-12-01T07:20:59Z.
 
+
+## 2026-12-01 07:15Z — Beyond the Price
+
+- [07:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20737s) **Miles:** This is Bitcoin Bulls Radio. Live charts on screen, live voices on air. It's time for Beyond the Price. _(sources: evergreen:satoshi_unit (Bitcoin protocol rules))_
+- [07:15:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20747s) **Nova:** I'm Nova. Today's education item. The smallest unit of bitcoin is one satoshi, one hundred millionth of a coin. _(sources: evergreen:satoshi_unit (Bitcoin protocol rules))_
+- [07:15:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20756s) **Nova:** One bitcoin is one hundred million satoshis, which is why on-chain fees are quoted in satoshis per virtual byte. _(sources: evergreen:satoshi_unit (Bitcoin protocol rules))_
+- [07:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20763s) **Victor:** Fees are priced by size, not by how much you send. _(sources: evergreen:satoshi_unit (Bitcoin protocol rules))_
+
+## 2026-12-01 07:12Z — Event Call
+
+- [07:12:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20596s) **Miles:** The price just reached the top of the chart window at sixty thousand five hundred seventy three dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796109164, observed:window_high)_
+- [07:12:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20605s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796109164, observed:window_high)_
+- [07:13:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20609s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796109164, observed:window_high)_
 
 ## 2026-12-01 07:00Z — Market Pulse
 

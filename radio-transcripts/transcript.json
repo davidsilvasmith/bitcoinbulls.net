@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T07:11:05Z",
+ "generated": "2026-12-01T07:20:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1221,6 +1221,86 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796108399"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19910s"
+  },
+  {
+   "ts": "2026-12-01T07:12:50Z",
+   "segment_id": "20261201T071244Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at sixty thousand five hundred seventy three dollars. That is the highest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796109164",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20596s"
+  },
+  {
+   "ts": "2026-12-01T07:12:59Z",
+   "segment_id": "20261201T071244Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796109164",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20605s"
+  },
+  {
+   "ts": "2026-12-01T07:13:03Z",
+   "segment_id": "20261201T071244Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796109164",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20609s"
+  },
+  {
+   "ts": "2026-12-01T07:15:11Z",
+   "segment_id": "20261201T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "This is Bitcoin Bulls Radio. Live charts on screen, live voices on air. It's time for Beyond the Price.",
+   "source_ids": [
+    "evergreen:satoshi_unit (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20737s"
+  },
+  {
+   "ts": "2026-12-01T07:15:21Z",
+   "segment_id": "20261201T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's education item. The smallest unit of bitcoin is one satoshi, one hundred millionth of a coin.",
+   "source_ids": [
+    "evergreen:satoshi_unit (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20747s"
+  },
+  {
+   "ts": "2026-12-01T07:15:30Z",
+   "segment_id": "20261201T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "One bitcoin is one hundred million satoshis, which is why on-chain fees are quoted in satoshis per virtual byte.",
+   "source_ids": [
+    "evergreen:satoshi_unit (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20756s"
+  },
+  {
+   "ts": "2026-12-01T07:15:37Z",
+   "segment_id": "20261201T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Fees are priced by size, not by how much you send.",
+   "source_ids": [
+    "evergreen:satoshi_unit (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=20763s"
   }
  ]
 }
