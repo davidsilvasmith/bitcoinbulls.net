@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T16:50:57Z",
+ "generated": "2026-12-01T17:00:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -4442,6 +4442,34 @@
     "market.identity"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55015s"
+  },
+  {
+   "ts": "2026-12-01T17:00:14Z",
+   "segment_id": "20261201T170000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Before we close the hour, please note this scenario is pure fiction, so imagine an independent rare bookshop deciding how to hold a small reserve between native Bitcoin and a wrapped pool.",
+   "source_ids": [
+    "producer:omarchy-1796144400-1796141304",
+    "bitcoin.fee",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55840s"
+  },
+  {
+   "ts": "2026-12-01T17:00:26Z",
+   "segment_id": "20261201T170000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "In that imaginary shop, I could see the owner liking a wrapped pool because stepping out into dollars during a sudden price swing might feel faster than waiting on base layer confirmations.",
+   "source_ids": [
+    "producer:omarchy-1796144400-1796141304",
+    "bitcoin.fee",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55852s"
   }
  ]
 }

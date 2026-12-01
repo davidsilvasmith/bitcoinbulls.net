@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T16:50:57Z.
+Last updated 2026-12-01T17:00:38Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,11 @@ Last updated 2026-12-01T16:50:57Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 17:00Z — Market Pulse
+
+- [17:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55840s) **Miles:** Before we close the hour, please note this scenario is pure fiction, so imagine an independent rare bookshop deciding how to hold a small reserve between native Bitcoin and a wrapped pool. _(sources: producer:omarchy-1796144400-1796141304, bitcoin.fee, market.identity, market.price)_
+- [17:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55852s) **Rocky:** In that imaginary shop, I could see the owner liking a wrapped pool because stepping out into dollars during a sudden price swing might feel faster than waiting on base layer confirmations. _(sources: producer:omarchy-1796144400-1796141304, bitcoin.fee, market.identity, market.price)_
 
 ## 2026-12-01 16:45Z — Bitcoin Lounge
 
