@@ -7,8 +7,14 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T10:10:46Z.
+Last updated 2026-12-01T10:20:52Z.
 
+
+## 2026-12-01 10:15Z — Beyond the Price
+
+- [10:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=31534s) **Miles:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Beyond the Price. _(sources: bitcoin_l1:mempool_16587)_
+- [10:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=31543s) **Nova:** I'm Nova. Today's live chain data item. About sixteen thousand five hundred eighty seven transactions are waiting in the mempool right now. _(sources: bitcoin_l1:mempool_16587)_
+- [10:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=31553s) **Victor:** Each one is waiting on a miner to pick it up. _(sources: bitcoin_l1:mempool_16587)_
 
 ## 2026-12-01 10:00Z — Market Pulse
 

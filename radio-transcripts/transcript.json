@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T10:10:46Z",
+ "generated": "2026-12-01T10:20:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -2031,6 +2031,39 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796119199"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30707s"
+  },
+  {
+   "ts": "2026-12-01T10:15:08Z",
+   "segment_id": "20261201T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Beyond the Price.",
+   "source_ids": [
+    "bitcoin_l1:mempool_16587"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=31534s"
+  },
+  {
+   "ts": "2026-12-01T10:15:17Z",
+   "segment_id": "20261201T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's live chain data item. About sixteen thousand five hundred eighty seven transactions are waiting in the mempool right now.",
+   "source_ids": [
+    "bitcoin_l1:mempool_16587"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=31543s"
+  },
+  {
+   "ts": "2026-12-01T10:15:27Z",
+   "segment_id": "20261201T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Each one is waiting on a miner to pick it up.",
+   "source_ids": [
+    "bitcoin_l1:mempool_16587"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=31553s"
   }
  ]
 }
