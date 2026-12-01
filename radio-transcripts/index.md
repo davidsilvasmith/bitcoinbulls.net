@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T10:47:29Z.
+Last updated 2026-12-01T11:00:28Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-01T10:47:29Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 11:00Z — Market Pulse
+
+- [11:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34242s) **Max:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Market Pulse. A quick reminder: the voices on this station are A I generated, and the numbers come from verified live data feeds. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796122799)_
+
+## 2026-12-01 10:58Z — Event Call
+
+- [10:58:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34116s) **Miles:** The price just reached the top of the chart window at sixty one thousand two hundred sixty four dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796122684, observed:window_high)_
+- [10:58:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34125s) **Rocky:** Buys are sixty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796122684, observed:window_high)_
+- [10:58:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34129s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796122684, observed:window_high)_
 
 ## 2026-12-01 10:45Z — Bitcoin Lounge
 
