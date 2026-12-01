@@ -7,8 +7,15 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T05:30:51Z.
+Last updated 2026-12-01T05:50:29Z.
 
+
+## 2026-12-01 05:45Z — Bitcoin Lounge
+
+- [05:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=15334s) **Miles:** This is Bitcoin Bulls Radio. Live charts on screen, live voices on air. It's time for Bitcoin Lounge. _(sources: trivia:t_pizza)_
+- [05:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=15342s) **Miles:** Trivia time. What did Laszlo Hanyecz buy with ten thousand bitcoin in two thousand ten? _(sources: trivia:t_pizza)_
+- [05:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=15364s) **Miles:** The answer: Two pizzas. _(sources: trivia:t_pizza)_
+- [05:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=15370s) **Nova:** If you've got a Bitcoin question of your own, put it in the live chat. We read the ones we can answer from verified facts. _(sources: trivia:t_pizza)_
 
 ## 2026-12-01 05:30Z — Bull vs Bear
 
@@ -17,6 +24,8 @@ Last updated 2026-12-01T05:30:51Z.
 - [05:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14452s) **Rocky:** Buys are fifty one percent of recent swap volume. Buys outweigh sells. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
 - [05:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14460s) **Victor:** We're zero point three nine percent under the window high of sixty thousand six hundred ninety one dollars. That is the distance left to the high. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
 - [05:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14469s) **Rocky:** We're zero point one four percent above the window low of sixty thousand three hundred seventy one dollars. That is the distance off the low. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
+- [05:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14477s) **Victor:** Over our last quarter hour the price is down zero point zero five percent. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
+- [05:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14483s) **Miles:** That's just a debate between two A I characters. It is not financial advice. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
 
 ## 2026-12-01 05:19Z — Event Call
 

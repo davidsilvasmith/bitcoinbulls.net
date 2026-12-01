@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T05:30:51Z",
+ "generated": "2026-12-01T05:50:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -664,6 +664,72 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796103000"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14469s"
+  },
+  {
+   "ts": "2026-12-01T05:30:51Z",
+   "segment_id": "20261201T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Over our last quarter hour the price is down zero point zero five percent.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796103000"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14477s"
+  },
+  {
+   "ts": "2026-12-01T05:30:57Z",
+   "segment_id": "20261201T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That's just a debate between two A I characters. It is not financial advice.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796103000"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14483s"
+  },
+  {
+   "ts": "2026-12-01T05:45:08Z",
+   "segment_id": "20261201T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "This is Bitcoin Bulls Radio. Live charts on screen, live voices on air. It's time for Bitcoin Lounge.",
+   "source_ids": [
+    "trivia:t_pizza"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=15334s"
+  },
+  {
+   "ts": "2026-12-01T05:45:16Z",
+   "segment_id": "20261201T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Trivia time. What did Laszlo Hanyecz buy with ten thousand bitcoin in two thousand ten?",
+   "source_ids": [
+    "trivia:t_pizza"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=15342s"
+  },
+  {
+   "ts": "2026-12-01T05:45:38Z",
+   "segment_id": "20261201T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The answer: Two pizzas.",
+   "source_ids": [
+    "trivia:t_pizza"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=15364s"
+  },
+  {
+   "ts": "2026-12-01T05:45:44Z",
+   "segment_id": "20261201T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "If you've got a Bitcoin question of your own, put it in the live chat. We read the ones we can answer from verified facts.",
+   "source_ids": [
+    "trivia:t_pizza"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=15370s"
   }
  ]
 }
