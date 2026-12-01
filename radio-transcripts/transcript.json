@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T19:50:19Z",
+ "generated": "2026-12-01T20:00:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -5803,6 +5803,81 @@
     "market.range"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=65834s"
+  },
+  {
+   "ts": "2026-12-01T19:51:30Z",
+   "segment_id": "20261201T195126Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at sixty thousand six hundred thirteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796154686",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66116s"
+  },
+  {
+   "ts": "2026-12-01T19:51:34Z",
+   "segment_id": "20261201T195126Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are thirty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796154686",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66120s"
+  },
+  {
+   "ts": "2026-12-01T19:51:38Z",
+   "segment_id": "20261201T195126Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796154686",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66124s"
+  },
+  {
+   "ts": "2026-12-01T20:00:13Z",
+   "segment_id": "20261201T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Funny how quickly the room wakes up when a quiet stretch suddenly gets a busier mempool and a reversal on the chart, does the pace change how you read the day?",
+   "source_ids": [
+    "producer:omarchy-1796155200-1796152096",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66639s"
+  },
+  {
+   "ts": "2026-12-01T20:00:24Z",
+   "segment_id": "20261201T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Honestly, Miles, it feels far livelier watching buyers step forward than watching sellers lean on the floor, even while knowing better than to trust the first sunny hour.",
+   "source_ids": [
+    "producer:omarchy-1796155200-1796152096",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66650s"
+  },
+  {
+   "ts": "2026-12-01T20:00:33Z",
+   "segment_id": "20261201T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Whereas arithmetic stays the exact same temperature whether the tape leans green or red, because numbers do not care how excited the room gets.",
+   "source_ids": [
+    "producer:omarchy-1796155200-1796152096",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66659s"
   }
  ]
 }
