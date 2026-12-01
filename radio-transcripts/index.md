@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T13:40:23Z.
+Last updated 2026-12-01T13:51:00Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-01T13:40:23Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 13:45Z — Bitcoin Lounge
+
+- [13:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44134s) **Max:** Victor keeps warning against getting excited by a bounce, so let us put the selling edge and the tiny price move side by side. _(sources: producer:omarchy-1796132700-1796130488, market.change, market.flow)_
+- [13:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44144s) **Victor:** Here is the arithmetic that keeps me skeptical. Buys are forty eight percent and sells are fifty two percent of displayed swap volume. _(sources: producer:omarchy-1796132700-1796130488, market.change, market.flow)_
+- [13:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44152s) **Max:** Yet look at how little the tape actually moved over the same stretch. Across the displayed window the rate is down zero point one four percent. _(sources: producer:omarchy-1796132700-1796130488, market.change, market.flow)_
+- [13:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44159s) **Rocky:** That mismatch is what catches my eye, Victor, because it suggests patient bids might be soaking up the extra selling without cracking. _(sources: producer:omarchy-1796132700-1796130488, market.change, market.flow)_
+- [13:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44166s) **Victor:** Or maybe sellers are just trading in small, unhurried pieces while buyers sit on their hands, so a tiny dip does not prove hidden strength. _(sources: producer:omarchy-1796132700-1796130488, market.change, market.flow)_
+- [13:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44175s) **Nova:** And since our chart tracks wrapped Bitcoin rather than an exchange order book, arbitrage could be keeping the rate tethered regardless of local swap imbalance. _(sources: producer:omarchy-1796132700-1796130488, market.change, market.flow)_
+- [13:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44184s) **Rocky:** Good points all around, Victor brings the umbrella, Nova brings the map, and I am just checking if the clouds are thinning. _(sources: producer:omarchy-1796132700-1796130488, market.change, market.flow)_
 
 ## 2026-12-01 13:34Z — Event Call
 
