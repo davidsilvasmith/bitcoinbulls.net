@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T18:20:07Z.
+Last updated 2026-12-01T18:30:51Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,11 @@ Last updated 2026-12-01T18:20:07Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 18:30Z — Bull vs Bear
+
+- [18:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61239s) **Miles:** Why can a crowded waiting room of transactions sit there while the estimated clearing fee shrinks down to almost nothing? _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [18:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61261s) **Nova:** Here is the snapshot that raises that exact puzzle. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred sixty five. The observed mempool contains about twenty four thousand four hundred ninety nine transactions. The observed fee estimate is zero point one satoshis per virtual byte. _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 
 ## 2026-12-01 18:15Z — Beyond the Price
 

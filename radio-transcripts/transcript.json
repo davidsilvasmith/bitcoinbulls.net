@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T18:20:07Z",
+ "generated": "2026-12-01T18:30:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -4963,6 +4963,34 @@
     "market.range"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60443s"
+  },
+  {
+   "ts": "2026-12-01T18:30:13Z",
+   "segment_id": "20261201T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Why can a crowded waiting room of transactions sit there while the estimated clearing fee shrinks down to almost nothing?",
+   "source_ids": [
+    "producer:omarchy-1796149800-1796148488",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61239s"
+  },
+  {
+   "ts": "2026-12-01T18:30:35Z",
+   "segment_id": "20261201T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Here is the snapshot that raises that exact puzzle. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred sixty five. The observed mempool contains about twenty four thousand four hundred ninety nine transactions. The observed fee estimate is zero point one satoshis per virtual byte.",
+   "source_ids": [
+    "producer:omarchy-1796149800-1796148488",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61261s"
   }
  ]
 }
