@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T16:40:52Z.
+Last updated 2026-12-01T16:50:57Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-01T16:40:52Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 16:45Z — Bitcoin Lounge
+
+- [16:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54940s) **Max:** Last hour buyers held a slightly wider edge on the swap tape, so Rocky, does a slimmer lead still count as bull momentum? _(sources: producer:omarchy-1796143500-1796141304, market.change, market.flow, market.identity)_
+- [16:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54951s) **Rocky:** Green is still green on my scoreboard, Max. Buys are fifty two percent and sells are forty eight percent of displayed swap volume. Across the displayed window the rate is up zero point three one percent. _(sources: producer:omarchy-1796143500-1796141304, market.change, market.flow, market.identity)_
+- [16:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54965s) **Rocky:** Even if the margin cooled a little, holding above fifty percent buying while keeping a positive window gain could mean dip buyers did not pack up and go home, though I admit this is hardly a runaway stampede. _(sources: producer:omarchy-1796143500-1796141304, market.change, market.flow, market.identity)_
+- [16:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54976s) **Victor:** Fifty two against forty eight is barely a four point spread, Rocky, and a gain that small might disappear in one routine swap if a single patient seller decides to step in. _(sources: producer:omarchy-1796143500-1796141304, market.change, market.flow, market.identity)_
+- [16:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54988s) **Nova:** Before you both turn four percentage points into a grand referendum, remember where these prints come from. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796143500-1796141304, market.change, market.flow, market.identity)_
+- [16:46:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55002s) **Nova:** Because swap pools rebalance continuously against external prices, a mild lean toward buys here might simply reflect routine arbitrage balancing rather than fresh directional conviction across the wider market. _(sources: producer:omarchy-1796143500-1796141304, market.change, market.flow, market.identity)_
+- [16:46:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55015s) **Miles:** Sounds like a tie vote where both sides claim the weathervane pointed their way for five minutes. _(sources: producer:omarchy-1796143500-1796141304, market.change, market.flow, market.identity)_
 
 ## 2026-12-01 16:31Z — Event Call
 

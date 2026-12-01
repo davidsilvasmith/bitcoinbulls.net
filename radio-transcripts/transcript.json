@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T16:40:52Z",
+ "generated": "2026-12-01T16:50:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -4344,6 +4344,104 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54121s"
+  },
+  {
+   "ts": "2026-12-01T16:45:14Z",
+   "segment_id": "20261201T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Last hour buyers held a slightly wider edge on the swap tape, so Rocky, does a slimmer lead still count as bull momentum?",
+   "source_ids": [
+    "producer:omarchy-1796143500-1796141304",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54940s"
+  },
+  {
+   "ts": "2026-12-01T16:45:25Z",
+   "segment_id": "20261201T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Green is still green on my scoreboard, Max. Buys are fifty two percent and sells are forty eight percent of displayed swap volume. Across the displayed window the rate is up zero point three one percent.",
+   "source_ids": [
+    "producer:omarchy-1796143500-1796141304",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54951s"
+  },
+  {
+   "ts": "2026-12-01T16:45:39Z",
+   "segment_id": "20261201T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Even if the margin cooled a little, holding above fifty percent buying while keeping a positive window gain could mean dip buyers did not pack up and go home, though I admit this is hardly a runaway stampede.",
+   "source_ids": [
+    "producer:omarchy-1796143500-1796141304",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54965s"
+  },
+  {
+   "ts": "2026-12-01T16:45:50Z",
+   "segment_id": "20261201T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Fifty two against forty eight is barely a four point spread, Rocky, and a gain that small might disappear in one routine swap if a single patient seller decides to step in.",
+   "source_ids": [
+    "producer:omarchy-1796143500-1796141304",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54976s"
+  },
+  {
+   "ts": "2026-12-01T16:46:02Z",
+   "segment_id": "20261201T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Before you both turn four percentage points into a grand referendum, remember where these prints come from. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796143500-1796141304",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54988s"
+  },
+  {
+   "ts": "2026-12-01T16:46:16Z",
+   "segment_id": "20261201T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Because swap pools rebalance continuously against external prices, a mild lean toward buys here might simply reflect routine arbitrage balancing rather than fresh directional conviction across the wider market.",
+   "source_ids": [
+    "producer:omarchy-1796143500-1796141304",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55002s"
+  },
+  {
+   "ts": "2026-12-01T16:46:29Z",
+   "segment_id": "20261201T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Sounds like a tie vote where both sides claim the weathervane pointed their way for five minutes.",
+   "source_ids": [
+    "producer:omarchy-1796143500-1796141304",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=55015s"
   }
  ]
 }
