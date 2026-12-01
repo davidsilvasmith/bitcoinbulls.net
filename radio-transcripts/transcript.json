@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T07:00:21Z",
+ "generated": "2026-12-01T07:11:05Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1177,6 +1177,50 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796108399"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19842s"
+  },
+  {
+   "ts": "2026-12-01T07:00:41Z",
+   "segment_id": "20261201T070000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand five hundred twenty three dollars. Over the past sixty minutes the range is sixty thousand one hundred ninety dollars to sixty thousand five hundred seventy dollars, and we're up zero point two one percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796108399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19867s"
+  },
+  {
+   "ts": "2026-12-01T07:00:59Z",
+   "segment_id": "20261201T070000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Here's the tape, Compared with our last quarter hour, when it was at sixty thousand two hundred seventy seven dollars, it's up zero point four one percent. Buy side is fifty three percent of recent swap volume, compared with about forty five percent on average since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796108399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19885s"
+  },
+  {
+   "ts": "2026-12-01T07:01:15Z",
+   "segment_id": "20261201T070000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is sixty thousand five hundred fifty eight dollars and the low is sixty thousand two hundred one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796108399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19901s"
+  },
+  {
+   "ts": "2026-12-01T07:01:24Z",
+   "segment_id": "20261201T070000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "More ahead, with music in between.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796108399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19910s"
   }
  ]
 }
