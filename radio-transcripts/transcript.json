@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T14:40:56Z",
+ "generated": "2026-12-01T14:50:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3423,6 +3423,118 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47191s"
+  },
+  {
+   "ts": "2026-12-01T14:45:07Z",
+   "segment_id": "20261201T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor and Rocky, when swap flow tilts heavily one way without a collapse in price, who has the stronger case here?",
+   "source_ids": [
+    "producer:omarchy-1796136300-1796134097",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47733s"
+  },
+  {
+   "ts": "2026-12-01T14:45:22Z",
+   "segment_id": "20261201T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The math leans bearish to me. Buys are thirty nine percent and sells are sixty one percent of displayed swap volume. Across the displayed window the rate is down zero point nine four percent.",
+   "source_ids": [
+    "producer:omarchy-1796136300-1796134097",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47748s"
+  },
+  {
+   "ts": "2026-12-01T14:45:35Z",
+   "segment_id": "20261201T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "When sellers outnumber buyers by that margin and the price slips nearly a full percent, it could simply mean buyers are backing away rather than holding the line.",
+   "source_ids": [
+    "producer:omarchy-1796136300-1796134097",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47761s"
+  },
+  {
+   "ts": "2026-12-01T14:45:49Z",
+   "segment_id": "20261201T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on, Victor, flip that ratio around in your head for a second. If sells are dominating flow and the market has not fallen off a cliff, maybe deeper liquidity or patient bids are quietly absorbing the weight, though I will admit I cannot tell who is on the other side.",
+   "source_ids": [
+    "producer:omarchy-1796136300-1796134097",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47775s"
+  },
+  {
+   "ts": "2026-12-01T14:46:03Z",
+   "segment_id": "20261201T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Absorbing supply sounds heroic, Rocky, yet in a quiet market it might just be small, unhurried trades drifting downward with very little aggressive demand.",
+   "source_ids": [
+    "producer:omarchy-1796136300-1796134097",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47789s"
+  },
+  {
+   "ts": "2026-12-01T14:46:17Z",
+   "segment_id": "20261201T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Both of you are arguing as if this pool trades in isolation, so remember the structure. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796136300-1796134097",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47803s"
+  },
+  {
+   "ts": "2026-12-01T14:46:29Z",
+   "segment_id": "20261201T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "If automated arbitrage links this wrapped pool to wider markets, local swap imbalance might reflect rebalancing or routing rather than pure directional conviction.",
+   "source_ids": [
+    "producer:omarchy-1796136300-1796134097",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47815s"
+  },
+  {
+   "ts": "2026-12-01T14:46:39Z",
+   "segment_id": "20261201T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Fair enough, Nova, nothing humbles a good bull case faster than a reminder that half the action might just be plumbing.",
+   "source_ids": [
+    "producer:omarchy-1796136300-1796134097",
+    "market.change",
+    "market.flow",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47825s"
   }
  ]
 }

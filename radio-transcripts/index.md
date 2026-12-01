@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T14:40:56Z.
+Last updated 2026-12-01T14:50:09Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-01T14:40:56Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 14:45Z — Bitcoin Lounge
+
+- [14:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47733s) **Max:** Victor and Rocky, when swap flow tilts heavily one way without a collapse in price, who has the stronger case here? _(sources: producer:omarchy-1796136300-1796134097, market.change, market.flow, market.identity)_
+- [14:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47748s) **Victor:** The math leans bearish to me. Buys are thirty nine percent and sells are sixty one percent of displayed swap volume. Across the displayed window the rate is down zero point nine four percent. _(sources: producer:omarchy-1796136300-1796134097, market.change, market.flow, market.identity)_
+- [14:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47761s) **Victor:** When sellers outnumber buyers by that margin and the price slips nearly a full percent, it could simply mean buyers are backing away rather than holding the line. _(sources: producer:omarchy-1796136300-1796134097, market.change, market.flow, market.identity)_
+- [14:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47775s) **Rocky:** Hold on, Victor, flip that ratio around in your head for a second. If sells are dominating flow and the market has not fallen off a cliff, maybe deeper liquidity or patient bids are quietly absorbing the weight, though I will admit I cannot tell who is on the other side. _(sources: producer:omarchy-1796136300-1796134097, market.change, market.flow, market.identity)_
+- [14:46:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47789s) **Victor:** Absorbing supply sounds heroic, Rocky, yet in a quiet market it might just be small, unhurried trades drifting downward with very little aggressive demand. _(sources: producer:omarchy-1796136300-1796134097, market.change, market.flow, market.identity)_
+- [14:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47803s) **Nova:** Both of you are arguing as if this pool trades in isolation, so remember the structure. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796136300-1796134097, market.change, market.flow, market.identity)_
+- [14:46:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47815s) **Nova:** If automated arbitrage links this wrapped pool to wider markets, local swap imbalance might reflect rebalancing or routing rather than pure directional conviction. _(sources: producer:omarchy-1796136300-1796134097, market.change, market.flow, market.identity)_
+- [14:46:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47825s) **Rocky:** Fair enough, Nova, nothing humbles a good bull case faster than a reminder that half the action might just be plumbing. _(sources: producer:omarchy-1796136300-1796134097, market.change, market.flow, market.identity)_
 
 ## 2026-12-01 14:35Z — Event Call
 
