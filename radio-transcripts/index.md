@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T23:00:44Z.
+Last updated 2026-12-01T23:20:33Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-01T23:00:44Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 23:15Z — Beyond the Price
+
+- [23:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78340s) **Nova:** According to the Securities and Exchange Commission, the release headline is: SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations. _(sources: producer:omarchy-1796166900-1796166497, news.1.headline)_
+- [23:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78352s) **Max:** Swap reporting rules rarely grab front page attention, so why might a headline like that matter to anyone watching broader markets? _(sources: producer:omarchy-1796166900-1796166497, news.1.headline)_
+- [23:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78361s) **Victor:** Enforcement actions over swap reporting could remind major firms that regulators monitor derivatives paperwork closely, though the headline alone gives no scope or dollar details. _(sources: producer:omarchy-1796166900-1796166497, news.1.headline)_
+- [23:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78373s) **Rocky:** Fair point, Victor, and tighter reporting scrutiny might encourage cleaner market data over time, even if investors cannot tell yet how broad this particular case is. _(sources: producer:omarchy-1796166900-1796166497, news.1.headline)_
+- [23:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78382s) **Miles:** Without the full release details, it may simply stand as a caution against assuming derivatives plumbing goes unwatched. _(sources: producer:omarchy-1796166900-1796166497, news.1.headline)_
+- [23:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78390s) **Nova:** When the headline is all we have on the desk, sticking to what is confirmed keeps the guesswork honest. _(sources: producer:omarchy-1796166900-1796166497, news.1.headline)_
 
 ## 2026-12-01 23:00Z — Market Pulse
 

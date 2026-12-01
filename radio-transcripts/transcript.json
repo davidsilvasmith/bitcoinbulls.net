@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T23:00:44Z",
+ "generated": "2026-12-01T23:20:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7271,6 +7271,78 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77465s"
+  },
+  {
+   "ts": "2026-12-01T23:15:14Z",
+   "segment_id": "20261201T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "According to the Securities and Exchange Commission, the release headline is: SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations.",
+   "source_ids": [
+    "producer:omarchy-1796166900-1796166497",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78340s"
+  },
+  {
+   "ts": "2026-12-01T23:15:26Z",
+   "segment_id": "20261201T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Swap reporting rules rarely grab front page attention, so why might a headline like that matter to anyone watching broader markets?",
+   "source_ids": [
+    "producer:omarchy-1796166900-1796166497",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78352s"
+  },
+  {
+   "ts": "2026-12-01T23:15:35Z",
+   "segment_id": "20261201T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Enforcement actions over swap reporting could remind major firms that regulators monitor derivatives paperwork closely, though the headline alone gives no scope or dollar details.",
+   "source_ids": [
+    "producer:omarchy-1796166900-1796166497",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78361s"
+  },
+  {
+   "ts": "2026-12-01T23:15:47Z",
+   "segment_id": "20261201T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Fair point, Victor, and tighter reporting scrutiny might encourage cleaner market data over time, even if investors cannot tell yet how broad this particular case is.",
+   "source_ids": [
+    "producer:omarchy-1796166900-1796166497",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78373s"
+  },
+  {
+   "ts": "2026-12-01T23:15:56Z",
+   "segment_id": "20261201T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Without the full release details, it may simply stand as a caution against assuming derivatives plumbing goes unwatched.",
+   "source_ids": [
+    "producer:omarchy-1796166900-1796166497",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78382s"
+  },
+  {
+   "ts": "2026-12-01T23:16:04Z",
+   "segment_id": "20261201T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "When the headline is all we have on the desk, sticking to what is confirmed keeps the guesswork honest.",
+   "source_ids": [
+    "producer:omarchy-1796166900-1796166497",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78390s"
   }
  ]
 }
