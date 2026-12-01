@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T07:40:50Z",
+ "generated": "2026-12-01T07:50:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1392,6 +1392,50 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=22125s"
+  },
+  {
+   "ts": "2026-12-01T07:45:08Z",
+   "segment_id": "20261201T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "This is Bitcoin Bulls Radio. Live charts on screen, live voices on air. It's time for Bitcoin Lounge.",
+   "source_ids": [
+    "trivia:t_cap"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=22534s"
+  },
+  {
+   "ts": "2026-12-01T07:45:15Z",
+   "segment_id": "20261201T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Trivia time. How many bitcoin will ever exist?",
+   "source_ids": [
+    "trivia:t_cap"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=22541s"
+  },
+  {
+   "ts": "2026-12-01T07:45:34Z",
+   "segment_id": "20261201T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The answer: Twenty one million.",
+   "source_ids": [
+    "trivia:t_cap"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=22560s"
+  },
+  {
+   "ts": "2026-12-01T07:45:38Z",
+   "segment_id": "20261201T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "One more thing to know, then we'll give the music some room.",
+   "source_ids": [
+    "trivia:t_cap"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=22564s"
   }
  ]
 }
