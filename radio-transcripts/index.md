@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T14:00:47Z.
+Last updated 2026-12-01T14:11:03Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,10 @@ Last updated 2026-12-01T14:00:47Z.
 - [14:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45041s) **Miles:** Before we settle into the lounge chair, this next piece is pure fiction, so imagine an imaginary corner bakery trying to price morning pastries on a busy settlement queue. _(sources: producer:omarchy-1796133600-1796130488)_
 - [14:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45051s) **Rocky:** In this imaginary bakery, I hope the croissants are hot even if the confirmation takes a minute. _(sources: producer:omarchy-1796133600-1796130488)_
 - [14:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45062s) **Victor:** If our fictional baker takes unconfirmed base layer payments at the counter during a rush, they might face waiting risk whenever the queue suddenly gets competitive. _(sources: producer:omarchy-1796133600-1796130488)_
+- [14:00:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45075s) **Nova:** On the other hand, in that imaginary setup, a quiet fee market could make batching end of day settlements far cheaper than rushing every single pastry individually. _(sources: producer:omarchy-1796133600-1796130488)_
+- [14:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45086s) **Miles:** So even in a made up shop, does the owner care more about speed at the register or keeping costs tiny over the whole day? _(sources: producer:omarchy-1796133600-1796130488)_
+- [14:01:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45098s) **Rocky:** Probably speed at the register first, because an imaginary line at the counter moves a lot faster than a block interval. _(sources: producer:omarchy-1796133600-1796130488)_
+- [14:01:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45104s) **Miles:** An imaginary bakery with cold coffee might clear a room faster than any fee spike. _(sources: producer:omarchy-1796133600-1796130488)_
 
 ## 2026-12-01 13:57Z — Event Call
 

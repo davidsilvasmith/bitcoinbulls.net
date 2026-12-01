@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T14:00:47Z",
+ "generated": "2026-12-01T14:11:03Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3205,6 +3205,50 @@
     "producer:omarchy-1796133600-1796130488"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45062s"
+  },
+  {
+   "ts": "2026-12-01T14:00:49Z",
+   "segment_id": "20261201T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "On the other hand, in that imaginary setup, a quiet fee market could make batching end of day settlements far cheaper than rushing every single pastry individually.",
+   "source_ids": [
+    "producer:omarchy-1796133600-1796130488"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45075s"
+  },
+  {
+   "ts": "2026-12-01T14:01:00Z",
+   "segment_id": "20261201T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "So even in a made up shop, does the owner care more about speed at the register or keeping costs tiny over the whole day?",
+   "source_ids": [
+    "producer:omarchy-1796133600-1796130488"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45086s"
+  },
+  {
+   "ts": "2026-12-01T14:01:12Z",
+   "segment_id": "20261201T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Probably speed at the register first, because an imaginary line at the counter moves a lot faster than a block interval.",
+   "source_ids": [
+    "producer:omarchy-1796133600-1796130488"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45098s"
+  },
+  {
+   "ts": "2026-12-01T14:01:18Z",
+   "segment_id": "20261201T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "An imaginary bakery with cold coffee might clear a room faster than any fee spike.",
+   "source_ids": [
+    "producer:omarchy-1796133600-1796130488"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45104s"
   }
  ]
 }
