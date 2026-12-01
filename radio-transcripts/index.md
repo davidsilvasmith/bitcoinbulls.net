@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T20:20:15Z.
+Last updated 2026-12-01T20:30:37Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,11 @@ Last updated 2026-12-01T20:20:15Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 20:30Z — Bull vs Bear
+
+- [20:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68437s) **Miles:** Earlier the fee market looked like it was waking up from its nap, yet just a few blocks later that urgency seems to have cooled right back down, so what actually cleared out? _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [20:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68455s) **Nova:** Here is where the base layer stands now. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred seventy seven. The observed mempool contains about twenty seven thousand eight hundred seventy two transactions. The observed fee estimate is zero point one satoshis per virtual byte. _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 
 ## 2026-12-01 20:15Z — Beyond the Price
 

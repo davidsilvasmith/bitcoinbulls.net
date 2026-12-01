@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T20:20:15Z",
+ "generated": "2026-12-01T20:30:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -6107,6 +6107,34 @@
     "market.range"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67638s"
+  },
+  {
+   "ts": "2026-12-01T20:30:11Z",
+   "segment_id": "20261201T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Earlier the fee market looked like it was waking up from its nap, yet just a few blocks later that urgency seems to have cooled right back down, so what actually cleared out?",
+   "source_ids": [
+    "producer:omarchy-1796157000-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68437s"
+  },
+  {
+   "ts": "2026-12-01T20:30:29Z",
+   "segment_id": "20261201T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Here is where the base layer stands now. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred seventy seven. The observed mempool contains about twenty seven thousand eight hundred seventy two transactions. The observed fee estimate is zero point one satoshis per virtual byte.",
+   "source_ids": [
+    "producer:omarchy-1796157000-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68455s"
   }
  ]
 }
