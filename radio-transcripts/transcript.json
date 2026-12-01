@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T10:40:08Z",
+ "generated": "2026-12-01T10:47:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -2119,6 +2119,86 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796120999"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=32497s"
+  },
+  {
+   "ts": "2026-12-01T10:40:41Z",
+   "segment_id": "20261201T104034Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at sixty one thousand two hundred twenty eight dollars. That is the highest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796121634",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33067s"
+  },
+  {
+   "ts": "2026-12-01T10:40:50Z",
+   "segment_id": "20261201T104034Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796121634",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33076s"
+  },
+  {
+   "ts": "2026-12-01T10:40:54Z",
+   "segment_id": "20261201T104034Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796121634",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33080s"
+  },
+  {
+   "ts": "2026-12-01T10:45:06Z",
+   "segment_id": "20261201T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Welcome back to Bitcoin Bulls Radio. It's time for Bitcoin Lounge.",
+   "source_ids": [
+    "trivia:t_genesis"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33332s"
+  },
+  {
+   "ts": "2026-12-01T10:45:13Z",
+   "segment_id": "20261201T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Trivia time. What is the very first block in the chain called?",
+   "source_ids": [
+    "trivia:t_genesis"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33339s"
+  },
+  {
+   "ts": "2026-12-01T10:45:34Z",
+   "segment_id": "20261201T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The answer: The genesis block, block zero.",
+   "source_ids": [
+    "trivia:t_genesis"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33360s"
+  },
+  {
+   "ts": "2026-12-01T10:45:38Z",
+   "segment_id": "20261201T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "One more thing to know, then we'll give the music some room.",
+   "source_ids": [
+    "trivia:t_genesis"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33364s"
   }
  ]
 }

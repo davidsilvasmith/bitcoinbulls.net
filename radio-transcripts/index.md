@@ -6,9 +6,28 @@ permalink: /radio-transcripts/
 
 # Bitcoin Bulls Radio transcripts
 
-Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T10:40:08Z.
+Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
+Last updated 2026-12-01T10:47:29Z.
 
+## Sources and Credits
+
+- **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
+- **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
+- **Music:** YouTube Audio Library tracks (attribution not required).
+
+
+## 2026-12-01 10:45Z — Bitcoin Lounge
+
+- [10:45:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33332s) **Miles:** Welcome back to Bitcoin Bulls Radio. It's time for Bitcoin Lounge. _(sources: trivia:t_genesis)_
+- [10:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33339s) **Miles:** Trivia time. What is the very first block in the chain called? _(sources: trivia:t_genesis)_
+- [10:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33360s) **Miles:** The answer: The genesis block, block zero. _(sources: trivia:t_genesis)_
+- [10:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33364s) **Nova:** One more thing to know, then we'll give the music some room. _(sources: trivia:t_genesis)_
+
+## 2026-12-01 10:40Z — Event Call
+
+- [10:40:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33067s) **Miles:** The price just reached the top of the chart window at sixty one thousand two hundred twenty eight dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796121634, observed:window_high)_
+- [10:40:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33076s) **Rocky:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796121634, observed:window_high)_
+- [10:40:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=33080s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796121634, observed:window_high)_
 
 ## 2026-12-01 10:30Z — Bull vs Bear
 
