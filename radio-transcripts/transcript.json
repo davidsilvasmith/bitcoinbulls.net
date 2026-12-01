@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T21:50:56Z",
+ "generated": "2026-12-01T22:00:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -6854,6 +6854,20 @@
     "market.range"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73015s"
+  },
+  {
+   "ts": "2026-12-01T22:00:12Z",
+   "segment_id": "20261201T220000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "When a wrapped chart spends an entire hour tiptoeing from one edge alert to the next, why does checking the base layer still feel like stepping into a completely different room?",
+   "source_ids": [
+    "producer:omarchy-1796162400-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73838s"
   }
  ]
 }
