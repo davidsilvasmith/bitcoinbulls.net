@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T18:10:08Z.
+Last updated 2026-12-01T18:20:07Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-01T18:10:08Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 18:15Z — Beyond the Price
+
+- [18:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60339s) **Max:** Earlier we watched the lower edge get tested, so did buyers step back in or did sellers push that floor a little lower? _(sources: producer:omarchy-1796148900-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60362s) **Nova:** First, a quick grounding on where that price comes from. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. Bitcoin on our chart is trading at about sixty thousand three hundred seventy one dollars. The displayed window runs from sixty thousand three hundred forty nine dollars to sixty thousand eight hundred thirty nine dollars. _(sources: producer:omarchy-1796148900-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60384s) **Victor:** The pressure did not lift after that earlier touch either. Across the displayed window the rate is down zero point five nine percent. Buys are thirty eight percent and sells are sixty two percent of displayed swap volume. _(sources: producer:omarchy-1796148900-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60402s) **Rocky:** Dropping just slightly past the prior low without accelerating into a sharp slide might mean pool liquidity is quietly catching those swaps, though I will admit I cannot tell whether that floor holds if sellers keep leaning in. _(sources: producer:omarchy-1796148900-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:16:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60416s) **Victor:** Or it may simply mean buyers stepped down a few dollars and waited rather than chasing the offer, because a tiny bounce off a fresh window low with sellers still holding the bulk of volume hardly proves strong demand. _(sources: producer:omarchy-1796148900-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:16:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60429s) **Miles:** So the chart took one cautious step down the stairs and paused on the landing while you two debate the handrail. _(sources: producer:omarchy-1796148900-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:16:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60436s) **Rocky:** Hey, at least the stairs are sturdy enough to stand on while we argue about the architecture. _(sources: producer:omarchy-1796148900-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:16:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60443s) **Max:** Before we decide how much weight to give those swaps, have you seen what happened to the base layer fee estimate while everyone was watching the chart? _(sources: producer:omarchy-1796148900-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
 
 ## 2026-12-01 18:05Z — Event Call
 

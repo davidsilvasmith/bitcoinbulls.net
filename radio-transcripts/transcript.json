@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T18:10:08Z",
+ "generated": "2026-12-01T18:20:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -4835,6 +4835,134 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=59743s"
+  },
+  {
+   "ts": "2026-12-01T18:15:13Z",
+   "segment_id": "20261201T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Earlier we watched the lower edge get tested, so did buyers step back in or did sellers push that floor a little lower?",
+   "source_ids": [
+    "producer:omarchy-1796148900-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60339s"
+  },
+  {
+   "ts": "2026-12-01T18:15:36Z",
+   "segment_id": "20261201T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "First, a quick grounding on where that price comes from. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. Bitcoin on our chart is trading at about sixty thousand three hundred seventy one dollars. The displayed window runs from sixty thousand three hundred forty nine dollars to sixty thousand eight hundred thirty nine dollars.",
+   "source_ids": [
+    "producer:omarchy-1796148900-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60362s"
+  },
+  {
+   "ts": "2026-12-01T18:15:58Z",
+   "segment_id": "20261201T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "The pressure did not lift after that earlier touch either. Across the displayed window the rate is down zero point five nine percent. Buys are thirty eight percent and sells are sixty two percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796148900-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60384s"
+  },
+  {
+   "ts": "2026-12-01T18:16:16Z",
+   "segment_id": "20261201T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Dropping just slightly past the prior low without accelerating into a sharp slide might mean pool liquidity is quietly catching those swaps, though I will admit I cannot tell whether that floor holds if sellers keep leaning in.",
+   "source_ids": [
+    "producer:omarchy-1796148900-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60402s"
+  },
+  {
+   "ts": "2026-12-01T18:16:30Z",
+   "segment_id": "20261201T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Or it may simply mean buyers stepped down a few dollars and waited rather than chasing the offer, because a tiny bounce off a fresh window low with sellers still holding the bulk of volume hardly proves strong demand.",
+   "source_ids": [
+    "producer:omarchy-1796148900-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60416s"
+  },
+  {
+   "ts": "2026-12-01T18:16:43Z",
+   "segment_id": "20261201T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So the chart took one cautious step down the stairs and paused on the landing while you two debate the handrail.",
+   "source_ids": [
+    "producer:omarchy-1796148900-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60429s"
+  },
+  {
+   "ts": "2026-12-01T18:16:50Z",
+   "segment_id": "20261201T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Hey, at least the stairs are sturdy enough to stand on while we argue about the architecture.",
+   "source_ids": [
+    "producer:omarchy-1796148900-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60436s"
+  },
+  {
+   "ts": "2026-12-01T18:16:57Z",
+   "segment_id": "20261201T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Before we decide how much weight to give those swaps, have you seen what happened to the base layer fee estimate while everyone was watching the chart?",
+   "source_ids": [
+    "producer:omarchy-1796148900-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=60443s"
   }
  ]
 }
