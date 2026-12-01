@@ -7,8 +7,19 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T06:20:10Z.
+Last updated 2026-12-01T06:30:23Z.
 
+
+## 2026-12-01 06:30Z — Bull vs Bear
+
+- [06:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18035s) **Miles:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Bull vs Bear. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106600)_
+- [06:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18045s) **Miles:** Rocky leans optimistic, Victor leans skeptical, and both only get to use today's data. Victor, you're up. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106600)_
+
+## 2026-12-01 06:23Z — Event Call
+
+- [06:23:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17635s) **Miles:** The price just touched the bottom of the chart window at sixty thousand two hundred ninety nine dollars. That is the lowest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106202, observed:window_low)_
+- [06:23:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17644s) **Victor:** Buys are forty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106202, observed:window_low)_
+- [06:23:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17647s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106202, observed:window_low)_
 
 ## 2026-12-01 06:15Z — Beyond the Price
 

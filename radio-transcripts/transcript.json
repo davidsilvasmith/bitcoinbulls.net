@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T06:20:10Z",
+ "generated": "2026-12-01T06:30:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -937,6 +937,64 @@
     "evergreen:difficulty (Bitcoin protocol rules)"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17178s"
+  },
+  {
+   "ts": "2026-12-01T06:23:29Z",
+   "segment_id": "20261201T062322Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at sixty thousand two hundred ninety nine dollars. That is the lowest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796106202",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17635s"
+  },
+  {
+   "ts": "2026-12-01T06:23:38Z",
+   "segment_id": "20261201T062322Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796106202",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17644s"
+  },
+  {
+   "ts": "2026-12-01T06:23:41Z",
+   "segment_id": "20261201T062322Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796106202",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17647s"
+  },
+  {
+   "ts": "2026-12-01T06:30:09Z",
+   "segment_id": "20261201T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Bull vs Bear.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796106600"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18035s"
+  },
+  {
+   "ts": "2026-12-01T06:30:19Z",
+   "segment_id": "20261201T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Rocky leans optimistic, Victor leans skeptical, and both only get to use today's data. Victor, you're up.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796106600"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18045s"
   }
  ]
 }
