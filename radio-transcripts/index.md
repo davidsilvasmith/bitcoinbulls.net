@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T19:10:09Z.
+Last updated 2026-12-01T19:20:44Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,18 @@ Last updated 2026-12-01T19:10:09Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 19:15Z — Beyond the Price
+
+- [19:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63936s) **Max:** After sellers controlled the floor earlier and two rapid bursts pushed toward the top of the chart window, did buyers actually follow through or run out of steam? _(sources: producer:omarchy-1796152500-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63949s) **Rocky:** They definitely showed up, Max. Bitcoin on our chart is trading at about sixty thousand seven hundred forty eight dollars. The displayed window runs from sixty thousand two hundred ninety five dollars to sixty thousand nine hundred twenty four dollars. _(sources: producer:omarchy-1796152500-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63965s) **Victor:** Let us put exact proportions on that move before celebrating. Across the displayed window the rate is up zero point six eight percent. Buys are fifty nine percent and sells are forty one percent of displayed swap volume. _(sources: producer:omarchy-1796152500-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63980s) **Rocky:** Flipping from heavy selling earlier to nearly sixty percent buys suggests real demand may have stepped in above the lower edge, though holding near the middle of the upper half does not guarantee a clean push past the ceiling. _(sources: producer:omarchy-1796152500-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:16:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63994s) **Victor:** Notice that the lower boundary of the displayed window also dipped deeper than before, which could mean sellers tested lower quotes first and buyers only gained a modest edge once swaps bounced back toward the current level. _(sources: producer:omarchy-1796152500-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:16:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64007s) **Nova:** Before we read too much into one swing, keep the venue boundary clear. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796152500-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:16:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64021s) **Nova:** On an automated liquidity pool, a wider window alongside a flip toward buys can happen when arbitrage traders rebalance against price moves on larger external venues rather than from fresh long term conviction. _(sources: producer:omarchy-1796152500-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:16:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64034s) **Miles:** So after all that staircase drama earlier, the market climbed back onto the porch and decided to catch its breath. _(sources: producer:omarchy-1796152500-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
+- [19:16:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64041s) **Rocky:** Hey, catching your breath on the porch beats staring at the cellar steps with Victor holding a flashlight. _(sources: producer:omarchy-1796152500-1796152096, market.change, market.flow, market.identity, market.price, market.range)_
 
 ## 2026-12-01 19:00Z — Market Pulse
 

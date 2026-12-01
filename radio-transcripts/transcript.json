@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T19:10:09Z",
+ "generated": "2026-12-01T19:20:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -5389,6 +5389,150 @@
     "market.identity"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63133s"
+  },
+  {
+   "ts": "2026-12-01T19:15:10Z",
+   "segment_id": "20261201T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "After sellers controlled the floor earlier and two rapid bursts pushed toward the top of the chart window, did buyers actually follow through or run out of steam?",
+   "source_ids": [
+    "producer:omarchy-1796152500-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63936s"
+  },
+  {
+   "ts": "2026-12-01T19:15:23Z",
+   "segment_id": "20261201T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "They definitely showed up, Max. Bitcoin on our chart is trading at about sixty thousand seven hundred forty eight dollars. The displayed window runs from sixty thousand two hundred ninety five dollars to sixty thousand nine hundred twenty four dollars.",
+   "source_ids": [
+    "producer:omarchy-1796152500-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63949s"
+  },
+  {
+   "ts": "2026-12-01T19:15:39Z",
+   "segment_id": "20261201T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Let us put exact proportions on that move before celebrating. Across the displayed window the rate is up zero point six eight percent. Buys are fifty nine percent and sells are forty one percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796152500-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63965s"
+  },
+  {
+   "ts": "2026-12-01T19:15:54Z",
+   "segment_id": "20261201T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Flipping from heavy selling earlier to nearly sixty percent buys suggests real demand may have stepped in above the lower edge, though holding near the middle of the upper half does not guarantee a clean push past the ceiling.",
+   "source_ids": [
+    "producer:omarchy-1796152500-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63980s"
+  },
+  {
+   "ts": "2026-12-01T19:16:08Z",
+   "segment_id": "20261201T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Notice that the lower boundary of the displayed window also dipped deeper than before, which could mean sellers tested lower quotes first and buyers only gained a modest edge once swaps bounced back toward the current level.",
+   "source_ids": [
+    "producer:omarchy-1796152500-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63994s"
+  },
+  {
+   "ts": "2026-12-01T19:16:21Z",
+   "segment_id": "20261201T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Before we read too much into one swing, keep the venue boundary clear. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796152500-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64007s"
+  },
+  {
+   "ts": "2026-12-01T19:16:35Z",
+   "segment_id": "20261201T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "On an automated liquidity pool, a wider window alongside a flip toward buys can happen when arbitrage traders rebalance against price moves on larger external venues rather than from fresh long term conviction.",
+   "source_ids": [
+    "producer:omarchy-1796152500-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64021s"
+  },
+  {
+   "ts": "2026-12-01T19:16:48Z",
+   "segment_id": "20261201T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So after all that staircase drama earlier, the market climbed back onto the porch and decided to catch its breath.",
+   "source_ids": [
+    "producer:omarchy-1796152500-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64034s"
+  },
+  {
+   "ts": "2026-12-01T19:16:55Z",
+   "segment_id": "20261201T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Hey, catching your breath on the porch beats staring at the cellar steps with Victor holding a flashlight.",
+   "source_ids": [
+    "producer:omarchy-1796152500-1796152096",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=64041s"
   }
  ]
 }
