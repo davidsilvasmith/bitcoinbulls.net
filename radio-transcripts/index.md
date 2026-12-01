@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T20:10:07Z.
+Last updated 2026-12-01T20:20:15Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-01T20:10:07Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 20:15Z — Beyond the Price
+
+- [20:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67535s) **Max:** Those two back to back window floor alerts kept stepping lower earlier, so did our chart find footing there or slide right past them? _(sources: producer:omarchy-1796156100-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67554s) **Nova:** Before we trace the drop, keep the scope in mind. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. Bitcoin on our chart is trading at about sixty thousand four hundred seventy seven dollars. The displayed window runs from sixty thousand four hundred seventy three dollars to sixty thousand eight hundred thirty four dollars. _(sources: producer:omarchy-1796156100-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67575s) **Victor:** Four dollars above the floor is barely room to breathe, and the swap ledger tilted right back toward sellers. Across the displayed window the rate is down zero point four four percent. Buys are thirty seven percent and sells are sixty three percent of displayed swap volume. _(sources: producer:omarchy-1796156100-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67593s) **Rocky:** Well, at least that rainbow from earlier did not pack up and leave the county, even if Victor already has his measuring tape out near the cellar door. _(sources: producer:omarchy-1796156100-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67602s) **Victor:** A measuring tape seems fair when an earlier buy lead flips to sixty three percent selling, because that sharp reversal suggests earlier buyers may not have chased higher levels. _(sources: producer:omarchy-1796156100-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:16:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67615s) **Rocky:** Fair enough, though hovering just four dollars off the window bottom without breaking cleanly through could still mean passive pool liquidity is slowing the slide, even if I admit that thin cushion looks fragile. _(sources: producer:omarchy-1796156100-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:16:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67626s) **Nova:** And because wrapped pools rebalance continuously against external venues through arbitrage swaps, part of that selling tilt might reflect routine price alignment rather than broad spot panic. _(sources: producer:omarchy-1796156100-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
+- [20:16:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67638s) **Miles:** So our chart stepped down a couple more rungs from those earlier alerts, yet the floor still gets the next say. _(sources: producer:omarchy-1796156100-1796155696, market.change, market.flow, market.identity, market.price, market.range)_
 
 ## 2026-12-01 20:02Z — Event Call
 

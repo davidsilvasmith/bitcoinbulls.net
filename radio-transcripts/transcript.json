@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T20:10:07Z",
+ "generated": "2026-12-01T20:20:15Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -5979,6 +5979,134 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66764s"
+  },
+  {
+   "ts": "2026-12-01T20:15:09Z",
+   "segment_id": "20261201T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Those two back to back window floor alerts kept stepping lower earlier, so did our chart find footing there or slide right past them?",
+   "source_ids": [
+    "producer:omarchy-1796156100-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67535s"
+  },
+  {
+   "ts": "2026-12-01T20:15:28Z",
+   "segment_id": "20261201T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Before we trace the drop, keep the scope in mind. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. Bitcoin on our chart is trading at about sixty thousand four hundred seventy seven dollars. The displayed window runs from sixty thousand four hundred seventy three dollars to sixty thousand eight hundred thirty four dollars.",
+   "source_ids": [
+    "producer:omarchy-1796156100-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67554s"
+  },
+  {
+   "ts": "2026-12-01T20:15:49Z",
+   "segment_id": "20261201T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Four dollars above the floor is barely room to breathe, and the swap ledger tilted right back toward sellers. Across the displayed window the rate is down zero point four four percent. Buys are thirty seven percent and sells are sixty three percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796156100-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67575s"
+  },
+  {
+   "ts": "2026-12-01T20:16:07Z",
+   "segment_id": "20261201T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Well, at least that rainbow from earlier did not pack up and leave the county, even if Victor already has his measuring tape out near the cellar door.",
+   "source_ids": [
+    "producer:omarchy-1796156100-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67593s"
+  },
+  {
+   "ts": "2026-12-01T20:16:16Z",
+   "segment_id": "20261201T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A measuring tape seems fair when an earlier buy lead flips to sixty three percent selling, because that sharp reversal suggests earlier buyers may not have chased higher levels.",
+   "source_ids": [
+    "producer:omarchy-1796156100-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67602s"
+  },
+  {
+   "ts": "2026-12-01T20:16:29Z",
+   "segment_id": "20261201T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Fair enough, though hovering just four dollars off the window bottom without breaking cleanly through could still mean passive pool liquidity is slowing the slide, even if I admit that thin cushion looks fragile.",
+   "source_ids": [
+    "producer:omarchy-1796156100-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67615s"
+  },
+  {
+   "ts": "2026-12-01T20:16:40Z",
+   "segment_id": "20261201T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "And because wrapped pools rebalance continuously against external venues through arbitrage swaps, part of that selling tilt might reflect routine price alignment rather than broad spot panic.",
+   "source_ids": [
+    "producer:omarchy-1796156100-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67626s"
+  },
+  {
+   "ts": "2026-12-01T20:16:52Z",
+   "segment_id": "20261201T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So our chart stepped down a couple more rungs from those earlier alerts, yet the floor still gets the next say.",
+   "source_ids": [
+    "producer:omarchy-1796156100-1796155696",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=67638s"
   }
  ]
 }
