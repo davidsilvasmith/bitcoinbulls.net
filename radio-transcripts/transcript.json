@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T22:40:44Z",
+ "generated": "2026-12-01T22:50:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7066,6 +7066,146 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76052s"
+  },
+  {
+   "ts": "2026-12-01T22:42:02Z",
+   "segment_id": "20261201T224154Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point seven five percent in the last five minutes, from sixty thousand one hundred seventy one dollars to fifty nine thousand seven hundred twenty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796164914",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76348s"
+  },
+  {
+   "ts": "2026-12-01T22:42:13Z",
+   "segment_id": "20261201T224154Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are thirty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796164914",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76359s"
+  },
+  {
+   "ts": "2026-12-01T22:42:17Z",
+   "segment_id": "20261201T224154Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796164914",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76363s"
+  },
+  {
+   "ts": "2026-12-01T22:45:07Z",
+   "segment_id": "20261201T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, Miles, why does new bitcoin creation shrink on a strict calendar instead of speeding up whenever demand shows up?",
+   "source_ids": [
+    "producer:omarchy-1796165100-1796162896",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76533s"
+  },
+  {
+   "ts": "2026-12-01T22:45:14Z",
+   "segment_id": "20261201T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796165100-1796162896",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76540s"
+  },
+  {
+   "ts": "2026-12-01T22:45:21Z",
+   "segment_id": "20261201T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796165100-1796162896",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76547s"
+  },
+  {
+   "ts": "2026-12-01T22:45:31Z",
+   "segment_id": "20261201T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That steady step down might reassure people who prefer predictable issuance over sudden policy changes, even if nobody knows how demand will behave around each milestone.",
+   "source_ids": [
+    "producer:omarchy-1796165100-1796162896",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76557s"
+  },
+  {
+   "ts": "2026-12-01T22:45:42Z",
+   "segment_id": "20261201T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The flip side of cutting rewards in half is pure arithmetic, Miles, since miners could face tighter margins unless efficiency or other incentives make up the difference.",
+   "source_ids": [
+    "producer:omarchy-1796165100-1796162896",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76568s"
+  },
+  {
+   "ts": "2026-12-01T22:45:51Z",
+   "segment_id": "20261201T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "So does a smaller block reward automatically guarantee higher value over time?",
+   "source_ids": [
+    "producer:omarchy-1796165100-1796162896",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76577s"
+  },
+  {
+   "ts": "2026-12-01T22:45:58Z",
+   "segment_id": "20261201T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not automatically at all, Max, because cutting new supply only tells you what enters the system, never what buyers might be willing to pay.",
+   "source_ids": [
+    "producer:omarchy-1796165100-1796162896",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76584s"
+  },
+  {
+   "ts": "2026-12-01T22:46:06Z",
+   "segment_id": "20261201T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Fair enough, Victor, it is like baking fewer pies each season, you still have to see who shows up hungry.",
+   "source_ids": [
+    "producer:omarchy-1796165100-1796162896",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76592s"
   }
  ]
 }

@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T22:40:44Z.
+Last updated 2026-12-01T22:50:47Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,23 @@ Last updated 2026-12-01T22:40:44Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 22:45Z — Bitcoin Lounge
+
+- [22:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76533s) **Rocky:** Wait, Miles, why does new bitcoin creation shrink on a strict calendar instead of speeding up whenever demand shows up? _(sources: producer:omarchy-1796165100-1796162896, evergreen.halving.1, evergreen.halving.2)_
+- [22:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76540s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796165100-1796162896, evergreen.halving.1, evergreen.halving.2)_
+- [22:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76547s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796165100-1796162896, evergreen.halving.1, evergreen.halving.2)_
+- [22:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76557s) **Miles:** That steady step down might reassure people who prefer predictable issuance over sudden policy changes, even if nobody knows how demand will behave around each milestone. _(sources: producer:omarchy-1796165100-1796162896, evergreen.halving.1, evergreen.halving.2)_
+- [22:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76568s) **Victor:** The flip side of cutting rewards in half is pure arithmetic, Miles, since miners could face tighter margins unless efficiency or other incentives make up the difference. _(sources: producer:omarchy-1796165100-1796162896, evergreen.halving.1, evergreen.halving.2)_
+- [22:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76577s) **Max:** So does a smaller block reward automatically guarantee higher value over time? _(sources: producer:omarchy-1796165100-1796162896, evergreen.halving.1, evergreen.halving.2)_
+- [22:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76584s) **Victor:** Not automatically at all, Max, because cutting new supply only tells you what enters the system, never what buyers might be willing to pay. _(sources: producer:omarchy-1796165100-1796162896, evergreen.halving.1, evergreen.halving.2)_
+- [22:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76592s) **Rocky:** Fair enough, Victor, it is like baking fewer pies each season, you still have to see who shows up hungry. _(sources: producer:omarchy-1796165100-1796162896, evergreen.halving.1, evergreen.halving.2)_
+
+## 2026-12-01 22:42Z — Event Call
+
+- [22:42:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76348s) **Max:** Alert from the desk. The price has dropped, down zero point seven five percent in the last five minutes, from sixty thousand one hundred seventy one dollars to fifty nine thousand seven hundred twenty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796164914, observed:price_move)_
+- [22:42:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76359s) **Victor:** Buys are thirty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796164914, observed:price_move)_
+- [22:42:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76363s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796164914, observed:price_move)_
 
 ## 2026-12-01 22:36Z — Event Call
 
