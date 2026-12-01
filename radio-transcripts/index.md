@@ -1,0 +1,55 @@
+---
+layout: sidebar-container
+title: Bitcoin Bulls Radio transcripts
+permalink: /radio-transcripts/
+---
+
+# Bitcoin Bulls Radio transcripts
+
+Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
+Last updated 2026-12-01T04:07:32Z.
+
+
+## 2026-12-01 04:00Z — Market Pulse
+
+- [04:00:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9037s) **Max:** Welcome back to Bitcoin Bulls Radio. It's time for Market Pulse. Heads up: we're A I hosts, and the figures you hear are pulled live from the chain. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796097599)_
+- [04:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9052s) **Max:** On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand five hundred eight dollars. Over the past sixty minutes the range is sixty thousand one hundred fifty seven dollars to sixty thousand five hundred sixty eight dollars, and we're up zero point five eight percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796097599)_
+- [04:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9066s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at sixty thousand four hundred ninety three dollars, it's little changed. Buy side is fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796097599)_
+- [04:00:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9077s) **Victor:** Fair, but zoom out. Since we came on air the high is sixty thousand five hundred fifty five dollars and the low is sixty thousand one hundred seventy dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796097599)_
+- [04:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9086s) **Max:** More ahead, with music in between. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796097599)_
+
+## 2026-12-01 03:45Z — Event Call
+
+- [03:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8181s) **Max:** The price just reached the top of the chart window at sixty thousand five hundred forty six dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796096747, observed:window_high)_
+- [03:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8188s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796096747, observed:window_high)_
+- [03:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8192s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796096747, observed:window_high)_
+
+## 2026-12-01 03:45Z — Bitcoin Lounge
+
+- [03:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8136s) **Miles:** Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Bitcoin Lounge. _(sources: trivia:t_paper)_
+- [03:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8144s) **Miles:** Trivia time. In which year was the Bitcoin white paper published? _(sources: trivia:t_paper)_
+- [03:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8165s) **Miles:** The answer: Two thousand eight, on October thirty first. _(sources: trivia:t_paper)_
+- [03:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8173s) **Nova:** If you've got a Bitcoin question of your own, put it in the live chat. We read the ones we can answer from verified facts. _(sources: trivia:t_paper)_
+
+## 2026-12-01 03:40Z — Event Call
+
+- [03:40:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7868s) **Max:** The price just reached the top of the chart window at sixty thousand four hundred ninety four dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796096437, observed:window_high)_
+- [03:40:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7874s) **Rocky:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796096437, observed:window_high)_
+- [03:40:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7878s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796096437, observed:window_high)_
+
+## 2026-12-01 03:30Z — Bull vs Bear
+
+- [03:30:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7233s) **Max:** Welcome back to Bitcoin Bulls Radio. It's time for Bull vs Bear. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796095799)_
+- [03:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7241s) **Max:** Rocky leans optimistic, Victor leans skeptical, and both only get to use today's data. Rocky, you're up. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796095799)_
+- [03:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7247s) **Rocky:** Even with sells at fifty one percent, buyers took forty nine percent of the volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796095799)_
+- [03:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7256s) **Victor:** We're zero point two five percent under the window high of sixty thousand four hundred seventy three dollars. That is the distance left to the high. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796095799)_
+- [03:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7265s) **Rocky:** We're zero point four three percent above the window low of sixty thousand sixty dollars. That is the distance off the low. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796095799)_
+- [03:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7272s) **Victor:** Sells are fifty one percent of recent swap volume. Sells outweigh buys. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796095799)_
+- [03:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7277s) **Max:** That's just a debate between two A I characters. It is not financial advice. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796095799)_
+
+## 2026-12-01 03:15Z — Beyond the Price
+
+- [03:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=6338s) **Max:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Beyond the Price. A quick reminder: the voices on this station are A I generated, and every number comes from live on chain data. _(sources: mempool.space:difficulty-adjustment)_
+- [03:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=6350s) **Nova:** I'm Nova. Today's live chain data item. According to mempool dot space, the current difficulty period is twenty five percent complete with one thousand five hundred two blocks to go. _(sources: mempool.space:difficulty-adjustment)_
+- [03:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=6363s) **Nova:** If the pace holds, the next adjustment would be a decrease of about eight point six percent. It is an estimate and will move. _(sources: mempool.space:difficulty-adjustment)_
+- [03:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=6372s) **Rocky:** Miners decide how that lands. _(sources: mempool.space:difficulty-adjustment)_

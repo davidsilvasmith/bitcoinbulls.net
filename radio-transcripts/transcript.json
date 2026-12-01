@@ -1,0 +1,300 @@
+{
+ "station": "Bitcoin Bulls Radio",
+ "note": "Voices are AI generated. Spoken text only; not financial advice.",
+ "video_id": "-X2p3v-PlYs",
+ "generated": "2026-12-01T04:07:32Z",
+ "turns": [
+  {
+   "ts": "2026-12-01T03:15:12Z",
+   "segment_id": "20261201T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Beyond the Price. A quick reminder: the voices on this station are A I generated, and every number comes from live on chain data.",
+   "source_ids": [
+    "mempool.space:difficulty-adjustment"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=6338s"
+  },
+  {
+   "ts": "2026-12-01T03:15:24Z",
+   "segment_id": "20261201T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's live chain data item. According to mempool dot space, the current difficulty period is twenty five percent complete with one thousand five hundred two blocks to go.",
+   "source_ids": [
+    "mempool.space:difficulty-adjustment"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=6350s"
+  },
+  {
+   "ts": "2026-12-01T03:15:37Z",
+   "segment_id": "20261201T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "If the pace holds, the next adjustment would be a decrease of about eight point six percent. It is an estimate and will move.",
+   "source_ids": [
+    "mempool.space:difficulty-adjustment"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=6363s"
+  },
+  {
+   "ts": "2026-12-01T03:15:46Z",
+   "segment_id": "20261201T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Miners decide how that lands.",
+   "source_ids": [
+    "mempool.space:difficulty-adjustment"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=6372s"
+  },
+  {
+   "ts": "2026-12-01T03:30:07Z",
+   "segment_id": "20261201T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Welcome back to Bitcoin Bulls Radio. It's time for Bull vs Bear.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796095799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7233s"
+  },
+  {
+   "ts": "2026-12-01T03:30:15Z",
+   "segment_id": "20261201T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky leans optimistic, Victor leans skeptical, and both only get to use today's data. Rocky, you're up.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796095799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7241s"
+  },
+  {
+   "ts": "2026-12-01T03:30:21Z",
+   "segment_id": "20261201T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Even with sells at fifty one percent, buyers took forty nine percent of the volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796095799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7247s"
+  },
+  {
+   "ts": "2026-12-01T03:30:30Z",
+   "segment_id": "20261201T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "We're zero point two five percent under the window high of sixty thousand four hundred seventy three dollars. That is the distance left to the high.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796095799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7256s"
+  },
+  {
+   "ts": "2026-12-01T03:30:39Z",
+   "segment_id": "20261201T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "We're zero point four three percent above the window low of sixty thousand sixty dollars. That is the distance off the low.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796095799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7265s"
+  },
+  {
+   "ts": "2026-12-01T03:30:46Z",
+   "segment_id": "20261201T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sells are fifty one percent of recent swap volume. Sells outweigh buys.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796095799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7272s"
+  },
+  {
+   "ts": "2026-12-01T03:30:51Z",
+   "segment_id": "20261201T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "That's just a debate between two A I characters. It is not financial advice.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796095799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7277s"
+  },
+  {
+   "ts": "2026-12-01T03:40:42Z",
+   "segment_id": "20261201T034037Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at sixty thousand four hundred ninety four dollars. That is the highest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796096437",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7868s"
+  },
+  {
+   "ts": "2026-12-01T03:40:48Z",
+   "segment_id": "20261201T034037Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796096437",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7874s"
+  },
+  {
+   "ts": "2026-12-01T03:40:52Z",
+   "segment_id": "20261201T034037Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796096437",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=7878s"
+  },
+  {
+   "ts": "2026-12-01T03:45:10Z",
+   "segment_id": "20261201T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Bitcoin Lounge.",
+   "source_ids": [
+    "trivia:t_paper"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8136s"
+  },
+  {
+   "ts": "2026-12-01T03:45:18Z",
+   "segment_id": "20261201T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Trivia time. In which year was the Bitcoin white paper published?",
+   "source_ids": [
+    "trivia:t_paper"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8144s"
+  },
+  {
+   "ts": "2026-12-01T03:45:39Z",
+   "segment_id": "20261201T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The answer: Two thousand eight, on October thirty first.",
+   "source_ids": [
+    "trivia:t_paper"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8165s"
+  },
+  {
+   "ts": "2026-12-01T03:45:47Z",
+   "segment_id": "20261201T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "If you've got a Bitcoin question of your own, put it in the live chat. We read the ones we can answer from verified facts.",
+   "source_ids": [
+    "trivia:t_paper"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8173s"
+  },
+  {
+   "ts": "2026-12-01T03:45:55Z",
+   "segment_id": "20261201T034547Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at sixty thousand five hundred forty six dollars. That is the highest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796096747",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8181s"
+  },
+  {
+   "ts": "2026-12-01T03:46:02Z",
+   "segment_id": "20261201T034547Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796096747",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8188s"
+  },
+  {
+   "ts": "2026-12-01T03:46:06Z",
+   "segment_id": "20261201T034547Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796096747",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=8192s"
+  },
+  {
+   "ts": "2026-12-01T04:00:11Z",
+   "segment_id": "20261201T040000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Welcome back to Bitcoin Bulls Radio. It's time for Market Pulse. Heads up: we're A I hosts, and the figures you hear are pulled live from the chain.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796097599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9037s"
+  },
+  {
+   "ts": "2026-12-01T04:00:26Z",
+   "segment_id": "20261201T040000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand five hundred eight dollars. Over the past sixty minutes the range is sixty thousand one hundred fifty seven dollars to sixty thousand five hundred sixty eight dollars, and we're up zero point five eight percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796097599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9052s"
+  },
+  {
+   "ts": "2026-12-01T04:00:40Z",
+   "segment_id": "20261201T040000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Okay, here's what I'm watching. Compared with our last quarter hour, when it was at sixty thousand four hundred ninety three dollars, it's little changed. Buy side is fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796097599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9066s"
+  },
+  {
+   "ts": "2026-12-01T04:00:51Z",
+   "segment_id": "20261201T040000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is sixty thousand five hundred fifty five dollars and the low is sixty thousand one hundred seventy dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796097599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9077s"
+  },
+  {
+   "ts": "2026-12-01T04:01:00Z",
+   "segment_id": "20261201T040000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "More ahead, with music in between.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796097599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9086s"
+  }
+ ]
+}
