@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T19:00:11Z",
+ "generated": "2026-12-01T19:10:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -5291,6 +5291,104 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62462s"
+  },
+  {
+   "ts": "2026-12-01T19:00:22Z",
+   "segment_id": "20261201T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Before we wrap up this quiet hour, please remember what follows is pure fiction, so imagine two river towns connected by one old stone bridge on the main road and a fast shuttle boat crossing downstream.",
+   "source_ids": [
+    "producer:omarchy-1796151600-1796148488",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63048s"
+  },
+  {
+   "ts": "2026-12-01T19:00:37Z",
+   "segment_id": "20261201T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "In that imaginary valley, travelers who want to cross directly on solid stone wait calmly in line whenever traffic is light, whereas folks trying to catch the shuttle boat worry about every ripple and tilt on the deck.",
+   "source_ids": [
+    "producer:omarchy-1796151600-1796148488",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63063s"
+  },
+  {
+   "ts": "2026-12-01T19:00:57Z",
+   "segment_id": "20261201T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Even in an imaginary valley, the real world numbers behind our contrast are interesting. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. The observed fee estimate is zero point one satoshis per virtual byte. The observed mempool contains about twenty four thousand four hundred ninety nine transactions.",
+   "source_ids": [
+    "producer:omarchy-1796151600-1796148488",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63083s"
+  },
+  {
+   "ts": "2026-12-01T19:01:18Z",
+   "segment_id": "20261201T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "In that story, I can see why someone in a hurry still hops on the shuttle boat if they want instant dollar pricing without waiting on a stone bridge schedule, even if the boat rocks a little when everybody crowds to one rail.",
+   "source_ids": [
+    "producer:omarchy-1796151600-1796148488",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63104s"
+  },
+  {
+   "ts": "2026-12-01T19:01:29Z",
+   "segment_id": "20261201T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "And in the same imaginary town, if the bridge toll is virtually free and you are not rushing to beat a closing bell, taking the direct crossing avoids relying on the ferry captain to keep the boat balanced.",
+   "source_ids": [
+    "producer:omarchy-1796151600-1796148488",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63115s"
+  },
+  {
+   "ts": "2026-12-01T19:01:41Z",
+   "segment_id": "20261201T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "It is rare to hear Victor endorse patience on a stone bridge, though I suppose a rock bottom toll helps.",
+   "source_ids": [
+    "producer:omarchy-1796151600-1796148488",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63127s"
+  },
+  {
+   "ts": "2026-12-01T19:01:47Z",
+   "segment_id": "20261201T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "No rushing the river tonight, just steady current under the arches and plenty of time to watch the water settle.",
+   "source_ids": [
+    "producer:omarchy-1796151600-1796148488",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63133s"
   }
  ]
 }

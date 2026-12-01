@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T19:00:11Z.
+Last updated 2026-12-01T19:10:09Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-01T19:00:11Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 19:00Z — Market Pulse
+
+- [19:00:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63048s) **Miles:** Before we wrap up this quiet hour, please remember what follows is pure fiction, so imagine two river towns connected by one old stone bridge on the main road and a fast shuttle boat crossing downstream. _(sources: producer:omarchy-1796151600-1796148488, bitcoin.fee, bitcoin.mempool, market.identity)_
+- [19:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63063s) **Miles:** In that imaginary valley, travelers who want to cross directly on solid stone wait calmly in line whenever traffic is light, whereas folks trying to catch the shuttle boat worry about every ripple and tilt on the deck. _(sources: producer:omarchy-1796151600-1796148488, bitcoin.fee, bitcoin.mempool, market.identity)_
+- [19:00:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63083s) **Nova:** Even in an imaginary valley, the real world numbers behind our contrast are interesting. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. The observed fee estimate is zero point one satoshis per virtual byte. The observed mempool contains about twenty four thousand four hundred ninety nine transactions. _(sources: producer:omarchy-1796151600-1796148488, bitcoin.fee, bitcoin.mempool, market.identity)_
+- [19:01:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63104s) **Rocky:** In that story, I can see why someone in a hurry still hops on the shuttle boat if they want instant dollar pricing without waiting on a stone bridge schedule, even if the boat rocks a little when everybody crowds to one rail. _(sources: producer:omarchy-1796151600-1796148488, bitcoin.fee, bitcoin.mempool, market.identity)_
+- [19:01:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63115s) **Victor:** And in the same imaginary town, if the bridge toll is virtually free and you are not rushing to beat a closing bell, taking the direct crossing avoids relying on the ferry captain to keep the boat balanced. _(sources: producer:omarchy-1796151600-1796148488, bitcoin.fee, bitcoin.mempool, market.identity)_
+- [19:01:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63127s) **Max:** It is rare to hear Victor endorse patience on a stone bridge, though I suppose a rock bottom toll helps. _(sources: producer:omarchy-1796151600-1796148488, bitcoin.fee, bitcoin.mempool, market.identity)_
+- [19:01:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=63133s) **Miles:** No rushing the river tonight, just steady current under the arches and plenty of time to watch the water settle. _(sources: producer:omarchy-1796151600-1796148488, bitcoin.fee, bitcoin.mempool, market.identity)_
 
 ## 2026-12-01 18:50Z — Event Call
 
