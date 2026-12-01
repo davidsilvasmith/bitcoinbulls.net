@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T21:00:19Z.
+Last updated 2026-12-01T21:10:34Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,24 @@ Last updated 2026-12-01T21:00:19Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 21:06Z — Event Call
+
+- [21:06:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70593s) **Max:** The price just touched the bottom of the chart window at sixty thousand two hundred ninety one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796159163, observed:window_low)_
+- [21:06:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70597s) **Victor:** Buys are forty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796159163, observed:window_low)_
+- [21:06:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70601s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796159163, observed:window_low)_
+
+## 2026-12-01 21:00Z — Event Call
+
+- [21:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70276s) **Max:** The price just touched the bottom of the chart window at sixty thousand three hundred fifty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796158841, observed:window_low)_
+- [21:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70281s) **Victor:** Buys are thirty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796158841, observed:window_low)_
+- [21:00:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70285s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796158841, observed:window_low)_
+
+## 2026-12-01 21:00Z — Market Pulse
+
+- [21:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70244s) **Miles:** Imagine a purely fictional scene at a quiet mountain weather station late in the afternoon, where two observers are comparing a steady mechanical barometer against a twitchy rooftop wind vane. _(sources: producer:omarchy-1796158800-1796155696, bitcoin.fee, bitcoin.height, market.identity, market.price)_
+- [21:00:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70256s) **Rocky:** In that imaginary station, the cheerful observer would be staring out the window at the wind vane every few seconds, swearing each gust means spring arrived early. _(sources: producer:omarchy-1796158800-1796155696, bitcoin.fee, bitcoin.height, market.identity, market.price)_
+- [21:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70268s) **Victor:** While the skeptical observer would be tapping the barometer glass, pointing out that one gust on the ridge says almost nothing about tomorrow's pressure system. _(sources: producer:omarchy-1796158800-1796155696, bitcoin.fee, bitcoin.height, market.identity, market.price)_
 
 ## 2026-12-01 20:55Z — Event Call
 

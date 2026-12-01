@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T21:00:19Z",
+ "generated": "2026-12-01T21:10:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -6399,6 +6399,123 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=69948s"
+  },
+  {
+   "ts": "2026-12-01T21:00:18Z",
+   "segment_id": "20261201T210000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Imagine a purely fictional scene at a quiet mountain weather station late in the afternoon, where two observers are comparing a steady mechanical barometer against a twitchy rooftop wind vane.",
+   "source_ids": [
+    "producer:omarchy-1796158800-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70244s"
+  },
+  {
+   "ts": "2026-12-01T21:00:30Z",
+   "segment_id": "20261201T210000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "In that imaginary station, the cheerful observer would be staring out the window at the wind vane every few seconds, swearing each gust means spring arrived early.",
+   "source_ids": [
+    "producer:omarchy-1796158800-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70256s"
+  },
+  {
+   "ts": "2026-12-01T21:00:42Z",
+   "segment_id": "20261201T210000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "While the skeptical observer would be tapping the barometer glass, pointing out that one gust on the ridge says almost nothing about tomorrow's pressure system.",
+   "source_ids": [
+    "producer:omarchy-1796158800-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70268s"
+  },
+  {
+   "ts": "2026-12-01T21:00:50Z",
+   "segment_id": "20261201T210042Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at sixty thousand three hundred fifty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796158841",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70276s"
+  },
+  {
+   "ts": "2026-12-01T21:00:55Z",
+   "segment_id": "20261201T210042Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are thirty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796158841",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70281s"
+  },
+  {
+   "ts": "2026-12-01T21:00:59Z",
+   "segment_id": "20261201T210042Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796158841",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70285s"
+  },
+  {
+   "ts": "2026-12-01T21:06:07Z",
+   "segment_id": "20261201T210603Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at sixty thousand two hundred ninety one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796159163",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70593s"
+  },
+  {
+   "ts": "2026-12-01T21:06:11Z",
+   "segment_id": "20261201T210603Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796159163",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70597s"
+  },
+  {
+   "ts": "2026-12-01T21:06:15Z",
+   "segment_id": "20261201T210603Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796159163",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=70601s"
   }
  ]
 }
