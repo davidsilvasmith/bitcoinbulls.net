@@ -7,8 +7,14 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T07:50:56Z.
+Last updated 2026-12-01T08:00:56Z.
 
+
+## 2026-12-01 08:00Z — Market Pulse
+
+- [08:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=23442s) **Miles:** Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Market Pulse. As always, the hosts here are A I voices reading from live data, not people. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796111999)_
+- [08:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=23462s) **Miles:** On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand six hundred forty two dollars. Over the past sixty minutes the range is sixty thousand four hundred fourteen dollars to sixty thousand six hundred eighty two dollars, and we're up zero point one nine percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796111999)_
+- [08:00:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=23480s) **Rocky:** Let me add some color. Compared with our last quarter hour, when it was at sixty thousand six hundred ten dollars, it's up zero point zero five percent. Buy side is fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796111999)_
 
 ## 2026-12-01 07:45Z — Bitcoin Lounge
 
