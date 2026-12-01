@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T07:30:17Z",
+ "generated": "2026-12-01T07:40:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1312,6 +1312,86 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796110200"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=21634s"
+  },
+  {
+   "ts": "2026-12-01T07:30:28Z",
+   "segment_id": "20261201T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand five hundred twenty six dollars. Over the past sixty minutes the range is sixty thousand one hundred ninety dollars to sixty thousand six hundred seventy seven dollars, and we're up zero point three nine percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796110200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=21654s"
+  },
+  {
+   "ts": "2026-12-01T07:30:47Z",
+   "segment_id": "20261201T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Let me add some color. Compared with our last quarter hour, when it was at sixty thousand six hundred seventeen dollars, it's down zero point one five percent. Buy side is fifty seven percent of recent swap volume, compared with about fifty one percent on average since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796110200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=21673s"
+  },
+  {
+   "ts": "2026-12-01T07:31:03Z",
+   "segment_id": "20261201T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is sixty thousand six hundred fifty four dollars and the low is sixty thousand two hundred one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796110200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=21689s"
+  },
+  {
+   "ts": "2026-12-01T07:31:13Z",
+   "segment_id": "20261201T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "More ahead, with music in between.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796110200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=21699s"
+  },
+  {
+   "ts": "2026-12-01T07:38:07Z",
+   "segment_id": "20261201T073800Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at sixty thousand six hundred eighty dollars. That is the highest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796110680",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=22113s"
+  },
+  {
+   "ts": "2026-12-01T07:38:16Z",
+   "segment_id": "20261201T073800Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are sixty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796110680",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=22122s"
+  },
+  {
+   "ts": "2026-12-01T07:38:19Z",
+   "segment_id": "20261201T073800Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796110680",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=22125s"
   }
  ]
 }
