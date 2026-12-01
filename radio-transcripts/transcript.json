@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T15:10:46Z",
+ "generated": "2026-12-01T15:20:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3641,6 +3641,102 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48729s"
+  },
+  {
+   "ts": "2026-12-01T15:15:08Z",
+   "segment_id": "20261201T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Last time we checked in, our chart had just taken a quick slide, so did sellers keep pressing or did buyers steady the wheel?",
+   "source_ids": [
+    "producer:omarchy-1796138100-1796137684",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49534s"
+  },
+  {
+   "ts": "2026-12-01T15:15:16Z",
+   "segment_id": "20261201T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Look at the recovery bounce, Max. Bitcoin on our chart is trading at about sixty thousand eight hundred forty seven dollars.",
+   "source_ids": [
+    "producer:omarchy-1796138100-1796137684",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49542s"
+  },
+  {
+   "ts": "2026-12-01T15:15:30Z",
+   "segment_id": "20261201T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Hold the victory parade for a second, Rocky. The displayed window runs from sixty thousand eighty dollars to sixty one thousand two hundred fifty two dollars.",
+   "source_ids": [
+    "producer:omarchy-1796138100-1796137684",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49556s"
+  },
+  {
+   "ts": "2026-12-01T15:15:40Z",
+   "segment_id": "20261201T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Trading near the upper half of a span that wide could just mean the bounce happened inside noisy intraday swings rather than proving steady demand.",
+   "source_ids": [
+    "producer:omarchy-1796138100-1796137684",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49566s"
+  },
+  {
+   "ts": "2026-12-01T15:17:14Z",
+   "segment_id": "20261201T151659Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from sixty thousand seven hundred fourteen dollars to sixty thousand three hundred seventy seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796138219",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49660s"
+  },
+  {
+   "ts": "2026-12-01T15:17:24Z",
+   "segment_id": "20261201T151659Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796138219",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49670s"
+  },
+  {
+   "ts": "2026-12-01T15:17:28Z",
+   "segment_id": "20261201T151659Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796138219",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49674s"
   }
  ]
 }

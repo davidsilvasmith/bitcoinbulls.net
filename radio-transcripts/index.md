@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T15:10:46Z.
+Last updated 2026-12-01T15:20:43Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,19 @@ Last updated 2026-12-01T15:10:46Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 15:17Z — Event Call
+
+- [15:17:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49660s) **Max:** Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from sixty thousand seven hundred fourteen dollars to sixty thousand three hundred seventy seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796138219, observed:price_move)_
+- [15:17:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49670s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796138219, observed:price_move)_
+- [15:17:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49674s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796138219, observed:price_move)_
+
+## 2026-12-01 15:15Z — Beyond the Price
+
+- [15:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49534s) **Max:** Last time we checked in, our chart had just taken a quick slide, so did sellers keep pressing or did buyers steady the wheel? _(sources: producer:omarchy-1796138100-1796137684, market.change, market.identity, market.price, market.range)_
+- [15:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49542s) **Rocky:** Look at the recovery bounce, Max. Bitcoin on our chart is trading at about sixty thousand eight hundred forty seven dollars. _(sources: producer:omarchy-1796138100-1796137684, market.change, market.identity, market.price, market.range)_
+- [15:15:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49556s) **Victor:** Hold the victory parade for a second, Rocky. The displayed window runs from sixty thousand eighty dollars to sixty one thousand two hundred fifty two dollars. _(sources: producer:omarchy-1796138100-1796137684, market.change, market.identity, market.price, market.range)_
+- [15:15:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49566s) **Victor:** Trading near the upper half of a span that wide could just mean the bounce happened inside noisy intraday swings rather than proving steady demand. _(sources: producer:omarchy-1796138100-1796137684, market.change, market.identity, market.price, market.range)_
 
 ## 2026-12-01 15:01Z — Event Call
 
