@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T11:40:51Z.
+Last updated 2026-12-01T11:50:30Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-01T11:40:51Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 11:45Z — Bitcoin Lounge
+
+- [11:45:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36930s) **Miles:** Coming up, Bitcoin Lounge. _(sources: trivia:t_block)_
+- [11:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36937s) **Miles:** Trivia time. About how long is the target time between Bitcoin blocks? _(sources: trivia:t_block)_
+- [11:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36957s) **Miles:** The answer: Ten minutes. _(sources: trivia:t_block)_
+- [11:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36960s) **Nova:** Keep that one in your back pocket. _(sources: trivia:t_block)_
 
 ## 2026-12-01 11:30Z — Bull vs Bear
 
