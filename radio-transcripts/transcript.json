@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T16:10:23Z",
+ "generated": "2026-12-01T16:20:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -4095,6 +4095,118 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52306s"
+  },
+  {
+   "ts": "2026-12-01T16:15:08Z",
+   "segment_id": "20261201T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Right before the hour our chart tapped the top of its window while the base layer looked remarkably sleepy, so did that calm hold or did the queue finally wake up?",
+   "source_ids": [
+    "producer:omarchy-1796141700-1796141304",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53134s"
+  },
+  {
+   "ts": "2026-12-01T16:15:27Z",
+   "segment_id": "20261201T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Let us check the ledger side first, Max. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred forty nine. The observed mempool contains about thirty one thousand one hundred thirty eight transactions. The observed fee estimate is two point one satoshis per virtual byte.",
+   "source_ids": [
+    "producer:omarchy-1796141700-1796141304",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53153s"
+  },
+  {
+   "ts": "2026-12-01T16:15:47Z",
+   "segment_id": "20261201T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That fee estimate nearly doubled from the calmer level we saw at the top of the hour, which might mean a few more senders are nudging higher for space in the next block, though two point one is hardly a traffic jam.",
+   "source_ids": [
+    "producer:omarchy-1796141700-1796141304",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53173s"
+  },
+  {
+   "ts": "2026-12-01T16:16:02Z",
+   "segment_id": "20261201T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait until you see the wrapped side, Victor. Bitcoin on our chart is trading at about sixty thousand nine hundred ninety three dollars. The displayed window runs from sixty thousand three hundred seventy seven dollars to sixty one thousand one hundred nineteen dollars.",
+   "source_ids": [
+    "producer:omarchy-1796141700-1796141304",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53188s"
+  },
+  {
+   "ts": "2026-12-01T16:16:16Z",
+   "segment_id": "20261201T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Moving past that earlier top of the window could hint that buyers stayed willing to reach a touch higher, even if I will admit a hundred dollar wiggle is no reason to order fireworks.",
+   "source_ids": [
+    "producer:omarchy-1796141700-1796141304",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53202s"
+  },
+  {
+   "ts": "2026-12-01T16:16:25Z",
+   "segment_id": "20261201T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Careful, Rocky, Victor already keeps a fire extinguisher next to the confetti cannon.",
+   "source_ids": [
+    "producer:omarchy-1796141700-1796141304",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53211s"
+  },
+  {
+   "ts": "2026-12-01T16:16:33Z",
+   "segment_id": "20261201T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Good thing too, Miles, because the chart is still sitting right near the upper edge of a wide range where one quiet afternoon swap could test whether those bids actually stick.",
+   "source_ids": [
+    "producer:omarchy-1796141700-1796141304",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53219s"
   }
  ]
 }

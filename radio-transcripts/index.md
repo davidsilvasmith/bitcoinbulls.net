@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T16:10:23Z.
+Last updated 2026-12-01T16:20:21Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-01T16:10:23Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 16:15Z — Beyond the Price
+
+- [16:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53134s) **Max:** Right before the hour our chart tapped the top of its window while the base layer looked remarkably sleepy, so did that calm hold or did the queue finally wake up? _(sources: producer:omarchy-1796141700-1796141304, bitcoin.fee, bitcoin.height, bitcoin.mempool, market.price, market.range)_
+- [16:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53153s) **Nova:** Let us check the ledger side first, Max. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred forty nine. The observed mempool contains about thirty one thousand one hundred thirty eight transactions. The observed fee estimate is two point one satoshis per virtual byte. _(sources: producer:omarchy-1796141700-1796141304, bitcoin.fee, bitcoin.height, bitcoin.mempool, market.price, market.range)_
+- [16:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53173s) **Victor:** That fee estimate nearly doubled from the calmer level we saw at the top of the hour, which might mean a few more senders are nudging higher for space in the next block, though two point one is hardly a traffic jam. _(sources: producer:omarchy-1796141700-1796141304, bitcoin.fee, bitcoin.height, bitcoin.mempool, market.price, market.range)_
+- [16:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53188s) **Rocky:** Wait until you see the wrapped side, Victor. Bitcoin on our chart is trading at about sixty thousand nine hundred ninety three dollars. The displayed window runs from sixty thousand three hundred seventy seven dollars to sixty one thousand one hundred nineteen dollars. _(sources: producer:omarchy-1796141700-1796141304, bitcoin.fee, bitcoin.height, bitcoin.mempool, market.price, market.range)_
+- [16:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53202s) **Rocky:** Moving past that earlier top of the window could hint that buyers stayed willing to reach a touch higher, even if I will admit a hundred dollar wiggle is no reason to order fireworks. _(sources: producer:omarchy-1796141700-1796141304, bitcoin.fee, bitcoin.height, bitcoin.mempool, market.price, market.range)_
+- [16:16:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53211s) **Miles:** Careful, Rocky, Victor already keeps a fire extinguisher next to the confetti cannon. _(sources: producer:omarchy-1796141700-1796141304, bitcoin.fee, bitcoin.height, bitcoin.mempool, market.price, market.range)_
+- [16:16:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53219s) **Victor:** Good thing too, Miles, because the chart is still sitting right near the upper edge of a wide range where one quiet afternoon swap could test whether those bids actually stick. _(sources: producer:omarchy-1796141700-1796141304, bitcoin.fee, bitcoin.height, bitcoin.mempool, market.price, market.range)_
 
 ## 2026-12-01 16:00Z — Market Pulse
 
