@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T08:10:28Z",
+ "generated": "2026-12-01T08:20:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1527,6 +1527,50 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=23560s"
+  },
+  {
+   "ts": "2026-12-01T08:15:10Z",
+   "segment_id": "20261201T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Welcome back to Bitcoin Bulls Radio. It's time for Beyond the Price.",
+   "source_ids": [
+    "evergreen:cap (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=24336s"
+  },
+  {
+   "ts": "2026-12-01T08:15:22Z",
+   "segment_id": "20261201T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's education item. Bitcoin's supply is capped at twenty one million coins. That limit is enforced by every node, not by a company.",
+   "source_ids": [
+    "evergreen:cap (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=24348s"
+  },
+  {
+   "ts": "2026-12-01T08:15:33Z",
+   "segment_id": "20261201T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "New coins enter circulation only as the reward for mining a block.",
+   "source_ids": [
+    "evergreen:cap (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=24359s"
+  },
+  {
+   "ts": "2026-12-01T08:15:37Z",
+   "segment_id": "20261201T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A rule that can't be changed by one person on a bad day.",
+   "source_ids": [
+    "evergreen:cap (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=24363s"
   }
  ]
 }

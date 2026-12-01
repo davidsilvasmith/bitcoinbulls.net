@@ -7,8 +7,15 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T08:10:28Z.
+Last updated 2026-12-01T08:20:07Z.
 
+
+## 2026-12-01 08:15Z — Beyond the Price
+
+- [08:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=24336s) **Miles:** Welcome back to Bitcoin Bulls Radio. It's time for Beyond the Price. _(sources: evergreen:cap (Bitcoin protocol rules))_
+- [08:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=24348s) **Nova:** I'm Nova. Today's education item. Bitcoin's supply is capped at twenty one million coins. That limit is enforced by every node, not by a company. _(sources: evergreen:cap (Bitcoin protocol rules))_
+- [08:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=24359s) **Nova:** New coins enter circulation only as the reward for mining a block. _(sources: evergreen:cap (Bitcoin protocol rules))_
+- [08:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=24363s) **Victor:** A rule that can't be changed by one person on a bad day. _(sources: evergreen:cap (Bitcoin protocol rules))_
 
 ## 2026-12-01 08:02Z — Event Call
 
