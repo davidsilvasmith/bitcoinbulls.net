@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T22:31:03Z.
+Last updated 2026-12-01T22:40:44Z.
 
 ## Sources and Credits
 
@@ -16,12 +16,20 @@ Last updated 2026-12-01T22:31:03Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-01 22:36Z — Event Call
+
+- [22:36:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76044s) **Max:** The price just touched the bottom of the chart window at sixty thousand one hundred fifty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796164614, observed:window_low)_
+- [22:37:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76049s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796164614, observed:window_low)_
+- [22:37:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76052s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796164614, observed:window_low)_
+
 ## 2026-12-01 22:30Z — Bull vs Bear
 
 - [22:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75641s) **Miles:** Hardly anyone expects a short technical note sent to a small email group to change how people argue about money years later. Why do you think that early Bitcoin paper still splits the room? _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [22:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75653s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [22:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75666s) **Rocky:** For optimists, those words peer to peer electronic cash are the whole spark. Cutting out middlemen in a clean design might explain why people still rally around the original blueprint, even though turning an idea into daily commerce is never simple. _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [22:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75680s) **Victor:** And for skeptics, Rocky, that exact phrase is where the debate gets sharp. Moving from a mailing list blueprint to everyday cash involves costs, habits, and trade offs that a short paper may frame neatly without settling in the real world. _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [22:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75695s) **Nova:** Maybe the lasting tension comes from reading the same document two ways, either as a literal payment tool or as a proof that digital scarcity could work without a central referee. _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [22:31:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75707s) **Miles:** Not bad for a quiet post to a cryptography list, still giving bulls and skeptics plenty to argue over. _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-01 22:00Z — Market Pulse
 

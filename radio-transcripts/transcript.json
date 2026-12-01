@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T22:31:03Z",
+ "generated": "2026-12-01T22:40:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7004,6 +7004,68 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75680s"
+  },
+  {
+   "ts": "2026-12-01T22:31:09Z",
+   "segment_id": "20261201T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Maybe the lasting tension comes from reading the same document two ways, either as a literal payment tool or as a proof that digital scarcity could work without a central referee.",
+   "source_ids": [
+    "producer:omarchy-1796164200-1796161098",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75695s"
+  },
+  {
+   "ts": "2026-12-01T22:31:21Z",
+   "segment_id": "20261201T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Not bad for a quiet post to a cryptography list, still giving bulls and skeptics plenty to argue over.",
+   "source_ids": [
+    "producer:omarchy-1796164200-1796161098",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75707s"
+  },
+  {
+   "ts": "2026-12-01T22:36:58Z",
+   "segment_id": "20261201T223654Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at sixty thousand one hundred fifty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796164614",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76044s"
+  },
+  {
+   "ts": "2026-12-01T22:37:03Z",
+   "segment_id": "20261201T223654Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796164614",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76049s"
+  },
+  {
+   "ts": "2026-12-01T22:37:06Z",
+   "segment_id": "20261201T223654Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796164614",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76052s"
   }
  ]
 }
