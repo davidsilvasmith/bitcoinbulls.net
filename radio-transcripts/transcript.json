@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T13:10:20Z",
+ "generated": "2026-12-01T13:20:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -2874,6 +2874,86 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=41831s"
+  },
+  {
+   "ts": "2026-12-01T13:13:33Z",
+   "segment_id": "20261201T131330Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at sixty one thousand sixty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796130810",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42239s"
+  },
+  {
+   "ts": "2026-12-01T13:13:38Z",
+   "segment_id": "20261201T131330Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796130810",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42244s"
+  },
+  {
+   "ts": "2026-12-01T13:13:42Z",
+   "segment_id": "20261201T131330Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796130810",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42248s"
+  },
+  {
+   "ts": "2026-12-01T13:15:03Z",
+   "segment_id": "20261201T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Coming up, Beyond the Price.",
+   "source_ids": [
+    "bitcoin_l1:block_978332"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42329s"
+  },
+  {
+   "ts": "2026-12-01T13:15:10Z",
+   "segment_id": "20261201T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's live chain data item. The latest block was found about eleven minutes ago.",
+   "source_ids": [
+    "bitcoin_l1:block_978332"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42336s"
+  },
+  {
+   "ts": "2026-12-01T13:15:17Z",
+   "segment_id": "20261201T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Ten minutes is only the average. Individual blocks can come seconds or an hour apart.",
+   "source_ids": [
+    "bitcoin_l1:block_978332"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42343s"
+  },
+  {
+   "ts": "2026-12-01T13:15:23Z",
+   "segment_id": "20261201T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Luck of the draw for the miners.",
+   "source_ids": [
+    "bitcoin_l1:block_978332"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42349s"
   }
  ]
 }

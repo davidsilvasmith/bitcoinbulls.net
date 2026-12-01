@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T13:10:20Z.
+Last updated 2026-12-01T13:20:56Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,19 @@ Last updated 2026-12-01T13:10:20Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 13:15Z — Beyond the Price
+
+- [13:15:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42329s) **Max:** Coming up, Beyond the Price. _(sources: bitcoin_l1:block_978332)_
+- [13:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42336s) **Nova:** I'm Nova. Today's live chain data item. The latest block was found about eleven minutes ago. _(sources: bitcoin_l1:block_978332)_
+- [13:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42343s) **Nova:** Ten minutes is only the average. Individual blocks can come seconds or an hour apart. _(sources: bitcoin_l1:block_978332)_
+- [13:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42349s) **Victor:** Luck of the draw for the miners. _(sources: bitcoin_l1:block_978332)_
+
+## 2026-12-01 13:13Z — Event Call
+
+- [13:13:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42239s) **Max:** The price just touched the bottom of the chart window at sixty one thousand sixty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796130810, observed:window_low)_
+- [13:13:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42244s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796130810, observed:window_low)_
+- [13:13:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=42248s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796130810, observed:window_low)_
 
 ## 2026-12-01 13:06Z — Event Call
 
