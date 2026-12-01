@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T22:50:47Z.
+Last updated 2026-12-01T23:00:44Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-01T22:50:47Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 23:00Z — Market Pulse
+
+- [23:00:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77435s) **Max:** Before we wrap this block of shows, where does our chart stand as of this moment? _(sources: producer:omarchy-1796166000-1796162896, market.change, market.price)_
+- [23:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77442s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about sixty thousand one hundred eighty three dollars. _(sources: producer:omarchy-1796166000-1796162896, market.change, market.price)_
+- [23:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77449s) **Victor:** Across the displayed window the rate is down zero point zero six percent. _(sources: producer:omarchy-1796166000-1796162896, market.change, market.price)_
+- [23:00:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77457s) **Miles:** That slight downward nudge leaves the chart looking relatively calm for now, though short snapshots rarely tell us what comes next. _(sources: producer:omarchy-1796166000-1796162896, market.change, market.price)_
+- [23:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77465s) **Rocky:** At least Victor cannot accuse the chart of staging a dramatic cliffhanger this minute. _(sources: producer:omarchy-1796166000-1796162896, market.change, market.price)_
 
 ## 2026-12-01 22:45Z — Bitcoin Lounge
 

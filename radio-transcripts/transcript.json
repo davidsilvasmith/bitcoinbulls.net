@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T22:50:47Z",
+ "generated": "2026-12-01T23:00:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7206,6 +7206,71 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=76592s"
+  },
+  {
+   "ts": "2026-12-01T23:00:09Z",
+   "segment_id": "20261201T230000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before we wrap this block of shows, where does our chart stand as of this moment?",
+   "source_ids": [
+    "producer:omarchy-1796166000-1796162896",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77435s"
+  },
+  {
+   "ts": "2026-12-01T23:00:16Z",
+   "segment_id": "20261201T230000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about sixty thousand one hundred eighty three dollars.",
+   "source_ids": [
+    "producer:omarchy-1796166000-1796162896",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77442s"
+  },
+  {
+   "ts": "2026-12-01T23:00:23Z",
+   "segment_id": "20261201T230000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is down zero point zero six percent.",
+   "source_ids": [
+    "producer:omarchy-1796166000-1796162896",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77449s"
+  },
+  {
+   "ts": "2026-12-01T23:00:31Z",
+   "segment_id": "20261201T230000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "That slight downward nudge leaves the chart looking relatively calm for now, though short snapshots rarely tell us what comes next.",
+   "source_ids": [
+    "producer:omarchy-1796166000-1796162896",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77457s"
+  },
+  {
+   "ts": "2026-12-01T23:00:39Z",
+   "segment_id": "20261201T230000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "At least Victor cannot accuse the chart of staging a dramatic cliffhanger this minute.",
+   "source_ids": [
+    "producer:omarchy-1796166000-1796162896",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=77465s"
   }
  ]
 }
