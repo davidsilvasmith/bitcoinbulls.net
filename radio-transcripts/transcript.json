@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T15:40:55Z",
+ "generated": "2026-12-01T15:50:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3841,6 +3841,126 @@
     "market.range"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50520s"
+  },
+  {
+   "ts": "2026-12-01T15:45:08Z",
+   "segment_id": "20261201T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Not long ago sellers owned the swap tape, yet the numbers just tilted back, so Rocky, does that give the bulls the upper hand?",
+   "source_ids": [
+    "producer:omarchy-1796139900-1796137684",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.change",
+    "market.flow"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51334s"
+  },
+  {
+   "ts": "2026-12-01T15:45:20Z",
+   "segment_id": "20261201T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Take a look at the scoreboard, Victor. Buys are fifty four percent and sells are forty six percent of displayed swap volume. Across the displayed window the rate is up zero point five six percent.",
+   "source_ids": [
+    "producer:omarchy-1796139900-1796137684",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.change",
+    "market.flow"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51346s"
+  },
+  {
+   "ts": "2026-12-01T15:45:34Z",
+   "segment_id": "20261201T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Flipping from heavy selling back to majority buying while turning positive across the window suggests buyers might finally be willing to step up rather than just catch falling knives, though I admit one slice of flow does not guarantee follow through.",
+   "source_ids": [
+    "producer:omarchy-1796139900-1796137684",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.change",
+    "market.flow"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51360s"
+  },
+  {
+   "ts": "2026-12-01T15:45:46Z",
+   "segment_id": "20261201T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Fifty four to forty six is barely a tiebreaker, Rocky, and a fraction of a percent gain could vanish in two quiet trades if aggressive bids dry up again.",
+   "source_ids": [
+    "producer:omarchy-1796139900-1796137684",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.change",
+    "market.flow"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51372s"
+  },
+  {
+   "ts": "2026-12-01T15:46:04Z",
+   "segment_id": "20261201T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Before either of you declares a stampede, check whether the base layer shows any urgency. The observed mempool contains about twenty nine thousand four hundred fifty five transactions. The observed fee estimate is one point two satoshis per virtual byte.",
+   "source_ids": [
+    "producer:omarchy-1796139900-1796137684",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.change",
+    "market.flow"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51390s"
+  },
+  {
+   "ts": "2026-12-01T15:46:20Z",
+   "segment_id": "20261201T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A large queue sitting at such a low fee estimate may mean people are moving coins patiently rather than scrambling to settle in a hurry.",
+   "source_ids": [
+    "producer:omarchy-1796139900-1796137684",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.change",
+    "market.flow"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51406s"
+  },
+  {
+   "ts": "2026-12-01T15:46:28Z",
+   "segment_id": "20261201T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Alright, so it is less of a stampede and more of a polite brisk walk, which I will still take over tripping backwards.",
+   "source_ids": [
+    "producer:omarchy-1796139900-1796137684",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.change",
+    "market.flow"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51414s"
+  },
+  {
+   "ts": "2026-12-01T15:46:35Z",
+   "segment_id": "20261201T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A polite walk works fine until somebody checks whether the sidewalk slopes downhill.",
+   "source_ids": [
+    "producer:omarchy-1796139900-1796137684",
+    "bitcoin.fee",
+    "bitcoin.mempool",
+    "market.change",
+    "market.flow"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51421s"
   }
  ]
 }

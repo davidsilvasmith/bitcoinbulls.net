@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T15:40:55Z.
+Last updated 2026-12-01T15:50:53Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-01T15:40:55Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 15:45Z — Bitcoin Lounge
+
+- [15:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51334s) **Max:** Not long ago sellers owned the swap tape, yet the numbers just tilted back, so Rocky, does that give the bulls the upper hand? _(sources: producer:omarchy-1796139900-1796137684, bitcoin.fee, bitcoin.mempool, market.change, market.flow)_
+- [15:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51346s) **Rocky:** Take a look at the scoreboard, Victor. Buys are fifty four percent and sells are forty six percent of displayed swap volume. Across the displayed window the rate is up zero point five six percent. _(sources: producer:omarchy-1796139900-1796137684, bitcoin.fee, bitcoin.mempool, market.change, market.flow)_
+- [15:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51360s) **Rocky:** Flipping from heavy selling back to majority buying while turning positive across the window suggests buyers might finally be willing to step up rather than just catch falling knives, though I admit one slice of flow does not guarantee follow through. _(sources: producer:omarchy-1796139900-1796137684, bitcoin.fee, bitcoin.mempool, market.change, market.flow)_
+- [15:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51372s) **Victor:** Fifty four to forty six is barely a tiebreaker, Rocky, and a fraction of a percent gain could vanish in two quiet trades if aggressive bids dry up again. _(sources: producer:omarchy-1796139900-1796137684, bitcoin.fee, bitcoin.mempool, market.change, market.flow)_
+- [15:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51390s) **Nova:** Before either of you declares a stampede, check whether the base layer shows any urgency. The observed mempool contains about twenty nine thousand four hundred fifty five transactions. The observed fee estimate is one point two satoshis per virtual byte. _(sources: producer:omarchy-1796139900-1796137684, bitcoin.fee, bitcoin.mempool, market.change, market.flow)_
+- [15:46:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51406s) **Nova:** A large queue sitting at such a low fee estimate may mean people are moving coins patiently rather than scrambling to settle in a hurry. _(sources: producer:omarchy-1796139900-1796137684, bitcoin.fee, bitcoin.mempool, market.change, market.flow)_
+- [15:46:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51414s) **Rocky:** Alright, so it is less of a stampede and more of a polite brisk walk, which I will still take over tripping backwards. _(sources: producer:omarchy-1796139900-1796137684, bitcoin.fee, bitcoin.mempool, market.change, market.flow)_
+- [15:46:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51421s) **Victor:** A polite walk works fine until somebody checks whether the sidewalk slopes downhill. _(sources: producer:omarchy-1796139900-1796137684, bitcoin.fee, bitcoin.mempool, market.change, market.flow)_
 
 ## 2026-12-01 15:30Z — Bull vs Bear
 
