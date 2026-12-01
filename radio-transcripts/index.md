@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T15:20:43Z.
+Last updated 2026-12-01T15:30:51Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,12 @@ Last updated 2026-12-01T15:20:43Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 15:30Z — Bull vs Bear
+
+- [15:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50438s) **Miles:** Nova, listeners hear us mention a wrapped swap pool almost every hour, so what actually separates how it prices Bitcoin from a traditional order book? _(sources: producer:omarchy-1796139000-1796137684, market.identity, market.range)_
+- [15:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50449s) **Nova:** The starting point is recognizing the plumbing underneath the quote. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796139000-1796137684, market.identity, market.range)_
+- [15:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50462s) **Nova:** Instead of matching individual limit bids and asks from a ledger, a decentralized pool usually prices swaps mathematically against the token balances sitting inside that pool, which may react differently when large trades arrive. _(sources: producer:omarchy-1796139000-1796137684, market.identity, market.range)_
 
 ## 2026-12-01 15:17Z — Event Call
 

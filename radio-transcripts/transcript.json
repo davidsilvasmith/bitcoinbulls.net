@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T15:20:43Z",
+ "generated": "2026-12-01T15:30:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3737,6 +3737,45 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=49674s"
+  },
+  {
+   "ts": "2026-12-01T15:30:12Z",
+   "segment_id": "20261201T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Nova, listeners hear us mention a wrapped swap pool almost every hour, so what actually separates how it prices Bitcoin from a traditional order book?",
+   "source_ids": [
+    "producer:omarchy-1796139000-1796137684",
+    "market.identity",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50438s"
+  },
+  {
+   "ts": "2026-12-01T15:30:23Z",
+   "segment_id": "20261201T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The starting point is recognizing the plumbing underneath the quote. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796139000-1796137684",
+    "market.identity",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50449s"
+  },
+  {
+   "ts": "2026-12-01T15:30:36Z",
+   "segment_id": "20261201T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Instead of matching individual limit bids and asks from a ledger, a decentralized pool usually prices swaps mathematically against the token balances sitting inside that pool, which may react differently when large trades arrive.",
+   "source_ids": [
+    "producer:omarchy-1796139000-1796137684",
+    "market.identity",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50462s"
   }
  ]
 }
