@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T08:50:44Z",
+ "generated": "2026-12-01T09:00:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1670,6 +1670,75 @@
     "trivia:t_halving"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=26168s"
+  },
+  {
+   "ts": "2026-12-01T08:54:43Z",
+   "segment_id": "20261201T085438Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at sixty thousand eight hundred sixty four dollars. That is the highest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796115278",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=26709s"
+  },
+  {
+   "ts": "2026-12-01T08:54:52Z",
+   "segment_id": "20261201T085438Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796115278",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=26718s"
+  },
+  {
+   "ts": "2026-12-01T08:54:55Z",
+   "segment_id": "20261201T085438Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796115278",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=26721s"
+  },
+  {
+   "ts": "2026-12-01T09:00:15Z",
+   "segment_id": "20261201T090000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Welcome back to Bitcoin Bulls Radio. It's time for Market Pulse. As always, the hosts here are A I voices reading from live data, not people.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796115599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27041s"
+  },
+  {
+   "ts": "2026-12-01T09:00:35Z",
+   "segment_id": "20261201T090000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand eight hundred thirty seven dollars. Over the past sixty minutes the range is sixty thousand five hundred twenty one dollars to sixty thousand nine hundred thirty two dollars, and we're up zero point three two percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796115599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27061s"
+  },
+  {
+   "ts": "2026-12-01T09:00:55Z",
+   "segment_id": "20261201T090000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Here's the tape, Compared with our last quarter hour, when it was at sixty thousand seven hundred sixty two dollars, it's up zero point one two percent. Buy side is forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796115599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27081s"
   }
  ]
 }
