@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T21:20:24Z.
+Last updated 2026-12-01T21:30:55Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,12 @@ Last updated 2026-12-01T21:20:24Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 21:30Z — Bull vs Bear
+
+- [21:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72036s) **Miles:** Wait, if someone sends a quiet transaction while fees look sleepy and then the waiting line suddenly starts filling up again, are they stuck watching from the back of the room? _(sources: producer:omarchy-1796160600-1796159284, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [21:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72054s) **Nova:** Not necessarily, Miles, especially with the queue nudging higher again. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred eighty three. The observed mempool contains about twenty nine thousand seven hundred ninety one transactions. The observed fee estimate is zero point two satoshis per virtual byte. _(sources: producer:omarchy-1796160600-1796159284, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [21:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72076s) **Nova:** Depending on how a wallet builds the transaction, senders can often use replace by fee to broadcast an updated version with a higher fee bid, or a recipient might spend the pending output with child pays for parent so miners weigh both together. _(sources: producer:omarchy-1796160600-1796159284, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 
 ## 2026-12-01 21:15Z — Beyond the Price
 
