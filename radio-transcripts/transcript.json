@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T12:00:59Z",
+ "generated": "2026-12-01T12:10:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -2557,6 +2557,17 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796126400"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=37880s"
+  },
+  {
+   "ts": "2026-12-01T12:01:03Z",
+   "segment_id": "20261201T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "More ahead, with music in between.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796126400"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=37889s"
   }
  ]
 }
