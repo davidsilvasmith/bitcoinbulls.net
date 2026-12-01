@@ -7,8 +7,21 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T05:10:40Z.
+Last updated 2026-12-01T05:21:00Z.
 
+
+## 2026-12-01 05:19Z — Event Call
+
+- [05:19:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=13775s) **Miles:** The price just reached the top of the chart window at sixty thousand six hundred forty one dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796102340, observed:window_high)_
+- [05:19:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=13784s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796102340, observed:window_high)_
+- [05:19:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=13787s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796102340, observed:window_high)_
+
+## 2026-12-01 05:15Z — Beyond the Price
+
+- [05:15:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=13532s) **Miles:** Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Beyond the Price. _(sources: evergreen:first_tx (Bitcoin block 170))_
+- [05:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=13542s) **Nova:** I'm Nova. Today's history item. The first Bitcoin transaction between two people was in block one seventy, on January twelfth, two thousand nine. _(sources: evergreen:first_tx (Bitcoin block 170))_
+- [05:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=13552s) **Nova:** Satoshi sent ten bitcoin to the developer Hal Finney. _(sources: evergreen:first_tx (Bitcoin block 170))_
+- [05:15:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=13556s) **Victor:** Early days, and the network was just a handful of computers. _(sources: evergreen:first_tx (Bitcoin block 170))_
 
 ## 2026-12-01 05:00Z — Market Pulse
 
