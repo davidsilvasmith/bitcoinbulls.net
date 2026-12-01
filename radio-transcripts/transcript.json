@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T11:20:20Z",
+ "generated": "2026-12-01T11:30:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -2378,6 +2378,17 @@
     "evergreen:halving (Bitcoin protocol rules)"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=35158s"
+  },
+  {
+   "ts": "2026-12-01T11:30:04Z",
+   "segment_id": "20261201T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Coming up, Market Watch.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796124599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36030s"
   }
  ]
 }

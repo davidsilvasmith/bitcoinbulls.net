@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T11:20:20Z.
+Last updated 2026-12-01T11:30:14Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,10 @@ Last updated 2026-12-01T11:20:20Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 11:30Z — Bull vs Bear
+
+- [11:30:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36030s) **Max:** Coming up, Market Watch. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796124599)_
 
 ## 2026-12-01 11:15Z — Beyond the Price
 
