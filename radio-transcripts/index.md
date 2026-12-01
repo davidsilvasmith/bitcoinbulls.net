@@ -7,13 +7,16 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T10:00:58Z.
+Last updated 2026-12-01T10:10:46Z.
 
 
 ## 2026-12-01 10:00Z — Market Pulse
 
 - [10:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30645s) **Miles:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Market Pulse. A quick reminder: the voices on this station are A I generated, and the numbers come from verified live data feeds. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796119199)_
 - [10:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30666s) **Miles:** On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand nine hundred twelve dollars. Over the past sixty minutes the range is sixty thousand seven hundred fifty one dollars to sixty one thousand two hundred thirty three dollars, and we're up zero point one two percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796119199)_
+- [10:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30686s) **Rocky:** Let me add some color. Compared with our last quarter hour, when it was at sixty one thousand one hundred thirty one dollars, it's down zero point three six percent. Buy side is fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796119199)_
+- [10:01:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30698s) **Victor:** Fair, but zoom out. Since we came on air the high is sixty one thousand two hundred eighteen dollars and the low is sixty thousand two hundred one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796119199)_
+- [10:01:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30707s) **Miles:** More ahead, with music in between. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796119199)_
 
 ## 2026-12-01 09:45Z — Bitcoin Lounge
 

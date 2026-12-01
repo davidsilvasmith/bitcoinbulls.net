@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T10:00:58Z",
+ "generated": "2026-12-01T10:10:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1998,6 +1998,39 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796119199"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30666s"
+  },
+  {
+   "ts": "2026-12-01T10:01:00Z",
+   "segment_id": "20261201T100000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Let me add some color. Compared with our last quarter hour, when it was at sixty one thousand one hundred thirty one dollars, it's down zero point three six percent. Buy side is fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796119199"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30686s"
+  },
+  {
+   "ts": "2026-12-01T10:01:12Z",
+   "segment_id": "20261201T100000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is sixty one thousand two hundred eighteen dollars and the low is sixty thousand two hundred one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796119199"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30698s"
+  },
+  {
+   "ts": "2026-12-01T10:01:21Z",
+   "segment_id": "20261201T100000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "More ahead, with music in between.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796119199"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=30707s"
   }
  ]
 }
