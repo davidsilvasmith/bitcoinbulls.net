@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T17:41:05Z.
+Last updated 2026-12-01T17:50:38Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-01T17:41:05Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 17:45Z — Bitcoin Lounge
+
+- [17:45:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=58529s) **Max:** Coming up, Bitcoin Lounge. _(sources: trivia:t_cap)_
+- [17:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=58533s) **Max:** Trivia time. How many bitcoin will ever exist? _(sources: trivia:t_cap)_
+- [17:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=58551s) **Max:** The answer: Twenty one million. _(sources: trivia:t_cap)_
+- [17:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=58554s) **Nova:** Keep that one in your back pocket. _(sources: trivia:t_cap)_
 
 ## 2026-12-01 17:34Z — Event Call
 
