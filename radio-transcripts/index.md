@@ -7,8 +7,15 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T09:41:02Z.
+Last updated 2026-12-01T09:50:16Z.
 
+
+## 2026-12-01 09:45Z — Bitcoin Lounge
+
+- [09:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29735s) **Miles:** Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Bitcoin Lounge. _(sources: trivia:t_pizza)_
+- [09:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29743s) **Miles:** Trivia time. What did Laszlo Hanyecz buy with ten thousand bitcoin in two thousand ten? _(sources: trivia:t_pizza)_
+- [09:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29764s) **Miles:** The answer: Two pizzas. _(sources: trivia:t_pizza)_
+- [09:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29768s) **Nova:** One more thing to know, then we'll give the music some room. _(sources: trivia:t_pizza)_
 
 ## 2026-12-01 09:33Z — Event Call
 

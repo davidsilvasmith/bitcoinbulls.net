@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T09:41:02Z",
+ "generated": "2026-12-01T09:50:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1932,6 +1932,50 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29064s"
+  },
+  {
+   "ts": "2026-12-01T09:45:09Z",
+   "segment_id": "20261201T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Bitcoin Lounge.",
+   "source_ids": [
+    "trivia:t_pizza"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29735s"
+  },
+  {
+   "ts": "2026-12-01T09:45:17Z",
+   "segment_id": "20261201T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Trivia time. What did Laszlo Hanyecz buy with ten thousand bitcoin in two thousand ten?",
+   "source_ids": [
+    "trivia:t_pizza"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29743s"
+  },
+  {
+   "ts": "2026-12-01T09:45:38Z",
+   "segment_id": "20261201T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The answer: Two pizzas.",
+   "source_ids": [
+    "trivia:t_pizza"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29764s"
+  },
+  {
+   "ts": "2026-12-01T09:45:42Z",
+   "segment_id": "20261201T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "One more thing to know, then we'll give the music some room.",
+   "source_ids": [
+    "trivia:t_pizza"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=29768s"
   }
  ]
 }
