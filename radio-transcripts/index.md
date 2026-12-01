@@ -7,8 +7,15 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T08:41:04Z.
+Last updated 2026-12-01T08:50:44Z.
 
+
+## 2026-12-01 08:45Z — Bitcoin Lounge
+
+- [08:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=26134s) **Miles:** Welcome back to Bitcoin Bulls Radio. It's time for Bitcoin Lounge. _(sources: trivia:t_halving)_
+- [08:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=26144s) **Miles:** Trivia time. How many blocks pass between each halving? _(sources: trivia:t_halving)_
+- [08:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=26164s) **Miles:** The answer: Two hundred ten thousand, about four years. _(sources: trivia:t_halving)_
+- [08:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=26168s) **Nova:** One more thing to know, then we'll give the music some room. _(sources: trivia:t_halving)_
 
 ## 2026-12-01 08:30Z — Bull vs Bear
 
