@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T14:30:23Z",
+ "generated": "2026-12-01T14:40:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3361,6 +3361,68 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=46837s"
+  },
+  {
+   "ts": "2026-12-01T14:30:27Z",
+   "segment_id": "20261201T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Let us start with what the chain is showing right now. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred thirty six. The observed mempool contains about twenty eight thousand eight hundred fifteen transactions.",
+   "source_ids": [
+    "producer:omarchy-1796135400-1796134097",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=46853s"
+  },
+  {
+   "ts": "2026-12-01T14:30:43Z",
+   "segment_id": "20261201T143027Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at sixty thousand three hundred forty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796135427",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=46869s"
+  },
+  {
+   "ts": "2026-12-01T14:35:51Z",
+   "segment_id": "20261201T143542Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from sixty thousand three hundred forty one dollars to sixty thousand six hundred fifty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796135742",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47177s"
+  },
+  {
+   "ts": "2026-12-01T14:36:02Z",
+   "segment_id": "20261201T143542Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796135742",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47188s"
+  },
+  {
+   "ts": "2026-12-01T14:36:05Z",
+   "segment_id": "20261201T143542Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796135742",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47191s"
   }
  ]
 }

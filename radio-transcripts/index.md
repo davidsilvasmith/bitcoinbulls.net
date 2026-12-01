@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T14:30:23Z.
+Last updated 2026-12-01T14:40:56Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,20 @@ Last updated 2026-12-01T14:30:23Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-01 14:35Z — Event Call
+
+- [14:35:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47177s) **Max:** Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from sixty thousand three hundred forty one dollars to sixty thousand six hundred fifty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796135742, observed:price_move)_
+- [14:36:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47188s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796135742, observed:price_move)_
+- [14:36:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47191s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796135742, observed:price_move)_
+
+## 2026-12-01 14:30Z — Event Call
+
+- [14:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=46869s) **Max:** The price just touched the bottom of the chart window at sixty thousand three hundred forty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796135427, observed:window_low)_
+
 ## 2026-12-01 14:30Z — Bull vs Bear
 
 - [14:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=46837s) **Miles:** Nova, people often hear that a crowded waiting room means higher prices at the door, so why can a busy transaction queue stay so inexpensive? _(sources: producer:omarchy-1796135400-1796134097, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [14:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=46853s) **Nova:** Let us start with what the chain is showing right now. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred thirty six. The observed mempool contains about twenty eight thousand eight hundred fifteen transactions. _(sources: producer:omarchy-1796135400-1796134097, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 
 ## 2026-12-01 14:15Z — Beyond the Price
 
