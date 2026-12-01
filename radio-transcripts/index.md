@@ -7,13 +7,16 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T05:00:46Z.
+Last updated 2026-12-01T05:10:40Z.
 
 
 ## 2026-12-01 05:00Z — Market Pulse
 
 - [05:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=12642s) **Miles:** This is Bitcoin Bulls Radio. Live charts on screen, live voices on air. It's time for Market Pulse. As always, the hosts here are A I voices reading from live data, not people. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796101199)_
 - [05:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=12660s) **Miles:** On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand four hundred ninety seven dollars. Over the past sixty minutes the range is sixty thousand two hundred fifty four dollars to sixty thousand five hundred eighty six dollars, and we're little changed across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796101199)_
+- [05:00:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=12678s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at sixty thousand four hundred five dollars, it's up zero point one five percent. Buy side is forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796101199)_
+- [05:01:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=12690s) **Victor:** Fair, but zoom out. Since we came on air the high is sixty thousand five hundred seventy four dollars and the low is sixty thousand one hundred seventy dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796101199)_
+- [05:01:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=12699s) **Miles:** More ahead, with music in between. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796101199)_
 
 ## 2026-12-01 04:45Z — Bitcoin Lounge
 
