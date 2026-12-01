@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T13:51:00Z.
+Last updated 2026-12-01T14:00:47Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,18 @@ Last updated 2026-12-01T13:51:00Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 14:00Z — Market Pulse
+
+- [14:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45041s) **Miles:** Before we settle into the lounge chair, this next piece is pure fiction, so imagine an imaginary corner bakery trying to price morning pastries on a busy settlement queue. _(sources: producer:omarchy-1796133600-1796130488)_
+- [14:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45051s) **Rocky:** In this imaginary bakery, I hope the croissants are hot even if the confirmation takes a minute. _(sources: producer:omarchy-1796133600-1796130488)_
+- [14:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45062s) **Victor:** If our fictional baker takes unconfirmed base layer payments at the counter during a rush, they might face waiting risk whenever the queue suddenly gets competitive. _(sources: producer:omarchy-1796133600-1796130488)_
+
+## 2026-12-01 13:57Z — Event Call
+
+- [13:57:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44884s) **Max:** The price just touched the bottom of the chart window at sixty thousand five hundred ninety one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796133454, observed:window_low)_
+- [13:57:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44888s) **Victor:** Buys are thirty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796133454, observed:window_low)_
+- [13:57:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44892s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796133454, observed:window_low)_
 
 ## 2026-12-01 13:45Z — Bitcoin Lounge
 

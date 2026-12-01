@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T13:51:00Z",
+ "generated": "2026-12-01T14:00:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3136,6 +3136,75 @@
     "market.flow"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44184s"
+  },
+  {
+   "ts": "2026-12-01T13:57:38Z",
+   "segment_id": "20261201T135734Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at sixty thousand five hundred ninety one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796133454",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44884s"
+  },
+  {
+   "ts": "2026-12-01T13:57:42Z",
+   "segment_id": "20261201T135734Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are thirty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796133454",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44888s"
+  },
+  {
+   "ts": "2026-12-01T13:57:46Z",
+   "segment_id": "20261201T135734Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796133454",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=44892s"
+  },
+  {
+   "ts": "2026-12-01T14:00:15Z",
+   "segment_id": "20261201T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Before we settle into the lounge chair, this next piece is pure fiction, so imagine an imaginary corner bakery trying to price morning pastries on a busy settlement queue.",
+   "source_ids": [
+    "producer:omarchy-1796133600-1796130488"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45041s"
+  },
+  {
+   "ts": "2026-12-01T14:00:25Z",
+   "segment_id": "20261201T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "In this imaginary bakery, I hope the croissants are hot even if the confirmation takes a minute.",
+   "source_ids": [
+    "producer:omarchy-1796133600-1796130488"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45051s"
+  },
+  {
+   "ts": "2026-12-01T14:00:36Z",
+   "segment_id": "20261201T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "If our fictional baker takes unconfirmed base layer payments at the counter during a rush, they might face waiting risk whenever the queue suddenly gets competitive.",
+   "source_ids": [
+    "producer:omarchy-1796133600-1796130488"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45062s"
   }
  ]
 }
