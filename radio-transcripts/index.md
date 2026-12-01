@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T16:30:35Z.
+Last updated 2026-12-01T16:40:52Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,19 @@ Last updated 2026-12-01T16:30:35Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-01 16:31Z — Event Call
+
+- [16:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54112s) **Max:** The price just touched the bottom of the chart window at sixty thousand five hundred fifty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796142672, observed:window_low)_
+- [16:31:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54117s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796142672, observed:window_low)_
+- [16:31:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54121s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796142672, observed:window_low)_
+
 ## 2026-12-01 16:30Z — Bull vs Bear
 
 - [16:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54038s) **Miles:** Nova, when we report a fee estimate in satoshis per virtual byte, what is that estimate actually measuring inside the waiting room? _(sources: producer:omarchy-1796142600-1796141304, bitcoin.fee, bitcoin.mempool)_
 - [16:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54051s) **Nova:** Start with the two numbers sitting in front of us, Miles. The observed mempool contains about thirty one thousand one hundred thirty eight transactions. The observed fee estimate is two point one satoshis per virtual byte. _(sources: producer:omarchy-1796142600-1796141304, bitcoin.fee, bitcoin.mempool)_
+- [16:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54068s) **Nova:** Think of block space as limited shelf room measured by transaction data weight rather than a flat headcount of senders, so an estimator usually looks at how high the competing bids are near the front of that queue to suggest what might clear soon. _(sources: producer:omarchy-1796142600-1796141304, bitcoin.fee, bitcoin.mempool)_
+- [16:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54082s) **Rocky:** So if a whole crowd lines up quietly at the back with tiny bids, can the front row rate barely budge until a few impatient senders step ahead? _(sources: producer:omarchy-1796142600-1796141304, bitcoin.fee, bitcoin.mempool)_
+- [16:31:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54098s) **Nova:** That is a helpful way to picture it, Rocky, because a large batch of patient transactions sitting at minimal fees may inflate the total count without forcing urgent callers to bid much higher unless faster confirmation becomes scarce. _(sources: producer:omarchy-1796142600-1796141304, bitcoin.fee, bitcoin.mempool)_
 
 ## 2026-12-01 16:24Z — Event Call
 

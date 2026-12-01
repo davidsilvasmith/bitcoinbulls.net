@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T16:30:35Z",
+ "generated": "2026-12-01T16:40:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -4269,6 +4269,81 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54051s"
+  },
+  {
+   "ts": "2026-12-01T16:30:42Z",
+   "segment_id": "20261201T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Think of block space as limited shelf room measured by transaction data weight rather than a flat headcount of senders, so an estimator usually looks at how high the competing bids are near the front of that queue to suggest what might clear soon.",
+   "source_ids": [
+    "producer:omarchy-1796142600-1796141304",
+    "bitcoin.fee",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54068s"
+  },
+  {
+   "ts": "2026-12-01T16:30:56Z",
+   "segment_id": "20261201T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "So if a whole crowd lines up quietly at the back with tiny bids, can the front row rate barely budge until a few impatient senders step ahead?",
+   "source_ids": [
+    "producer:omarchy-1796142600-1796141304",
+    "bitcoin.fee",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54082s"
+  },
+  {
+   "ts": "2026-12-01T16:31:12Z",
+   "segment_id": "20261201T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That is a helpful way to picture it, Rocky, because a large batch of patient transactions sitting at minimal fees may inflate the total count without forcing urgent callers to bid much higher unless faster confirmation becomes scarce.",
+   "source_ids": [
+    "producer:omarchy-1796142600-1796141304",
+    "bitcoin.fee",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54098s"
+  },
+  {
+   "ts": "2026-12-01T16:31:26Z",
+   "segment_id": "20261201T163112Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at sixty thousand five hundred fifty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796142672",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54112s"
+  },
+  {
+   "ts": "2026-12-01T16:31:31Z",
+   "segment_id": "20261201T163112Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796142672",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54117s"
+  },
+  {
+   "ts": "2026-12-01T16:31:35Z",
+   "segment_id": "20261201T163112Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796142672",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54121s"
   }
  ]
 }
