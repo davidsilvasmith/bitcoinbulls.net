@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T14:50:09Z",
+ "generated": "2026-12-01T15:00:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3535,6 +3535,48 @@
     "market.identity"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=47825s"
+  },
+  {
+   "ts": "2026-12-01T15:00:15Z",
+   "segment_id": "20261201T150000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Before the hour closes, I keep wondering about the split we watch every day between native base layer settlement and wrapped tokens in a swap pool, so what trade off actually separates them?",
+   "source_ids": [
+    "producer:omarchy-1796137200-1796134097",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48641s"
+  },
+  {
+   "ts": "2026-12-01T15:00:28Z",
+   "segment_id": "20261201T150000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The starting point is recognizing they live in different environments. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796137200-1796134097",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48654s"
+  },
+  {
+   "ts": "2026-12-01T15:00:39Z",
+   "segment_id": "20261201T150000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Wrapped representations may give traders fast access to decentralized swap pools on another network, while possibly introducing reliance on a custodian or bridge design instead of direct base layer keys.",
+   "source_ids": [
+    "producer:omarchy-1796137200-1796134097",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48665s"
   }
  ]
 }

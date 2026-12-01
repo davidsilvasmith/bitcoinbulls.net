@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T14:50:09Z.
+Last updated 2026-12-01T15:00:46Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,12 @@ Last updated 2026-12-01T14:50:09Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 15:00Z — Market Pulse
+
+- [15:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48641s) **Miles:** Before the hour closes, I keep wondering about the split we watch every day between native base layer settlement and wrapped tokens in a swap pool, so what trade off actually separates them? _(sources: producer:omarchy-1796137200-1796134097, bitcoin.fee, bitcoin.height, market.identity)_
+- [15:00:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48654s) **Nova:** The starting point is recognizing they live in different environments. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796137200-1796134097, bitcoin.fee, bitcoin.height, market.identity)_
+- [15:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48665s) **Nova:** Wrapped representations may give traders fast access to decentralized swap pools on another network, while possibly introducing reliance on a custodian or bridge design instead of direct base layer keys. _(sources: producer:omarchy-1796137200-1796134097, bitcoin.fee, bitcoin.height, market.identity)_
 
 ## 2026-12-01 14:45Z — Bitcoin Lounge
 
