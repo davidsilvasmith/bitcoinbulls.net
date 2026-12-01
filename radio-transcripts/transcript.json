@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T22:00:35Z",
+ "generated": "2026-12-01T22:10:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -6868,6 +6868,90 @@
     "market.identity"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73838s"
+  },
+  {
+   "ts": "2026-12-01T22:00:36Z",
+   "segment_id": "20261201T220000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Because they run on completely separate clocks and mechanics, Miles. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred eighty three. The observed fee estimate is zero point two satoshis per virtual byte. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796162400-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73862s"
+  },
+  {
+   "ts": "2026-12-01T22:00:58Z",
+   "segment_id": "20261201T220000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "The steady stream of newly added blocks suggests settlement keeps humming along calmly on its own schedule, even when wrapped swap prices wobble and draw all the attention.",
+   "source_ids": [
+    "producer:omarchy-1796162400-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73884s"
+  },
+  {
+   "ts": "2026-12-01T22:01:09Z",
+   "segment_id": "20261201T220000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Speak for yourself, Miles, Victor has been staring at that floor level so intensely I half expect him to name every dollar on the way down.",
+   "source_ids": [
+    "producer:omarchy-1796162400-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73895s"
+  },
+  {
+   "ts": "2026-12-01T22:01:17Z",
+   "segment_id": "20261201T220000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Only because somebody around this table keeps trying to turn a narrow ledge into a trampoline, Rocky.",
+   "source_ids": [
+    "producer:omarchy-1796162400-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73903s"
+  },
+  {
+   "ts": "2026-12-01T22:01:23Z",
+   "segment_id": "20261201T220000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Gentlemen, save some stamina for the next quarter hour, because neither the ledger nor the pool looks ready to clock out early.",
+   "source_ids": [
+    "producer:omarchy-1796162400-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73909s"
+  },
+  {
+   "ts": "2026-12-01T22:01:30Z",
+   "segment_id": "20261201T220000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Maybe that is the quiet comfort of watching both side by side, since noisy short term swings rarely disturb the steady rhythm underneath.",
+   "source_ids": [
+    "producer:omarchy-1796162400-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "market.identity"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73916s"
   }
  ]
 }

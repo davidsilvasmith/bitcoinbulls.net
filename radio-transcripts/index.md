@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T22:00:35Z.
+Last updated 2026-12-01T22:10:13Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,12 @@ Last updated 2026-12-01T22:00:35Z.
 ## 2026-12-01 22:00Z — Market Pulse
 
 - [22:00:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73838s) **Miles:** When a wrapped chart spends an entire hour tiptoeing from one edge alert to the next, why does checking the base layer still feel like stepping into a completely different room? _(sources: producer:omarchy-1796162400-1796159284, bitcoin.fee, bitcoin.height, market.identity)_
+- [22:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73862s) **Nova:** Because they run on completely separate clocks and mechanics, Miles. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred eighty three. The observed fee estimate is zero point two satoshis per virtual byte. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796162400-1796159284, bitcoin.fee, bitcoin.height, market.identity)_
+- [22:00:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73884s) **Miles:** The steady stream of newly added blocks suggests settlement keeps humming along calmly on its own schedule, even when wrapped swap prices wobble and draw all the attention. _(sources: producer:omarchy-1796162400-1796159284, bitcoin.fee, bitcoin.height, market.identity)_
+- [22:01:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73895s) **Rocky:** Speak for yourself, Miles, Victor has been staring at that floor level so intensely I half expect him to name every dollar on the way down. _(sources: producer:omarchy-1796162400-1796159284, bitcoin.fee, bitcoin.height, market.identity)_
+- [22:01:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73903s) **Victor:** Only because somebody around this table keeps trying to turn a narrow ledge into a trampoline, Rocky. _(sources: producer:omarchy-1796162400-1796159284, bitcoin.fee, bitcoin.height, market.identity)_
+- [22:01:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73909s) **Max:** Gentlemen, save some stamina for the next quarter hour, because neither the ledger nor the pool looks ready to clock out early. _(sources: producer:omarchy-1796162400-1796159284, bitcoin.fee, bitcoin.height, market.identity)_
+- [22:01:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73916s) **Miles:** Maybe that is the quiet comfort of watching both side by side, since noisy short term swings rarely disturb the steady rhythm underneath. _(sources: producer:omarchy-1796162400-1796159284, bitcoin.fee, bitcoin.height, market.identity)_
 
 ## 2026-12-01 21:45Z — Bitcoin Lounge
 
