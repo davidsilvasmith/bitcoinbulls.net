@@ -7,13 +7,14 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T04:30:51Z.
+Last updated 2026-12-01T04:41:00Z.
 
 
 ## 2026-12-01 04:30Z — Event Call
 
 - [04:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10868s) **Max:** The price just reached the top of the chart window at sixty thousand five hundred fifty dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099432, observed:window_high)_
 - [04:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10876s) **Rocky:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099432, observed:window_high)_
+- [04:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=10879s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796099432, observed:window_high)_
 
 ## 2026-12-01 04:30Z — Bull vs Bear
 
