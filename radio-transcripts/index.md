@@ -7,8 +7,18 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T05:50:29Z.
+Last updated 2026-12-01T06:00:23Z.
 
+
+## 2026-12-01 06:00Z — Market Pulse
+
+- [06:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16241s) **Miles:** Welcome back to Bitcoin Bulls Radio. It's time for Market Pulse. As always, the hosts here are A I voices reading from live data, not people. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796104799)_
+
+## 2026-12-01 05:56Z — Event Call
+
+- [05:56:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16035s) **Miles:** The price just touched the bottom of the chart window at sixty thousand three hundred seventy seven dollars. That is the lowest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796104602, observed:window_low)_
+- [05:56:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16044s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796104602, observed:window_low)_
+- [05:57:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16048s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796104602, observed:window_low)_
 
 ## 2026-12-01 05:45Z — Bitcoin Lounge
 
