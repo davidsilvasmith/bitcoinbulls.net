@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T12:10:45Z",
+ "generated": "2026-12-01T12:20:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -2568,6 +2568,50 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796126400"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=37889s"
+  },
+  {
+   "ts": "2026-12-01T12:15:03Z",
+   "segment_id": "20261201T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Coming up, Beyond the Price.",
+   "source_ids": [
+    "bitcoin_l1:block_978329"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=38729s"
+  },
+  {
+   "ts": "2026-12-01T12:15:11Z",
+   "segment_id": "20261201T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's live chain data item. Right now the Bitcoin chain is at block nine hundred seventy eight thousand three hundred twenty nine.",
+   "source_ids": [
+    "bitcoin_l1:block_978329"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=38737s"
+  },
+  {
+   "ts": "2026-12-01T12:15:23Z",
+   "segment_id": "20261201T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The next halving is at block one million fifty thousand, which is seventy one thousand six hundred seventy one blocks away, roughly four hundred ninety eight days at ten minutes a block. That is an estimate, not a date.",
+   "source_ids": [
+    "bitcoin_l1:block_978329"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=38749s"
+  },
+  {
+   "ts": "2026-12-01T12:15:37Z",
+   "segment_id": "20261201T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A countdown anyone can verify.",
+   "source_ids": [
+    "bitcoin_l1:block_978329"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=38763s"
   }
  ]
 }

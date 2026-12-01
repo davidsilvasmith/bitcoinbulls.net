@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T12:10:45Z.
+Last updated 2026-12-01T12:20:56Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-01T12:10:45Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 12:15Z — Beyond the Price
+
+- [12:15:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=38729s) **Max:** Coming up, Beyond the Price. _(sources: bitcoin_l1:block_978329)_
+- [12:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=38737s) **Nova:** I'm Nova. Today's live chain data item. Right now the Bitcoin chain is at block nine hundred seventy eight thousand three hundred twenty nine. _(sources: bitcoin_l1:block_978329)_
+- [12:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=38749s) **Nova:** The next halving is at block one million fifty thousand, which is seventy one thousand six hundred seventy one blocks away, roughly four hundred ninety eight days at ten minutes a block. That is an estimate, not a date. _(sources: bitcoin_l1:block_978329)_
+- [12:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=38763s) **Victor:** A countdown anyone can verify. _(sources: bitcoin_l1:block_978329)_
 
 ## 2026-12-01 12:00Z — Market Pulse
 
