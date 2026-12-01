@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T20:30:37Z.
+Last updated 2026-12-01T20:40:39Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,12 @@ Last updated 2026-12-01T20:30:37Z.
 
 - [20:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68437s) **Miles:** Earlier the fee market looked like it was waking up from its nap, yet just a few blocks later that urgency seems to have cooled right back down, so what actually cleared out? _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 - [20:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68455s) **Nova:** Here is where the base layer stands now. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred seventy seven. The observed mempool contains about twenty seven thousand eight hundred seventy two transactions. The observed fee estimate is zero point one satoshis per virtual byte. _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [20:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68475s) **Victor:** Sliding from above two satoshis per virtual byte right back down to zero point one suggests those nine blocks likely chewed through the thinner slice of impatient transfers sitting at the front of the line. _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [20:31:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68486s) **Miles:** Wait, nearly twenty eight thousand transactions are still waiting in that queue, so why does a block space auction go almost silent when the line is still that long? _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [20:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68501s) **Nova:** Because each block packs transactions by data weight rather than raw headcount, so once heavier or higher bidding transfers clear out across several blocks, the remaining backlog may consist mostly of patient transactions content to wait near minimum relay levels. _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [20:31:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68518s) **Rocky:** It sounds like a busy counter line where the few folks ordering ten complicated drinks finally walk out, leaving everybody else calmly waiting on plain drip. _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [20:31:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68527s) **Victor:** That picture fits the math reasonably well, since patient low fee transfers can wait in node memory without bidding up the next block unless fresh urgent senders arrive. _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [20:31:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68536s) **Miles:** That steady sorting tray cadence may remind listeners that quiet blocks still clear real work even when urgent bidding cools. _(sources: producer:omarchy-1796157000-1796155696, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 
 ## 2026-12-01 20:15Z — Beyond the Price
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T20:30:37Z",
+ "generated": "2026-12-01T20:40:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -6135,6 +6135,90 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68455s"
+  },
+  {
+   "ts": "2026-12-01T20:30:49Z",
+   "segment_id": "20261201T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sliding from above two satoshis per virtual byte right back down to zero point one suggests those nine blocks likely chewed through the thinner slice of impatient transfers sitting at the front of the line.",
+   "source_ids": [
+    "producer:omarchy-1796157000-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68475s"
+  },
+  {
+   "ts": "2026-12-01T20:31:00Z",
+   "segment_id": "20261201T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Wait, nearly twenty eight thousand transactions are still waiting in that queue, so why does a block space auction go almost silent when the line is still that long?",
+   "source_ids": [
+    "producer:omarchy-1796157000-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68486s"
+  },
+  {
+   "ts": "2026-12-01T20:31:15Z",
+   "segment_id": "20261201T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Because each block packs transactions by data weight rather than raw headcount, so once heavier or higher bidding transfers clear out across several blocks, the remaining backlog may consist mostly of patient transactions content to wait near minimum relay levels.",
+   "source_ids": [
+    "producer:omarchy-1796157000-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68501s"
+  },
+  {
+   "ts": "2026-12-01T20:31:32Z",
+   "segment_id": "20261201T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "It sounds like a busy counter line where the few folks ordering ten complicated drinks finally walk out, leaving everybody else calmly waiting on plain drip.",
+   "source_ids": [
+    "producer:omarchy-1796157000-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68518s"
+  },
+  {
+   "ts": "2026-12-01T20:31:41Z",
+   "segment_id": "20261201T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That picture fits the math reasonably well, since patient low fee transfers can wait in node memory without bidding up the next block unless fresh urgent senders arrive.",
+   "source_ids": [
+    "producer:omarchy-1796157000-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68527s"
+  },
+  {
+   "ts": "2026-12-01T20:31:50Z",
+   "segment_id": "20261201T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That steady sorting tray cadence may remind listeners that quiet blocks still clear real work even when urgent bidding cools.",
+   "source_ids": [
+    "producer:omarchy-1796157000-1796155696",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=68536s"
   }
  ]
 }
