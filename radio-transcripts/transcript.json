@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T06:00:23Z",
+ "generated": "2026-12-01T06:10:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -777,6 +777,86 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796104799"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16241s"
+  },
+  {
+   "ts": "2026-12-01T06:00:37Z",
+   "segment_id": "20261201T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty thousand three hundred ninety seven dollars. Over the past sixty minutes the range is sixty thousand three hundred sixty dollars to sixty thousand six hundred ninety one dollars, and we're down zero point one seven percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796104799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16263s"
+  },
+  {
+   "ts": "2026-12-01T06:00:56Z",
+   "segment_id": "20261201T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Let me add some color. Compared with our last quarter hour, when it was at sixty thousand five hundred forty nine dollars, it's down zero point two five percent. Buy side is forty six percent of recent swap volume, compared with about fifty one percent on average since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796104799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16282s"
+  },
+  {
+   "ts": "2026-12-01T06:01:12Z",
+   "segment_id": "20261201T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is sixty thousand six hundred fifty five dollars and the low is sixty thousand one hundred seventy dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796104799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16298s"
+  },
+  {
+   "ts": "2026-12-01T06:01:21Z",
+   "segment_id": "20261201T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Stay with us.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796104799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16307s"
+  },
+  {
+   "ts": "2026-12-01T06:04:05Z",
+   "segment_id": "20261201T060358Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at sixty thousand three hundred fifty seven dollars. That is the lowest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796105038",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16471s"
+  },
+  {
+   "ts": "2026-12-01T06:04:14Z",
+   "segment_id": "20261201T060358Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796105038",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16480s"
+  },
+  {
+   "ts": "2026-12-01T06:04:18Z",
+   "segment_id": "20261201T060358Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796105038",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16484s"
   }
  ]
 }
