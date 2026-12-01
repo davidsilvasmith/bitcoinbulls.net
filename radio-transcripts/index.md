@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T15:00:46Z.
+Last updated 2026-12-01T15:10:46Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,19 @@ Last updated 2026-12-01T15:00:46Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-01 15:01Z — Event Call
+
+- [15:01:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48715s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from sixty one thousand sixty one dollars to sixty thousand seven hundred fifty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796137281, observed:price_move)_
+- [15:01:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48725s) **Victor:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796137281, observed:price_move)_
+- [15:01:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48729s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796137281, observed:price_move)_
+
 ## 2026-12-01 15:00Z — Market Pulse
 
 - [15:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48641s) **Miles:** Before the hour closes, I keep wondering about the split we watch every day between native base layer settlement and wrapped tokens in a swap pool, so what trade off actually separates them? _(sources: producer:omarchy-1796137200-1796134097, bitcoin.fee, bitcoin.height, market.identity)_
 - [15:00:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48654s) **Nova:** The starting point is recognizing they live in different environments. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796137200-1796134097, bitcoin.fee, bitcoin.height, market.identity)_
 - [15:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48665s) **Nova:** Wrapped representations may give traders fast access to decentralized swap pools on another network, while possibly introducing reliance on a custodian or bridge design instead of direct base layer keys. _(sources: producer:omarchy-1796137200-1796134097, bitcoin.fee, bitcoin.height, market.identity)_
+- [15:00:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48679s) **Miles:** Meanwhile the base layer keeps ticking along at its own steady pace. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred thirty six. The observed fee estimate is one point four satoshis per virtual byte. _(sources: producer:omarchy-1796137200-1796134097, bitcoin.fee, bitcoin.height, market.identity)_
+- [15:01:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=48695s) **Victor:** From a pure cost perspective, when base layer fees stay low, direct settlement might look surprisingly competitive, though convenience and speed often pull active traders toward wrapped liquidity anyway. _(sources: producer:omarchy-1796137200-1796134097, bitcoin.fee, bitcoin.height, market.identity)_
 
 ## 2026-12-01 14:45Z — Bitcoin Lounge
 
