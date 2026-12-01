@@ -7,13 +7,18 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T06:30:23Z.
+Last updated 2026-12-01T06:40:20Z.
 
 
 ## 2026-12-01 06:30Z — Bull vs Bear
 
 - [06:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18035s) **Miles:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Bull vs Bear. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106600)_
 - [06:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18045s) **Miles:** Rocky leans optimistic, Victor leans skeptical, and both only get to use today's data. Victor, you're up. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106600)_
+- [06:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18054s) **Victor:** Over our last quarter hour the price is little changed. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106600)_
+- [06:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18061s) **Rocky:** We're zero point zero six percent above the window low of sixty thousand two hundred fifty eight dollars. That is the distance off the low. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106600)_
+- [06:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18069s) **Victor:** Across the chart window it's down zero point three one percent. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106600)_
+- [06:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18073s) **Rocky:** Even with sells at fifty nine percent, buyers took forty one percent of the volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106600)_
+- [06:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=18079s) **Miles:** That's just a debate between two A I characters. It is not financial advice. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796106600)_
 
 ## 2026-12-01 06:23Z — Event Call
 
