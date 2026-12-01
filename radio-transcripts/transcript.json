@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T15:30:51Z",
+ "generated": "2026-12-01T15:40:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3776,6 +3776,71 @@
     "market.range"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50462s"
+  },
+  {
+   "ts": "2026-12-01T15:30:51Z",
+   "segment_id": "20261201T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "So if someone drops a heavy swap into a shallow pool, can that shove the displayed price around faster than the wider market is actually moving?",
+   "source_ids": [
+    "producer:omarchy-1796139000-1796137684",
+    "market.identity",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50477s"
+  },
+  {
+   "ts": "2026-12-01T15:31:03Z",
+   "segment_id": "20261201T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It can, at least briefly, because the pool formula shifts the ratio immediately with each trade until arbitrage traders possibly step in to rebalance it against external venues.",
+   "source_ids": [
+    "producer:omarchy-1796139000-1796137684",
+    "market.identity",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50489s"
+  },
+  {
+   "ts": "2026-12-01T15:31:14Z",
+   "segment_id": "20261201T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Look at the spread on screen right now. The displayed window runs from sixty thousand eighty dollars to sixty one thousand two hundred fifty two dollars.",
+   "source_ids": [
+    "producer:omarchy-1796139000-1796137684",
+    "market.identity",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50500s"
+  },
+  {
+   "ts": "2026-12-01T15:31:24Z",
+   "segment_id": "20261201T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A gap that wide between the floor and ceiling could reflect broader volatility, or it might simply show how sensitive a single swap pool can be to uneven flows.",
+   "source_ids": [
+    "producer:omarchy-1796139000-1796137684",
+    "market.identity",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50510s"
+  },
+  {
+   "ts": "2026-12-01T15:31:34Z",
+   "segment_id": "20261201T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Meaning before anyone frames a chart snapshot on the wall, it pays to check how the pool itself does the math.",
+   "source_ids": [
+    "producer:omarchy-1796139000-1796137684",
+    "market.identity",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=50520s"
   }
  ]
 }
