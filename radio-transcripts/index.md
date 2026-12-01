@@ -7,8 +7,21 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T06:10:13Z.
+Last updated 2026-12-01T06:20:10Z.
 
+
+## 2026-12-01 06:15Z — Beyond the Price
+
+- [06:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17140s) **Miles:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Beyond the Price. _(sources: evergreen:difficulty (Bitcoin protocol rules))_
+- [06:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17158s) **Nova:** I'm Nova. Today's technology item. Bitcoin aims for a block about every ten minutes. Every two thousand sixteen blocks the network resets mining difficulty to hold that pace. _(sources: evergreen:difficulty (Bitcoin protocol rules))_
+- [06:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17171s) **Nova:** If blocks arrived faster than ten minutes on average, difficulty rises; if slower, it falls. _(sources: evergreen:difficulty (Bitcoin protocol rules))_
+- [06:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17178s) **Victor:** A thermostat for block time. _(sources: evergreen:difficulty (Bitcoin protocol rules))_
+
+## 2026-12-01 06:13Z — Event Call
+
+- [06:13:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17039s) **Miles:** The price just touched the bottom of the chart window at sixty thousand three hundred forty four dollars. That is the lowest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796105605, observed:window_low)_
+- [06:13:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17048s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796105605, observed:window_low)_
+- [06:13:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17052s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796105605, observed:window_low)_
 
 ## 2026-12-01 06:04Z — Event Call
 

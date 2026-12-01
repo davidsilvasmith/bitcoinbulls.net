@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T06:10:13Z",
+ "generated": "2026-12-01T06:20:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -857,6 +857,86 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=16484s"
+  },
+  {
+   "ts": "2026-12-01T06:13:33Z",
+   "segment_id": "20261201T061326Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at sixty thousand three hundred forty four dollars. That is the lowest print in the current window.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796105605",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17039s"
+  },
+  {
+   "ts": "2026-12-01T06:13:42Z",
+   "segment_id": "20261201T061326Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796105605",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17048s"
+  },
+  {
+   "ts": "2026-12-01T06:13:46Z",
+   "segment_id": "20261201T061326Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796105605",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17052s"
+  },
+  {
+   "ts": "2026-12-01T06:15:14Z",
+   "segment_id": "20261201T061500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Beyond the Price.",
+   "source_ids": [
+    "evergreen:difficulty (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17140s"
+  },
+  {
+   "ts": "2026-12-01T06:15:32Z",
+   "segment_id": "20261201T061500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's technology item. Bitcoin aims for a block about every ten minutes. Every two thousand sixteen blocks the network resets mining difficulty to hold that pace.",
+   "source_ids": [
+    "evergreen:difficulty (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17158s"
+  },
+  {
+   "ts": "2026-12-01T06:15:45Z",
+   "segment_id": "20261201T061500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "If blocks arrived faster than ten minutes on average, difficulty rises; if slower, it falls.",
+   "source_ids": [
+    "evergreen:difficulty (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17171s"
+  },
+  {
+   "ts": "2026-12-01T06:15:52Z",
+   "segment_id": "20261201T061500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A thermostat for block time.",
+   "source_ids": [
+    "evergreen:difficulty (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=17178s"
   }
  ]
 }
