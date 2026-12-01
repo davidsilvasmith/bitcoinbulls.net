@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T11:30:14Z.
+Last updated 2026-12-01T11:40:51Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,10 @@ Last updated 2026-12-01T11:30:14Z.
 ## 2026-12-01 11:30Z — Bull vs Bear
 
 - [11:30:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36030s) **Max:** Coming up, Market Watch. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796124599)_
+- [11:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36047s) **Max:** Bitcoin on our chart is trading at sixty one thousand two hundred sixty four dollars. Over the past sixty minutes the range is sixty one thousand thirty dollars to sixty one thousand four hundred thirty eight dollars, and we're up zero point three six percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796124599)_
+- [11:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36060s) **Rocky:** Let me add some color. Compared with our last quarter hour, when it was at sixty one thousand two hundred eighty two dollars, it's little changed. Buy side is fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796124599)_
+- [11:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36071s) **Victor:** Fair, but zoom out. Since we came on air the high is sixty one thousand four hundred seventeen dollars and the low is sixty one thousand two hundred six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796124599)_
+- [11:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=36081s) **Max:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796124599)_
 
 ## 2026-12-01 11:15Z — Beyond the Price
 
