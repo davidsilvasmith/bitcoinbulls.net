@@ -7,8 +7,15 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T09:10:49Z.
+Last updated 2026-12-01T09:21:04Z.
 
+
+## 2026-12-01 09:15Z — Beyond the Price
+
+- [09:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27934s) **Miles:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Beyond the Price. _(sources: evergreen:difficulty (Bitcoin protocol rules))_
+- [09:15:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27947s) **Nova:** I'm Nova. Today's technology item. Bitcoin aims for a block about every ten minutes. Every two thousand sixteen blocks the network resets mining difficulty to hold that pace. _(sources: evergreen:difficulty (Bitcoin protocol rules))_
+- [09:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27960s) **Nova:** If blocks arrived faster than ten minutes on average, difficulty rises; if slower, it falls. _(sources: evergreen:difficulty (Bitcoin protocol rules))_
+- [09:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27967s) **Rocky:** A thermostat for block time. _(sources: evergreen:difficulty (Bitcoin protocol rules))_
 
 ## 2026-12-01 09:02Z — Event Call
 

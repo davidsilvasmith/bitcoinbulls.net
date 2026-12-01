@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T09:10:49Z",
+ "generated": "2026-12-01T09:21:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -1797,6 +1797,50 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27183s"
+  },
+  {
+   "ts": "2026-12-01T09:15:08Z",
+   "segment_id": "20261201T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Beyond the Price.",
+   "source_ids": [
+    "evergreen:difficulty (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27934s"
+  },
+  {
+   "ts": "2026-12-01T09:15:21Z",
+   "segment_id": "20261201T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's technology item. Bitcoin aims for a block about every ten minutes. Every two thousand sixteen blocks the network resets mining difficulty to hold that pace.",
+   "source_ids": [
+    "evergreen:difficulty (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27947s"
+  },
+  {
+   "ts": "2026-12-01T09:15:34Z",
+   "segment_id": "20261201T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "If blocks arrived faster than ten minutes on average, difficulty rises; if slower, it falls.",
+   "source_ids": [
+    "evergreen:difficulty (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27960s"
+  },
+  {
+   "ts": "2026-12-01T09:15:41Z",
+   "segment_id": "20261201T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A thermostat for block time.",
+   "source_ids": [
+    "evergreen:difficulty (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=27967s"
   }
  ]
 }
