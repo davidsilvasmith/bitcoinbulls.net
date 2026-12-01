@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T11:10:33Z",
+ "generated": "2026-12-01T11:20:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -2334,6 +2334,50 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796123020"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34480s"
+  },
+  {
+   "ts": "2026-12-01T11:15:03Z",
+   "segment_id": "20261201T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Coming up, Beyond the Price.",
+   "source_ids": [
+    "evergreen:halving (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=35129s"
+  },
+  {
+   "ts": "2026-12-01T11:15:12Z",
+   "segment_id": "20261201T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's education item. The block reward halves every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "evergreen:halving (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=35138s"
+  },
+  {
+   "ts": "2026-12-01T11:15:22Z",
+   "segment_id": "20261201T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The fourth halving came in April two thousand twenty four, at block eight hundred forty thousand, and cut the reward to three point one two five bitcoin.",
+   "source_ids": [
+    "evergreen:halving (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=35148s"
+  },
+  {
+   "ts": "2026-12-01T11:15:32Z",
+   "segment_id": "20261201T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Supply issuance is scheduled in advance, and everyone can check it.",
+   "source_ids": [
+    "evergreen:halving (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=35158s"
   }
  ]
 }

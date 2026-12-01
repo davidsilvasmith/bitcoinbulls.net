@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T11:10:33Z.
+Last updated 2026-12-01T11:20:20Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-01T11:10:33Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 11:15Z — Beyond the Price
+
+- [11:15:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=35129s) **Max:** Coming up, Beyond the Price. _(sources: evergreen:halving (Bitcoin protocol rules))_
+- [11:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=35138s) **Nova:** I'm Nova. Today's education item. The block reward halves every two hundred ten thousand blocks, roughly every four years. _(sources: evergreen:halving (Bitcoin protocol rules))_
+- [11:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=35148s) **Nova:** The fourth halving came in April two thousand twenty four, at block eight hundred forty thousand, and cut the reward to three point one two five bitcoin. _(sources: evergreen:halving (Bitcoin protocol rules))_
+- [11:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=35158s) **Victor:** Supply issuance is scheduled in advance, and everyone can check it. _(sources: evergreen:halving (Bitcoin protocol rules))_
 
 ## 2026-12-01 11:03Z — Market Pulse
 
