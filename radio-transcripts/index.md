@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T23:20:33Z.
+Last updated 2026-12-01T23:30:30Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,18 @@ Last updated 2026-12-01T23:20:33Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 23:30Z — Bull vs Bear
+
+- [23:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79236s) **Miles:** Imagine a town that locks the total number of concert seats before the hall is even built. What changes when money follows a strict ceiling like that? _(sources: producer:omarchy-1796167800-1796166497, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79244s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796167800-1796166497, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79252s) **Rocky:** For bulls, Miles, a hard cap can feel refreshing because nobody gets to print surprise extras when budgets get tight, though demand still has to show up. _(sources: producer:omarchy-1796167800-1796166497, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+
+## 2026-12-01 23:22Z — Event Call
+
+- [23:22:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78759s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand five hundred fifty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796167329, observed:window_low)_
+- [23:22:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78763s) **Victor:** Buys are thirty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796167329, observed:window_low)_
+- [23:22:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=78767s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796167329, observed:window_low)_
 
 ## 2026-12-01 23:15Z — Beyond the Price
 
