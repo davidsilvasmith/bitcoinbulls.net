@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T14:11:03Z",
+ "generated": "2026-12-01T14:20:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3249,6 +3249,104 @@
     "producer:omarchy-1796133600-1796130488"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45104s"
+  },
+  {
+   "ts": "2026-12-01T14:15:05Z",
+   "segment_id": "20261201T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Rocky, that lower edge on our chart has been getting tested over and over, so where do things stand right now?",
+   "source_ids": [
+    "producer:omarchy-1796134500-1796134097",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45931s"
+  },
+  {
+   "ts": "2026-12-01T14:15:12Z",
+   "segment_id": "20261201T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Here is the quick check. Bitcoin on our chart is trading at about sixty thousand five hundred seventy dollars.",
+   "source_ids": [
+    "producer:omarchy-1796134500-1796134097",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45938s"
+  },
+  {
+   "ts": "2026-12-01T14:15:22Z",
+   "segment_id": "20261201T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "And the wider frame shows why the floor matters. The displayed window runs from sixty thousand three hundred sixty four dollars to sixty one thousand one hundred forty five dollars.",
+   "source_ids": [
+    "producer:omarchy-1796134500-1796134097",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45948s"
+  },
+  {
+   "ts": "2026-12-01T14:15:33Z",
+   "segment_id": "20261201T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "That puts us closer to the bottom of the window than the top, though bouncing slightly off the low could mean some buyers stepped in down there, even if I would not call it a clear turnaround yet.",
+   "source_ids": [
+    "producer:omarchy-1796134500-1796134097",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45959s"
+  },
+  {
+   "ts": "2026-12-01T14:15:43Z",
+   "segment_id": "20261201T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Maybe, or a wider range after repeated dips might simply show buyers stepping back until prices look cheaper, which leaves plenty of room for another test below.",
+   "source_ids": [
+    "producer:omarchy-1796134500-1796134097",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45969s"
+  },
+  {
+   "ts": "2026-12-01T14:15:53Z",
+   "segment_id": "20261201T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Before anyone reads too much into one chart, keep the venue in mind. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796134500-1796134097",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45979s"
+  },
+  {
+   "ts": "2026-12-01T14:16:03Z",
+   "segment_id": "20261201T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "So the range widened, the floor held for now, and Victor is already checking whether the trapdoor has hinges.",
+   "source_ids": [
+    "producer:omarchy-1796134500-1796134097",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45989s"
   }
  ]
 }

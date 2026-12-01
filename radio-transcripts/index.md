@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T14:11:03Z.
+Last updated 2026-12-01T14:20:56Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-01T14:11:03Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 14:15Z — Beyond the Price
+
+- [14:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45931s) **Max:** Rocky, that lower edge on our chart has been getting tested over and over, so where do things stand right now? _(sources: producer:omarchy-1796134500-1796134097, market.identity, market.price, market.range)_
+- [14:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45938s) **Rocky:** Here is the quick check. Bitcoin on our chart is trading at about sixty thousand five hundred seventy dollars. _(sources: producer:omarchy-1796134500-1796134097, market.identity, market.price, market.range)_
+- [14:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45948s) **Victor:** And the wider frame shows why the floor matters. The displayed window runs from sixty thousand three hundred sixty four dollars to sixty one thousand one hundred forty five dollars. _(sources: producer:omarchy-1796134500-1796134097, market.identity, market.price, market.range)_
+- [14:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45959s) **Rocky:** That puts us closer to the bottom of the window than the top, though bouncing slightly off the low could mean some buyers stepped in down there, even if I would not call it a clear turnaround yet. _(sources: producer:omarchy-1796134500-1796134097, market.identity, market.price, market.range)_
+- [14:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45969s) **Victor:** Maybe, or a wider range after repeated dips might simply show buyers stepping back until prices look cheaper, which leaves plenty of room for another test below. _(sources: producer:omarchy-1796134500-1796134097, market.identity, market.price, market.range)_
+- [14:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45979s) **Nova:** Before anyone reads too much into one chart, keep the venue in mind. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796134500-1796134097, market.identity, market.price, market.range)_
+- [14:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=45989s) **Max:** So the range widened, the floor held for now, and Victor is already checking whether the trapdoor has hinges. _(sources: producer:omarchy-1796134500-1796134097, market.identity, market.price, market.range)_
 
 ## 2026-12-01 14:00Z — Market Pulse
 
