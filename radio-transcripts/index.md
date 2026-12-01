@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T16:20:21Z.
+Last updated 2026-12-01T16:30:35Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-01T16:20:21Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 16:30Z — Bull vs Bear
+
+- [16:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54038s) **Miles:** Nova, when we report a fee estimate in satoshis per virtual byte, what is that estimate actually measuring inside the waiting room? _(sources: producer:omarchy-1796142600-1796141304, bitcoin.fee, bitcoin.mempool)_
+- [16:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=54051s) **Nova:** Start with the two numbers sitting in front of us, Miles. The observed mempool contains about thirty one thousand one hundred thirty eight transactions. The observed fee estimate is two point one satoshis per virtual byte. _(sources: producer:omarchy-1796142600-1796141304, bitcoin.fee, bitcoin.mempool)_
+
+## 2026-12-01 16:24Z — Event Call
+
+- [16:24:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53712s) **Max:** The price just touched the bottom of the chart window at sixty thousand six hundred eighty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796142281, observed:window_low)_
+- [16:24:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53718s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796142281, observed:window_low)_
+- [16:24:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=53722s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796142281, observed:window_low)_
 
 ## 2026-12-01 16:15Z — Beyond the Price
 
