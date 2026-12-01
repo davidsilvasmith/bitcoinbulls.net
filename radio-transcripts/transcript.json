@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T23:30:30Z",
+ "generated": "2026-12-01T23:40:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7418,6 +7418,45 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79252s"
+  },
+  {
+   "ts": "2026-12-01T23:30:39Z",
+   "segment_id": "20261201T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That ceiling only fixes supply on paper, Rocky. In economics, fixed quantity does not guarantee steady purchasing power if people spend or hoard unpredictably.",
+   "source_ids": [
+    "producer:omarchy-1796167800-1796166497",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79265s"
+  },
+  {
+   "ts": "2026-12-01T23:30:49Z",
+   "segment_id": "20261201T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796167800-1796166497",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79275s"
+  },
+  {
+   "ts": "2026-12-01T23:30:55Z",
+   "segment_id": "20261201T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So we have plenty of time before the final coin arrives, which leaves the bulls and skeptics more than a century to keep debating.",
+   "source_ids": [
+    "producer:omarchy-1796167800-1796166497",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79281s"
   }
  ]
 }

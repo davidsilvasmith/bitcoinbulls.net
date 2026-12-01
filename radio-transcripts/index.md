@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T23:30:30Z.
+Last updated 2026-12-01T23:40:22Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,9 @@ Last updated 2026-12-01T23:30:30Z.
 - [23:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79236s) **Miles:** Imagine a town that locks the total number of concert seats before the hall is even built. What changes when money follows a strict ceiling like that? _(sources: producer:omarchy-1796167800-1796166497, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [23:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79244s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796167800-1796166497, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [23:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79252s) **Rocky:** For bulls, Miles, a hard cap can feel refreshing because nobody gets to print surprise extras when budgets get tight, though demand still has to show up. _(sources: producer:omarchy-1796167800-1796166497, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79265s) **Victor:** That ceiling only fixes supply on paper, Rocky. In economics, fixed quantity does not guarantee steady purchasing power if people spend or hoard unpredictably. _(sources: producer:omarchy-1796167800-1796166497, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79275s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796167800-1796166497, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=79281s) **Max:** So we have plenty of time before the final coin arrives, which leaves the bulls and skeptics more than a century to keep debating. _(sources: producer:omarchy-1796167800-1796166497, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-01 23:22Z — Event Call
 
