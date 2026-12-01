@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T21:40:27Z.
+Last updated 2026-12-01T21:50:56Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-01T21:40:27Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 21:45Z — Bitcoin Lounge
+
+- [21:45:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72932s) **Max:** Rocky, earlier you argued thin cushions can still hold, yet our chart slid lower again, so what case is left for the bulls right here? _(sources: producer:omarchy-1796161500-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72943s) **Rocky:** Look closely at the shift inside the flow before you count me out, Max. Bitcoin on our chart is trading at about sixty thousand two hundred seven dollars. Buys are forty one percent and sells are fifty nine percent of displayed swap volume. _(sources: producer:omarchy-1796161500-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72956s) **Rocky:** Climbing back from earlier buy lows right near a major round threshold might hint that bargain hunters are starting to nibble after those consecutive alerts, though I grant nothing is assured while sellers still hold the majority. _(sources: producer:omarchy-1796161500-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72970s) **Victor:** Nibbling does not erase a lower range, Rocky. The displayed window runs from sixty thousand two hundred five dollars to sixty thousand six hundred eleven dollars. Across the displayed window the rate is down zero point four five percent. _(sources: producer:omarchy-1796161500-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72986s) **Victor:** A clear majority of swap volume moving the other way suggests sellers still set the pace, so a modest uptick in buys could simply reflect short term profit taking rather than committed buyers defending a floor. _(sources: producer:omarchy-1796161500-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72998s) **Rocky:** You know, Victor, if a rain forecast eased slightly you would still pack both an umbrella and an inflatable raft. _(sources: producer:omarchy-1796161500-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:46:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73005s) **Nova:** Before you two trade weather gear, keep the venue boundary clear. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796161500-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
+- [21:46:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=73015s) **Nova:** Because arbitrage bots continuously align wrapped pools with outside exchanges, that nudge in buy share could stem from cross venue price leveling rather than a sudden change of heart. _(sources: producer:omarchy-1796161500-1796159284, market.change, market.flow, market.identity, market.price, market.range)_
 
 ## 2026-12-01 21:30Z — Bull vs Bear
 
