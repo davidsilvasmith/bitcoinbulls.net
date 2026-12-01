@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T15:50:53Z",
+ "generated": "2026-12-01T16:00:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -3961,6 +3961,70 @@
     "market.flow"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51421s"
+  },
+  {
+   "ts": "2026-12-01T15:55:38Z",
+   "segment_id": "20261201T155533Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at sixty one thousand twenty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796140533",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51964s"
+  },
+  {
+   "ts": "2026-12-01T15:55:42Z",
+   "segment_id": "20261201T155533Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796140533",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51968s"
+  },
+  {
+   "ts": "2026-12-01T15:55:45Z",
+   "segment_id": "20261201T155533Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796140533",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=51971s"
+  },
+  {
+   "ts": "2026-12-01T16:00:14Z",
+   "segment_id": "20261201T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Once the debate gloves come off, I keep thinking about how calm the base layer sounds compared to the drama on a swap screen, so where did the chain reach just now?",
+   "source_ids": [
+    "producer:omarchy-1796140800-1796137684",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52240s"
+  },
+  {
+   "ts": "2026-12-01T16:00:30Z",
+   "segment_id": "20261201T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Steady as a metronome, Miles. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred forty five. The observed fee estimate is one point two satoshis per virtual byte.",
+   "source_ids": [
+    "producer:omarchy-1796140800-1796137684",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=52256s"
   }
  ]
 }
