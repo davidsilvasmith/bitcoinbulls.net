@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T12:40:30Z",
+ "generated": "2026-12-01T12:50:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -2703,6 +2703,50 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=39843s"
+  },
+  {
+   "ts": "2026-12-01T12:45:03Z",
+   "segment_id": "20261201T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Coming up, Bitcoin Lounge.",
+   "source_ids": [
+    "trivia:t_genesis"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=40529s"
+  },
+  {
+   "ts": "2026-12-01T12:45:08Z",
+   "segment_id": "20261201T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Trivia time. What is the very first block in the chain called?",
+   "source_ids": [
+    "trivia:t_genesis"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=40534s"
+  },
+  {
+   "ts": "2026-12-01T12:45:27Z",
+   "segment_id": "20261201T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The answer: The genesis block, block zero.",
+   "source_ids": [
+    "trivia:t_genesis"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=40553s"
+  },
+  {
+   "ts": "2026-12-01T12:45:30Z",
+   "segment_id": "20261201T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Keep that one in your back pocket.",
+   "source_ids": [
+    "trivia:t_genesis"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=40556s"
   }
  ]
 }
