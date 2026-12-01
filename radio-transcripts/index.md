@@ -7,8 +7,15 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T04:41:00Z.
+Last updated 2026-12-01T04:50:55Z.
 
+
+## 2026-12-01 04:45Z — Bitcoin Lounge
+
+- [04:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=11733s) **Max:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Bitcoin Lounge. _(sources: trivia:t_cap)_
+- [04:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=11738s) **Max:** Trivia time. How many bitcoin will ever exist? _(sources: trivia:t_cap)_
+- [04:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=11756s) **Max:** The answer: Twenty one million. _(sources: trivia:t_cap)_
+- [04:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=11763s) **Nova:** If you've got a Bitcoin question of your own, put it in the live chat. We read the ones we can answer from verified facts. _(sources: trivia:t_cap)_
 
 ## 2026-12-01 04:30Z — Event Call
 
