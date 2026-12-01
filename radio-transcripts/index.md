@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T18:40:48Z.
+Last updated 2026-12-01T18:50:16Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,24 @@ Last updated 2026-12-01T18:40:48Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 18:45Z — Bitcoin Lounge
+
+- [18:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62137s) **Max:** Rocky, earlier you suggested quiet buyers were absorbing the pressure, yet the sell share just ticked higher while price slipped closer to the window floor, so does that thesis still hold? _(sources: producer:omarchy-1796150700-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62150s) **Rocky:** Fair challenge, Max, and I am not going to pretend this is a rally. Bitcoin on our chart is trading at about sixty thousand three hundred seventy one dollars. The displayed window runs from sixty thousand three hundred forty nine dollars to sixty thousand eight hundred thirty nine dollars. _(sources: producer:omarchy-1796150700-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62165s) **Rocky:** My point is just that hovering slightly above that window floor instead of slicing straight through it could mean automated pool liquidity or resting orders are still willing to take the other side, though I grant you it looks fragile. _(sources: producer:omarchy-1796150700-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62181s) **Victor:** Look at the two ratios side by side before giving buyers too much credit. Buys are thirty eight percent and sells are sixty two percent of displayed swap volume. Across the displayed window the rate is down zero point five nine percent. _(sources: producer:omarchy-1796150700-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62197s) **Victor:** When sellers hold a wide lead over buyers on displayed volume and the rate sits right near the bottom of its range, that looks less like stubborn support and more like buyers letting sellers come to them at lower quotes. _(sources: producer:omarchy-1796150700-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62210s) **Nova:** Before either of you declares a verdict on wider sentiment, remember the scope of this venue. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin. _(sources: producer:omarchy-1796150700-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:46:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62221s) **Nova:** On a wrapped swap pool, heavy selling in one direction can also reflect routine arbitrage rebalancing against external venues rather than pure panic from long term holders. _(sources: producer:omarchy-1796150700-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:46:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62233s) **Miles:** So Rocky sees a cushion, Victor sees a trapdoor, and Nova reminds us we might only be watching the echo from a bigger room. _(sources: producer:omarchy-1796150700-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+- [18:46:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62241s) **Rocky:** Look, if it is a cushion with a trapdoor underneath, at least Victor brought a tape measure. _(sources: producer:omarchy-1796150700-1796148488, market.change, market.flow, market.identity, market.price, market.range)_
+
+## 2026-12-01 18:43Z — Event Call
+
+- [18:43:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62041s) **Max:** The price just reached the top of the chart window at sixty thousand seven hundred twenty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796150610, observed:window_high)_
+- [18:43:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62045s) **Rocky:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796150610, observed:window_high)_
+- [18:43:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62048s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796150610, observed:window_high)_
 
 ## 2026-12-01 18:30Z — Bull vs Bear
 

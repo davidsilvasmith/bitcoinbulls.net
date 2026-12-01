@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T18:40:48Z",
+ "generated": "2026-12-01T18:50:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -5075,6 +5075,186 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61360s"
+  },
+  {
+   "ts": "2026-12-01T18:43:35Z",
+   "segment_id": "20261201T184330Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at sixty thousand seven hundred twenty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796150610",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62041s"
+  },
+  {
+   "ts": "2026-12-01T18:43:39Z",
+   "segment_id": "20261201T184330Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796150610",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62045s"
+  },
+  {
+   "ts": "2026-12-01T18:43:42Z",
+   "segment_id": "20261201T184330Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796150610",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62048s"
+  },
+  {
+   "ts": "2026-12-01T18:45:11Z",
+   "segment_id": "20261201T184501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky, earlier you suggested quiet buyers were absorbing the pressure, yet the sell share just ticked higher while price slipped closer to the window floor, so does that thesis still hold?",
+   "source_ids": [
+    "producer:omarchy-1796150700-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62137s"
+  },
+  {
+   "ts": "2026-12-01T18:45:24Z",
+   "segment_id": "20261201T184501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Fair challenge, Max, and I am not going to pretend this is a rally. Bitcoin on our chart is trading at about sixty thousand three hundred seventy one dollars. The displayed window runs from sixty thousand three hundred forty nine dollars to sixty thousand eight hundred thirty nine dollars.",
+   "source_ids": [
+    "producer:omarchy-1796150700-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62150s"
+  },
+  {
+   "ts": "2026-12-01T18:45:39Z",
+   "segment_id": "20261201T184501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "My point is just that hovering slightly above that window floor instead of slicing straight through it could mean automated pool liquidity or resting orders are still willing to take the other side, though I grant you it looks fragile.",
+   "source_ids": [
+    "producer:omarchy-1796150700-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62165s"
+  },
+  {
+   "ts": "2026-12-01T18:45:55Z",
+   "segment_id": "20261201T184501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Look at the two ratios side by side before giving buyers too much credit. Buys are thirty eight percent and sells are sixty two percent of displayed swap volume. Across the displayed window the rate is down zero point five nine percent.",
+   "source_ids": [
+    "producer:omarchy-1796150700-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62181s"
+  },
+  {
+   "ts": "2026-12-01T18:46:11Z",
+   "segment_id": "20261201T184501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "When sellers hold a wide lead over buyers on displayed volume and the rate sits right near the bottom of its range, that looks less like stubborn support and more like buyers letting sellers come to them at lower quotes.",
+   "source_ids": [
+    "producer:omarchy-1796150700-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62197s"
+  },
+  {
+   "ts": "2026-12-01T18:46:24Z",
+   "segment_id": "20261201T184501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Before either of you declares a verdict on wider sentiment, remember the scope of this venue. Our chart tracks a wrapped Bitcoin market, not exchange spot Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796150700-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62210s"
+  },
+  {
+   "ts": "2026-12-01T18:46:35Z",
+   "segment_id": "20261201T184501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "On a wrapped swap pool, heavy selling in one direction can also reflect routine arbitrage rebalancing against external venues rather than pure panic from long term holders.",
+   "source_ids": [
+    "producer:omarchy-1796150700-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62221s"
+  },
+  {
+   "ts": "2026-12-01T18:46:47Z",
+   "segment_id": "20261201T184501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "So Rocky sees a cushion, Victor sees a trapdoor, and Nova reminds us we might only be watching the echo from a bigger room.",
+   "source_ids": [
+    "producer:omarchy-1796150700-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62233s"
+  },
+  {
+   "ts": "2026-12-01T18:46:55Z",
+   "segment_id": "20261201T184501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Look, if it is a cushion with a trapdoor underneath, at least Victor brought a tape measure.",
+   "source_ids": [
+    "producer:omarchy-1796150700-1796148488",
+    "market.change",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=62241s"
   }
  ]
 }
