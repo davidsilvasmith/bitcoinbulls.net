@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T11:00:28Z",
+ "generated": "2026-12-01T11:10:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -2246,6 +2246,94 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796122799"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34242s"
+  },
+  {
+   "ts": "2026-12-01T11:00:34Z",
+   "segment_id": "20261201T110000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty one thousand two hundred fifty five dollars. Over the past sixty minutes the range is sixty thousand eight hundred seventy two dollars to sixty one thousand three hundred seven dollars, and we're up zero point five six percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796122799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34260s"
+  },
+  {
+   "ts": "2026-12-01T11:00:50Z",
+   "segment_id": "20261201T110000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Okay, here's what I'm watching. Compared with our last quarter hour, when it was at sixty one thousand two hundred thirteen dollars, it's up zero point zero seven percent. Buy side is sixty two percent of recent swap volume, compared with about fifty two percent on average since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796122799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34276s"
+  },
+  {
+   "ts": "2026-12-01T11:01:06Z",
+   "segment_id": "20261201T110000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is sixty one thousand three hundred one dollars and the low is sixty thousand two hundred one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796122799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34292s"
+  },
+  {
+   "ts": "2026-12-01T11:01:15Z",
+   "segment_id": "20261201T110000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Stay with us.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796122799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34301s"
+  },
+  {
+   "ts": "2026-12-01T11:03:43Z",
+   "segment_id": "20261201T110341Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin Bulls Radio. Market Pulse.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796123020"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34449s"
+  },
+  {
+   "ts": "2026-12-01T11:03:56Z",
+   "segment_id": "20261201T110341Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin on our chart is trading at sixty one thousand two hundred seventy dollars. Over the past sixty minutes the range is sixty thousand eight hundred seventy two dollars to sixty one thousand three hundred thirty six dollars, and we're up zero point six percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796123020"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34462s"
+  },
+  {
+   "ts": "2026-12-01T11:04:09Z",
+   "segment_id": "20261201T110341Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Let me add some color. Buy side is sixty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796123020"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34475s"
+  },
+  {
+   "ts": "2026-12-01T11:04:14Z",
+   "segment_id": "20261201T110341Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Stay with us.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796123020"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34480s"
   }
  ]
 }

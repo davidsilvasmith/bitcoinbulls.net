@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T11:00:28Z.
+Last updated 2026-12-01T11:10:33Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,20 @@ Last updated 2026-12-01T11:00:28Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-01 11:03Z — Market Pulse
+
+- [11:03:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34449s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796123020)_
+- [11:03:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34462s) **Max:** Bitcoin on our chart is trading at sixty one thousand two hundred seventy dollars. Over the past sixty minutes the range is sixty thousand eight hundred seventy two dollars to sixty one thousand three hundred thirty six dollars, and we're up zero point six percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796123020)_
+- [11:04:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34475s) **Rocky:** Let me add some color. Buy side is sixty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796123020)_
+- [11:04:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34480s) **Max:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796123020)_
+
 ## 2026-12-01 11:00Z — Market Pulse
 
 - [11:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34242s) **Max:** You're tuned to Bitcoin Bulls Radio, live Bitcoin talk, charts and music. It's time for Market Pulse. A quick reminder: the voices on this station are A I generated, and the numbers come from verified live data feeds. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796122799)_
+- [11:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34260s) **Max:** On Base, Coinbase wrapped Bitcoin is trading against USDC at sixty one thousand two hundred fifty five dollars. Over the past sixty minutes the range is sixty thousand eight hundred seventy two dollars to sixty one thousand three hundred seven dollars, and we're up zero point five six percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796122799)_
+- [11:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34276s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at sixty one thousand two hundred thirteen dollars, it's up zero point zero seven percent. Buy side is sixty two percent of recent swap volume, compared with about fifty two percent on average since we came on air. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796122799)_
+- [11:01:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34292s) **Victor:** Fair, but zoom out. Since we came on air the high is sixty one thousand three hundred one dollars and the low is sixty thousand two hundred one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796122799)_
+- [11:01:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=34301s) **Max:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796122799)_
 
 ## 2026-12-01 10:58Z — Event Call
 
