@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T22:10:13Z.
+Last updated 2026-12-01T22:31:03Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-01T22:10:13Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-01 22:30Z — Bull vs Bear
+
+- [22:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75641s) **Miles:** Hardly anyone expects a short technical note sent to a small email group to change how people argue about money years later. Why do you think that early Bitcoin paper still splits the room? _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [22:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75653s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [22:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75666s) **Rocky:** For optimists, those words peer to peer electronic cash are the whole spark. Cutting out middlemen in a clean design might explain why people still rally around the original blueprint, even though turning an idea into daily commerce is never simple. _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [22:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=75680s) **Victor:** And for skeptics, Rocky, that exact phrase is where the debate gets sharp. Moving from a mailing list blueprint to everyday cash involves costs, habits, and trade offs that a short paper may frame neatly without settling in the real world. _(sources: producer:omarchy-1796164200-1796161098, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-01 22:00Z — Market Pulse
 
