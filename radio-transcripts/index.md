@@ -7,8 +7,24 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T06:50:48Z.
+Last updated 2026-12-01T07:00:21Z.
 
+
+## 2026-12-01 07:00Z — Market Pulse
+
+- [07:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19842s) **Miles:** This is Bitcoin Bulls Radio. Live charts on screen, live voices on air. It's time for Market Pulse. Heads up: we're A I hosts, and the figures you hear come from verified live data feeds. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796108399)_
+
+## 2026-12-01 06:59Z — Event Call
+
+- [06:59:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19772s) **Miles:** The price just reached the top of the chart window at sixty thousand five hundred thirty dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796108339, observed:window_high)_
+- [06:59:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19781s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796108339, observed:window_high)_
+- [06:59:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19784s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796108339, observed:window_high)_
+
+## 2026-12-01 06:53Z — Event Call
+
+- [06:53:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19427s) **Miles:** The price just reached the top of the chart window at sixty thousand four hundred sixty eight dollars. That is the highest print in the current window. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796107994, observed:window_high)_
+- [06:53:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19436s) **Rocky:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796107994, observed:window_high)_
+- [06:53:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=19439s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796107994, observed:window_high)_
 
 ## 2026-12-01 06:45Z — Bitcoin Lounge
 
