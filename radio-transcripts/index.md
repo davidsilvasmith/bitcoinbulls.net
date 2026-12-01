@@ -7,8 +7,16 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T05:21:00Z.
+Last updated 2026-12-01T05:30:51Z.
 
+
+## 2026-12-01 05:30Z — Bull vs Bear
+
+- [05:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14435s) **Miles:** Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Bull vs Bear. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
+- [05:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14443s) **Miles:** Rocky leans optimistic, Victor leans skeptical, and both only get to use today's data. Rocky, you're up. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
+- [05:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14452s) **Rocky:** Buys are fifty one percent of recent swap volume. Buys outweigh sells. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
+- [05:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14460s) **Victor:** We're zero point three nine percent under the window high of sixty thousand six hundred ninety one dollars. That is the distance left to the high. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
+- [05:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=14469s) **Rocky:** We're zero point one four percent above the window low of sixty thousand three hundred seventy one dollars. That is the distance off the low. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796103000)_
 
 ## 2026-12-01 05:19Z — Event Call
 
