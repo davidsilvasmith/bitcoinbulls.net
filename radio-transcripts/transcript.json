@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T21:30:55Z",
+ "generated": "2026-12-01T21:40:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -6670,6 +6670,62 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72076s"
+  },
+  {
+   "ts": "2026-12-01T21:31:05Z",
+   "segment_id": "20261201T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "So it is less like dropping a postcard into a locked box and more like waving a bigger tip at the courier before the truck pulls away.",
+   "source_ids": [
+    "producer:omarchy-1796160600-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72091s"
+  },
+  {
+   "ts": "2026-12-01T21:31:18Z",
+   "segment_id": "20261201T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That flexibility still carries an arithmetic catch, Rocky, because replacement rules usually require enough added fee to justify relaying a new copy across nodes, which may feel tiny near sub satoshi levels yet could add up quickly if urgent senders pile in.",
+   "source_ids": [
+    "producer:omarchy-1796160600-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72104s"
+  },
+  {
+   "ts": "2026-12-01T21:31:34Z",
+   "segment_id": "20261201T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Does bumping a fee mean a sender risks accidentally paying someone twice if both versions float around at the same time?",
+   "source_ids": [
+    "producer:omarchy-1796160600-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72120s"
+  },
+  {
+   "ts": "2026-12-01T21:31:45Z",
+   "segment_id": "20261201T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Because both versions spend the same underlying coin input, nodes and miners can only ever confirm one of them, which may prevent accidental double payment while still letting urgency change after broadcast.",
+   "source_ids": [
+    "producer:omarchy-1796160600-1796159284",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=72131s"
   }
  ]
 }
