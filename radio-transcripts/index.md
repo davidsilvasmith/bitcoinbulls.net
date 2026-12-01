@@ -7,8 +7,15 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
-Last updated 2026-12-01T04:07:32Z.
+Last updated 2026-12-01T04:16:56Z.
 
+
+## 2026-12-01 04:15Z — Beyond the Price
+
+- [04:15:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9932s) **Max:** Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Beyond the Price. _(sources: mempool.space:difficulty-adjustment)_
+- [04:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9942s) **Nova:** I'm Nova. Today's live chain data item. According to mempool dot space, the current difficulty period is twenty six percent complete with one thousand five hundred blocks to go. _(sources: mempool.space:difficulty-adjustment)_
+- [04:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9955s) **Nova:** If the pace holds, the next adjustment would be a decrease of about nine point three percent. It is an estimate and will move. _(sources: mempool.space:difficulty-adjustment)_
+- [04:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9963s) **Victor:** Miners decide how that lands. _(sources: mempool.space:difficulty-adjustment)_
 
 ## 2026-12-01 04:00Z — Market Pulse
 

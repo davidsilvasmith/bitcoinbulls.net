@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T04:07:32Z",
+ "generated": "2026-12-01T04:16:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -295,6 +295,50 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796097599"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9086s"
+  },
+  {
+   "ts": "2026-12-01T04:15:06Z",
+   "segment_id": "20261201T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin Bulls Radio, where the chart never sleeps and the music keeps rolling. It's time for Beyond the Price.",
+   "source_ids": [
+    "mempool.space:difficulty-adjustment"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9932s"
+  },
+  {
+   "ts": "2026-12-01T04:15:16Z",
+   "segment_id": "20261201T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's live chain data item. According to mempool dot space, the current difficulty period is twenty six percent complete with one thousand five hundred blocks to go.",
+   "source_ids": [
+    "mempool.space:difficulty-adjustment"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9942s"
+  },
+  {
+   "ts": "2026-12-01T04:15:29Z",
+   "segment_id": "20261201T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "If the pace holds, the next adjustment would be a decrease of about nine point three percent. It is an estimate and will move.",
+   "source_ids": [
+    "mempool.space:difficulty-adjustment"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9955s"
+  },
+  {
+   "ts": "2026-12-01T04:15:37Z",
+   "segment_id": "20261201T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Miners decide how that lands.",
+   "source_ids": [
+    "mempool.space:difficulty-adjustment"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=9963s"
   }
  ]
 }
