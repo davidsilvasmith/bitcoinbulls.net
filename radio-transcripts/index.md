@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T18:30:51Z.
+Last updated 2026-12-01T18:40:48Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,12 @@ Last updated 2026-12-01T18:30:51Z.
 
 - [18:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61239s) **Miles:** Why can a crowded waiting room of transactions sit there while the estimated clearing fee shrinks down to almost nothing? _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 - [18:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61261s) **Nova:** Here is the snapshot that raises that exact puzzle. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred sixty five. The observed mempool contains about twenty four thousand four hundred ninety nine transactions. The observed fee estimate is zero point one satoshis per virtual byte. _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [18:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61281s) **Rocky:** An estimate that tiny sounds less like a bidding war and more like somebody leaving the front door propped open with a pebble. _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [18:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61300s) **Nova:** That is actually a neat way to picture it, because blocks only hold so much weight, and transactions attached to very patient, low fee bids may sit comfortably behind the cutoff until there is spare room to sweep them up. _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [18:31:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61318s) **Victor:** And on pure arithmetic, when the queue thins out and urgent senders disappear, the fee market may settle right down near the minimum relay floor that nodes are willing to pass around. _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [18:31:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61332s) **Miles:** When an estimate reads below a single unit per virtual byte, is that just rounding math across transaction sizes, or do nodes actually relay at fractional rates? _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [18:32:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61346s) **Nova:** It can reflect both how estimators summarize recent clearing rates across virtual bytes and the fact that some nodes accept sub satoshi relay rates when congestion vanishes, though individual node policies can vary across the network. _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
+- [18:32:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61360s) **Rocky:** Either way, if anybody wants to move coins slowly without paying rush hour prices, the main chain is practically whispering right now. _(sources: producer:omarchy-1796149800-1796148488, bitcoin.fee, bitcoin.height, bitcoin.mempool)_
 
 ## 2026-12-01 18:15Z — Beyond the Price
 

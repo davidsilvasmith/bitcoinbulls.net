@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T18:30:51Z",
+ "generated": "2026-12-01T18:40:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -4991,6 +4991,90 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61261s"
+  },
+  {
+   "ts": "2026-12-01T18:30:55Z",
+   "segment_id": "20261201T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "An estimate that tiny sounds less like a bidding war and more like somebody leaving the front door propped open with a pebble.",
+   "source_ids": [
+    "producer:omarchy-1796149800-1796148488",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61281s"
+  },
+  {
+   "ts": "2026-12-01T18:31:14Z",
+   "segment_id": "20261201T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That is actually a neat way to picture it, because blocks only hold so much weight, and transactions attached to very patient, low fee bids may sit comfortably behind the cutoff until there is spare room to sweep them up.",
+   "source_ids": [
+    "producer:omarchy-1796149800-1796148488",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61300s"
+  },
+  {
+   "ts": "2026-12-01T18:31:32Z",
+   "segment_id": "20261201T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "And on pure arithmetic, when the queue thins out and urgent senders disappear, the fee market may settle right down near the minimum relay floor that nodes are willing to pass around.",
+   "source_ids": [
+    "producer:omarchy-1796149800-1796148488",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61318s"
+  },
+  {
+   "ts": "2026-12-01T18:31:46Z",
+   "segment_id": "20261201T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "When an estimate reads below a single unit per virtual byte, is that just rounding math across transaction sizes, or do nodes actually relay at fractional rates?",
+   "source_ids": [
+    "producer:omarchy-1796149800-1796148488",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61332s"
+  },
+  {
+   "ts": "2026-12-01T18:32:00Z",
+   "segment_id": "20261201T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It can reflect both how estimators summarize recent clearing rates across virtual bytes and the fact that some nodes accept sub satoshi relay rates when congestion vanishes, though individual node policies can vary across the network.",
+   "source_ids": [
+    "producer:omarchy-1796149800-1796148488",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61346s"
+  },
+  {
+   "ts": "2026-12-01T18:32:14Z",
+   "segment_id": "20261201T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Either way, if anybody wants to move coins slowly without paying rush hour prices, the main chain is practically whispering right now.",
+   "source_ids": [
+    "producer:omarchy-1796149800-1796148488",
+    "bitcoin.fee",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=61360s"
   }
  ]
 }
