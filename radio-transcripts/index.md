@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T20:00:39Z.
+Last updated 2026-12-01T20:10:07Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,22 @@ Last updated 2026-12-01T20:00:39Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-01 20:02Z — Event Call
+
+- [20:02:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66756s) **Max:** The price just touched the bottom of the chart window at sixty thousand five hundred eighty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796155325, observed:window_low)_
+- [20:02:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66760s) **Victor:** Buys are thirty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796155325, observed:window_low)_
+- [20:02:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66764s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796155325, observed:window_low)_
+
 ## 2026-12-01 20:00Z — Market Pulse
 
 - [20:00:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66639s) **Miles:** Funny how quickly the room wakes up when a quiet stretch suddenly gets a busier mempool and a reversal on the chart, does the pace change how you read the day? _(sources: producer:omarchy-1796155200-1796152096, bitcoin.height, bitcoin.mempool)_
 - [20:00:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66650s) **Rocky:** Honestly, Miles, it feels far livelier watching buyers step forward than watching sellers lean on the floor, even while knowing better than to trust the first sunny hour. _(sources: producer:omarchy-1796155200-1796152096, bitcoin.height, bitcoin.mempool)_
 - [20:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66659s) **Victor:** Whereas arithmetic stays the exact same temperature whether the tape leans green or red, because numbers do not care how excited the room gets. _(sources: producer:omarchy-1796155200-1796152096, bitcoin.height, bitcoin.mempool)_
+- [20:00:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66670s) **Miles:** Room temperature arithmetic sounds remarkably peaceful, Victor, though I suspect even you peek twice when the base layer queue starts filling up again. _(sources: producer:omarchy-1796155200-1796152096, bitcoin.height, bitcoin.mempool)_
+- [20:00:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66683s) **Nova:** It really is striking to watch both layers move in their own rhythm. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred sixty eight. The observed mempool contains about thirty three thousand five hundred seventy three transactions. _(sources: producer:omarchy-1796155200-1796152096, bitcoin.height, bitcoin.mempool)_
+- [20:01:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66699s) **Nova:** Even when wrapped pool swaps speed up and queues expand, the block cadence itself keeps ticking along at its steady statistical pace without caring about short term chatter. _(sources: producer:omarchy-1796155200-1796152096, bitcoin.height, bitcoin.mempool)_
+- [20:01:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66710s) **Miles:** That steady drumbeat in the background may be the best anchor of all, reminding us that noisy swings on one venue do not rewrite the underlying clockwork. _(sources: producer:omarchy-1796155200-1796152096, bitcoin.height, bitcoin.mempool)_
+- [20:01:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66720s) **Max:** Steady clockwork on the base layer, lively debates at the desk, and plenty left to watch as the next hour unfolds. _(sources: producer:omarchy-1796155200-1796152096, bitcoin.height, bitcoin.mempool)_
 
 ## 2026-12-01 19:51Z — Event Call
 

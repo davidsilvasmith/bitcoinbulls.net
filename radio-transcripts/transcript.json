@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T20:00:39Z",
+ "generated": "2026-12-01T20:10:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -5878,6 +5878,107 @@
     "bitcoin.mempool"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66659s"
+  },
+  {
+   "ts": "2026-12-01T20:00:44Z",
+   "segment_id": "20261201T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Room temperature arithmetic sounds remarkably peaceful, Victor, though I suspect even you peek twice when the base layer queue starts filling up again.",
+   "source_ids": [
+    "producer:omarchy-1796155200-1796152096",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66670s"
+  },
+  {
+   "ts": "2026-12-01T20:00:57Z",
+   "segment_id": "20261201T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "It really is striking to watch both layers move in their own rhythm. The latest observed Bitcoin block height is nine hundred seventy eight thousand three hundred sixty eight. The observed mempool contains about thirty three thousand five hundred seventy three transactions.",
+   "source_ids": [
+    "producer:omarchy-1796155200-1796152096",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66683s"
+  },
+  {
+   "ts": "2026-12-01T20:01:13Z",
+   "segment_id": "20261201T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Even when wrapped pool swaps speed up and queues expand, the block cadence itself keeps ticking along at its steady statistical pace without caring about short term chatter.",
+   "source_ids": [
+    "producer:omarchy-1796155200-1796152096",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66699s"
+  },
+  {
+   "ts": "2026-12-01T20:01:24Z",
+   "segment_id": "20261201T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "That steady drumbeat in the background may be the best anchor of all, reminding us that noisy swings on one venue do not rewrite the underlying clockwork.",
+   "source_ids": [
+    "producer:omarchy-1796155200-1796152096",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66710s"
+  },
+  {
+   "ts": "2026-12-01T20:01:34Z",
+   "segment_id": "20261201T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Steady clockwork on the base layer, lively debates at the desk, and plenty left to watch as the next hour unfolds.",
+   "source_ids": [
+    "producer:omarchy-1796155200-1796152096",
+    "bitcoin.height",
+    "bitcoin.mempool"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66720s"
+  },
+  {
+   "ts": "2026-12-01T20:02:10Z",
+   "segment_id": "20261201T200205Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at sixty thousand five hundred eighty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796155325",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66756s"
+  },
+  {
+   "ts": "2026-12-01T20:02:14Z",
+   "segment_id": "20261201T200205Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are thirty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796155325",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66760s"
+  },
+  {
+   "ts": "2026-12-01T20:02:18Z",
+   "segment_id": "20261201T200205Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796155325",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=66764s"
   }
  ]
 }
