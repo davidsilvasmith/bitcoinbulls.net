@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T16:41:00Z",
+ "generated": "2026-12-02T16:50:15Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -13736,6 +13736,84 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140963s"
+  },
+  {
+   "ts": "2026-12-02T16:45:11Z",
+   "segment_id": "20261202T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "For this fictional discussion, imagine the five of us running a community tool library and arguing over how to tidy up our checkout ledger.",
+   "source_ids": [
+    "producer:omarchy-1796229900-1796227683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141337s"
+  },
+  {
+   "ts": "2026-12-02T16:45:20Z",
+   "segment_id": "20261202T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "If our shelf slips keep jamming the checkout drawer, Miles, maybe we need cleaner pockets for signatures just like Bitcoin added years ago.",
+   "source_ids": [
+    "producer:omarchy-1796229900-1796227683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141346s"
+  },
+  {
+   "ts": "2026-12-02T16:45:30Z",
+   "segment_id": "20261202T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That points to a real protocol milestone in our fictional comparison, Rocky. Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796229900-1796227683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141356s"
+  },
+  {
+   "ts": "2026-12-02T16:45:42Z",
+   "segment_id": "20261202T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "One tidy rule change is fine for a small shelf, Nova. What happened later when our imaginary library needed complex shared passes to look simpler?",
+   "source_ids": [
+    "producer:omarchy-1796229900-1796227683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141368s"
+  },
+  {
+   "ts": "2026-12-02T16:45:51Z",
+   "segment_id": "20261202T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A second major rule change arrived a few years after, Victor. The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796229900-1796227683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141377s"
+  },
+  {
+   "ts": "2026-12-02T16:46:00Z",
+   "segment_id": "20261202T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In our pretend shop or on a real network, careful rule updates seem to take years of patience. Maybe steady changes work best when everyone has to agree on the new layout.",
+   "source_ids": [
+    "producer:omarchy-1796229900-1796227683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141386s"
   }
  ]
 }

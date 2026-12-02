@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T16:41:00Z.
+Last updated 2026-12-02T16:50:15Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T16:41:00Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 16:45Z — Bitcoin Lounge
+
+- [16:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141337s) **Miles:** For this fictional discussion, imagine the five of us running a community tool library and arguing over how to tidy up our checkout ledger. _(sources: producer:omarchy-1796229900-1796227683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141346s) **Rocky:** If our shelf slips keep jamming the checkout drawer, Miles, maybe we need cleaner pockets for signatures just like Bitcoin added years ago. _(sources: producer:omarchy-1796229900-1796227683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141356s) **Nova:** That points to a real protocol milestone in our fictional comparison, Rocky. Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796229900-1796227683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141368s) **Victor:** One tidy rule change is fine for a small shelf, Nova. What happened later when our imaginary library needed complex shared passes to look simpler? _(sources: producer:omarchy-1796229900-1796227683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141377s) **Nova:** A second major rule change arrived a few years after, Victor. The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796229900-1796227683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=141386s) **Max:** In our pretend shop or on a real network, careful rule updates seem to take years of patience. Maybe steady changes work best when everyone has to agree on the new layout. _(sources: producer:omarchy-1796229900-1796227683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-02 16:38Z — Bull vs Bear
 
