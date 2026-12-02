@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T18:00:49Z.
+Last updated 2026-12-02T18:20:40Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T18:00:49Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 18:15Z — Beyond the Price
+
+- [18:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=146736s) **Miles:** Suppose you set out to design a currency that nobody can print extra copies of later. Where does that hard stop actually live, Nova? _(sources: producer:omarchy-1796235300-1796234895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=146746s) **Nova:** It sits right inside the code, Miles. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796235300-1796234895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=146755s) **Rocky:** A hard cap sounds tidy, Nova, though it makes me wonder how long the mint stays open. When does that creation schedule finally wind down? _(sources: producer:omarchy-1796235300-1796234895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=146764s) **Nova:** It stretches out over generations, Rocky. The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796235300-1796234895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=146775s) **Victor:** A distant deadline is easy to admire on a chalkboard, Nova. Still, knowing when supply stops growing might not guarantee how much anyone values it later. _(sources: producer:omarchy-1796235300-1796234895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=146785s) **Miles:** Fair point, Victor, rules cannot command future demand. Perhaps the real appeal is simply knowing the yardstick itself is unlikely to stretch. _(sources: producer:omarchy-1796235300-1796234895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-02 18:00Z — Market Pulse
 
