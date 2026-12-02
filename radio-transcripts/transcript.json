@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T13:30:45Z",
+ "generated": "2026-12-02T13:40:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12564,6 +12564,45 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129661s"
+  },
+  {
+   "ts": "2026-12-02T13:30:47Z",
+   "segment_id": "20261202T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That horizon stretches out a long way, because the last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796218200-1796216888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129673s"
+  },
+  {
+   "ts": "2026-12-02T13:30:58Z",
+   "segment_id": "20261202T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Even over more than a century, Rocky, a fixed ceiling only governs how many coins exist. Scarcity on paper cannot by itself tell us whether future buyers will value each unit.",
+   "source_ids": [
+    "producer:omarchy-1796218200-1796216888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129684s"
+  },
+  {
+   "ts": "2026-12-02T13:31:12Z",
+   "segment_id": "20261202T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Still, knowing the boundary ahead of time may change how people plan around it, Victor. Unlike policies rewritten overnight, a known finish line leaves value up to demand rather than surprise issuance.",
+   "source_ids": [
+    "producer:omarchy-1796218200-1796216888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129698s"
   }
  ]
 }

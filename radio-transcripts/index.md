@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T13:30:45Z.
+Last updated 2026-12-02T13:40:28Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,9 @@ Last updated 2026-12-02T13:30:45Z.
 - [13:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129638s) **Victor:** Most currencies let central authorities print extra units whenever trouble hits, Miles. What happens to the math when a monetary network locks its ceiling in advance? _(sources: producer:omarchy-1796218200-1796216888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [13:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129650s) **Nova:** At the heart of that design, Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796218200-1796216888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [13:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129661s) **Rocky:** Twenty one million sounds clean on a chalkboard, Victor, and that clarity might draw people who dislike shifting goalposts. Then again, maybe a strict cap also forces everyone to ask what keeps miners going later. _(sources: producer:omarchy-1796218200-1796216888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129673s) **Nova:** That horizon stretches out a long way, because the last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796218200-1796216888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129684s) **Victor:** Even over more than a century, Rocky, a fixed ceiling only governs how many coins exist. Scarcity on paper cannot by itself tell us whether future buyers will value each unit. _(sources: producer:omarchy-1796218200-1796216888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:31:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129698s) **Miles:** Still, knowing the boundary ahead of time may change how people plan around it, Victor. Unlike policies rewritten overnight, a known finish line leaves value up to demand rather than surprise issuance. _(sources: producer:omarchy-1796218200-1796216888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-02 13:00Z — Event Call
 
