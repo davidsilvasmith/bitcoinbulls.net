@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T11:10:09Z",
+ "generated": "2026-12-02T11:20:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -11809,6 +11809,66 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=120893s"
+  },
+  {
+   "ts": "2026-12-02T11:15:16Z",
+   "segment_id": "20261202T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "According to the Federal Reserve Board, the release headline is: Federal Reserve Board finalizes rule that will allow US banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve's instant payments infrastructure.",
+   "source_ids": [
+    "producer:omarchy-1796210100-1796209688",
+    "news.0.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121542s"
+  },
+  {
+   "ts": "2026-12-02T11:15:33Z",
+   "segment_id": "20261202T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Why might allowing banks and credit unions to use intermediaries for instant transfers matter to investors watching payment rails, Victor?",
+   "source_ids": [
+    "producer:omarchy-1796210100-1796209688",
+    "news.0.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121559s"
+  },
+  {
+   "ts": "2026-12-02T11:15:46Z",
+   "segment_id": "20261202T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Using intermediaries could make it easier for institutions to connect to instant settlement without building every link themselves, Max. Still, a finalized rule alone does not show how many banks will actually adopt that route.",
+   "source_ids": [
+    "producer:omarchy-1796210100-1796209688",
+    "news.0.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121572s"
+  },
+  {
+   "ts": "2026-12-02T11:16:01Z",
+   "segment_id": "20261202T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "If instant bank transfers get smoother through intermediaries, Victor, that might raise expectations for speed everywhere else too. On the other hand, maybe better payment plumbing just makes moving funds feel easier across the board.",
+   "source_ids": [
+    "producer:omarchy-1796210100-1796209688",
+    "news.0.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121587s"
+  },
+  {
+   "ts": "2026-12-02T11:16:15Z",
+   "segment_id": "20261202T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Either way, Rocky, watching real adoption by US banks and credit unions seems more revealing than reading the rule in isolation. Infrastructure options often take time to turn into everyday volume.",
+   "source_ids": [
+    "producer:omarchy-1796210100-1796209688",
+    "news.0.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121601s"
   }
  ]
 }

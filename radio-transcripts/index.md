@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T11:10:09Z.
+Last updated 2026-12-02T11:20:29Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-02T11:10:09Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 11:15Z — Beyond the Price
+
+- [11:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121542s) **Nova:** According to the Federal Reserve Board, the release headline is: Federal Reserve Board finalizes rule that will allow US banks and credit unions to use intermediaries to transfer funds through the FedNow Service, the Federal Reserve's instant payments infrastructure. _(sources: producer:omarchy-1796210100-1796209688, news.0.headline)_
+- [11:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121559s) **Max:** Why might allowing banks and credit unions to use intermediaries for instant transfers matter to investors watching payment rails, Victor? _(sources: producer:omarchy-1796210100-1796209688, news.0.headline)_
+- [11:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121572s) **Victor:** Using intermediaries could make it easier for institutions to connect to instant settlement without building every link themselves, Max. Still, a finalized rule alone does not show how many banks will actually adopt that route. _(sources: producer:omarchy-1796210100-1796209688, news.0.headline)_
+- [11:16:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121587s) **Rocky:** If instant bank transfers get smoother through intermediaries, Victor, that might raise expectations for speed everywhere else too. On the other hand, maybe better payment plumbing just makes moving funds feel easier across the board. _(sources: producer:omarchy-1796210100-1796209688, news.0.headline)_
+- [11:16:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121601s) **Miles:** Either way, Rocky, watching real adoption by US banks and credit unions seems more revealing than reading the rule in isolation. Infrastructure options often take time to turn into everyday volume. _(sources: producer:omarchy-1796210100-1796209688, news.0.headline)_
 
 ## 2026-12-02 11:04Z — Event Call
 
