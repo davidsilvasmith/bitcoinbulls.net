@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T22:50:32Z.
+Last updated 2026-12-02T23:00:31Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T22:50:32Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 23:00Z — Event Call
+
+- [23:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163852s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand eighty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796252418, observed:window_low)_
+
+## 2026-12-02 23:00Z — Market Pulse
+
+- [23:00:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163835s) **Max:** Time for a fresh snapshot from the desk as of this moment, Rocky. What price is showing on our live board? _(sources: producer:omarchy-1796252400-1796249300, market.change, market.price)_
+- [23:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163844s) **Rocky:** Reading the live board as of this moment, Max. Bitcoin on our chart is trading at about fifty nine thousand two hundred ninety seven dollars. _(sources: producer:omarchy-1796252400-1796249300, market.change, market.price)_
 
 ## 2026-12-02 22:45Z — Bitcoin Lounge
 
