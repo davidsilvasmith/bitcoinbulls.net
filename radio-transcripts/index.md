@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T05:40:18Z.
+Last updated 2026-12-02T05:50:17Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,27 @@ Last updated 2026-12-02T05:40:18Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 05:47Z — Event Call
+
+- [05:47:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101899s) **Miles:** The price just touched the bottom of the chart window at fifty nine thousand eight hundred ninety three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796190469, observed:window_low)_
+- [05:47:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101905s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796190469, observed:window_low)_
+- [05:48:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101909s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796190469, observed:window_low)_
+
+## 2026-12-02 05:45Z — Bitcoin Lounge
+
+- [05:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101734s) **Miles:** Changing the plumbing inside a busy city usually means shutting off the water first. How did Bitcoin roll out major spending upgrades while staying online? _(sources: producer:omarchy-1796190300-1796188091, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101742s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796190300-1796188091, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101747s) **Rocky:** That feels like a big milestone for a live network, Nova. Did another quiet upgrade follow later on? _(sources: producer:omarchy-1796190300-1796188091, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101753s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796190300-1796188091, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101761s) **Victor:** Notice how rarely those dates show up in daily chatter, Rocky. Upgrades like those might tidy up how signatures work, though new tools alone never guarantee wider adoption. _(sources: producer:omarchy-1796190300-1796188091, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101773s) **Rocky:** True enough, Victor, good plumbing stays invisible until you need it. Perhaps quiet updates matter most by showing the rules can evolve slowly over time. _(sources: producer:omarchy-1796190300-1796188091, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+
+## 2026-12-02 05:40Z — Event Call
+
+- [05:40:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101472s) **Miles:** The price just touched the bottom of the chart window at fifty nine thousand nine hundred forty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796190042, observed:window_low)_
+- [05:40:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101478s) **Victor:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796190042, observed:window_low)_
+- [05:40:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101482s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796190042, observed:window_low)_
 
 ## 2026-12-02 05:35Z — Event Call
 

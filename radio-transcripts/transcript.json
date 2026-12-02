@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T05:40:18Z",
+ "generated": "2026-12-02T05:50:17Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -9745,6 +9745,156 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101158s"
+  },
+  {
+   "ts": "2026-12-02T05:40:46Z",
+   "segment_id": "20261202T054042Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand nine hundred forty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796190042",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101472s"
+  },
+  {
+   "ts": "2026-12-02T05:40:52Z",
+   "segment_id": "20261202T054042Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796190042",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101478s"
+  },
+  {
+   "ts": "2026-12-02T05:40:56Z",
+   "segment_id": "20261202T054042Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796190042",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101482s"
+  },
+  {
+   "ts": "2026-12-02T05:45:08Z",
+   "segment_id": "20261202T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Changing the plumbing inside a busy city usually means shutting off the water first. How did Bitcoin roll out major spending upgrades while staying online?",
+   "source_ids": [
+    "producer:omarchy-1796190300-1796188091",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101734s"
+  },
+  {
+   "ts": "2026-12-02T05:45:16Z",
+   "segment_id": "20261202T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796190300-1796188091",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101742s"
+  },
+  {
+   "ts": "2026-12-02T05:45:21Z",
+   "segment_id": "20261202T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That feels like a big milestone for a live network, Nova. Did another quiet upgrade follow later on?",
+   "source_ids": [
+    "producer:omarchy-1796190300-1796188091",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101747s"
+  },
+  {
+   "ts": "2026-12-02T05:45:27Z",
+   "segment_id": "20261202T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796190300-1796188091",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101753s"
+  },
+  {
+   "ts": "2026-12-02T05:45:35Z",
+   "segment_id": "20261202T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Notice how rarely those dates show up in daily chatter, Rocky. Upgrades like those might tidy up how signatures work, though new tools alone never guarantee wider adoption.",
+   "source_ids": [
+    "producer:omarchy-1796190300-1796188091",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101761s"
+  },
+  {
+   "ts": "2026-12-02T05:45:47Z",
+   "segment_id": "20261202T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "True enough, Victor, good plumbing stays invisible until you need it. Perhaps quiet updates matter most by showing the rules can evolve slowly over time.",
+   "source_ids": [
+    "producer:omarchy-1796190300-1796188091",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101773s"
+  },
+  {
+   "ts": "2026-12-02T05:47:53Z",
+   "segment_id": "20261202T054750Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand eight hundred ninety three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796190469",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101899s"
+  },
+  {
+   "ts": "2026-12-02T05:47:59Z",
+   "segment_id": "20261202T054750Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796190469",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101905s"
+  },
+  {
+   "ts": "2026-12-02T05:48:03Z",
+   "segment_id": "20261202T054750Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796190469",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101909s"
   }
  ]
 }
