@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T04:20:13Z.
+Last updated 2026-12-02T04:30:54Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,20 @@ Last updated 2026-12-02T04:20:13Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 04:30Z — Bull vs Bear
+
+- [04:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97236s) **Miles:** Walk into a corner store for a loaf of bread and nobody hands over a whole bar of gold. How small can one slice of a bitcoin actually get? _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97245s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97253s) **Rocky:** Counting in tiny pieces might change how newcomers think, Miles. Instead of staring at one whole coin, someone could just picture stacking small units over time. _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97263s) **Victor:** Dividing a pie into smaller slices never creates more pie, Rocky. A smaller unit may look friendlier on paper, though that alone does not settle what it is worth. _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97273s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+
+## 2026-12-02 04:21Z — Event Call
+
+- [04:21:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96705s) **Max:** The price just reached the top of the chart window at sixty thousand ninety nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796185275, observed:window_high)_
+- [04:21:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96709s) **Rocky:** Buys are sixty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796185275, observed:window_high)_
+- [04:21:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96713s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796185275, observed:window_high)_
 
 ## 2026-12-02 04:15Z — Beyond the Price
 

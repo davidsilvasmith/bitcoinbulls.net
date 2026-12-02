@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T04:20:13Z",
+ "generated": "2026-12-02T04:30:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -9198,6 +9198,107 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96377s"
+  },
+  {
+   "ts": "2026-12-02T04:21:19Z",
+   "segment_id": "20261202T042115Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at sixty thousand ninety nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796185275",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96705s"
+  },
+  {
+   "ts": "2026-12-02T04:21:23Z",
+   "segment_id": "20261202T042115Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are sixty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796185275",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96709s"
+  },
+  {
+   "ts": "2026-12-02T04:21:27Z",
+   "segment_id": "20261202T042115Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796185275",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96713s"
+  },
+  {
+   "ts": "2026-12-02T04:30:10Z",
+   "segment_id": "20261202T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Walk into a corner store for a loaf of bread and nobody hands over a whole bar of gold. How small can one slice of a bitcoin actually get?",
+   "source_ids": [
+    "producer:omarchy-1796185800-1796184500",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97236s"
+  },
+  {
+   "ts": "2026-12-02T04:30:19Z",
+   "segment_id": "20261202T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796185800-1796184500",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97245s"
+  },
+  {
+   "ts": "2026-12-02T04:30:27Z",
+   "segment_id": "20261202T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Counting in tiny pieces might change how newcomers think, Miles. Instead of staring at one whole coin, someone could just picture stacking small units over time.",
+   "source_ids": [
+    "producer:omarchy-1796185800-1796184500",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97253s"
+  },
+  {
+   "ts": "2026-12-02T04:30:37Z",
+   "segment_id": "20261202T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Dividing a pie into smaller slices never creates more pie, Rocky. A smaller unit may look friendlier on paper, though that alone does not settle what it is worth.",
+   "source_ids": [
+    "producer:omarchy-1796185800-1796184500",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97263s"
+  },
+  {
+   "ts": "2026-12-02T04:30:47Z",
+   "segment_id": "20261202T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796185800-1796184500",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97273s"
   }
  ]
 }
