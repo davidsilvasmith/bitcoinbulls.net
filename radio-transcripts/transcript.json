@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T21:20:45Z",
+ "generated": "2026-12-02T21:31:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -15543,6 +15543,71 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157590s"
+  },
+  {
+   "ts": "2026-12-02T21:30:14Z",
+   "segment_id": "20261202T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Most software updates pop up on your phone overnight and break your favorite button by breakfast. When Bitcoin changes how coins can be spent, Nova, which two major upgrades stand out?",
+   "source_ids": [
+    "producer:omarchy-1796247000-1796245700",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158440s"
+  },
+  {
+   "ts": "2026-12-02T21:30:25Z",
+   "segment_id": "20261202T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796247000-1796245700",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158451s"
+  },
+  {
+   "ts": "2026-12-02T21:30:31Z",
+   "segment_id": "20261202T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "That was back in twenty seventeen, Nova. How long did the network wait before the next major spending upgrade arrived?",
+   "source_ids": [
+    "producer:omarchy-1796247000-1796245700",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158457s"
+  },
+  {
+   "ts": "2026-12-02T21:30:37Z",
+   "segment_id": "20261202T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796247000-1796245700",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158463s"
+  },
+  {
+   "ts": "2026-12-02T21:30:47Z",
+   "segment_id": "20261202T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "More than four years between those two milestones tells you something, Max. Shared rules probably have to move slowly when nobody owns an override switch, though slow caution can test patience too.",
+   "source_ids": [
+    "producer:omarchy-1796247000-1796245700",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158473s"
   }
  ]
 }

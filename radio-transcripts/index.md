@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T21:20:45Z.
+Last updated 2026-12-02T21:31:01Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-02T21:20:45Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 21:30Z — Bull vs Bear
+
+- [21:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158440s) **Rocky:** Most software updates pop up on your phone overnight and break your favorite button by breakfast. When Bitcoin changes how coins can be spent, Nova, which two major upgrades stand out? _(sources: producer:omarchy-1796247000-1796245700, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [21:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158451s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796247000-1796245700, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [21:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158457s) **Max:** That was back in twenty seventeen, Nova. How long did the network wait before the next major spending upgrade arrived? _(sources: producer:omarchy-1796247000-1796245700, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [21:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158463s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796247000-1796245700, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [21:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158473s) **Victor:** More than four years between those two milestones tells you something, Max. Shared rules probably have to move slowly when nobody owns an override switch, though slow caution can test patience too. _(sources: producer:omarchy-1796247000-1796245700, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-02 21:15Z — Beyond the Price
 
