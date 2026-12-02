@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T17:50:14Z.
+Last updated 2026-12-02T18:00:49Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-02T17:50:14Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 18:00Z — Market Pulse
+
+- [18:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=145834s) **Max:** Time for a quick look at the live numbers, Rocky. What does the desk show as of this moment? _(sources: producer:omarchy-1796234400-1796231284, market.change, market.price)_
+- [18:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=145842s) **Rocky:** Right here on the board as of this moment, Max. Bitcoin on our chart is trading at about fifty nine thousand six hundred fifty seven dollars. _(sources: producer:omarchy-1796234400-1796231284, market.change, market.price)_
+- [18:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=145851s) **Victor:** Pairing that with the window move as of this moment, Rocky. Across the displayed window the rate is down zero point zero one percent. _(sources: producer:omarchy-1796234400-1796231284, market.change, market.price)_
+- [18:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=145860s) **Max:** Short and clear as of this moment, Victor and Rocky. Back to the main broadcast. _(sources: producer:omarchy-1796234400-1796231284, market.change, market.price)_
 
 ## 2026-12-02 17:45Z — Bitcoin Lounge
 

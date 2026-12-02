@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T17:50:14Z",
+ "generated": "2026-12-02T18:00:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -14208,6 +14208,58 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144990s"
+  },
+  {
+   "ts": "2026-12-02T18:00:08Z",
+   "segment_id": "20261202T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Time for a quick look at the live numbers, Rocky. What does the desk show as of this moment?",
+   "source_ids": [
+    "producer:omarchy-1796234400-1796231284",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=145834s"
+  },
+  {
+   "ts": "2026-12-02T18:00:16Z",
+   "segment_id": "20261202T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Right here on the board as of this moment, Max. Bitcoin on our chart is trading at about fifty nine thousand six hundred fifty seven dollars.",
+   "source_ids": [
+    "producer:omarchy-1796234400-1796231284",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=145842s"
+  },
+  {
+   "ts": "2026-12-02T18:00:25Z",
+   "segment_id": "20261202T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Pairing that with the window move as of this moment, Rocky. Across the displayed window the rate is down zero point zero one percent.",
+   "source_ids": [
+    "producer:omarchy-1796234400-1796231284",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=145851s"
+  },
+  {
+   "ts": "2026-12-02T18:00:34Z",
+   "segment_id": "20261202T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Short and clear as of this moment, Victor and Rocky. Back to the main broadcast.",
+   "source_ids": [
+    "producer:omarchy-1796234400-1796231284",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=145860s"
   }
  ]
 }
