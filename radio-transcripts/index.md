@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T04:41:00Z.
+Last updated 2026-12-02T04:50:45Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-02T04:41:00Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 04:45Z — Bitcoin Lounge
+
+- [04:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=98136s) **Miles:** What follows is pure fiction. Imagine our studio has turned into an imaginary time capsule desk holding the earliest pages of a fresh digital ledger. _(sources: producer:omarchy-1796186700-1796184500, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=98145s) **Max:** In this imaginary scene, Nova, who received the very first transfer when the network started running? _(sources: producer:omarchy-1796186700-1796184500, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=98152s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796186700-1796184500, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=98161s) **Rocky:** Picture how quiet that test must have felt, Max. Sending coins across a brand new network might have felt like tapping two tin cans and hoping a voice came through. _(sources: producer:omarchy-1796186700-1796184500, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=98170s) **Victor:** A tin can test is one thing, Rocky, though where in that early chain did the transfer actually land? _(sources: producer:omarchy-1796186700-1796184500, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=98177s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796186700-1796184500, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=98184s) **Miles:** A modest address for a historic handshake, Victor. Our imaginary time capsule closes gently on that quiet first step. _(sources: producer:omarchy-1796186700-1796184500, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-02 04:35Z — Event Call
 
