@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T09:11:00Z.
+Last updated 2026-12-02T09:20:57Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T09:11:00Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 09:15Z — Beyond the Price
+
+- [09:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114336s) **Miles:** Imagine launching a brand new digital currency into an empty room and needing someone else to catch the very first pass. Who actually stepped up to test whether a coin could move from one person to another? _(sources: producer:omarchy-1796202900-1796202484, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114348s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796202900-1796202484, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114359s) **Rocky:** Sending ten coins to a fellow cryptographer sounds like a thrilling early test, Miles, though who knows what either of them expected next. Maybe simply seeing the software move coins between two machines felt like victory enough. _(sources: producer:omarchy-1796202900-1796202484, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114371s) **Victor:** A nice story, Rocky, yet without an indelible ledger entry anyone could claim a test happened. Where in the chain did that early handshake actually land? _(sources: producer:omarchy-1796202900-1796202484, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114381s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796202900-1796202484, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114390s) **Miles:** That early marker might remind us how big networks sometimes begin with a modest handoff, Victor. Even then, neither side could be sure anyone else would ever care about block one hundred seventy. _(sources: producer:omarchy-1796202900-1796202484, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-02 09:07Z — Event Call
 

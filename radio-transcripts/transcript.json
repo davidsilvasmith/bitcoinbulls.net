@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T09:11:00Z",
+ "generated": "2026-12-02T09:20:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -11057,6 +11057,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=113867s"
+  },
+  {
+   "ts": "2026-12-02T09:15:10Z",
+   "segment_id": "20261202T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine launching a brand new digital currency into an empty room and needing someone else to catch the very first pass. Who actually stepped up to test whether a coin could move from one person to another?",
+   "source_ids": [
+    "producer:omarchy-1796202900-1796202484",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114336s"
+  },
+  {
+   "ts": "2026-12-02T09:15:22Z",
+   "segment_id": "20261202T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796202900-1796202484",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114348s"
+  },
+  {
+   "ts": "2026-12-02T09:15:33Z",
+   "segment_id": "20261202T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Sending ten coins to a fellow cryptographer sounds like a thrilling early test, Miles, though who knows what either of them expected next. Maybe simply seeing the software move coins between two machines felt like victory enough.",
+   "source_ids": [
+    "producer:omarchy-1796202900-1796202484",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114359s"
+  },
+  {
+   "ts": "2026-12-02T09:15:45Z",
+   "segment_id": "20261202T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A nice story, Rocky, yet without an indelible ledger entry anyone could claim a test happened. Where in the chain did that early handshake actually land?",
+   "source_ids": [
+    "producer:omarchy-1796202900-1796202484",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114371s"
+  },
+  {
+   "ts": "2026-12-02T09:15:55Z",
+   "segment_id": "20261202T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796202900-1796202484",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114381s"
+  },
+  {
+   "ts": "2026-12-02T09:16:04Z",
+   "segment_id": "20261202T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That early marker might remind us how big networks sometimes begin with a modest handoff, Victor. Even then, neither side could be sure anyone else would ever care about block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796202900-1796202484",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114390s"
   }
  ]
 }
