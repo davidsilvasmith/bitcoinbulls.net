@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T17:20:32Z.
+Last updated 2026-12-02T17:40:27Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T17:20:32Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 17:30Z — Bull vs Bear
+
+- [17:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144040s) **Max:** Before anyone argued over charts, someone just wanted dinner delivered. Who actually made that early trade, Nova? _(sources: producer:omarchy-1796232600-1796231284, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [17:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144051s) **Nova:** Here is what the record shows, Max. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796232600-1796231284, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [17:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144062s) **Rocky:** Trading digital coins for hot food sounds wild today, Nova. Still, maybe someone had to prove those early coins could buy lunch in the real world. _(sources: producer:omarchy-1796232600-1796231284, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [17:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144072s) **Nova:** That is why people still bring it up, Rocky. It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796232600-1796231284, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [17:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144082s) **Victor:** One famous dinner proves a single swap worked, Rocky, not that everyone wanted to spend coins that way. Perhaps early novelty looks bigger in hindsight. _(sources: producer:omarchy-1796232600-1796231284, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [17:31:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144092s) **Max:** Either way, Victor and Rocky, those two pies set a high bar for dinner conversation. At least nobody left the table hungry. _(sources: producer:omarchy-1796232600-1796231284, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-02 17:15Z — Beyond the Price
 

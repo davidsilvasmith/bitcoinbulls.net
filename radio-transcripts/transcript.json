@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T17:20:32Z",
+ "generated": "2026-12-02T17:40:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -14052,6 +14052,84 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143188s"
+  },
+  {
+   "ts": "2026-12-02T17:30:14Z",
+   "segment_id": "20261202T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Before anyone argued over charts, someone just wanted dinner delivered. Who actually made that early trade, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796232600-1796231284",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144040s"
+  },
+  {
+   "ts": "2026-12-02T17:30:25Z",
+   "segment_id": "20261202T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Here is what the record shows, Max. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796232600-1796231284",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144051s"
+  },
+  {
+   "ts": "2026-12-02T17:30:36Z",
+   "segment_id": "20261202T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Trading digital coins for hot food sounds wild today, Nova. Still, maybe someone had to prove those early coins could buy lunch in the real world.",
+   "source_ids": [
+    "producer:omarchy-1796232600-1796231284",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144062s"
+  },
+  {
+   "ts": "2026-12-02T17:30:46Z",
+   "segment_id": "20261202T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That is why people still bring it up, Rocky. It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796232600-1796231284",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144072s"
+  },
+  {
+   "ts": "2026-12-02T17:30:56Z",
+   "segment_id": "20261202T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "One famous dinner proves a single swap worked, Rocky, not that everyone wanted to spend coins that way. Perhaps early novelty looks bigger in hindsight.",
+   "source_ids": [
+    "producer:omarchy-1796232600-1796231284",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144082s"
+  },
+  {
+   "ts": "2026-12-02T17:31:06Z",
+   "segment_id": "20261202T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Either way, Victor and Rocky, those two pies set a high bar for dinner conversation. At least nobody left the table hungry.",
+   "source_ids": [
+    "producer:omarchy-1796232600-1796231284",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144092s"
   }
  ]
 }
