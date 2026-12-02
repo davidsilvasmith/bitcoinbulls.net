@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T14:10:49Z.
+Last updated 2026-12-02T14:20:22Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-02T14:10:49Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 14:15Z — Beyond the Price
+
+- [14:15:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132333s) **Rocky:** Suppose someone hands you a coat check ticket instead of your jacket, Nova. Is a wrapped coin basically a digital claim ticket? _(sources: producer:omarchy-1796220900-1796220496, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [14:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132342s) **Nova:** Close to that idea, Rocky. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796220900-1796220496, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [14:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132352s) **Victor:** Notice the catch in that coat check metaphor, Rocky. A ticket might be convenient to carry, yet its value seems to depend on who runs the counter. _(sources: producer:omarchy-1796220900-1796220496, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [14:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132362s) **Nova:** That is the key technical boundary, Victor. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796220900-1796220496, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [14:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132373s) **Miles:** So convenience on another network could bring extra layers of trust, Victor. Listeners may want to weigh portability against keeping things simple. _(sources: producer:omarchy-1796220900-1796220496, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-02 14:10Z — Event Call
 

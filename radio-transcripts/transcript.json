@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T14:10:49Z",
+ "generated": "2026-12-02T14:20:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12841,6 +12841,71 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132064s"
+  },
+  {
+   "ts": "2026-12-02T14:15:07Z",
+   "segment_id": "20261202T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Suppose someone hands you a coat check ticket instead of your jacket, Nova. Is a wrapped coin basically a digital claim ticket?",
+   "source_ids": [
+    "producer:omarchy-1796220900-1796220496",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132333s"
+  },
+  {
+   "ts": "2026-12-02T14:15:16Z",
+   "segment_id": "20261202T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Close to that idea, Rocky. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796220900-1796220496",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132342s"
+  },
+  {
+   "ts": "2026-12-02T14:15:26Z",
+   "segment_id": "20261202T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Notice the catch in that coat check metaphor, Rocky. A ticket might be convenient to carry, yet its value seems to depend on who runs the counter.",
+   "source_ids": [
+    "producer:omarchy-1796220900-1796220496",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132352s"
+  },
+  {
+   "ts": "2026-12-02T14:15:36Z",
+   "segment_id": "20261202T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That is the key technical boundary, Victor. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796220900-1796220496",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132362s"
+  },
+  {
+   "ts": "2026-12-02T14:15:47Z",
+   "segment_id": "20261202T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So convenience on another network could bring extra layers of trust, Victor. Listeners may want to weigh portability against keeping things simple.",
+   "source_ids": [
+    "producer:omarchy-1796220900-1796220496",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132373s"
   }
  ]
 }
