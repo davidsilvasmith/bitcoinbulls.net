@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T16:30:42Z.
+Last updated 2026-12-02T16:41:00Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,23 @@ Last updated 2026-12-02T16:30:42Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 16:38Z — Bull vs Bear
+
+- [16:38:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140921s) **Max:** Why would anyone tuck a piece of news text inside a software ledger? Victor and Rocky, let us hear where that line lives first, Nova. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:38:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140929s) **Nova:** It starts at the very beginning of the chain, Max. The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:38:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140938s) **Victor:** January gives us the starting marker, Nova. What exact reference was written inside that opening coinbase field? _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:38:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140946s) **Nova:** Here is the documented message, Victor. Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:38:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140953s) **Rocky:** Picking a bank rescue headline feels like a bold statement of purpose to me, Victor, though maybe I am seeing drama where there was only dry humor. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:38:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140963s) **Victor:** It could just as easily be a practical timestamp proving the block was not mined earlier, Rocky. One line can carry both proof and opinion without settling which mattered more. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+
 ## 2026-12-02 16:30Z — Bull vs Bear
 
 - [16:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140442s) **Max:** Why would anyone tuck a piece of news text inside a software ledger? Victor and Rocky, let us hear where that line lives first, Nova. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [16:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140452s) **Nova:** It starts at the very beginning of the chain, Max. The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [16:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140463s) **Victor:** January gives us the starting marker, Nova. What exact reference was written inside that opening coinbase field? _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140475s) **Nova:** Here is the documented message, Victor. Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140484s) **Rocky:** Picking a bank rescue headline feels like a bold statement of purpose to me, Victor, though maybe I am seeing drama where there was only dry humor. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140496s) **Victor:** It could just as easily be a practical timestamp proving the block was not mined earlier, Rocky. One line can carry both proof and opinion without settling which mattered more. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-02 16:15Z — Beyond the Price
 

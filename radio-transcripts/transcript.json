@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T16:30:42Z",
+ "generated": "2026-12-02T16:41:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -13619,6 +13619,123 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140463s"
+  },
+  {
+   "ts": "2026-12-02T16:30:49Z",
+   "segment_id": "20261202T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Here is the documented message, Victor. Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140475s"
+  },
+  {
+   "ts": "2026-12-02T16:30:58Z",
+   "segment_id": "20261202T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Picking a bank rescue headline feels like a bold statement of purpose to me, Victor, though maybe I am seeing drama where there was only dry humor.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140484s"
+  },
+  {
+   "ts": "2026-12-02T16:31:10Z",
+   "segment_id": "20261202T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "It could just as easily be a practical timestamp proving the block was not mined earlier, Rocky. One line can carry both proof and opinion without settling which mattered more.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140496s"
+  },
+  {
+   "ts": "2026-12-02T16:38:15Z",
+   "segment_id": "20261202T163809Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Why would anyone tuck a piece of news text inside a software ledger? Victor and Rocky, let us hear where that line lives first, Nova.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140921s"
+  },
+  {
+   "ts": "2026-12-02T16:38:23Z",
+   "segment_id": "20261202T163809Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It starts at the very beginning of the chain, Max. The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140929s"
+  },
+  {
+   "ts": "2026-12-02T16:38:32Z",
+   "segment_id": "20261202T163809Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "January gives us the starting marker, Nova. What exact reference was written inside that opening coinbase field?",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140938s"
+  },
+  {
+   "ts": "2026-12-02T16:38:40Z",
+   "segment_id": "20261202T163809Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Here is the documented message, Victor. Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140946s"
+  },
+  {
+   "ts": "2026-12-02T16:38:47Z",
+   "segment_id": "20261202T163809Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Picking a bank rescue headline feels like a bold statement of purpose to me, Victor, though maybe I am seeing drama where there was only dry humor.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140953s"
+  },
+  {
+   "ts": "2026-12-02T16:38:57Z",
+   "segment_id": "20261202T163809Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "It could just as easily be a practical timestamp proving the block was not mined earlier, Rocky. One line can carry both proof and opinion without settling which mattered more.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140963s"
   }
  ]
 }
