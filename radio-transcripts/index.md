@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T02:30:41Z.
+Last updated 2026-12-02T02:40:20Z.
 
 ## Sources and Credits
 
@@ -16,12 +16,20 @@ Last updated 2026-12-02T02:30:41Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 02:39Z — Event Call
+
+- [02:39:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90592s) **Max:** The price just reached the top of the chart window at fifty nine thousand seven hundred seventy nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796179162, observed:window_high)_
+- [02:39:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90597s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796179162, observed:window_high)_
+- [02:39:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90600s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796179162, observed:window_high)_
+
 ## 2026-12-02 02:30Z — Bull vs Bear
 
 - [02:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90035s) **Max:** Most big tech launches arrive with billboards and press tours, not a quiet post to a niche mailing list. When did Bitcoin's blueprint first appear? _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [02:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90043s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [02:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90052s) **Rocky:** Launching on Halloween might have looked like a spooky riddle to outsiders, Nova, yet bulls may read that modest debut as proof an idea can spread on design alone. _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [02:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90061s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [02:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90072s) **Victor:** Careful, Rocky, mailing lists are full of clever drafts that never survive contact with everyday life. Calling something electronic cash in a paper does not guarantee people will spend it like cash. _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [02:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90083s) **Miles:** Maybe that tension is why folks still argue over those pages today, Victor. A blueprint can spark a big conversation without settling every question about how it gets used. _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-02 02:15Z — Beyond the Price
 
