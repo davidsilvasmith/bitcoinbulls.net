@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T06:00:40Z.
+Last updated 2026-12-02T06:20:33Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T06:00:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 06:15Z — Beyond the Price
+
+- [06:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=103535s) **Miles:** Imagine trying to pay for dinner with a boulder that takes a whole crew just to budge. Could something you never even pick up still work as money? _(sources: producer:omarchy-1796192100-1796191685, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=103543s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796192100-1796191685, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=103551s) **Rocky:** I love the image of someone checking their pockets and pointing at a giant stone down the path, Nova. Though I imagine nobody lost one in the couch cushions. _(sources: producer:omarchy-1796192100-1796191685, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=103561s) **Victor:** A clever joke, Rocky, yet it leaves a practical puzzle. If the stone never leaves the yard, how did neighbors settle who actually owned it? _(sources: producer:omarchy-1796192100-1796191685, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=103570s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796192100-1796191685, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=103578s) **Miles:** That suggests money might rely less on metal in a pocket and more on shared memory, Victor. Perhaps a community ledger can outlast what you can carry. _(sources: producer:omarchy-1796192100-1796191685, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-02 06:00Z — Market Pulse
 
