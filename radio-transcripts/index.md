@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T19:30:30Z.
+Last updated 2026-12-02T19:40:14Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,20 @@ Last updated 2026-12-02T19:30:30Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 19:37Z — Event Call
+
+- [19:37:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151687s) **Max:** The price just reached the top of the chart window at fifty nine thousand seven hundred fifty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796240256, observed:window_high)_
+- [19:37:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151692s) **Rocky:** Buys are sixty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796240256, observed:window_high)_
+- [19:37:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151696s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796240256, observed:window_high)_
+
 ## 2026-12-02 19:30Z — Bull vs Bear
 
 - [19:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151239s) **Max:** Imagine handing your winter coat to a coat check and getting a numbered ticket to use across town. When people talk about a wrapped bitcoin, Nova, what is that ticket actually doing? _(sources: producer:omarchy-1796239800-1796238491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 - [19:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151248s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796239800-1796238491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [19:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151259s) **Rocky:** So on the surface, Max, the promise is letting bitcoin value travel into apps built on other networks. Still, Nova, a coat check ticket is only as good as the person holding the coat, right? _(sources: producer:omarchy-1796239800-1796238491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [19:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151271s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796239800-1796238491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [19:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151280s) **Victor:** That is the catch behind the convenience, Rocky. A ticket might trade smoothly elsewhere, yet an added layer of code and custody could break even while Bitcoin itself runs fine. _(sources: producer:omarchy-1796239800-1796238491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [19:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151291s) **Miles:** Well put, Victor, convenience often trades away simplicity. Listeners might ask whether using another network is worth trusting an extra set of rules. _(sources: producer:omarchy-1796239800-1796238491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-02 19:26Z — Event Call
 

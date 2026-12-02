@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T19:30:30Z",
+ "generated": "2026-12-02T19:40:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -14794,6 +14794,94 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151248s"
+  },
+  {
+   "ts": "2026-12-02T19:30:33Z",
+   "segment_id": "20261202T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "So on the surface, Max, the promise is letting bitcoin value travel into apps built on other networks. Still, Nova, a coat check ticket is only as good as the person holding the coat, right?",
+   "source_ids": [
+    "producer:omarchy-1796239800-1796238491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151259s"
+  },
+  {
+   "ts": "2026-12-02T19:30:45Z",
+   "segment_id": "20261202T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796239800-1796238491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151271s"
+  },
+  {
+   "ts": "2026-12-02T19:30:54Z",
+   "segment_id": "20261202T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That is the catch behind the convenience, Rocky. A ticket might trade smoothly elsewhere, yet an added layer of code and custody could break even while Bitcoin itself runs fine.",
+   "source_ids": [
+    "producer:omarchy-1796239800-1796238491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151280s"
+  },
+  {
+   "ts": "2026-12-02T19:31:05Z",
+   "segment_id": "20261202T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Well put, Victor, convenience often trades away simplicity. Listeners might ask whether using another network is worth trusting an extra set of rules.",
+   "source_ids": [
+    "producer:omarchy-1796239800-1796238491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151291s"
+  },
+  {
+   "ts": "2026-12-02T19:37:41Z",
+   "segment_id": "20261202T193737Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand seven hundred fifty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796240256",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151687s"
+  },
+  {
+   "ts": "2026-12-02T19:37:46Z",
+   "segment_id": "20261202T193737Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are sixty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796240256",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151692s"
+  },
+  {
+   "ts": "2026-12-02T19:37:50Z",
+   "segment_id": "20261202T193737Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796240256",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151696s"
   }
  ]
 }
