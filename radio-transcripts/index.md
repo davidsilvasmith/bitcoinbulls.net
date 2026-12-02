@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T13:51:00Z.
+Last updated 2026-12-02T14:00:43Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-02T13:51:00Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 14:00Z — Market Pulse
+
+- [14:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131432s) **Max:** Let us pause for a quick glance at the live board, Rocky. Where does our chart sit right now? _(sources: producer:omarchy-1796220000-1796216888, market.change, market.price)_
+- [14:00:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131439s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty nine thousand seven hundred ninety three dollars. _(sources: producer:omarchy-1796220000-1796216888, market.change, market.price)_
+- [14:00:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131446s) **Victor:** Across the displayed window, the rate is down zero point three two percent as of this moment. _(sources: producer:omarchy-1796220000-1796216888, market.change, market.price)_
+- [14:00:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131454s) **Miles:** Clean readings off the live feed and nothing more to unpack right now. Let us roll right along. _(sources: producer:omarchy-1796220000-1796216888, market.change, market.price)_
 
 ## 2026-12-02 13:49Z — Event Call
 

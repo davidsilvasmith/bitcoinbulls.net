@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T13:51:00Z",
+ "generated": "2026-12-02T14:00:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12717,6 +12717,58 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130813s"
+  },
+  {
+   "ts": "2026-12-02T14:00:06Z",
+   "segment_id": "20261202T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Let us pause for a quick glance at the live board, Rocky. Where does our chart sit right now?",
+   "source_ids": [
+    "producer:omarchy-1796220000-1796216888",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131432s"
+  },
+  {
+   "ts": "2026-12-02T14:00:13Z",
+   "segment_id": "20261202T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about fifty nine thousand seven hundred ninety three dollars.",
+   "source_ids": [
+    "producer:omarchy-1796220000-1796216888",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131439s"
+  },
+  {
+   "ts": "2026-12-02T14:00:20Z",
+   "segment_id": "20261202T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window, the rate is down zero point three two percent as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796220000-1796216888",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131446s"
+  },
+  {
+   "ts": "2026-12-02T14:00:28Z",
+   "segment_id": "20261202T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Clean readings off the live feed and nothing more to unpack right now. Let us roll right along.",
+   "source_ids": [
+    "producer:omarchy-1796220000-1796216888",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131454s"
   }
  ]
 }
