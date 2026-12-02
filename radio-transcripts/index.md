@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T01:00:40Z.
+Last updated 2026-12-02T01:10:23Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,7 @@ Last updated 2026-12-02T01:00:40Z.
 - [01:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=84642s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty nine thousand six hundred seventy eight dollars. _(sources: producer:omarchy-1796173200-1796170084, market.change, market.price)_
 - [01:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=84649s) **Victor:** Across the displayed window the rate is down zero point zero six percent. _(sources: producer:omarchy-1796173200-1796170084, market.change, market.price)_
 - [01:00:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=84657s) **Miles:** That slight dip keeps things fairly quiet right now, though a brief snapshot never tells us where activity heads next. _(sources: producer:omarchy-1796173200-1796170084, market.change, market.price)_
+- [01:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=84665s) **Rocky:** Almost flat on the dial, Victor, so nobody gets to claim fireworks on either side of the desk. _(sources: producer:omarchy-1796173200-1796170084, market.change, market.price)_
 
 ## 2026-12-02 00:58Z — Event Call
 
