@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T05:30:23Z.
+Last updated 2026-12-02T05:40:18Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,21 @@ Last updated 2026-12-02T05:30:23Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 05:35Z — Event Call
+
+- [05:35:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101149s) **Miles:** The price just touched the bottom of the chart window at fifty nine thousand nine hundred seventy three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796189718, observed:window_low)_
+- [05:35:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101155s) **Victor:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796189718, observed:window_low)_
+- [05:35:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101158s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796189718, observed:window_low)_
+
 ## 2026-12-02 05:30Z — Bull vs Bear
 
 - [05:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100836s) **Max:** Trusting a giant vault with your coins sounds convenient until the doors lock from the inside. What early exchange collapse still shapes how people think about custody? _(sources: producer:omarchy-1796189400-1796188091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 - [05:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100845s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796189400-1796188091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [05:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100856s) **Miles:** That shock may have forced users to ask a tough question, Nova. When someone else holds your coins, what do you actually hold besides a promise? _(sources: producer:omarchy-1796189400-1796188091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [05:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100864s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796189400-1796188091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [05:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100872s) **Rocky:** Managing your own keys might feel like keeping the spare house key in your pocket, Miles. Then again, not everyone wants that job if hardware breaks. _(sources: producer:omarchy-1796189400-1796188091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [05:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100882s) **Victor:** Self custody probably shifts the worry from a corporate vault to personal record keeping, Rocky. Which risk someone prefers likely depends on how careful they are. _(sources: producer:omarchy-1796189400-1796188091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [05:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100891s) **Rocky:** That sounds like a polite reminder to label your notebooks clearly, Victor. _(sources: producer:omarchy-1796189400-1796188091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-02 05:26Z — Event Call
 
