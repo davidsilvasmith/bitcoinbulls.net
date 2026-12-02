@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T10:50:31Z.
+Last updated 2026-12-02T11:00:47Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-02T10:50:31Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 11:00Z — Market Pulse
+
+- [11:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=120634s) **Max:** Taking a fast pulse of the live chart before the next track. Rocky, what number is on the board? _(sources: producer:omarchy-1796209200-1796206083, market.change, market.price)_
+- [11:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=120640s) **Rocky:** Right now, as of this moment, Bitcoin on our chart is trading at about fifty nine thousand six hundred eleven dollars. _(sources: producer:omarchy-1796209200-1796206083, market.change, market.price)_
+- [11:00:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=120647s) **Victor:** Across the displayed window, as of this moment, the rate is down zero point four one percent. _(sources: producer:omarchy-1796209200-1796206083, market.change, market.price)_
+- [11:00:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=120654s) **Miles:** Two clean readings and zero guesswork, Victor. Back to the broadcast. _(sources: producer:omarchy-1796209200-1796206083, market.change, market.price)_
 
 ## 2026-12-02 10:45Z — Bitcoin Lounge
 
