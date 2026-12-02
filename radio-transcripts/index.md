@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T05:20:59Z.
+Last updated 2026-12-02T05:30:23Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-02T05:20:59Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 05:30Z — Bull vs Bear
+
+- [05:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100836s) **Max:** Trusting a giant vault with your coins sounds convenient until the doors lock from the inside. What early exchange collapse still shapes how people think about custody? _(sources: producer:omarchy-1796189400-1796188091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [05:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100845s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796189400-1796188091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+
+## 2026-12-02 05:26Z — Event Call
+
+- [05:26:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100590s) **Miles:** The price just touched the bottom of the chart window at fifty nine thousand nine hundred ninety seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796189159, observed:window_low)_
+- [05:26:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100596s) **Victor:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796189159, observed:window_low)_
+- [05:26:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=100600s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796189159, observed:window_low)_
 
 ## 2026-12-02 05:15Z — Beyond the Price
 
