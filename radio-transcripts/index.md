@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T15:30:56Z.
+Last updated 2026-12-02T15:40:37Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,7 @@ Last updated 2026-12-02T15:30:56Z.
 - [15:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136857s) **Victor:** Wait a second, Nova. If every block only holds so much data, how does a miner decide who gets out of the pool first? _(sources: producer:omarchy-1796225400-1796224096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 - [15:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136866s) **Nova:** It comes down to data footprint and price, Victor. Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796225400-1796224096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 - [15:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136879s) **Victor:** Think of it like packing a small cargo van where you pay by the square inch, Rocky. A tiny parcel with a generous tip might beat a bulky crate, since miners would naturally chase more revenue per byte. _(sources: producer:omarchy-1796225400-1796224096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [15:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136896s) **Miles:** That auction seems to let patience trade off against urgency, Victor. Someone in no hurry might offer less and wait, while an urgent sender could bid higher for faster confirmation. _(sources: producer:omarchy-1796225400-1796224096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-02 15:19Z — Event Call
 

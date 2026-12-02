@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T15:30:56Z",
+ "generated": "2026-12-02T15:40:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -13287,6 +13287,19 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136879s"
+  },
+  {
+   "ts": "2026-12-02T15:31:10Z",
+   "segment_id": "20261202T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That auction seems to let patience trade off against urgency, Victor. Someone in no hurry might offer less and wait, while an urgent sender could bid higher for faster confirmation.",
+   "source_ids": [
+    "producer:omarchy-1796225400-1796224096",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136896s"
   }
  ]
 }
