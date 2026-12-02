@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T20:30:52Z.
+Last updated 2026-12-02T20:41:01Z.
 
 ## Sources and Credits
 
@@ -16,12 +16,20 @@ Last updated 2026-12-02T20:30:52Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 20:40Z — Event Call
+
+- [20:40:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155459s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand six hundred thirty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796244028, observed:window_low)_
+- [20:40:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155464s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796244028, observed:window_low)_
+- [20:40:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155468s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796244028, observed:window_low)_
+
 ## 2026-12-02 20:30Z — Bull vs Bear
 
 - [20:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154843s) **Max:** Leaving a house key with a neighbor feels handy until the neighbor loses the whole key ring. Which early exchange collapse still shapes how bitcoiners argue about custody today, Nova? _(sources: producer:omarchy-1796243400-1796242096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 - [20:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154852s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796243400-1796242096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 - [20:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154862s) **Rocky:** That name still makes veterans wince, Nova. Even after more than a decade, why does one exchange failure keep coming up in debates over where coins ought to sit? _(sources: producer:omarchy-1796243400-1796242096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 - [20:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154870s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796243400-1796242096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [20:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154881s) **Victor:** Here is the trade, Rocky. Handing custody to a platform may feel effortless until that firm fails, yet holding your own keys puts every mistake on you, so neither choice looks risk free. _(sources: producer:omarchy-1796243400-1796242096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [20:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154893s) **Miles:** Perhaps that tension never truly goes away, Victor. One path asks you to trust an institution, while the other asks you to trust your own discipline over many years. _(sources: producer:omarchy-1796243400-1796242096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-02 20:15Z — Beyond the Price
 
