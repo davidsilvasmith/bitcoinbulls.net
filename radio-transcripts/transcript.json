@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T15:40:37Z",
+ "generated": "2026-12-02T15:51:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -13300,6 +13300,84 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136896s"
+  },
+  {
+   "ts": "2026-12-02T15:45:10Z",
+   "segment_id": "20261202T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Bitcoin was built so nobody needed a middleman, Miles. Yet why did so many early users still end up trusting one big website?",
+   "source_ids": [
+    "producer:omarchy-1796226300-1796224096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137736s"
+  },
+  {
+   "ts": "2026-12-02T15:45:22Z",
+   "segment_id": "20261202T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Convenience can be persuasive when new tools feel clunky, Victor. Letting an exchange hold a balance probably felt easier than guarding raw cryptographic keys alone.",
+   "source_ids": [
+    "producer:omarchy-1796226300-1796224096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137748s"
+  },
+  {
+   "ts": "2026-12-02T15:45:33Z",
+   "segment_id": "20261202T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That habit met a harsh turning point over a decade ago, Miles. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796226300-1796224096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137759s"
+  },
+  {
+   "ts": "2026-12-02T15:45:44Z",
+   "segment_id": "20261202T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Ouch, nothing wakes up a crowd faster than a locked vault door, Nova. Suddenly convenience stops looking like a bargain.",
+   "source_ids": [
+    "producer:omarchy-1796226300-1796224096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137770s"
+  },
+  {
+   "ts": "2026-12-02T15:45:52Z",
+   "segment_id": "20261202T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It left a lasting mark on how people think about storage, Rocky. Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796226300-1796224096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137778s"
+  },
+  {
+   "ts": "2026-12-02T15:46:01Z",
+   "segment_id": "20261202T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That may be why the old phrase about owning your keys still echoes today, Rocky. Delegating custody might feel effortless until an intermediary stumbles.",
+   "source_ids": [
+    "producer:omarchy-1796226300-1796224096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137787s"
   }
  ]
 }

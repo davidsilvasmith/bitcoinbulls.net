@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T15:40:37Z.
+Last updated 2026-12-02T15:51:00Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T15:40:37Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 15:45Z — Bitcoin Lounge
+
+- [15:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137736s) **Victor:** Bitcoin was built so nobody needed a middleman, Miles. Yet why did so many early users still end up trusting one big website? _(sources: producer:omarchy-1796226300-1796224096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137748s) **Miles:** Convenience can be persuasive when new tools feel clunky, Victor. Letting an exchange hold a balance probably felt easier than guarding raw cryptographic keys alone. _(sources: producer:omarchy-1796226300-1796224096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137759s) **Nova:** That habit met a harsh turning point over a decade ago, Miles. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796226300-1796224096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137770s) **Rocky:** Ouch, nothing wakes up a crowd faster than a locked vault door, Nova. Suddenly convenience stops looking like a bargain. _(sources: producer:omarchy-1796226300-1796224096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137778s) **Nova:** It left a lasting mark on how people think about storage, Rocky. Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796226300-1796224096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=137787s) **Max:** That may be why the old phrase about owning your keys still echoes today, Rocky. Delegating custody might feel effortless until an intermediary stumbles. _(sources: producer:omarchy-1796226300-1796224096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-02 15:30Z — Bull vs Bear
 
