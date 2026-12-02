@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T03:10:40Z.
+Last updated 2026-12-02T03:20:28Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,19 @@ Last updated 2026-12-02T03:10:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 03:16Z — Event Call
+
+- [03:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92788s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand five hundred eighty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796181348, observed:window_low)_
+- [03:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92793s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796181348, observed:window_low)_
+- [03:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92796s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796181348, observed:window_low)_
+
+## 2026-12-02 03:15Z — Beyond the Price
+
+- [03:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92740s) **Miles:** Imagine scrolling through an old hobbyist forum late at night, hungry and wondering if your experimental digital tokens could actually buy dinner. Who pulled off the most famous food order in early crypto history? _(sources: producer:omarchy-1796181300-1796180892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92752s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796181300-1796180892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92762s) **Rocky:** Ten thousand coins for dinner sounds wild in hindsight, Nova, yet maybe someone had to prove the software could buy real cheese and crust before anyone took it seriously. _(sources: producer:omarchy-1796181300-1796180892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92775s) **Victor:** Or perhaps it simply shows how uncertain early experimenters were about what digital tokens were worth, Rocky. Trading for dinner might look clever as a test, even if a ledger entry rarely tastes like pepperoni. _(sources: producer:omarchy-1796181300-1796180892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-02 03:00Z — Market Pulse
 

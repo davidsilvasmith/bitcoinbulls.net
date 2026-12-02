@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T03:10:40Z",
+ "generated": "2026-12-02T03:20:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8726,6 +8726,94 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=91859s"
+  },
+  {
+   "ts": "2026-12-02T03:15:14Z",
+   "segment_id": "20261202T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine scrolling through an old hobbyist forum late at night, hungry and wondering if your experimental digital tokens could actually buy dinner. Who pulled off the most famous food order in early crypto history?",
+   "source_ids": [
+    "producer:omarchy-1796181300-1796180892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92740s"
+  },
+  {
+   "ts": "2026-12-02T03:15:26Z",
+   "segment_id": "20261202T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796181300-1796180892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92752s"
+  },
+  {
+   "ts": "2026-12-02T03:15:36Z",
+   "segment_id": "20261202T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Ten thousand coins for dinner sounds wild in hindsight, Nova, yet maybe someone had to prove the software could buy real cheese and crust before anyone took it seriously.",
+   "source_ids": [
+    "producer:omarchy-1796181300-1796180892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92762s"
+  },
+  {
+   "ts": "2026-12-02T03:15:49Z",
+   "segment_id": "20261202T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Or perhaps it simply shows how uncertain early experimenters were about what digital tokens were worth, Rocky. Trading for dinner might look clever as a test, even if a ledger entry rarely tastes like pepperoni.",
+   "source_ids": [
+    "producer:omarchy-1796181300-1796180892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92775s"
+  },
+  {
+   "ts": "2026-12-02T03:16:02Z",
+   "segment_id": "20261202T031549Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand five hundred eighty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796181348",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92788s"
+  },
+  {
+   "ts": "2026-12-02T03:16:07Z",
+   "segment_id": "20261202T031549Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796181348",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92793s"
+  },
+  {
+   "ts": "2026-12-02T03:16:10Z",
+   "segment_id": "20261202T031549Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796181348",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=92796s"
   }
  ]
 }
