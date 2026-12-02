@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T23:40:23Z.
+Last updated 2026-12-02T23:50:18Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T23:40:23Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 23:45Z — Bitcoin Lounge
+
+- [23:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=166536s) **Miles:** Every new network starts with a lonely test, like tapping a telegraph key and wondering who might hear it. Who stood on the receiving end of Bitcoin's earliest transfer, Nova? _(sources: producer:omarchy-1796255100-1796252884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [23:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=166547s) **Nova:** It went to an early tester, Miles. In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796255100-1796252884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [23:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=166557s) **Max:** That was right at the start of the chain, Nova. Where does that milestone sit inside the public ledger? _(sources: producer:omarchy-1796255100-1796252884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [23:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=166563s) **Nova:** Right near the beginning, Max. That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796255100-1796252884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [23:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=166571s) **Rocky:** Sending coins between two desks before anyone knew if the code would survive sounds wild, Max! Back then those coins might have felt more like proof of a working idea than anything else. _(sources: producer:omarchy-1796255100-1796252884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [23:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=166581s) **Victor:** One quiet test between cryptographers does not prove a global market, Rocky. Still, preserving that single entry in an open ledger may explain why people still look back at it as a turning point. _(sources: producer:omarchy-1796255100-1796252884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-02 23:30Z — Bull vs Bear
 
