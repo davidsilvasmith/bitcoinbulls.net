@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T04:50:45Z",
+ "generated": "2026-12-02T05:00:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -9439,6 +9439,71 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=98184s"
+  },
+  {
+   "ts": "2026-12-02T05:00:09Z",
+   "segment_id": "20261202T050000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Quick check on the live screen before we step back. Where do prices sit as of this moment?",
+   "source_ids": [
+    "producer:omarchy-1796187600-1796184500",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99035s"
+  },
+  {
+   "ts": "2026-12-02T05:00:17Z",
+   "segment_id": "20261202T050000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about fifty nine thousand eight hundred seventy six dollars.",
+   "source_ids": [
+    "producer:omarchy-1796187600-1796184500",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99043s"
+  },
+  {
+   "ts": "2026-12-02T05:00:23Z",
+   "segment_id": "20261202T050000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is up zero point one eight percent.",
+   "source_ids": [
+    "producer:omarchy-1796187600-1796184500",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99049s"
+  },
+  {
+   "ts": "2026-12-02T05:00:29Z",
+   "segment_id": "20261202T050000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Barely a ripple on the screen, though even a gentle upward nudge could shift again at any moment.",
+   "source_ids": [
+    "producer:omarchy-1796187600-1796184500",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99055s"
+  },
+  {
+   "ts": "2026-12-02T05:00:35Z",
+   "segment_id": "20261202T050000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Calm waters for now, Miles, so Victor can keep his pencil parked behind his ear.",
+   "source_ids": [
+    "producer:omarchy-1796187600-1796184500",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99061s"
   }
  ]
 }

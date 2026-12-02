@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T04:50:45Z.
+Last updated 2026-12-02T05:00:39Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-02T04:50:45Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 05:00Z — Market Pulse
+
+- [05:00:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99035s) **Max:** Quick check on the live screen before we step back. Where do prices sit as of this moment? _(sources: producer:omarchy-1796187600-1796184500, market.change, market.price)_
+- [05:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99043s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty nine thousand eight hundred seventy six dollars. _(sources: producer:omarchy-1796187600-1796184500, market.change, market.price)_
+- [05:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99049s) **Victor:** Across the displayed window the rate is up zero point one eight percent. _(sources: producer:omarchy-1796187600-1796184500, market.change, market.price)_
+- [05:00:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99055s) **Miles:** Barely a ripple on the screen, though even a gentle upward nudge could shift again at any moment. _(sources: producer:omarchy-1796187600-1796184500, market.change, market.price)_
+- [05:00:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99061s) **Rocky:** Calm waters for now, Miles, so Victor can keep his pencil parked behind his ear. _(sources: producer:omarchy-1796187600-1796184500, market.change, market.price)_
 
 ## 2026-12-02 04:45Z — Bitcoin Lounge
 
