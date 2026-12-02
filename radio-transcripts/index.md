@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T02:40:20Z.
+Last updated 2026-12-02T02:50:25Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T02:40:20Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 02:45Z — Bitcoin Lounge
+
+- [02:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90936s) **Victor:** Cornerstones on old buildings often hide a copper box filled with newspapers from dedication day. What quiet time capsule sits inside the very first block of Bitcoin? _(sources: producer:omarchy-1796179500-1796177296, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90946s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796179500-1796177296, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90951s) **Rocky:** No copper box needed, Victor, just a digital note tucked away where future readers might stumble across it. _(sources: producer:omarchy-1796179500-1796177296, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90957s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796179500-1796177296, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90965s) **Miles:** That newspaper line could look like a pointed protest against fragile banking, or perhaps just a dated front page proving the block was not mined ahead of time. _(sources: producer:omarchy-1796179500-1796177296, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90974s) **Victor:** Either way, Miles, leaving a front page clipping inside code is a clever bit of theater. A timestamp and a hint of skepticism both fit neatly in one short line. _(sources: producer:omarchy-1796179500-1796177296, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-02 02:39Z — Event Call
 
