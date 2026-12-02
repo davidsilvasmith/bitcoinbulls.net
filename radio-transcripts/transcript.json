@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T20:20:24Z",
+ "generated": "2026-12-02T20:30:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -15126,6 +15126,58 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153997s"
+  },
+  {
+   "ts": "2026-12-02T20:30:17Z",
+   "segment_id": "20261202T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Leaving a house key with a neighbor feels handy until the neighbor loses the whole key ring. Which early exchange collapse still shapes how bitcoiners argue about custody today, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796243400-1796242096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154843s"
+  },
+  {
+   "ts": "2026-12-02T20:30:26Z",
+   "segment_id": "20261202T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796243400-1796242096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154852s"
+  },
+  {
+   "ts": "2026-12-02T20:30:36Z",
+   "segment_id": "20261202T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That name still makes veterans wince, Nova. Even after more than a decade, why does one exchange failure keep coming up in debates over where coins ought to sit?",
+   "source_ids": [
+    "producer:omarchy-1796243400-1796242096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154862s"
+  },
+  {
+   "ts": "2026-12-02T20:30:44Z",
+   "segment_id": "20261202T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796243400-1796242096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=154870s"
   }
  ]
 }
