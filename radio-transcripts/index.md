@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T07:10:52Z.
+Last updated 2026-12-02T07:20:22Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T07:10:52Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 07:15Z — Beyond the Price
+
+- [07:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=107138s) **Miles:** Have you ever handed over a heavy winter coat at a venue and walked around all night holding just a paper claim ticket? What makes people trust a stand in like that? _(sources: producer:omarchy-1796195700-1796195300, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=107149s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796195700-1796195300, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=107157s) **Rocky:** A claim check for digital value sounds handy when you want to visit a different neighborhood, Nova. Just do not drop that ticket on the dance floor. _(sources: producer:omarchy-1796195700-1796195300, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=107167s) **Victor:** Cute analogy, Rocky, though a coat check only works if the clerk is still there at closing time. Who are you really trusting when you hold a wrapped token? _(sources: producer:omarchy-1796195700-1796195300, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=107176s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796195700-1796195300, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=107186s) **Victor:** That extra layer of trust might make cross chain convenience possible, yet it also seems to add counterparty risk. Perhaps a stand in never quite equals the thing itself. _(sources: producer:omarchy-1796195700-1796195300, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-02 07:09Z — Event Call
 
