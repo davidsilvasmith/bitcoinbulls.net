@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T07:41:04Z",
+ "generated": "2026-12-02T07:51:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -10487,6 +10487,120 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108084s"
+  },
+  {
+   "ts": "2026-12-02T07:44:30Z",
+   "segment_id": "20261202T074425Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at fifty nine thousand nine hundred forty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796197465",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108896s"
+  },
+  {
+   "ts": "2026-12-02T07:44:36Z",
+   "segment_id": "20261202T074425Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796197465",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108902s"
+  },
+  {
+   "ts": "2026-12-02T07:44:39Z",
+   "segment_id": "20261202T074425Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796197465",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108905s"
+  },
+  {
+   "ts": "2026-12-02T07:45:12Z",
+   "segment_id": "20261202T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Gold miners dig deeper when prices rise, yet digital issuance follows a very different clock. How does Bitcoin slow down the pace of fresh supply?",
+   "source_ids": [
+    "producer:omarchy-1796197500-1796195300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108938s"
+  },
+  {
+   "ts": "2026-12-02T07:45:22Z",
+   "segment_id": "20261202T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796197500-1796195300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108948s"
+  },
+  {
+   "ts": "2026-12-02T07:45:33Z",
+   "segment_id": "20261202T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Cutting the payout in half sounds tidy on paper, Nova, though numbers tell the real story. Where did that block reward start, and where does it sit now?",
+   "source_ids": [
+    "producer:omarchy-1796197500-1796195300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108959s"
+  },
+  {
+   "ts": "2026-12-02T07:45:43Z",
+   "segment_id": "20261202T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796197500-1796195300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108969s"
+  },
+  {
+   "ts": "2026-12-02T07:45:53Z",
+   "segment_id": "20261202T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "From fifty down to three point one two five is a steep staircase, Victor. Maybe that predictable diet is why savers watch the calendar, even if nobody knows how markets will value it.",
+   "source_ids": [
+    "producer:omarchy-1796197500-1796195300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108979s"
+  },
+  {
+   "ts": "2026-12-02T07:46:05Z",
+   "segment_id": "20261202T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Predictable supply schedules can look reassuring, Rocky, though scarcity by itself never guarantees buyers will show up. Rules set the issuance, not the appetite.",
+   "source_ids": [
+    "producer:omarchy-1796197500-1796195300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108991s"
   }
  ]
 }

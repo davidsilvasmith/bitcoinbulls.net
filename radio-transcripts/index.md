@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T07:41:04Z.
+Last updated 2026-12-02T07:51:04Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-02T07:41:04Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 07:45Z — Bitcoin Lounge
+
+- [07:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108938s) **Miles:** Gold miners dig deeper when prices rise, yet digital issuance follows a very different clock. How does Bitcoin slow down the pace of fresh supply? _(sources: producer:omarchy-1796197500-1796195300, evergreen.halving.1, evergreen.halving.2)_
+- [07:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108948s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796197500-1796195300, evergreen.halving.1, evergreen.halving.2)_
+- [07:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108959s) **Victor:** Cutting the payout in half sounds tidy on paper, Nova, though numbers tell the real story. Where did that block reward start, and where does it sit now? _(sources: producer:omarchy-1796197500-1796195300, evergreen.halving.1, evergreen.halving.2)_
+- [07:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108969s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796197500-1796195300, evergreen.halving.1, evergreen.halving.2)_
+- [07:45:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108979s) **Rocky:** From fifty down to three point one two five is a steep staircase, Victor. Maybe that predictable diet is why savers watch the calendar, even if nobody knows how markets will value it. _(sources: producer:omarchy-1796197500-1796195300, evergreen.halving.1, evergreen.halving.2)_
+- [07:46:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108991s) **Victor:** Predictable supply schedules can look reassuring, Rocky, though scarcity by itself never guarantees buyers will show up. Rules set the issuance, not the appetite. _(sources: producer:omarchy-1796197500-1796195300, evergreen.halving.1, evergreen.halving.2)_
+
+## 2026-12-02 07:44Z — Event Call
+
+- [07:44:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108896s) **Miles:** The price just reached the top of the chart window at fifty nine thousand nine hundred forty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796197465, observed:window_high)_
+- [07:44:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108902s) **Rocky:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796197465, observed:window_high)_
+- [07:44:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108905s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796197465, observed:window_high)_
 
 ## 2026-12-02 07:30Z — Bull vs Bear
 
