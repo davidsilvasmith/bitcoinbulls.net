@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T02:50:25Z.
+Last updated 2026-12-02T03:00:14Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,10 @@ Last updated 2026-12-02T02:50:25Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 03:00Z — Market Pulse
+
+- [03:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=91832s) **Max:** Before we wrap the hour, what is the live tape showing us as of this moment? _(sources: producer:omarchy-1796180400-1796177296, market.change, market.price)_
 
 ## 2026-12-02 02:45Z — Bitcoin Lounge
 

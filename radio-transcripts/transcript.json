@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T02:50:25Z",
+ "generated": "2026-12-02T03:00:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8661,6 +8661,19 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90974s"
+  },
+  {
+   "ts": "2026-12-02T03:00:06Z",
+   "segment_id": "20261202T030000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before we wrap the hour, what is the live tape showing us as of this moment?",
+   "source_ids": [
+    "producer:omarchy-1796180400-1796177296",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=91832s"
   }
  ]
 }
