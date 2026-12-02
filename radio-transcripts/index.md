@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T20:41:01Z.
+Last updated 2026-12-02T20:50:24Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-02T20:41:01Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 20:48Z — Event Call
+
+- [20:48:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155935s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand six hundred nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796244505, observed:window_low)_
+- [20:48:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155940s) **Victor:** Buys are forty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796244505, observed:window_low)_
+- [20:48:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155944s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796244505, observed:window_low)_
+
+## 2026-12-02 20:45Z — Bitcoin Lounge
+
+- [20:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155740s) **Miles:** Imagine a fictional conversation as pure fiction, set in an imaginary rainy library reading room. Two curious readers pause over a thin stack of printed pages and ask where this document began. _(sources: producer:omarchy-1796244300-1796242096, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155753s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796244300-1796242096, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155762s) **Rocky:** In our imaginary reading room, Nova, publishing on Halloween sounds almost dramatic. Where did the author actually post it, and what did the paper set out to describe? _(sources: producer:omarchy-1796244300-1796242096, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155771s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796244300-1796242096, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:45:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155783s) **Victor:** Sending a concise proposal to skeptical cryptographers may have been the smartest filter imaginable, Rocky. Tough readers tend to poke holes early, though a short paper still could not prove the idea would last. _(sources: producer:omarchy-1796244300-1796242096, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:46:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=155801s) **Miles:** And inside our fictional scene, Victor, that contrast stands out. A quiet post among specialists might look modest at first, yet clear writing can sometimes travel much farther than expected. _(sources: producer:omarchy-1796244300-1796242096, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-02 20:40Z — Event Call
 
