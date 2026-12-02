@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T11:50:25Z.
+Last updated 2026-12-02T12:00:45Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-02T11:50:25Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 12:00Z — Market Pulse
+
+- [12:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=124232s) **Max:** What level is sitting on our live chart right here and now, Rocky? _(sources: producer:omarchy-1796212800-1796209688, market.change, market.price)_
+- [12:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=124243s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty nine thousand six hundred ninety four dollars. _(sources: producer:omarchy-1796212800-1796209688, market.change, market.price)_
+- [12:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=124251s) **Victor:** Across the displayed window, the rate is up zero point one four percent as of this moment. _(sources: producer:omarchy-1796212800-1796209688, market.change, market.price)_
+- [12:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=124259s) **Nova:** Two crisp readings on the board, Victor, with no extra guesswork added. Back to our lineup. _(sources: producer:omarchy-1796212800-1796209688, market.change, market.price)_
 
 ## 2026-12-02 11:45Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T11:50:25Z",
+ "generated": "2026-12-02T12:00:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12115,6 +12115,58 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123383s"
+  },
+  {
+   "ts": "2026-12-02T12:00:06Z",
+   "segment_id": "20261202T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "What level is sitting on our live chart right here and now, Rocky?",
+   "source_ids": [
+    "producer:omarchy-1796212800-1796209688",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=124232s"
+  },
+  {
+   "ts": "2026-12-02T12:00:17Z",
+   "segment_id": "20261202T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about fifty nine thousand six hundred ninety four dollars.",
+   "source_ids": [
+    "producer:omarchy-1796212800-1796209688",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=124243s"
+  },
+  {
+   "ts": "2026-12-02T12:00:25Z",
+   "segment_id": "20261202T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window, the rate is up zero point one four percent as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796212800-1796209688",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=124251s"
+  },
+  {
+   "ts": "2026-12-02T12:00:33Z",
+   "segment_id": "20261202T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Two crisp readings on the board, Victor, with no extra guesswork added. Back to our lineup.",
+   "source_ids": [
+    "producer:omarchy-1796212800-1796209688",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=124259s"
   }
  ]
 }
