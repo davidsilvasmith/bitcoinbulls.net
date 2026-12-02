@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T09:40:55Z",
+ "generated": "2026-12-02T09:50:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -11285,6 +11285,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115763s"
+  },
+  {
+   "ts": "2026-12-02T09:45:09Z",
+   "segment_id": "20261202T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Trusting someone else to guard your valuables sounds convenient until the vault door refuses to budge. Which early bitcoin collapse turned convenience into a lasting warning?",
+   "source_ids": [
+    "producer:omarchy-1796204700-1796202484",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116135s"
+  },
+  {
+   "ts": "2026-12-02T09:45:20Z",
+   "segment_id": "20261202T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796204700-1796202484",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116146s"
+  },
+  {
+   "ts": "2026-12-02T09:45:27Z",
+   "segment_id": "20261202T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Ouch, Miles, nothing wakes up a crowd faster than a locked door where your savings used to sit. Suddenly convenience stops feeling so convenient.",
+   "source_ids": [
+    "producer:omarchy-1796204700-1796202484",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116153s"
+  },
+  {
+   "ts": "2026-12-02T09:45:37Z",
+   "segment_id": "20261202T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Fair reaction, Rocky, though panic fades quickly unless people change habits afterward. What practical lesson did users actually take away from that collapse, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796204700-1796202484",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116163s"
+  },
+  {
+   "ts": "2026-12-02T09:45:47Z",
+   "segment_id": "20261202T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796204700-1796202484",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116173s"
+  },
+  {
+   "ts": "2026-12-02T09:45:55Z",
+   "segment_id": "20261202T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Holding your own keys might protect you from an exchange failing, Victor, yet it probably trades one kind of worry for another. Guarding your own backups demands patience and care.",
+   "source_ids": [
+    "producer:omarchy-1796204700-1796202484",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116181s"
   }
  ]
 }

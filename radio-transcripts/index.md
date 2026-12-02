@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T09:40:55Z.
+Last updated 2026-12-02T09:50:21Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T09:40:55Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 09:45Z — Bitcoin Lounge
+
+- [09:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116135s) **Miles:** Trusting someone else to guard your valuables sounds convenient until the vault door refuses to budge. Which early bitcoin collapse turned convenience into a lasting warning? _(sources: producer:omarchy-1796204700-1796202484, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [09:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116146s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796204700-1796202484, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [09:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116153s) **Rocky:** Ouch, Miles, nothing wakes up a crowd faster than a locked door where your savings used to sit. Suddenly convenience stops feeling so convenient. _(sources: producer:omarchy-1796204700-1796202484, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [09:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116163s) **Victor:** Fair reaction, Rocky, though panic fades quickly unless people change habits afterward. What practical lesson did users actually take away from that collapse, Nova? _(sources: producer:omarchy-1796204700-1796202484, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [09:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116173s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796204700-1796202484, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [09:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=116181s) **Miles:** Holding your own keys might protect you from an exchange failing, Victor, yet it probably trades one kind of worry for another. Guarding your own backups demands patience and care. _(sources: producer:omarchy-1796204700-1796202484, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-02 09:38Z — Event Call
 
