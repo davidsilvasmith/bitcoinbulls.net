@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T19:50:20Z",
+ "generated": "2026-12-02T20:00:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -14996,6 +14996,58 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152369s"
+  },
+  {
+   "ts": "2026-12-02T20:00:09Z",
+   "segment_id": "20261202T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Let us check the desk for a brief snapshot as of this moment, Rocky. Where does the chart stand right now?",
+   "source_ids": [
+    "producer:omarchy-1796241600-1796238491",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153035s"
+  },
+  {
+   "ts": "2026-12-02T20:00:24Z",
+   "segment_id": "20261202T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Checking the screen as of this moment, Max. Bitcoin on our chart is trading at about fifty nine thousand five hundred thirty one dollars.",
+   "source_ids": [
+    "producer:omarchy-1796241600-1796238491",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153050s"
+  },
+  {
+   "ts": "2026-12-02T20:00:35Z",
+   "segment_id": "20261202T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Right alongside that reading as of this moment, Rocky. Across the displayed window the rate is up zero point one seven percent.",
+   "source_ids": [
+    "producer:omarchy-1796241600-1796238491",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153061s"
+  },
+  {
+   "ts": "2026-12-02T20:00:44Z",
+   "segment_id": "20261202T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Those are our two live numbers as of this moment, Rocky and Victor. Let us return to the conversation.",
+   "source_ids": [
+    "producer:omarchy-1796241600-1796238491",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153070s"
   }
  ]
 }

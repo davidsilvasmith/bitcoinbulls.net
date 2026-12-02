@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T19:50:20Z.
+Last updated 2026-12-02T20:00:53Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-02T19:50:20Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 20:00Z — Market Pulse
+
+- [20:00:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153035s) **Max:** Let us check the desk for a brief snapshot as of this moment, Rocky. Where does the chart stand right now? _(sources: producer:omarchy-1796241600-1796238491, market.change, market.price)_
+- [20:00:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153050s) **Rocky:** Checking the screen as of this moment, Max. Bitcoin on our chart is trading at about fifty nine thousand five hundred thirty one dollars. _(sources: producer:omarchy-1796241600-1796238491, market.change, market.price)_
+- [20:00:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153061s) **Victor:** Right alongside that reading as of this moment, Rocky. Across the displayed window the rate is up zero point one seven percent. _(sources: producer:omarchy-1796241600-1796238491, market.change, market.price)_
+- [20:00:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153070s) **Max:** Those are our two live numbers as of this moment, Rocky and Victor. Let us return to the conversation. _(sources: producer:omarchy-1796241600-1796238491, market.change, market.price)_
 
 ## 2026-12-02 19:48Z — Event Call
 
