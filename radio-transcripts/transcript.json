@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T07:20:22Z",
+ "generated": "2026-12-02T07:41:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -10409,6 +10409,84 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=107186s"
+  },
+  {
+   "ts": "2026-12-02T07:30:12Z",
+   "segment_id": "20261202T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Most supper orders vanish from memory the moment the box hits the recycling bin. Why does one particular dinner from the early days of bitcoin still get retold?",
+   "source_ids": [
+    "producer:omarchy-1796196600-1796195300",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108038s"
+  },
+  {
+   "ts": "2026-12-02T07:30:20Z",
+   "segment_id": "20261202T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796196600-1796195300",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108046s"
+  },
+  {
+   "ts": "2026-12-02T07:30:30Z",
+   "segment_id": "20261202T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Ten thousand coins for dinner sounds wild today, Nova, though I respect a person who refused to let software stay strictly on a screen. Extra cheese must have tasted like progress.",
+   "source_ids": [
+    "producer:omarchy-1796196600-1796195300",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108056s"
+  },
+  {
+   "ts": "2026-12-02T07:30:41Z",
+   "segment_id": "20261202T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fair point on appetite, Rocky, yet why did a single takeout meal earn such lasting fame in protocol history?",
+   "source_ids": [
+    "producer:omarchy-1796196600-1796195300",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108067s"
+  },
+  {
+   "ts": "2026-12-02T07:30:49Z",
+   "segment_id": "20261202T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796196600-1796195300",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108075s"
+  },
+  {
+   "ts": "2026-12-02T07:30:58Z",
+   "segment_id": "20261202T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Until someone trades digital entries for something warm on a plate, software can feel purely theoretical, Victor. That meal may have helped show people it could cross into daily life.",
+   "source_ids": [
+    "producer:omarchy-1796196600-1796195300",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108084s"
   }
  ]
 }

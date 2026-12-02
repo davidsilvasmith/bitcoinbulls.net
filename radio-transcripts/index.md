@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T07:20:22Z.
+Last updated 2026-12-02T07:41:04Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T07:20:22Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 07:30Z — Bull vs Bear
+
+- [07:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108038s) **Max:** Most supper orders vanish from memory the moment the box hits the recycling bin. Why does one particular dinner from the early days of bitcoin still get retold? _(sources: producer:omarchy-1796196600-1796195300, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108046s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796196600-1796195300, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108056s) **Rocky:** Ten thousand coins for dinner sounds wild today, Nova, though I respect a person who refused to let software stay strictly on a screen. Extra cheese must have tasted like progress. _(sources: producer:omarchy-1796196600-1796195300, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108067s) **Victor:** Fair point on appetite, Rocky, yet why did a single takeout meal earn such lasting fame in protocol history? _(sources: producer:omarchy-1796196600-1796195300, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108075s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796196600-1796195300, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=108084s) **Miles:** Until someone trades digital entries for something warm on a plate, software can feel purely theoretical, Victor. That meal may have helped show people it could cross into daily life. _(sources: producer:omarchy-1796196600-1796195300, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-02 07:15Z — Beyond the Price
 
