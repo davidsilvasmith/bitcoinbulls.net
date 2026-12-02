@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T13:00:59Z",
+ "generated": "2026-12-02T13:30:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12525,6 +12525,45 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=127877s"
+  },
+  {
+   "ts": "2026-12-02T13:30:12Z",
+   "segment_id": "20261202T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Most currencies let central authorities print extra units whenever trouble hits, Miles. What happens to the math when a monetary network locks its ceiling in advance?",
+   "source_ids": [
+    "producer:omarchy-1796218200-1796216888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129638s"
+  },
+  {
+   "ts": "2026-12-02T13:30:24Z",
+   "segment_id": "20261202T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "At the heart of that design, Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796218200-1796216888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129650s"
+  },
+  {
+   "ts": "2026-12-02T13:30:35Z",
+   "segment_id": "20261202T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Twenty one million sounds clean on a chalkboard, Victor, and that clarity might draw people who dislike shifting goalposts. Then again, maybe a strict cap also forces everyone to ask what keeps miners going later.",
+   "source_ids": [
+    "producer:omarchy-1796218200-1796216888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129661s"
   }
  ]
 }

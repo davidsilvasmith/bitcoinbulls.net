@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T13:00:59Z.
+Last updated 2026-12-02T13:30:45Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,12 @@ Last updated 2026-12-02T13:00:59Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 13:30Z — Bull vs Bear
+
+- [13:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129638s) **Victor:** Most currencies let central authorities print extra units whenever trouble hits, Miles. What happens to the math when a monetary network locks its ceiling in advance? _(sources: producer:omarchy-1796218200-1796216888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129650s) **Nova:** At the heart of that design, Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796218200-1796216888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129661s) **Rocky:** Twenty one million sounds clean on a chalkboard, Victor, and that clarity might draw people who dislike shifting goalposts. Then again, maybe a strict cap also forces everyone to ask what keeps miners going later. _(sources: producer:omarchy-1796218200-1796216888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-02 13:00Z — Event Call
 
