@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T15:00:28Z.
+Last updated 2026-12-02T15:10:09Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,18 @@ Last updated 2026-12-02T15:00:28Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 15:01Z — Event Call
+
+- [15:01:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135126s) **Max:** Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from fifty nine thousand seven hundred sixty six dollars to fifty nine thousand four hundred forty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796223690, observed:price_move)_
+- [15:01:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135137s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796223690, observed:price_move)_
+- [15:01:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135141s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796223690, observed:price_move)_
+
 ## 2026-12-02 15:00Z — Market Pulse
 
 - [15:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135034s) **Max:** Time for a quick check on the board, Rocky. What is our chart showing right now? _(sources: producer:omarchy-1796223600-1796220496, market.change, market.price)_
 - [15:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135044s) **Rocky:** Right as of this moment, Bitcoin on our chart is trading at about fifty nine thousand five hundred twenty one dollars. _(sources: producer:omarchy-1796223600-1796220496, market.change, market.price)_
+- [15:00:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135055s) **Victor:** And across the displayed window the rate is down zero point five percent as of this moment. _(sources: producer:omarchy-1796223600-1796220496, market.change, market.price)_
+- [15:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135062s) **Miles:** Quick readings from the live chart, and we will leave it right there. Back to our program. _(sources: producer:omarchy-1796223600-1796220496, market.change, market.price)_
 
 ## 2026-12-02 14:52Z — Event Call
 
