@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T22:20:36Z.
+Last updated 2026-12-02T22:31:04Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-02T22:20:36Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 22:30Z — Bull vs Bear
+
+- [22:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162037s) **Max:** Picture trying to pay a debt with something heavier than your whole living room sofa. Before digital ledgers existed, Nova, where did people actually use giant stones as money? _(sources: producer:omarchy-1796250600-1796249300, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [22:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162046s) **Nova:** Look to Micronesia, Max. On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796250600-1796249300, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [22:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162056s) **Rocky:** Wait a second, Nova, nobody is slipping a boulder into a coin purse! If those discs stayed parked on the ground, how did anyone actually spend one? _(sources: producer:omarchy-1796250600-1796249300, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [22:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162066s) **Nova:** They did not have to lift them, Rocky. Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796250600-1796249300, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [22:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162078s) **Victor:** Shared memory works smoothly in a small community where neighbors know every stone, Rocky. Yet relying on oral agreement might break down fast once strangers enter the trade and nobody agrees on the ledger. _(sources: producer:omarchy-1796250600-1796249300, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-02 22:15Z — Beyond the Price
 

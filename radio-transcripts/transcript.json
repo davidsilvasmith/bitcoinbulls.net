@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T22:20:36Z",
+ "generated": "2026-12-02T22:31:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -15813,6 +15813,71 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161196s"
+  },
+  {
+   "ts": "2026-12-02T22:30:11Z",
+   "segment_id": "20261202T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Picture trying to pay a debt with something heavier than your whole living room sofa. Before digital ledgers existed, Nova, where did people actually use giant stones as money?",
+   "source_ids": [
+    "producer:omarchy-1796250600-1796249300",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162037s"
+  },
+  {
+   "ts": "2026-12-02T22:30:20Z",
+   "segment_id": "20261202T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Look to Micronesia, Max. On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796250600-1796249300",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162046s"
+  },
+  {
+   "ts": "2026-12-02T22:30:30Z",
+   "segment_id": "20261202T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait a second, Nova, nobody is slipping a boulder into a coin purse! If those discs stayed parked on the ground, how did anyone actually spend one?",
+   "source_ids": [
+    "producer:omarchy-1796250600-1796249300",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162056s"
+  },
+  {
+   "ts": "2026-12-02T22:30:40Z",
+   "segment_id": "20261202T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "They did not have to lift them, Rocky. Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796250600-1796249300",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162066s"
+  },
+  {
+   "ts": "2026-12-02T22:30:52Z",
+   "segment_id": "20261202T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Shared memory works smoothly in a small community where neighbors know every stone, Rocky. Yet relying on oral agreement might break down fast once strangers enter the trade and nobody agrees on the ledger.",
+   "source_ids": [
+    "producer:omarchy-1796250600-1796249300",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162078s"
   }
  ]
 }
