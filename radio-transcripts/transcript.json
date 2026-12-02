@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T03:40:44Z",
+ "generated": "2026-12-02T03:50:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8941,6 +8941,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93763s"
+  },
+  {
+   "ts": "2026-12-02T03:45:12Z",
+   "segment_id": "20261202T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Suppose a town council promised never to print another postage stamp once a fixed stack ran out, no matter how crowded the post office got. What exact ceiling does Bitcoin's software enforce?",
+   "source_ids": [
+    "producer:omarchy-1796183100-1796180892",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94538s"
+  },
+  {
+   "ts": "2026-12-02T03:45:24Z",
+   "segment_id": "20261202T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796183100-1796180892",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94550s"
+  },
+  {
+   "ts": "2026-12-02T03:45:31Z",
+   "segment_id": "20261202T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Having a hard roof like that might be the boldest promise in digital money, Victor. Knowing nobody can quietly stretch the total could give long term savers some comfort.",
+   "source_ids": [
+    "producer:omarchy-1796183100-1796180892",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94557s"
+  },
+  {
+   "ts": "2026-12-02T03:45:41Z",
+   "segment_id": "20261202T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A hard limit is neat arithmetic, Rocky, yet scarcity by itself does not guarantee lasting demand. Plenty of rare collectibles sit quietly on shelves without becoming everyday currency.",
+   "source_ids": [
+    "producer:omarchy-1796183100-1796180892",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94567s"
+  },
+  {
+   "ts": "2026-12-02T03:45:54Z",
+   "segment_id": "20261202T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796183100-1796180892",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94580s"
+  },
+  {
+   "ts": "2026-12-02T03:46:01Z",
+   "segment_id": "20261202T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Twenty one forty gives folks over a century to keep debating what that ceiling means, Rocky. At least nobody needs to set an alarm for the final coin.",
+   "source_ids": [
+    "producer:omarchy-1796183100-1796180892",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94587s"
   }
  ]
 }

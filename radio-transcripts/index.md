@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T03:40:44Z.
+Last updated 2026-12-02T03:50:53Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T03:40:44Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 03:45Z — Bitcoin Lounge
+
+- [03:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94538s) **Victor:** Suppose a town council promised never to print another postage stamp once a fixed stack ran out, no matter how crowded the post office got. What exact ceiling does Bitcoin's software enforce? _(sources: producer:omarchy-1796183100-1796180892, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [03:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94550s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796183100-1796180892, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [03:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94557s) **Rocky:** Having a hard roof like that might be the boldest promise in digital money, Victor. Knowing nobody can quietly stretch the total could give long term savers some comfort. _(sources: producer:omarchy-1796183100-1796180892, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [03:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94567s) **Victor:** A hard limit is neat arithmetic, Rocky, yet scarcity by itself does not guarantee lasting demand. Plenty of rare collectibles sit quietly on shelves without becoming everyday currency. _(sources: producer:omarchy-1796183100-1796180892, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [03:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94580s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796183100-1796180892, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [03:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=94587s) **Miles:** Twenty one forty gives folks over a century to keep debating what that ceiling means, Rocky. At least nobody needs to set an alarm for the final coin. _(sources: producer:omarchy-1796183100-1796180892, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-02 03:32Z — Event Call
 
