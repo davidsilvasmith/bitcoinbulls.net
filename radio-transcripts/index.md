@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T18:30:53Z.
+Last updated 2026-12-02T18:40:47Z.
 
 ## Sources and Credits
 
@@ -16,6 +16,18 @@ Last updated 2026-12-02T18:30:53Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 18:38Z — Event Call
+
+- [18:38:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148133s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand two hundred ninety four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796236703, observed:window_low)_
+- [18:38:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148138s) **Victor:** Buys are forty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796236703, observed:window_low)_
+- [18:38:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148141s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796236703, observed:window_low)_
+
+## 2026-12-02 18:31Z — Event Call
+
+- [18:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147693s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand three hundred ninety nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796236257, observed:window_low)_
+- [18:31:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147699s) **Victor:** Buys are forty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796236257, observed:window_low)_
+- [18:31:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147703s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796236257, observed:window_low)_
+
 ## 2026-12-02 18:30Z — Bull vs Bear
 
 - [18:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147636s) **Max:** Imagine a race where more runners keep joining the track, yet the finish line still has to arrive on schedule. How does Bitcoin hold that pace, Nova? _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
@@ -23,6 +35,7 @@ Last updated 2026-12-02T18:30:53Z.
 - [18:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147655s) **Rocky:** Wait, so the network checks its own stopwatch and turns the dial up or down? What pace is that adjustment actually aiming for, Nova? _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
 - [18:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147663s) **Nova:** It targets a steady rhythm, Rocky. The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
 - [18:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147672s) **Rocky:** A self-tuning clock with no boss in charge seems pretty clever to me, Victor. Maybe that steady target is why the schedule feels so dependable. _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [18:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147683s) **Victor:** Dependable on average is not identical on every block, Rocky. If computing power surges mid-cycle, individual arrival times could still wobble quite a bit. _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-02 18:15Z — Beyond the Price
 
