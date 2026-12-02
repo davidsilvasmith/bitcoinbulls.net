@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T23:00:31Z",
+ "generated": "2026-12-02T23:10:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -16007,6 +16007,30 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163852s"
+  },
+  {
+   "ts": "2026-12-02T23:00:33Z",
+   "segment_id": "20261202T230018Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796252418",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163859s"
+  },
+  {
+   "ts": "2026-12-02T23:00:36Z",
+   "segment_id": "20261202T230018Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796252418",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163862s"
   }
  ]
 }

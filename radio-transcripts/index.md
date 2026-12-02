@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T23:00:31Z.
+Last updated 2026-12-02T23:10:57Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,8 @@ Last updated 2026-12-02T23:00:31Z.
 ## 2026-12-02 23:00Z — Event Call
 
 - [23:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163852s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand eighty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796252418, observed:window_low)_
+- [23:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163859s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796252418, observed:window_low)_
+- [23:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163862s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796252418, observed:window_low)_
 
 ## 2026-12-02 23:00Z — Market Pulse
 
