@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T15:20:12Z",
+ "generated": "2026-12-02T15:30:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -13222,6 +13222,71 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136208s"
+  },
+  {
+   "ts": "2026-12-02T15:30:09Z",
+   "segment_id": "20261202T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Sometimes everyone hits send at the exact same moment, Nova. Does the network just line those transfers up in a polite single file queue?",
+   "source_ids": [
+    "producer:omarchy-1796225400-1796224096",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136835s"
+  },
+  {
+   "ts": "2026-12-02T15:30:20Z",
+   "segment_id": "20261202T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Not quite a neat line, Rocky. Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796225400-1796224096",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136846s"
+  },
+  {
+   "ts": "2026-12-02T15:30:31Z",
+   "segment_id": "20261202T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Wait a second, Nova. If every block only holds so much data, how does a miner decide who gets out of the pool first?",
+   "source_ids": [
+    "producer:omarchy-1796225400-1796224096",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136857s"
+  },
+  {
+   "ts": "2026-12-02T15:30:40Z",
+   "segment_id": "20261202T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It comes down to data footprint and price, Victor. Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796225400-1796224096",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136866s"
+  },
+  {
+   "ts": "2026-12-02T15:30:53Z",
+   "segment_id": "20261202T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Think of it like packing a small cargo van where you pay by the square inch, Rocky. A tiny parcel with a generous tip might beat a bulky crate, since miners would naturally chase more revenue per byte.",
+   "source_ids": [
+    "producer:omarchy-1796225400-1796224096",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=136879s"
   }
  ]
 }
