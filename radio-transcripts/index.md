@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T19:01:07Z.
+Last updated 2026-12-02T19:21:07Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-02T19:01:07Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 19:15Z — Beyond the Price
+
+- [19:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150337s) **Nova:** According to the Securities and Exchange Commission, the release headline is: SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers. _(sources: producer:omarchy-1796238900-1796238491, news.1.detail, news.1.headline)_
+- [19:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150348s) **Rocky:** Proxy voting responsibilities can sound dry at a glance, Nova, yet regulators do not issue guidance lightly. What extra detail did the Commission share? _(sources: producer:omarchy-1796238900-1796238491, news.1.detail, news.1.headline)_
+- [19:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150365s) **Nova:** The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of one thousand nine hundred forty. The Commission's guidance reminds investment advisers that they _(sources: producer:omarchy-1796238900-1796238491, news.1.detail, news.1.headline)_
+- [19:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150381s) **Victor:** Without the rest of that sentence in front of us, Nova, we cannot fill in the reminder. Even so, supplementary guidance under that statute may signal closer scrutiny of how advisers handle proxy duties. _(sources: producer:omarchy-1796238900-1796238491, news.1.detail, news.1.headline)_
+- [19:16:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150399s) **Miles:** For everyday investors, Victor, this might matter if funds and advisers adjust how they vote shares held on a client's behalf. Any real market impact, though, remains uncertain without the rest of the guidance. _(sources: producer:omarchy-1796238900-1796238491, news.1.detail, news.1.headline)_
+- [19:16:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150412s) **Rocky:** Right, Miles, it could point toward quieter compliance reviews rather than an immediate shift. For now, patience makes sense until full details are clear. _(sources: producer:omarchy-1796238900-1796238491, news.1.detail, news.1.headline)_
+
+## 2026-12-02 19:12Z — Event Call
+
+- [19:12:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150163s) **Max:** The price just reached the top of the chart window at fifty nine thousand five hundred ninety four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796238732, observed:window_high)_
+- [19:12:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150168s) **Rocky:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796238732, observed:window_high)_
+- [19:12:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150172s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796238732, observed:window_high)_
 
 ## 2026-12-02 19:00Z — Market Pulse
 

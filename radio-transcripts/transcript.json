@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T19:01:07Z",
+ "generated": "2026-12-02T19:21:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -14618,6 +14618,120 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=149467s"
+  },
+  {
+   "ts": "2026-12-02T19:12:17Z",
+   "segment_id": "20261202T191212Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand five hundred ninety four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796238732",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150163s"
+  },
+  {
+   "ts": "2026-12-02T19:12:22Z",
+   "segment_id": "20261202T191212Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796238732",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150168s"
+  },
+  {
+   "ts": "2026-12-02T19:12:26Z",
+   "segment_id": "20261202T191212Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796238732",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150172s"
+  },
+  {
+   "ts": "2026-12-02T19:15:11Z",
+   "segment_id": "20261202T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "According to the Securities and Exchange Commission, the release headline is: SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers.",
+   "source_ids": [
+    "producer:omarchy-1796238900-1796238491",
+    "news.1.detail",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150337s"
+  },
+  {
+   "ts": "2026-12-02T19:15:22Z",
+   "segment_id": "20261202T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Proxy voting responsibilities can sound dry at a glance, Nova, yet regulators do not issue guidance lightly. What extra detail did the Commission share?",
+   "source_ids": [
+    "producer:omarchy-1796238900-1796238491",
+    "news.1.detail",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150348s"
+  },
+  {
+   "ts": "2026-12-02T19:15:39Z",
+   "segment_id": "20261202T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Securities and Exchange Commission today published supplementary guidance regarding the proxy voting responsibilities of investment advisers under the Investment Advisers Act of one thousand nine hundred forty. The Commission's guidance reminds investment advisers that they",
+   "source_ids": [
+    "producer:omarchy-1796238900-1796238491",
+    "news.1.detail",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150365s"
+  },
+  {
+   "ts": "2026-12-02T19:15:55Z",
+   "segment_id": "20261202T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Without the rest of that sentence in front of us, Nova, we cannot fill in the reminder. Even so, supplementary guidance under that statute may signal closer scrutiny of how advisers handle proxy duties.",
+   "source_ids": [
+    "producer:omarchy-1796238900-1796238491",
+    "news.1.detail",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150381s"
+  },
+  {
+   "ts": "2026-12-02T19:16:13Z",
+   "segment_id": "20261202T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "For everyday investors, Victor, this might matter if funds and advisers adjust how they vote shares held on a client's behalf. Any real market impact, though, remains uncertain without the rest of the guidance.",
+   "source_ids": [
+    "producer:omarchy-1796238900-1796238491",
+    "news.1.detail",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150399s"
+  },
+  {
+   "ts": "2026-12-02T19:16:26Z",
+   "segment_id": "20261202T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Right, Miles, it could point toward quieter compliance reviews rather than an immediate shift. For now, patience makes sense until full details are clear.",
+   "source_ids": [
+    "producer:omarchy-1796238900-1796238491",
+    "news.1.detail",
+    "news.1.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150412s"
   }
  ]
 }
