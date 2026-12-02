@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T14:20:22Z",
+ "generated": "2026-12-02T14:30:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12906,6 +12906,45 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132373s"
+  },
+  {
+   "ts": "2026-12-02T14:30:10Z",
+   "segment_id": "20261202T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "People often stare at whole coins and assume the door is shut, Victor. Does owning a sliver of a coin actually work the same way?",
+   "source_ids": [
+    "producer:omarchy-1796221800-1796220496",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133236s"
+  },
+  {
+   "ts": "2026-12-02T14:30:20Z",
+   "segment_id": "20261202T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The math splits remarkably fine, Miles. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796221800-1796220496",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133246s"
+  },
+  {
+   "ts": "2026-12-02T14:30:30Z",
+   "segment_id": "20261202T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "One hundred million pieces per coin means nobody has to swallow the whole pie, Miles! Maybe thinking in smaller units makes participation feel more approachable, though I could be wrong.",
+   "source_ids": [
+    "producer:omarchy-1796221800-1796220496",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133256s"
   }
  ]
 }
