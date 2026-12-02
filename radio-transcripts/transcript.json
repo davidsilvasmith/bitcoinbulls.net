@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T00:30:42Z",
+ "generated": "2026-12-02T00:40:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7802,6 +7802,32 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82865s"
+  },
+  {
+   "ts": "2026-12-02T00:30:49Z",
+   "segment_id": "20261202T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796171400-1796170084",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82875s"
+  },
+  {
+   "ts": "2026-12-02T00:30:59Z",
+   "segment_id": "20261202T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Seeing a permanent ledger entry from the earliest days may explain why historians linger over that moment, even when bulls and skeptics disagree on what it proved.",
+   "source_ids": [
+    "producer:omarchy-1796171400-1796170084",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82885s"
   }
  ]
 }
