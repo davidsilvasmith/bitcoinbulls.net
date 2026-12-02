@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T12:40:13Z.
+Last updated 2026-12-02T12:50:22Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T12:40:13Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 12:45Z — Bitcoin Lounge
+
+- [12:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126940s) **Miles:** Imagine a purely fictional scene in an imaginary clockmaker workshop, where a brass gear automatically halves how many new coins the workbench stamps. _(sources: producer:omarchy-1796215500-1796213299, evergreen.halving.1, evergreen.halving.2)_
+- [12:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126952s) **Rocky:** In that imaginary workshop, Miles, nobody has to argue with a committee when the gear clicks over. Every craftsman simply sees the slower pace built right into the springs. _(sources: producer:omarchy-1796215500-1796213299, evergreen.halving.1, evergreen.halving.2)_
+- [12:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126965s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796215500-1796213299, evergreen.halving.1, evergreen.halving.2)_
+- [12:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126980s) **Victor:** Our fictional clock shows why a fixed rule can feel tidy, Rocky. Even so, cutting new supply on schedule might change expectations without automatically deciding what anyone will pay for each coin. _(sources: producer:omarchy-1796215500-1796213299, evergreen.halving.1, evergreen.halving.2)_
+- [12:46:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126993s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796215500-1796213299, evergreen.halving.1, evergreen.halving.2)_
+- [12:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=127003s) **Max:** Stepping back from our imaginary workshop, Nova, that scheduled step down may explain why listeners watch the calendar so closely. Clear rules can frame expectations, even when future value stays uncertain. _(sources: producer:omarchy-1796215500-1796213299, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-02 12:30Z — Bull vs Bear
 
