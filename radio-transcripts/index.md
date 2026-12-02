@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T20:00:53Z.
+Last updated 2026-12-02T20:20:24Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T20:00:53Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 20:15Z — Beyond the Price
+
+- [20:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153940s) **Miles:** Picture passengers standing on a misty ferry dock while a boat with limited deck space pulls up. When people send bitcoin at the same time, Nova, where do those transfers wait before getting aboard? _(sources: producer:omarchy-1796242500-1796242096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [20:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153952s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796242500-1796242096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [20:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153962s) **Rocky:** A waiting pool sounds peaceful until everyone tries to board the same boat at once, Nova. If space is tight, how do miners decide which transfers go first? _(sources: producer:omarchy-1796242500-1796242096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [20:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153970s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796242500-1796242096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [20:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153982s) **Victor:** Notice it is not just the fee alone, Rocky, it is the fee compared with the space used. A bulky transfer taking up more room might need a bigger bid than a compact one, though each miner sets its own selection. _(sources: producer:omarchy-1796242500-1796242096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [20:16:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=153997s) **Max:** So if a sender is not in a hurry, Victor, paying less might simply mean waiting longer on the dock. When everyone rushes at once, patience or a higher bid seems to settle who boards first. _(sources: producer:omarchy-1796242500-1796242096, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-02 20:00Z — Market Pulse
 
