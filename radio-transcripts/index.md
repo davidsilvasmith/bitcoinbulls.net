@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T10:20:43Z.
+Last updated 2026-12-02T10:30:12Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,12 @@ Last updated 2026-12-02T10:20:43Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 10:22Z — Event Call
+
+- [10:22:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=118384s) **Miles:** The price just touched the bottom of the chart window at fifty nine thousand five hundred thirty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796206953, observed:window_low)_
+- [10:22:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=118389s) **Victor:** Buys are thirty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796206953, observed:window_low)_
+- [10:22:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=118393s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796206953, observed:window_low)_
 
 ## 2026-12-02 10:15Z — Beyond the Price
 
