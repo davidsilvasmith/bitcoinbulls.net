@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T12:00:45Z",
+ "generated": "2026-12-02T12:20:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12167,6 +12167,84 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=124259s"
+  },
+  {
+   "ts": "2026-12-02T12:15:08Z",
+   "segment_id": "20261202T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "According to the Ethereum Foundation, the release headline is: Glamsterdam Hoodi Testnet Reschedule.",
+   "source_ids": [
+    "producer:omarchy-1796213700-1796213299",
+    "news.3.detail",
+    "news.3.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125134s"
+  },
+  {
+   "ts": "2026-12-02T12:15:15Z",
+   "segment_id": "20261202T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That headline mentions a reschedule, Nova, yet lists no new calendar date. What concrete step does the update actually confirm?",
+   "source_ids": [
+    "producer:omarchy-1796213700-1796213299",
+    "news.3.detail",
+    "news.3.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125141s"
+  },
+  {
+   "ts": "2026-12-02T12:15:23Z",
+   "segment_id": "20261202T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Following its activation on Sepolia on October six, the Glamsterdam network upgrade is now scheduled for the Hoodi testnet.",
+   "source_ids": [
+    "producer:omarchy-1796213700-1796213299",
+    "news.3.detail",
+    "news.3.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125149s"
+  },
+  {
+   "ts": "2026-12-02T12:15:34Z",
+   "segment_id": "20261202T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Moving onto another test network after Sepolia might suggest steady engineering work, Max. For investors tracking protocol changes, careful testing could feel reassuring, though a reschedule can also invite patience.",
+   "source_ids": [
+    "producer:omarchy-1796213700-1796213299",
+    "news.3.detail",
+    "news.3.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125160s"
+  },
+  {
+   "ts": "2026-12-02T12:15:46Z",
+   "segment_id": "20261202T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Patience seems warranted, Rocky, because a test schedule is not a mainnet launch. Without the reason for the shift or a firm date, it appears safer not to read too much into one headline.",
+   "source_ids": [
+    "producer:omarchy-1796213700-1796213299",
+    "news.3.detail",
+    "news.3.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125172s"
+  },
+  {
+   "ts": "2026-12-02T12:15:58Z",
+   "segment_id": "20261202T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Both reactions fit what little appears in the release, Victor. Until clearer timing details emerge, listeners might view test milestones as quiet groundwork rather than a price signal.",
+   "source_ids": [
+    "producer:omarchy-1796213700-1796213299",
+    "news.3.detail",
+    "news.3.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125184s"
   }
  ]
 }

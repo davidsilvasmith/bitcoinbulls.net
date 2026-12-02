@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T12:00:45Z.
+Last updated 2026-12-02T12:20:26Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T12:00:45Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 12:15Z — Beyond the Price
+
+- [12:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125134s) **Nova:** According to the Ethereum Foundation, the release headline is: Glamsterdam Hoodi Testnet Reschedule. _(sources: producer:omarchy-1796213700-1796213299, news.3.detail, news.3.headline)_
+- [12:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125141s) **Max:** That headline mentions a reschedule, Nova, yet lists no new calendar date. What concrete step does the update actually confirm? _(sources: producer:omarchy-1796213700-1796213299, news.3.detail, news.3.headline)_
+- [12:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125149s) **Nova:** Following its activation on Sepolia on October six, the Glamsterdam network upgrade is now scheduled for the Hoodi testnet. _(sources: producer:omarchy-1796213700-1796213299, news.3.detail, news.3.headline)_
+- [12:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125160s) **Rocky:** Moving onto another test network after Sepolia might suggest steady engineering work, Max. For investors tracking protocol changes, careful testing could feel reassuring, though a reschedule can also invite patience. _(sources: producer:omarchy-1796213700-1796213299, news.3.detail, news.3.headline)_
+- [12:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125172s) **Victor:** Patience seems warranted, Rocky, because a test schedule is not a mainnet launch. Without the reason for the shift or a firm date, it appears safer not to read too much into one headline. _(sources: producer:omarchy-1796213700-1796213299, news.3.detail, news.3.headline)_
+- [12:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125184s) **Miles:** Both reactions fit what little appears in the release, Victor. Until clearer timing details emerge, listeners might view test milestones as quiet groundwork rather than a price signal. _(sources: producer:omarchy-1796213700-1796213299, news.3.detail, news.3.headline)_
 
 ## 2026-12-02 12:00Z — Market Pulse
 
