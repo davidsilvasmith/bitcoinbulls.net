@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T16:20:32Z",
+ "generated": "2026-12-02T16:30:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -13580,6 +13580,45 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139591s"
+  },
+  {
+   "ts": "2026-12-02T16:30:16Z",
+   "segment_id": "20261202T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Why would anyone tuck a piece of news text inside a software ledger? Victor and Rocky, let us hear where that line lives first, Nova.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140442s"
+  },
+  {
+   "ts": "2026-12-02T16:30:26Z",
+   "segment_id": "20261202T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It starts at the very beginning of the chain, Max. The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140452s"
+  },
+  {
+   "ts": "2026-12-02T16:30:37Z",
+   "segment_id": "20261202T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "January gives us the starting marker, Nova. What exact reference was written inside that opening coinbase field?",
+   "source_ids": [
+    "producer:omarchy-1796229000-1796227683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140463s"
   }
  ]
 }

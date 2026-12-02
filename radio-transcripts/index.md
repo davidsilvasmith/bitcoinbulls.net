@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T16:20:32Z.
+Last updated 2026-12-02T16:30:42Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,12 @@ Last updated 2026-12-02T16:20:32Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 16:30Z — Bull vs Bear
+
+- [16:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140442s) **Max:** Why would anyone tuck a piece of news text inside a software ledger? Victor and Rocky, let us hear where that line lives first, Nova. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140452s) **Nova:** It starts at the very beginning of the chain, Max. The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [16:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=140463s) **Victor:** January gives us the starting marker, Nova. What exact reference was written inside that opening coinbase field? _(sources: producer:omarchy-1796229000-1796227683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-02 16:15Z — Beyond the Price
 
