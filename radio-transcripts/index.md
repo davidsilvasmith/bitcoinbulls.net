@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T01:10:23Z.
+Last updated 2026-12-02T01:20:19Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T01:10:23Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 01:15Z — Beyond the Price
+
+- [01:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85536s) **Max:** If you hand your house keys to a neighbor for safekeeping, how much trust are you really placing in that front porch? What old collapse made bitcoiners rethink leaving coins on an exchange? _(sources: producer:omarchy-1796174100-1796173684, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85546s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796174100-1796173684, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85554s) **Rocky:** For early enthusiasts, trusting one big hub probably felt convenient until the doors locked, Nova. That shock may have nudged people toward treating digital custody a bit more seriously. _(sources: producer:omarchy-1796174100-1796173684, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85564s) **Victor:** Convenience always has a hidden price tag, Rocky. Even so, managing your own custody brings its own headaches, since one lost backup can be just as final as a failed middleman. _(sources: producer:omarchy-1796174100-1796173684, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85576s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796174100-1796173684, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85582s) **Miles:** Either way, Victor, it leaves folks deciding whether they trust a vault down the street more than their own memory for a passphrase. _(sources: producer:omarchy-1796174100-1796173684, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-02 01:00Z — Market Pulse
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T01:10:23Z",
+ "generated": "2026-12-02T01:20:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8007,6 +8007,84 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=84665s"
+  },
+  {
+   "ts": "2026-12-02T01:15:10Z",
+   "segment_id": "20261202T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If you hand your house keys to a neighbor for safekeeping, how much trust are you really placing in that front porch? What old collapse made bitcoiners rethink leaving coins on an exchange?",
+   "source_ids": [
+    "producer:omarchy-1796174100-1796173684",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85536s"
+  },
+  {
+   "ts": "2026-12-02T01:15:20Z",
+   "segment_id": "20261202T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796174100-1796173684",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85546s"
+  },
+  {
+   "ts": "2026-12-02T01:15:28Z",
+   "segment_id": "20261202T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "For early enthusiasts, trusting one big hub probably felt convenient until the doors locked, Nova. That shock may have nudged people toward treating digital custody a bit more seriously.",
+   "source_ids": [
+    "producer:omarchy-1796174100-1796173684",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85554s"
+  },
+  {
+   "ts": "2026-12-02T01:15:38Z",
+   "segment_id": "20261202T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Convenience always has a hidden price tag, Rocky. Even so, managing your own custody brings its own headaches, since one lost backup can be just as final as a failed middleman.",
+   "source_ids": [
+    "producer:omarchy-1796174100-1796173684",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85564s"
+  },
+  {
+   "ts": "2026-12-02T01:15:50Z",
+   "segment_id": "20261202T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796174100-1796173684",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85576s"
+  },
+  {
+   "ts": "2026-12-02T01:15:56Z",
+   "segment_id": "20261202T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Either way, Victor, it leaves folks deciding whether they trust a vault down the street more than their own memory for a passphrase.",
+   "source_ids": [
+    "producer:omarchy-1796174100-1796173684",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85582s"
   }
  ]
 }
