@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T12:30:37Z.
+Last updated 2026-12-02T12:40:13Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,8 @@ Last updated 2026-12-02T12:30:37Z.
 - [12:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126044s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796214600-1796213299, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [12:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126053s) **Rocky:** Wait, Nova, that sounds wild until you ask what a brand new network is worth if nobody ever spends it. Maybe someone had to prove those coins could actually buy dinner. _(sources: producer:omarchy-1796214600-1796213299, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [12:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126062s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796214600-1796213299, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [12:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126072s) **Victor:** One dinner proves a transfer can clear, Rocky, yet it does not prove everyday commerce will catch on. Skeptics might call it an expensive novelty, while supporters might call it a necessary first step. _(sources: producer:omarchy-1796214600-1796213299, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [12:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126084s) **Miles:** Perhaps both sides see part of the same moment, Victor. Looking back, a simple meal might mark the point where abstract code first met a kitchen table. _(sources: producer:omarchy-1796214600-1796213299, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-02 12:21Z — Event Call
 

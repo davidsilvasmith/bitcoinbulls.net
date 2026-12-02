@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T12:30:37Z",
+ "generated": "2026-12-02T12:40:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12333,6 +12333,32 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126062s"
+  },
+  {
+   "ts": "2026-12-02T12:30:46Z",
+   "segment_id": "20261202T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "One dinner proves a transfer can clear, Rocky, yet it does not prove everyday commerce will catch on. Skeptics might call it an expensive novelty, while supporters might call it a necessary first step.",
+   "source_ids": [
+    "producer:omarchy-1796214600-1796213299",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126072s"
+  },
+  {
+   "ts": "2026-12-02T12:30:58Z",
+   "segment_id": "20261202T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Perhaps both sides see part of the same moment, Victor. Looking back, a simple meal might mark the point where abstract code first met a kitchen table.",
+   "source_ids": [
+    "producer:omarchy-1796214600-1796213299",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126084s"
   }
  ]
 }
