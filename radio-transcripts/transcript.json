@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T11:20:29Z",
+ "generated": "2026-12-02T11:30:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -11869,6 +11869,114 @@
     "news.0.headline"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=121601s"
+  },
+  {
+   "ts": "2026-12-02T11:23:47Z",
+   "segment_id": "20261202T112342Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand seven hundred seventy nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796210622",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122053s"
+  },
+  {
+   "ts": "2026-12-02T11:23:52Z",
+   "segment_id": "20261202T112342Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are sixty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796210622",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122058s"
+  },
+  {
+   "ts": "2026-12-02T11:23:55Z",
+   "segment_id": "20261202T112342Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796210622",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122061s"
+  },
+  {
+   "ts": "2026-12-02T11:29:44Z",
+   "segment_id": "20261202T112940Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand seven hundred ninety six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796210980",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122410s"
+  },
+  {
+   "ts": "2026-12-02T11:29:48Z",
+   "segment_id": "20261202T112940Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are sixty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796210980",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122414s"
+  },
+  {
+   "ts": "2026-12-02T11:29:52Z",
+   "segment_id": "20261202T112940Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796210980",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122418s"
+  },
+  {
+   "ts": "2026-12-02T11:30:11Z",
+   "segment_id": "20261202T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "According to the Commodity Futures Trading Commission, the release headline is: CFTC Announces twenty four seven Trading Roundtable Participants.",
+   "source_ids": [
+    "producer:omarchy-1796211000-1796209688",
+    "news.2.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122437s"
+  },
+  {
+   "ts": "2026-12-02T11:30:21Z",
+   "segment_id": "20261202T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "We only have the headline so far, without a guest list or agenda. Even so, Rocky, why might investors care that regulators are holding a roundtable on round the clock trading?",
+   "source_ids": [
+    "producer:omarchy-1796211000-1796209688",
+    "news.2.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122447s"
+  },
+  {
+   "ts": "2026-12-02T11:30:31Z",
+   "segment_id": "20261202T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Traditional markets usually take weekends off, Max, while digital assets trade nonstop. Maybe a roundtable like this signals curiosity about whether longer trading hours could ever fit regulated venues.",
+   "source_ids": [
+    "producer:omarchy-1796211000-1796209688",
+    "news.2.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122457s"
   }
  ]
 }

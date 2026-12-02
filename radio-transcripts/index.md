@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T11:20:29Z.
+Last updated 2026-12-02T11:30:40Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,24 @@ Last updated 2026-12-02T11:20:29Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 11:30Z — Bull vs Bear
+
+- [11:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122437s) **Nova:** According to the Commodity Futures Trading Commission, the release headline is: CFTC Announces twenty four seven Trading Roundtable Participants. _(sources: producer:omarchy-1796211000-1796209688, news.2.headline)_
+- [11:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122447s) **Max:** We only have the headline so far, without a guest list or agenda. Even so, Rocky, why might investors care that regulators are holding a roundtable on round the clock trading? _(sources: producer:omarchy-1796211000-1796209688, news.2.headline)_
+- [11:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122457s) **Rocky:** Traditional markets usually take weekends off, Max, while digital assets trade nonstop. Maybe a roundtable like this signals curiosity about whether longer trading hours could ever fit regulated venues. _(sources: producer:omarchy-1796211000-1796209688, news.2.headline)_
+
+## 2026-12-02 11:29Z — Event Call
+
+- [11:29:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122410s) **Max:** The price just reached the top of the chart window at fifty nine thousand seven hundred ninety six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796210980, observed:window_high)_
+- [11:29:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122414s) **Rocky:** Buys are sixty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796210980, observed:window_high)_
+- [11:29:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122418s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796210980, observed:window_high)_
+
+## 2026-12-02 11:23Z — Event Call
+
+- [11:23:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122053s) **Max:** The price just reached the top of the chart window at fifty nine thousand seven hundred seventy nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796210622, observed:window_high)_
+- [11:23:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122058s) **Rocky:** Buys are sixty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796210622, observed:window_high)_
+- [11:23:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122061s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796210622, observed:window_high)_
 
 ## 2026-12-02 11:15Z — Beyond the Price
 
