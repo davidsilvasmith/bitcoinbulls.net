@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T23:20:51Z",
+ "generated": "2026-12-02T23:40:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -16181,6 +16181,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165072s"
+  },
+  {
+   "ts": "2026-12-02T23:30:16Z",
+   "segment_id": "20261202T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Folks often stare at a whole coin headline and figure they missed the boat before checking the math. Why do people not actually need a full coin to participate, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796254200-1796252884",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165642s"
+  },
+  {
+   "ts": "2026-12-02T23:30:26Z",
+   "segment_id": "20261202T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Each coin splits way down, Rocky. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796254200-1796252884",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165652s"
+  },
+  {
+   "ts": "2026-12-02T23:30:34Z",
+   "segment_id": "20261202T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "That is a remarkably fine slice, Nova. Where did the name for that tiny piece come from?",
+   "source_ids": [
+    "producer:omarchy-1796254200-1796252884",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165660s"
+  },
+  {
+   "ts": "2026-12-02T23:30:41Z",
+   "segment_id": "20261202T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It points straight back to the origin, Max. The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796254200-1796252884",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165667s"
+  },
+  {
+   "ts": "2026-12-02T23:30:52Z",
+   "segment_id": "20261202T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Dividing one piece into tiny fractions does not change the total pie, Rocky, though sticker shock might still trick people. Thinking in smaller units could make everyday math feel less intimidating.",
+   "source_ids": [
+    "producer:omarchy-1796254200-1796252884",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165678s"
+  },
+  {
+   "ts": "2026-12-02T23:31:04Z",
+   "segment_id": "20261202T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Words shape how we picture scale, Victor. Calling something a small unit rather than a tiny decimal may help newcomers see that entry does not require grand size.",
+   "source_ids": [
+    "producer:omarchy-1796254200-1796252884",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165690s"
   }
  ]
 }

@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T23:20:51Z.
+Last updated 2026-12-02T23:40:23Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T23:20:51Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 23:30Z — Bull vs Bear
+
+- [23:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165642s) **Rocky:** Folks often stare at a whole coin headline and figure they missed the boat before checking the math. Why do people not actually need a full coin to participate, Nova? _(sources: producer:omarchy-1796254200-1796252884, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [23:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165652s) **Nova:** Each coin splits way down, Rocky. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796254200-1796252884, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [23:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165660s) **Max:** That is a remarkably fine slice, Nova. Where did the name for that tiny piece come from? _(sources: producer:omarchy-1796254200-1796252884, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [23:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165667s) **Nova:** It points straight back to the origin, Max. The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796254200-1796252884, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [23:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165678s) **Victor:** Dividing one piece into tiny fractions does not change the total pie, Rocky, though sticker shock might still trick people. Thinking in smaller units could make everyday math feel less intimidating. _(sources: producer:omarchy-1796254200-1796252884, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [23:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165690s) **Miles:** Words shape how we picture scale, Victor. Calling something a small unit rather than a tiny decimal may help newcomers see that entry does not require grand size. _(sources: producer:omarchy-1796254200-1796252884, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-02 23:20Z — Event Call
 
