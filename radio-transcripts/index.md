@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T10:10:40Z.
+Last updated 2026-12-02T10:20:43Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T10:10:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 10:15Z — Beyond the Price
+
+- [10:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117936s) **Max:** Imagine updating the plumbing inside an old library while readers are still checking out books. How does a shared ledger change how transactions are packaged without stopping the presses? _(sources: producer:omarchy-1796206500-1796206083, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [10:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117945s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796206500-1796206083, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [10:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117955s) **Rocky:** Clearing extra paperwork out of the main aisle sounds clever, Nova. Maybe separating signatures helped the network breathe a little easier, though no single upgrade can guarantee how fast adoption follows. _(sources: producer:omarchy-1796206500-1796206083, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [10:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117969s) **Victor:** Tidying aisles does not shrink the arithmetic every node must check, Rocky. Did developers leave the blueprint alone after that, Nova, or did another quiet shift arrive later? _(sources: producer:omarchy-1796206500-1796206083, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [10:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117981s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796206500-1796206083, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [10:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117993s) **Miles:** Waiting years between those milestones suggests network changes may move at a deliberate pace, Victor. Perhaps cautious upgrades help keep consensus steady when nobody holds a master switch. _(sources: producer:omarchy-1796206500-1796206083, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-02 10:01Z — Event Call
 

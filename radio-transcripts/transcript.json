@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T10:10:40Z",
+ "generated": "2026-12-02T10:20:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -11451,6 +11451,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117118s"
+  },
+  {
+   "ts": "2026-12-02T10:15:10Z",
+   "segment_id": "20261202T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Imagine updating the plumbing inside an old library while readers are still checking out books. How does a shared ledger change how transactions are packaged without stopping the presses?",
+   "source_ids": [
+    "producer:omarchy-1796206500-1796206083",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117936s"
+  },
+  {
+   "ts": "2026-12-02T10:15:19Z",
+   "segment_id": "20261202T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796206500-1796206083",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117945s"
+  },
+  {
+   "ts": "2026-12-02T10:15:29Z",
+   "segment_id": "20261202T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Clearing extra paperwork out of the main aisle sounds clever, Nova. Maybe separating signatures helped the network breathe a little easier, though no single upgrade can guarantee how fast adoption follows.",
+   "source_ids": [
+    "producer:omarchy-1796206500-1796206083",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117955s"
+  },
+  {
+   "ts": "2026-12-02T10:15:43Z",
+   "segment_id": "20261202T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Tidying aisles does not shrink the arithmetic every node must check, Rocky. Did developers leave the blueprint alone after that, Nova, or did another quiet shift arrive later?",
+   "source_ids": [
+    "producer:omarchy-1796206500-1796206083",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117969s"
+  },
+  {
+   "ts": "2026-12-02T10:15:55Z",
+   "segment_id": "20261202T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796206500-1796206083",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117981s"
+  },
+  {
+   "ts": "2026-12-02T10:16:07Z",
+   "segment_id": "20261202T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Waiting years between those milestones suggests network changes may move at a deliberate pace, Victor. Perhaps cautious upgrades help keep consensus steady when nobody holds a master switch.",
+   "source_ids": [
+    "producer:omarchy-1796206500-1796206083",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117993s"
   }
  ]
 }
