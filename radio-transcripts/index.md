@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T14:00:43Z.
+Last updated 2026-12-02T14:10:49Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,18 @@ Last updated 2026-12-02T14:00:43Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 14:10Z — Event Call
+
+- [14:10:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132056s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand four hundred eighty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796220626, observed:window_low)_
+- [14:10:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132061s) **Victor:** Buys are forty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796220626, observed:window_low)_
+- [14:10:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=132064s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796220626, observed:window_low)_
+
+## 2026-12-02 14:04Z — Event Call
+
+- [14:04:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131695s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand seven hundred fifteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796220266, observed:window_low)_
+- [14:04:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131700s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796220266, observed:window_low)_
+- [14:04:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=131704s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796220266, observed:window_low)_
 
 ## 2026-12-02 14:00Z — Market Pulse
 
