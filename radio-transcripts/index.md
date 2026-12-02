@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T11:30:40Z.
+Last updated 2026-12-02T11:40:40Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,8 @@ Last updated 2026-12-02T11:30:40Z.
 - [11:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122437s) **Nova:** According to the Commodity Futures Trading Commission, the release headline is: CFTC Announces twenty four seven Trading Roundtable Participants. _(sources: producer:omarchy-1796211000-1796209688, news.2.headline)_
 - [11:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122447s) **Max:** We only have the headline so far, without a guest list or agenda. Even so, Rocky, why might investors care that regulators are holding a roundtable on round the clock trading? _(sources: producer:omarchy-1796211000-1796209688, news.2.headline)_
 - [11:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122457s) **Rocky:** Traditional markets usually take weekends off, Max, while digital assets trade nonstop. Maybe a roundtable like this signals curiosity about whether longer trading hours could ever fit regulated venues. _(sources: producer:omarchy-1796211000-1796209688, news.2.headline)_
+- [11:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122472s) **Victor:** Curiosity is free, Rocky, while changing clearing and market rules is much harder. Announcing roundtable participants does not mean any trading schedule is changing anytime soon, and we still do not know who is speaking. _(sources: producer:omarchy-1796211000-1796209688, news.2.headline)_
+- [11:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122487s) **Miles:** That restraint makes sense, Victor. Until details from the actual discussion emerge, a roundtable headline mostly tells us the question is on the table, not what answer anyone will pick. _(sources: producer:omarchy-1796211000-1796209688, news.2.headline)_
 
 ## 2026-12-02 11:29Z — Event Call
 

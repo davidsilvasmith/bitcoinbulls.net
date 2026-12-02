@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T11:30:40Z",
+ "generated": "2026-12-02T11:40:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -11977,6 +11977,30 @@
     "news.2.headline"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122457s"
+  },
+  {
+   "ts": "2026-12-02T11:30:46Z",
+   "segment_id": "20261202T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Curiosity is free, Rocky, while changing clearing and market rules is much harder. Announcing roundtable participants does not mean any trading schedule is changing anytime soon, and we still do not know who is speaking.",
+   "source_ids": [
+    "producer:omarchy-1796211000-1796209688",
+    "news.2.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122472s"
+  },
+  {
+   "ts": "2026-12-02T11:31:01Z",
+   "segment_id": "20261202T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That restraint makes sense, Victor. Until details from the actual discussion emerge, a roundtable headline mostly tells us the question is on the table, not what answer anyone will pick.",
+   "source_ids": [
+    "producer:omarchy-1796211000-1796209688",
+    "news.2.headline"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122487s"
   }
  ]
 }
