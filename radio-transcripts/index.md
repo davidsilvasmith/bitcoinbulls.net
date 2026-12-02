@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T00:20:32Z.
+Last updated 2026-12-02T00:30:42Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-02T00:20:32Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 00:30Z — Bull vs Bear
+
+- [00:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82837s) **Max:** Before there were charts or headlines, someone had to test if this software could actually send anything at all. Who was on the receiving end of that very first transfer? _(sources: producer:omarchy-1796171400-1796170084, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [00:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82845s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796171400-1796170084, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [00:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82854s) **Rocky:** Sending coins between two independent computers might look simple now, Victor, yet that quiet test could have been the spark that proved the idea could actually work. _(sources: producer:omarchy-1796171400-1796170084, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [00:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82865s) **Victor:** Proof that software can pass a test message is not proof of lasting economic demand, Rocky. Plenty of early experiments work technically and still fade away. _(sources: producer:omarchy-1796171400-1796170084, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-02 00:15Z — Beyond the Price
 

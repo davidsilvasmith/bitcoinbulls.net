@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T00:20:32Z",
+ "generated": "2026-12-02T00:30:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7750,6 +7750,58 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81977s"
+  },
+  {
+   "ts": "2026-12-02T00:30:11Z",
+   "segment_id": "20261202T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Before there were charts or headlines, someone had to test if this software could actually send anything at all. Who was on the receiving end of that very first transfer?",
+   "source_ids": [
+    "producer:omarchy-1796171400-1796170084",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82837s"
+  },
+  {
+   "ts": "2026-12-02T00:30:19Z",
+   "segment_id": "20261202T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796171400-1796170084",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82845s"
+  },
+  {
+   "ts": "2026-12-02T00:30:28Z",
+   "segment_id": "20261202T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Sending coins between two independent computers might look simple now, Victor, yet that quiet test could have been the spark that proved the idea could actually work.",
+   "source_ids": [
+    "producer:omarchy-1796171400-1796170084",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82854s"
+  },
+  {
+   "ts": "2026-12-02T00:30:39Z",
+   "segment_id": "20261202T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Proof that software can pass a test message is not proof of lasting economic demand, Rocky. Plenty of early experiments work technically and still fade away.",
+   "source_ids": [
+    "producer:omarchy-1796171400-1796170084",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82865s"
   }
  ]
 }
