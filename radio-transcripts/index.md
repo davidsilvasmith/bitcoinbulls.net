@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T18:50:38Z.
+Last updated 2026-12-02T19:01:07Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-02T18:50:38Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 19:00Z — Market Pulse
+
+- [19:00:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=149436s) **Max:** Before we move on, Rocky, let us pull the latest reading straight from the screen. Where is the chart trading as of this moment? _(sources: producer:omarchy-1796238000-1796234895, market.change, market.price)_
+- [19:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=149445s) **Rocky:** Looking at the live board as of this moment, Max. Bitcoin on our chart is trading at about fifty nine thousand four hundred thirty one dollars. _(sources: producer:omarchy-1796238000-1796234895, market.change, market.price)_
+- [19:00:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=149457s) **Victor:** Adding the window change right beside it as of this moment, Rocky. Across the displayed window the rate is down zero point three seven percent. _(sources: producer:omarchy-1796238000-1796234895, market.change, market.price)_
+- [19:00:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=149467s) **Miles:** Those two live figures are logged as of this moment, Victor and Rocky. Let us step back into the main show. _(sources: producer:omarchy-1796238000-1796234895, market.change, market.price)_
 
 ## 2026-12-02 18:45Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T18:50:38Z",
+ "generated": "2026-12-02T19:01:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -14566,6 +14566,58 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148577s"
+  },
+  {
+   "ts": "2026-12-02T19:00:10Z",
+   "segment_id": "20261202T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before we move on, Rocky, let us pull the latest reading straight from the screen. Where is the chart trading as of this moment?",
+   "source_ids": [
+    "producer:omarchy-1796238000-1796234895",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=149436s"
+  },
+  {
+   "ts": "2026-12-02T19:00:19Z",
+   "segment_id": "20261202T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Looking at the live board as of this moment, Max. Bitcoin on our chart is trading at about fifty nine thousand four hundred thirty one dollars.",
+   "source_ids": [
+    "producer:omarchy-1796238000-1796234895",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=149445s"
+  },
+  {
+   "ts": "2026-12-02T19:00:31Z",
+   "segment_id": "20261202T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Adding the window change right beside it as of this moment, Rocky. Across the displayed window the rate is down zero point three seven percent.",
+   "source_ids": [
+    "producer:omarchy-1796238000-1796234895",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=149457s"
+  },
+  {
+   "ts": "2026-12-02T19:00:41Z",
+   "segment_id": "20261202T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Those two live figures are logged as of this moment, Victor and Rocky. Let us step back into the main show.",
+   "source_ids": [
+    "producer:omarchy-1796238000-1796234895",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=149467s"
   }
  ]
 }
