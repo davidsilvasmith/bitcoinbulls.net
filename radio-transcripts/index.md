@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T21:40:32Z.
+Last updated 2026-12-02T21:50:56Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-02T21:40:32Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 21:45Z — Event Call
+
+- [21:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=159352s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand forty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796247919, observed:window_low)_
+- [21:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=159357s) **Victor:** Buys are thirty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796247919, observed:window_low)_
+- [21:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=159361s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796247919, observed:window_low)_
+
+## 2026-12-02 21:45Z — Bitcoin Lounge
+
+- [21:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=159337s) **Max:** Before anyone takes new digital money seriously, someone usually has to see if it buys dinner. Who put that test on the table in Bitcoin history, Nova? _(sources: producer:omarchy-1796247900-1796245700, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [21:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=159345s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796247900-1796245700, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-02 21:30Z — Bull vs Bear
 
