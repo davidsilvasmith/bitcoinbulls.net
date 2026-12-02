@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T11:40:40Z.
+Last updated 2026-12-02T11:50:25Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-02T11:40:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 11:45Z — Bitcoin Lounge
+
+- [11:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123334s) **Miles:** Most of us imagine money as something light enough to slip into a pocket. What happens when a community uses currency far too heavy to lift, Nova? _(sources: producer:omarchy-1796211900-1796209688, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123343s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796211900-1796209688, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123352s) **Rocky:** Try fitting a giant carved stone disc into a travel bag, Miles. You would need a whole crew just to move your savings down the road, unless nobody bothered lifting it at all. _(sources: producer:omarchy-1796211900-1796209688, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123361s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796211900-1796209688, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123371s) **Victor:** Notice the arithmetic underneath the stone, Rocky. Leaving the disc on the ground meant the real money was an unwritten ledger in people's memories, which may work smoothly locally yet gets harder across distance. _(sources: producer:omarchy-1796211900-1796209688, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:45:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123383s) **Max:** In that light, digital networks might be echoing a very old lesson, Victor. Perhaps money depends less on moving objects around than on shared agreement about who holds what. _(sources: producer:omarchy-1796211900-1796209688, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+
+## 2026-12-02 11:42Z — Event Call
+
+- [11:42:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123160s) **Max:** The price just reached the top of the chart window at fifty nine thousand eight hundred ten dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796211730, observed:window_high)_
+- [11:42:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123164s) **Rocky:** Buys are sixty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796211730, observed:window_high)_
+- [11:42:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123168s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796211730, observed:window_high)_
 
 ## 2026-12-02 11:30Z — Bull vs Bear
 

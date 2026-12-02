@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T11:40:40Z",
+ "generated": "2026-12-02T11:50:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12001,6 +12001,120 @@
     "news.2.headline"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=122487s"
+  },
+  {
+   "ts": "2026-12-02T11:42:14Z",
+   "segment_id": "20261202T114210Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand eight hundred ten dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796211730",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123160s"
+  },
+  {
+   "ts": "2026-12-02T11:42:18Z",
+   "segment_id": "20261202T114210Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are sixty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796211730",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123164s"
+  },
+  {
+   "ts": "2026-12-02T11:42:22Z",
+   "segment_id": "20261202T114210Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796211730",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123168s"
+  },
+  {
+   "ts": "2026-12-02T11:45:08Z",
+   "segment_id": "20261202T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Most of us imagine money as something light enough to slip into a pocket. What happens when a community uses currency far too heavy to lift, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796211900-1796209688",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123334s"
+  },
+  {
+   "ts": "2026-12-02T11:45:17Z",
+   "segment_id": "20261202T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796211900-1796209688",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123343s"
+  },
+  {
+   "ts": "2026-12-02T11:45:26Z",
+   "segment_id": "20261202T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Try fitting a giant carved stone disc into a travel bag, Miles. You would need a whole crew just to move your savings down the road, unless nobody bothered lifting it at all.",
+   "source_ids": [
+    "producer:omarchy-1796211900-1796209688",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123352s"
+  },
+  {
+   "ts": "2026-12-02T11:45:35Z",
+   "segment_id": "20261202T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796211900-1796209688",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123361s"
+  },
+  {
+   "ts": "2026-12-02T11:45:45Z",
+   "segment_id": "20261202T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Notice the arithmetic underneath the stone, Rocky. Leaving the disc on the ground meant the real money was an unwritten ledger in people's memories, which may work smoothly locally yet gets harder across distance.",
+   "source_ids": [
+    "producer:omarchy-1796211900-1796209688",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123371s"
+  },
+  {
+   "ts": "2026-12-02T11:45:57Z",
+   "segment_id": "20261202T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In that light, digital networks might be echoing a very old lesson, Victor. Perhaps money depends less on moving objects around than on shared agreement about who holds what.",
+   "source_ids": [
+    "producer:omarchy-1796211900-1796209688",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=123383s"
   }
  ]
 }
