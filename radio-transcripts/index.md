@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T06:20:33Z.
+Last updated 2026-12-02T06:31:01Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T06:20:33Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 06:30Z — Bull vs Bear
+
+- [06:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=104435s) **Max:** Most big financial projects arrive with glossy brochures and crowded launch parties. How quietly did the blueprint for Bitcoin make its first appearance? _(sources: producer:omarchy-1796193000-1796191685, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [06:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=104442s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796193000-1796191685, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [06:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=104451s) **Rocky:** A quiet Halloween release under a pseudonym sounds almost playful, Nova. Maybe an idea can travel farther when it lets the math speak instead of a flashy stage. _(sources: producer:omarchy-1796193000-1796191685, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [06:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=104460s) **Victor:** Bold claim, Rocky, yet a paper sitting in a folder changes nothing on its own. Where did that draft actually land, and what did it propose to build? _(sources: producer:omarchy-1796193000-1796191685, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [06:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=104470s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796193000-1796191685, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [06:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=104480s) **Victor:** Mailing list readers can dissect code, Rocky, though electronic cash still needs everyday trust to stick. Whether a blueprint becomes a habit probably takes years to test. _(sources: producer:omarchy-1796193000-1796191685, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-02 06:15Z — Beyond the Price
 
