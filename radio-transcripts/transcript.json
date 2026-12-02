@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T00:00:59Z",
+ "generated": "2026-12-02T00:20:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7636,6 +7636,120 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81068s"
+  },
+  {
+   "ts": "2026-12-02T00:13:04Z",
+   "segment_id": "20261202T001259Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand seven hundred seventy one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796170379",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81810s"
+  },
+  {
+   "ts": "2026-12-02T00:13:09Z",
+   "segment_id": "20261202T001259Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796170379",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81815s"
+  },
+  {
+   "ts": "2026-12-02T00:13:12Z",
+   "segment_id": "20261202T001259Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796170379",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81818s"
+  },
+  {
+   "ts": "2026-12-02T00:15:09Z",
+   "segment_id": "20261202T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Have you ever looked at a big price tag on something and thought you had to buy the whole truckload at once? People still ask me if getting into bitcoin means buying an entire coin.",
+   "source_ids": [
+    "producer:omarchy-1796170500-1796170084",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81935s"
+  },
+  {
+   "ts": "2026-12-02T00:15:17Z",
+   "segment_id": "20261202T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796170500-1796170084",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81943s"
+  },
+  {
+   "ts": "2026-12-02T00:15:26Z",
+   "segment_id": "20261202T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Breaking an asset into tiny fractions might lower the psychological hurdle for small savers, though smaller pieces alone never tell you what something is worth.",
+   "source_ids": [
+    "producer:omarchy-1796170500-1796170084",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81952s"
+  },
+  {
+   "ts": "2026-12-02T00:15:35Z",
+   "segment_id": "20261202T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796170500-1796170084",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81961s"
+  },
+  {
+   "ts": "2026-12-02T00:15:43Z",
+   "segment_id": "20261202T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That naming choice may remind folks how early the idea of tiny digital change was built in, even if most newcomers only hear about whole coins.",
+   "source_ids": [
+    "producer:omarchy-1796170500-1796170084",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81969s"
+  },
+  {
+   "ts": "2026-12-02T00:15:51Z",
+   "segment_id": "20261202T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Good thing nobody insists we buy gold by the entire bar either, Victor, or my pocket change would be very heavy.",
+   "source_ids": [
+    "producer:omarchy-1796170500-1796170084",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81977s"
   }
  ]
 }

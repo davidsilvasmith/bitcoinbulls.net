@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T00:00:59Z.
+Last updated 2026-12-02T00:20:32Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-02T00:00:59Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 00:15Z — Beyond the Price
+
+- [00:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81935s) **Rocky:** Have you ever looked at a big price tag on something and thought you had to buy the whole truckload at once? People still ask me if getting into bitcoin means buying an entire coin. _(sources: producer:omarchy-1796170500-1796170084, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81943s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796170500-1796170084, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81952s) **Victor:** Breaking an asset into tiny fractions might lower the psychological hurdle for small savers, though smaller pieces alone never tell you what something is worth. _(sources: producer:omarchy-1796170500-1796170084, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81961s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796170500-1796170084, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81969s) **Miles:** That naming choice may remind folks how early the idea of tiny digital change was built in, even if most newcomers only hear about whole coins. _(sources: producer:omarchy-1796170500-1796170084, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81977s) **Rocky:** Good thing nobody insists we buy gold by the entire bar either, Victor, or my pocket change would be very heavy. _(sources: producer:omarchy-1796170500-1796170084, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+
+## 2026-12-02 00:13Z — Event Call
+
+- [00:13:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81810s) **Max:** The price just reached the top of the chart window at fifty nine thousand seven hundred seventy one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796170379, observed:window_high)_
+- [00:13:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81815s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796170379, observed:window_high)_
+- [00:13:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81818s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796170379, observed:window_high)_
 
 ## 2026-12-02 00:00Z — Market Pulse
 
