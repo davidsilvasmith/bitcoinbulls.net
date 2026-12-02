@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T18:40:47Z.
+Last updated 2026-12-02T18:50:38Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T18:40:47Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 18:45Z — Bitcoin Lounge
+
+- [18:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148533s) **Rocky:** People hear the word coin and picture buying a whole gold piece at once. Why does nobody actually have to buy an entire bitcoin, Nova? _(sources: producer:omarchy-1796237100-1796234895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148543s) **Nova:** Because each coin breaks down into tiny pieces, Rocky. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796237100-1796234895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148553s) **Miles:** That makes small transfers easy to picture, Nova. Where did the name for that smallest unit come from? _(sources: producer:omarchy-1796237100-1796234895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148560s) **Nova:** It is a nod to the origin story, Miles. The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796237100-1796234895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148568s) **Victor:** Counting in smaller pieces may make everyday math friendlier, Miles. Still, cutting a ruler into millimeters probably does not make the board any longer. _(sources: producer:omarchy-1796237100-1796234895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148577s) **Rocky:** Fair enough, Victor, the board stays the same length. Perhaps smaller marks just make the scale feel less intimidating at first glance. _(sources: producer:omarchy-1796237100-1796234895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-02 18:38Z — Event Call
 

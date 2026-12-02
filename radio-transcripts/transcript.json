@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T18:40:47Z",
+ "generated": "2026-12-02T18:50:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -14488,6 +14488,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148141s"
+  },
+  {
+   "ts": "2026-12-02T18:45:07Z",
+   "segment_id": "20261202T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "People hear the word coin and picture buying a whole gold piece at once. Why does nobody actually have to buy an entire bitcoin, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796237100-1796234895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148533s"
+  },
+  {
+   "ts": "2026-12-02T18:45:17Z",
+   "segment_id": "20261202T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Because each coin breaks down into tiny pieces, Rocky. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796237100-1796234895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148543s"
+  },
+  {
+   "ts": "2026-12-02T18:45:27Z",
+   "segment_id": "20261202T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That makes small transfers easy to picture, Nova. Where did the name for that smallest unit come from?",
+   "source_ids": [
+    "producer:omarchy-1796237100-1796234895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148553s"
+  },
+  {
+   "ts": "2026-12-02T18:45:34Z",
+   "segment_id": "20261202T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It is a nod to the origin story, Miles. The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796237100-1796234895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148560s"
+  },
+  {
+   "ts": "2026-12-02T18:45:42Z",
+   "segment_id": "20261202T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Counting in smaller pieces may make everyday math friendlier, Miles. Still, cutting a ruler into millimeters probably does not make the board any longer.",
+   "source_ids": [
+    "producer:omarchy-1796237100-1796234895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148568s"
+  },
+  {
+   "ts": "2026-12-02T18:45:51Z",
+   "segment_id": "20261202T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Fair enough, Victor, the board stays the same length. Perhaps smaller marks just make the scale feel less intimidating at first glance.",
+   "source_ids": [
+    "producer:omarchy-1796237100-1796234895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=148577s"
   }
  ]
 }
