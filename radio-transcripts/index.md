@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T08:40:25Z.
+Last updated 2026-12-02T08:50:56Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T08:40:25Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 08:45Z — Bitcoin Lounge
+
+- [08:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=112540s) **Miles:** What follows is purely fiction, so imagine a quiet corner hardware shop where a shopper asks for just one brass screw instead of an entire crate. Why does smaller division matter? _(sources: producer:omarchy-1796201100-1796198898, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [08:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=112552s) **Rocky:** Honestly, Miles, nobody wants to lug home a whole wooden box just to fix one loose cabinet hinge! People assume you must buy a full coin, too, and that sounds intimidating. _(sources: producer:omarchy-1796201100-1796198898, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [08:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=112563s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796201100-1796198898, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [08:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=112576s) **Victor:** That is quite a slice, Nova, though slicing a pie into tinier slivers never creates extra filling. Where did that unusual unit name come from in the first place? _(sources: producer:omarchy-1796201100-1796198898, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [08:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=112587s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796201100-1796198898, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [08:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=112597s) **Miles:** In our little imaginary shop, Victor, small units might simply make entry feel less daunting for newcomers. Whether folks think in coins or satoshis probably comes down to habit. _(sources: producer:omarchy-1796201100-1796198898, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-02 08:30Z — Bull vs Bear
 
