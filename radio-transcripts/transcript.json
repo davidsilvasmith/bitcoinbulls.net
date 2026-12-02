@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T23:10:57Z",
+ "generated": "2026-12-02T23:20:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -16031,6 +16031,156 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=163862s"
+  },
+  {
+   "ts": "2026-12-02T23:14:14Z",
+   "segment_id": "20261202T231411Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty eight thousand nine hundred eighty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796253251",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164680s"
+  },
+  {
+   "ts": "2026-12-02T23:14:20Z",
+   "segment_id": "20261202T231411Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are thirty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796253251",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164686s"
+  },
+  {
+   "ts": "2026-12-02T23:14:23Z",
+   "segment_id": "20261202T231411Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796253251",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164689s"
+  },
+  {
+   "ts": "2026-12-02T23:15:13Z",
+   "segment_id": "20261202T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose a lighthouse keeper wants the beacon to sweep at a steady pace even when storms speed up or slow down the gears. How does Bitcoin keep its block rhythm from drifting wildly as miners come and go, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796253300-1796252884",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164739s"
+  },
+  {
+   "ts": "2026-12-02T23:15:25Z",
+   "segment_id": "20261202T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It relies on a built in reset, Miles. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796253300-1796252884",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164751s"
+  },
+  {
+   "ts": "2026-12-02T23:15:35Z",
+   "segment_id": "20261202T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Waiting for that reset sounds like checking a giant metronome, Nova! What exact rhythm is the network trying to hold onto?",
+   "source_ids": [
+    "producer:omarchy-1796253300-1796252884",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164761s"
+  },
+  {
+   "ts": "2026-12-02T23:15:42Z",
+   "segment_id": "20261202T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Here is the target, Rocky. The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796253300-1796252884",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164768s"
+  },
+  {
+   "ts": "2026-12-02T23:15:53Z",
+   "segment_id": "20261202T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "An average is not a stopwatch, Rocky, so individual blocks might still arrive early or late. Over longer stretches, though, that feedback loop could keep issuance from racing ahead when hardware surges.",
+   "source_ids": [
+    "producer:omarchy-1796253300-1796252884",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164779s"
+  },
+  {
+   "ts": "2026-12-02T23:16:05Z",
+   "segment_id": "20261202T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That balance may be why the design holds together, Victor. Without a way to recalibrate, sudden shifts in mining power might throw the whole calendar off track.",
+   "source_ids": [
+    "producer:omarchy-1796253300-1796252884",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164791s"
+  },
+  {
+   "ts": "2026-12-02T23:20:38Z",
+   "segment_id": "20261202T232034Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty eight thousand nine hundred thirty seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796253634",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165064s"
+  },
+  {
+   "ts": "2026-12-02T23:20:43Z",
+   "segment_id": "20261202T232034Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are thirty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796253634",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165069s"
+  },
+  {
+   "ts": "2026-12-02T23:20:46Z",
+   "segment_id": "20261202T232034Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796253634",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165072s"
   }
  ]
 }

@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T23:10:57Z.
+Last updated 2026-12-02T23:20:51Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,27 @@ Last updated 2026-12-02T23:10:57Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 23:20Z — Event Call
+
+- [23:20:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165064s) **Max:** The price just touched the bottom of the chart window at fifty eight thousand nine hundred thirty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796253634, observed:window_low)_
+- [23:20:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165069s) **Victor:** Buys are thirty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796253634, observed:window_low)_
+- [23:20:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=165072s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796253634, observed:window_low)_
+
+## 2026-12-02 23:15Z — Beyond the Price
+
+- [23:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164739s) **Miles:** Suppose a lighthouse keeper wants the beacon to sweep at a steady pace even when storms speed up or slow down the gears. How does Bitcoin keep its block rhythm from drifting wildly as miners come and go, Nova? _(sources: producer:omarchy-1796253300-1796252884, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164751s) **Nova:** It relies on a built in reset, Miles. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796253300-1796252884, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164761s) **Rocky:** Waiting for that reset sounds like checking a giant metronome, Nova! What exact rhythm is the network trying to hold onto? _(sources: producer:omarchy-1796253300-1796252884, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164768s) **Nova:** Here is the target, Rocky. The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796253300-1796252884, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164779s) **Victor:** An average is not a stopwatch, Rocky, so individual blocks might still arrive early or late. Over longer stretches, though, that feedback loop could keep issuance from racing ahead when hardware surges. _(sources: producer:omarchy-1796253300-1796252884, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:16:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164791s) **Max:** That balance may be why the design holds together, Victor. Without a way to recalibrate, sudden shifts in mining power might throw the whole calendar off track. _(sources: producer:omarchy-1796253300-1796252884, evergreen.difficulty.1, evergreen.difficulty.2)_
+
+## 2026-12-02 23:14Z — Event Call
+
+- [23:14:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164680s) **Max:** The price just touched the bottom of the chart window at fifty eight thousand nine hundred eighty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796253251, observed:window_low)_
+- [23:14:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164686s) **Victor:** Buys are thirty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796253251, observed:window_low)_
+- [23:14:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=164689s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796253251, observed:window_low)_
 
 ## 2026-12-02 23:00Z — Event Call
 
