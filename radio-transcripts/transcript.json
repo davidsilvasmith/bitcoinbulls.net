@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T01:30:30Z",
+ "generated": "2026-12-02T01:40:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8111,6 +8111,71 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86452s"
+  },
+  {
+   "ts": "2026-12-02T01:30:37Z",
+   "segment_id": "20261202T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Even the name sounds like courtroom jargon, Nova, yet separating signature data may have helped the network grow while keeping rules tidy. That kind of steady engineering could keep bulls optimistic.",
+   "source_ids": [
+    "producer:omarchy-1796175000-1796173684",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86463s"
+  },
+  {
+   "ts": "2026-12-02T01:30:48Z",
+   "segment_id": "20261202T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Careful, Rocky, technical cleanup does not automatically rewrite user demand. Plenty of protocols ship clever upgrades and still struggle to prove why anyone outside engineering should care.",
+   "source_ids": [
+    "producer:omarchy-1796175000-1796173684",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86474s"
+  },
+  {
+   "ts": "2026-12-02T01:30:59Z",
+   "segment_id": "20261202T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796175000-1796173684",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86485s"
+  },
+  {
+   "ts": "2026-12-02T01:31:07Z",
+   "segment_id": "20261202T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That long gap between upgrades might suggest a cautious culture, where patience matters more than rushing out flashy features every season.",
+   "source_ids": [
+    "producer:omarchy-1796175000-1796173684",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86493s"
+  },
+  {
+   "ts": "2026-12-02T01:31:15Z",
+   "segment_id": "20261202T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Slow and steady might bore the hype crowd, Miles, though at least nobody has to learn a brand new slogan every Tuesday.",
+   "source_ids": [
+    "producer:omarchy-1796175000-1796173684",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86501s"
   }
  ]
 }

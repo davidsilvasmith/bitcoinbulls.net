@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T01:30:30Z.
+Last updated 2026-12-02T01:40:40Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,11 @@ Last updated 2026-12-02T01:30:30Z.
 
 - [01:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86439s) **Miles:** We often hear loud debates about software changes, yet some of the biggest shifts happen without much fanfare at all. Which two quiet upgrades reshaped how bitcoin transactions work? _(sources: producer:omarchy-1796175000-1796173684, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 - [01:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86452s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796175000-1796173684, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [01:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86463s) **Rocky:** Even the name sounds like courtroom jargon, Nova, yet separating signature data may have helped the network grow while keeping rules tidy. That kind of steady engineering could keep bulls optimistic. _(sources: producer:omarchy-1796175000-1796173684, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [01:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86474s) **Victor:** Careful, Rocky, technical cleanup does not automatically rewrite user demand. Plenty of protocols ship clever upgrades and still struggle to prove why anyone outside engineering should care. _(sources: producer:omarchy-1796175000-1796173684, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [01:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86485s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796175000-1796173684, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [01:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86493s) **Miles:** That long gap between upgrades might suggest a cautious culture, where patience matters more than rushing out flashy features every season. _(sources: producer:omarchy-1796175000-1796173684, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [01:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86501s) **Rocky:** Slow and steady might bore the hype crowd, Miles, though at least nobody has to learn a brand new slogan every Tuesday. _(sources: producer:omarchy-1796175000-1796173684, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-02 01:15Z — Beyond the Price
 
