@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T14:40:43Z",
+ "generated": "2026-12-02T15:00:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12984,6 +12984,68 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133290s"
+  },
+  {
+   "ts": "2026-12-02T14:52:10Z",
+   "segment_id": "20261202T145202Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty nine thousand four hundred twenty seven dollars to fifty nine thousand seven hundred thirty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796223122",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=134556s"
+  },
+  {
+   "ts": "2026-12-02T14:52:21Z",
+   "segment_id": "20261202T145202Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796223122",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=134567s"
+  },
+  {
+   "ts": "2026-12-02T14:52:25Z",
+   "segment_id": "20261202T145202Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796223122",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=134571s"
+  },
+  {
+   "ts": "2026-12-02T15:00:08Z",
+   "segment_id": "20261202T150000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Time for a quick check on the board, Rocky. What is our chart showing right now?",
+   "source_ids": [
+    "producer:omarchy-1796223600-1796220496",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135034s"
+  },
+  {
+   "ts": "2026-12-02T15:00:18Z",
+   "segment_id": "20261202T150000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Right as of this moment, Bitcoin on our chart is trading at about fifty nine thousand five hundred twenty one dollars.",
+   "source_ids": [
+    "producer:omarchy-1796223600-1796220496",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135044s"
   }
  ]
 }

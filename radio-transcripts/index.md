@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T14:40:43Z.
+Last updated 2026-12-02T15:00:28Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-02T14:40:43Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 15:00Z — Market Pulse
+
+- [15:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135034s) **Max:** Time for a quick check on the board, Rocky. What is our chart showing right now? _(sources: producer:omarchy-1796223600-1796220496, market.change, market.price)_
+- [15:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=135044s) **Rocky:** Right as of this moment, Bitcoin on our chart is trading at about fifty nine thousand five hundred twenty one dollars. _(sources: producer:omarchy-1796223600-1796220496, market.change, market.price)_
+
+## 2026-12-02 14:52Z — Event Call
+
+- [14:52:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=134556s) **Max:** Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty nine thousand four hundred twenty seven dollars to fifty nine thousand seven hundred thirty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796223122, observed:price_move)_
+- [14:52:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=134567s) **Rocky:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796223122, observed:price_move)_
+- [14:52:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=134571s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796223122, observed:price_move)_
 
 ## 2026-12-02 14:30Z — Bull vs Bear
 
