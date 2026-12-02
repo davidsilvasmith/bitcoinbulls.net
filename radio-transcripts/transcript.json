@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T13:40:28Z",
+ "generated": "2026-12-02T13:51:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12603,6 +12603,120 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=129698s"
+  },
+  {
+   "ts": "2026-12-02T13:45:10Z",
+   "segment_id": "20261202T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "If independent computers race around the clock to add blocks, Nova, why does the network not speed wildly out of control whenever extra machines join?",
+   "source_ids": [
+    "producer:omarchy-1796219100-1796216888",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130536s"
+  },
+  {
+   "ts": "2026-12-02T13:45:20Z",
+   "segment_id": "20261202T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "There is an automatic check built in, Miles, because mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796219100-1796216888",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130546s"
+  },
+  {
+   "ts": "2026-12-02T13:45:29Z",
+   "segment_id": "20261202T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Like a self leveling treadmill that gets steeper when you sprint, Nova! I love the cleverness of it, though I guess it still cannot force every single lap to feel identical.",
+   "source_ids": [
+    "producer:omarchy-1796219100-1796216888",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130555s"
+  },
+  {
+   "ts": "2026-12-02T13:45:38Z",
+   "segment_id": "20261202T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Exactly right, Rocky, because the adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796219100-1796216888",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130564s"
+  },
+  {
+   "ts": "2026-12-02T13:45:47Z",
+   "segment_id": "20261202T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Notice the word average in that target, Rocky. Because finding a block still involves luck, individual gaps might swing much faster or slower even when the two week target holds.",
+   "source_ids": [
+    "producer:omarchy-1796219100-1796216888",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130573s"
+  },
+  {
+   "ts": "2026-12-02T13:45:58Z",
+   "segment_id": "20261202T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That balance may be what makes the rhythm hold up, Victor. No single operator sets the tempo, yet the network keeps nudging itself back toward a steady beat.",
+   "source_ids": [
+    "producer:omarchy-1796219100-1796216888",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130584s"
+  },
+  {
+   "ts": "2026-12-02T13:49:37Z",
+   "segment_id": "20261202T134934Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand seven hundred thirty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796219374",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130803s"
+  },
+  {
+   "ts": "2026-12-02T13:49:43Z",
+   "segment_id": "20261202T134934Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796219374",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130809s"
+  },
+  {
+   "ts": "2026-12-02T13:49:47Z",
+   "segment_id": "20261202T134934Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796219374",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130813s"
   }
  ]
 }

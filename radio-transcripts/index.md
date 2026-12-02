@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T13:40:28Z.
+Last updated 2026-12-02T13:51:00Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-02T13:40:28Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 13:49Z — Event Call
+
+- [13:49:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130803s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand seven hundred thirty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796219374, observed:window_low)_
+- [13:49:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130809s) **Victor:** Buys are forty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796219374, observed:window_low)_
+- [13:49:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130813s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796219374, observed:window_low)_
+
+## 2026-12-02 13:45Z — Bitcoin Lounge
+
+- [13:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130536s) **Miles:** If independent computers race around the clock to add blocks, Nova, why does the network not speed wildly out of control whenever extra machines join? _(sources: producer:omarchy-1796219100-1796216888, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [13:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130546s) **Nova:** There is an automatic check built in, Miles, because mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796219100-1796216888, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [13:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130555s) **Rocky:** Like a self leveling treadmill that gets steeper when you sprint, Nova! I love the cleverness of it, though I guess it still cannot force every single lap to feel identical. _(sources: producer:omarchy-1796219100-1796216888, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [13:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130564s) **Nova:** Exactly right, Rocky, because the adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796219100-1796216888, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [13:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130573s) **Victor:** Notice the word average in that target, Rocky. Because finding a block still involves luck, individual gaps might swing much faster or slower even when the two week target holds. _(sources: producer:omarchy-1796219100-1796216888, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [13:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=130584s) **Max:** That balance may be what makes the rhythm hold up, Victor. No single operator sets the tempo, yet the network keeps nudging itself back toward a steady beat. _(sources: producer:omarchy-1796219100-1796216888, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-02 13:30Z — Bull vs Bear
 
