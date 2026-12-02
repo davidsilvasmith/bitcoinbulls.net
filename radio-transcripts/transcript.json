@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T14:30:36Z",
+ "generated": "2026-12-02T14:40:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -12945,6 +12945,45 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133256s"
+  },
+  {
+   "ts": "2026-12-02T14:30:42Z",
+   "segment_id": "20261202T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Even the name carries a nod to the origin story, Rocky. The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796221800-1796220496",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133268s"
+  },
+  {
+   "ts": "2026-12-02T14:30:54Z",
+   "segment_id": "20261202T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Counting in pennies instead of dollars might feel easier on the eye, Rocky. Still, slicing a pie into tinier slivers does not automatically change what the whole pie is worth.",
+   "source_ids": [
+    "producer:omarchy-1796221800-1796220496",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133280s"
+  },
+  {
+   "ts": "2026-12-02T14:31:04Z",
+   "segment_id": "20261202T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Either way, Victor, it settles the sticker shock debate for today. You can count in tiny pieces without buying the whole vault.",
+   "source_ids": [
+    "producer:omarchy-1796221800-1796220496",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133290s"
   }
  ]
 }

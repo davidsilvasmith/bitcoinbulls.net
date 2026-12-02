@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T14:30:36Z.
+Last updated 2026-12-02T14:40:43Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,9 @@ Last updated 2026-12-02T14:30:36Z.
 - [14:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133236s) **Miles:** People often stare at whole coins and assume the door is shut, Victor. Does owning a sliver of a coin actually work the same way? _(sources: producer:omarchy-1796221800-1796220496, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 - [14:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133246s) **Nova:** The math splits remarkably fine, Miles. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796221800-1796220496, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 - [14:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133256s) **Rocky:** One hundred million pieces per coin means nobody has to swallow the whole pie, Miles! Maybe thinking in smaller units makes participation feel more approachable, though I could be wrong. _(sources: producer:omarchy-1796221800-1796220496, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [14:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133268s) **Nova:** Even the name carries a nod to the origin story, Rocky. The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796221800-1796220496, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [14:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133280s) **Victor:** Counting in pennies instead of dollars might feel easier on the eye, Rocky. Still, slicing a pie into tinier slivers does not automatically change what the whole pie is worth. _(sources: producer:omarchy-1796221800-1796220496, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [14:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=133290s) **Max:** Either way, Victor, it settles the sticker shock debate for today. You can count in tiny pieces without buying the whole vault. _(sources: producer:omarchy-1796221800-1796220496, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-02 14:15Z — Beyond the Price
 
