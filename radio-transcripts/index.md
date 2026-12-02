@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T03:30:26Z.
+Last updated 2026-12-02T03:40:44Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,21 @@ Last updated 2026-12-02T03:30:26Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 03:32Z — Event Call
+
+- [03:32:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93755s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand five hundred seventy five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796182326, observed:window_low)_
+- [03:32:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93760s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796182326, observed:window_low)_
+- [03:32:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93763s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796182326, observed:window_low)_
+
 ## 2026-12-02 03:30Z — Bull vs Bear
 
 - [03:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93635s) **Max:** Most mints print extra notes whenever a committee votes for it, yet one network runs on a strict countdown written in code. How does new bitcoin issuance slow down over time? _(sources: producer:omarchy-1796182200-1796180892, evergreen.halving.1, evergreen.halving.2)_
 - [03:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93644s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796182200-1796180892, evergreen.halving.1, evergreen.halving.2)_
+- [03:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93655s) **Victor:** Where did that issuance schedule start, Nova, and where does the block reward stand after the most recent step down? _(sources: producer:omarchy-1796182200-1796180892, evergreen.halving.1, evergreen.halving.2)_
+- [03:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93663s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796182200-1796180892, evergreen.halving.1, evergreen.halving.2)_
+- [03:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93672s) **Rocky:** Cutting fresh supply on a public calendar might explain why optimists treat each milestone like a big event, Victor. Predictable scarcity could appeal to folks tired of surprise policy shifts. _(sources: producer:omarchy-1796182200-1796180892, evergreen.halving.1, evergreen.halving.2)_
+- [03:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93683s) **Victor:** Still, Rocky, slowing down new issuance only speaks to the supply side of the ledger. Whether buyers show up at the same pace remains an open question, not an automatic rule. _(sources: producer:omarchy-1796182200-1796180892, evergreen.halving.1, evergreen.halving.2)_
+- [03:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93695s) **Miles:** Seems the clock keeps ticking every four years regardless of who is cheering from the sidelines. Code follows its calendar even when people keep arguing over what comes next. _(sources: producer:omarchy-1796182200-1796180892, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-02 03:16Z — Event Call
 

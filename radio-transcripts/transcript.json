@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T03:30:26Z",
+ "generated": "2026-12-02T03:40:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8840,6 +8840,107 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93644s"
+  },
+  {
+   "ts": "2026-12-02T03:30:29Z",
+   "segment_id": "20261202T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Where did that issuance schedule start, Nova, and where does the block reward stand after the most recent step down?",
+   "source_ids": [
+    "producer:omarchy-1796182200-1796180892",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93655s"
+  },
+  {
+   "ts": "2026-12-02T03:30:37Z",
+   "segment_id": "20261202T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796182200-1796180892",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93663s"
+  },
+  {
+   "ts": "2026-12-02T03:30:46Z",
+   "segment_id": "20261202T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Cutting fresh supply on a public calendar might explain why optimists treat each milestone like a big event, Victor. Predictable scarcity could appeal to folks tired of surprise policy shifts.",
+   "source_ids": [
+    "producer:omarchy-1796182200-1796180892",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93672s"
+  },
+  {
+   "ts": "2026-12-02T03:30:57Z",
+   "segment_id": "20261202T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Still, Rocky, slowing down new issuance only speaks to the supply side of the ledger. Whether buyers show up at the same pace remains an open question, not an automatic rule.",
+   "source_ids": [
+    "producer:omarchy-1796182200-1796180892",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93683s"
+  },
+  {
+   "ts": "2026-12-02T03:31:09Z",
+   "segment_id": "20261202T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Seems the clock keeps ticking every four years regardless of who is cheering from the sidelines. Code follows its calendar even when people keep arguing over what comes next.",
+   "source_ids": [
+    "producer:omarchy-1796182200-1796180892",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93695s"
+  },
+  {
+   "ts": "2026-12-02T03:32:09Z",
+   "segment_id": "20261202T033206Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand five hundred seventy five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796182326",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93755s"
+  },
+  {
+   "ts": "2026-12-02T03:32:14Z",
+   "segment_id": "20261202T033206Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796182326",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93760s"
+  },
+  {
+   "ts": "2026-12-02T03:32:17Z",
+   "segment_id": "20261202T033206Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796182326",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93763s"
   }
  ]
 }
