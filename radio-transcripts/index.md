@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T22:10:57Z.
+Last updated 2026-12-02T22:20:36Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T22:10:57Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 22:15Z — Beyond the Price
+
+- [22:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161139s) **Miles:** Suppose a town decided its silver mine would automatically yield less every few seasons, no matter how many miners showed up. How does Bitcoin bake that kind of slowdown into its code, Nova? _(sources: producer:omarchy-1796249700-1796249300, evergreen.halving.1, evergreen.halving.2)_
+- [22:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161151s) **Nova:** It is built right into the block schedule, Miles. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796249700-1796249300, evergreen.halving.1, evergreen.halving.2)_
+- [22:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161161s) **Rocky:** Cutting pay on a strict clock sounds like a tough diet for miners, Nova! Where did that reward start back in the early days, and where does it sit after the latest step down? _(sources: producer:omarchy-1796249700-1796249300, evergreen.halving.1, evergreen.halving.2)_
+- [22:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161171s) **Nova:** Here is the step down, Rocky. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796249700-1796249300, evergreen.halving.1, evergreen.halving.2)_
+- [22:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161184s) **Victor:** Cutting new issuance in half on a clock is neat arithmetic, Rocky, though a smaller flow of fresh coins does not tell us what buyers will want later. Supply schedules only describe one side of the scale. _(sources: producer:omarchy-1796249700-1796249300, evergreen.halving.1, evergreen.halving.2)_
+- [22:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161196s) **Rocky:** True enough, Victor, a tiny slice of cake still needs someone hungry at the table! Even so, knowing the kitchen shrinks the recipe every few years makes the design hard to ignore. _(sources: producer:omarchy-1796249700-1796249300, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-02 22:00Z — Market Pulse
 

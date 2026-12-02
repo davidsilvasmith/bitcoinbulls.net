@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T22:10:57Z",
+ "generated": "2026-12-02T22:20:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -15735,6 +15735,84 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=160263s"
+  },
+  {
+   "ts": "2026-12-02T22:15:13Z",
+   "segment_id": "20261202T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose a town decided its silver mine would automatically yield less every few seasons, no matter how many miners showed up. How does Bitcoin bake that kind of slowdown into its code, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796249700-1796249300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161139s"
+  },
+  {
+   "ts": "2026-12-02T22:15:25Z",
+   "segment_id": "20261202T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It is built right into the block schedule, Miles. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796249700-1796249300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161151s"
+  },
+  {
+   "ts": "2026-12-02T22:15:35Z",
+   "segment_id": "20261202T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Cutting pay on a strict clock sounds like a tough diet for miners, Nova! Where did that reward start back in the early days, and where does it sit after the latest step down?",
+   "source_ids": [
+    "producer:omarchy-1796249700-1796249300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161161s"
+  },
+  {
+   "ts": "2026-12-02T22:15:45Z",
+   "segment_id": "20261202T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Here is the step down, Rocky. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796249700-1796249300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161171s"
+  },
+  {
+   "ts": "2026-12-02T22:15:58Z",
+   "segment_id": "20261202T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Cutting new issuance in half on a clock is neat arithmetic, Rocky, though a smaller flow of fresh coins does not tell us what buyers will want later. Supply schedules only describe one side of the scale.",
+   "source_ids": [
+    "producer:omarchy-1796249700-1796249300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161184s"
+  },
+  {
+   "ts": "2026-12-02T22:16:10Z",
+   "segment_id": "20261202T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "True enough, Victor, a tiny slice of cake still needs someone hungry at the table! Even so, knowing the kitchen shrinks the recipe every few years makes the design hard to ignore.",
+   "source_ids": [
+    "producer:omarchy-1796249700-1796249300",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=161196s"
   }
  ]
 }
