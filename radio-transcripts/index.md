@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T04:10:12Z.
+Last updated 2026-12-02T04:20:13Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-02T04:10:12Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 04:15Z — Beyond the Price
+
+- [04:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96335s) **Rocky:** Picture a drummer trying to hold a steady tempo even as dozens of extra musicians suddenly crowd onto the stage. How does Bitcoin stop new blocks from racing ahead? _(sources: producer:omarchy-1796184900-1796184500, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [04:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96345s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796184900-1796184500, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [04:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96352s) **Miles:** Every two weeks sounds patient, Nova. What target pace is that puzzle adjustment actually chasing? _(sources: producer:omarchy-1796184900-1796184500, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [04:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96359s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796184900-1796184500, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [04:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96367s) **Victor:** Notice the word average, Miles. A single block could still arrive in seconds or linger much longer, since finding the right hash remains a guessing game. _(sources: producer:omarchy-1796184900-1796184500, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [04:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96377s) **Rocky:** So the metronome might wobble on any given beat, Victor, yet over two weeks the band still finds the pocket. _(sources: producer:omarchy-1796184900-1796184500, evergreen.difficulty.1, evergreen.difficulty.2)_
+
+## 2026-12-02 04:10Z — Event Call
+
+- [04:10:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96064s) **Max:** The price just reached the top of the chart window at fifty nine thousand nine hundred sixteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796184634, observed:window_high)_
+- [04:10:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96069s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796184634, observed:window_high)_
+- [04:10:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=96072s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796184634, observed:window_high)_
 
 ## 2026-12-02 04:00Z — Market Pulse
 
