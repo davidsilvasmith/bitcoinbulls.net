@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T16:10:16Z",
+ "generated": "2026-12-02T16:20:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -13502,6 +13502,84 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139149s"
+  },
+  {
+   "ts": "2026-12-02T16:15:13Z",
+   "segment_id": "20261202T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Imagine dropping a short paper into a quiet discussion group and stepping back. Who published that blueprint, Nova, and when did it appear?",
+   "source_ids": [
+    "producer:omarchy-1796228100-1796227683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139539s"
+  },
+  {
+   "ts": "2026-12-02T16:15:25Z",
+   "segment_id": "20261202T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Here is what the archive shows, Max. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796228100-1796227683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139551s"
+  },
+  {
+   "ts": "2026-12-02T16:15:34Z",
+   "segment_id": "20261202T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Putting a name on a file is one thing, Nova. Where did it actually appear, and what kind of system did it propose?",
+   "source_ids": [
+    "producer:omarchy-1796228100-1796227683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139560s"
+  },
+  {
+   "ts": "2026-12-02T16:15:44Z",
+   "segment_id": "20261202T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It went straight to specialists, Victor. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796228100-1796227683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139570s"
+  },
+  {
+   "ts": "2026-12-02T16:15:54Z",
+   "segment_id": "20261202T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Sending an ambitious idea to skeptics first takes nerve, Victor. Maybe a cryptography list was the toughest room available, so any glaring flaw might show up fast.",
+   "source_ids": [
+    "producer:omarchy-1796228100-1796227683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139580s"
+  },
+  {
+   "ts": "2026-12-02T16:16:05Z",
+   "segment_id": "20261202T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Keeping a brief paper focused on mechanics rather than hype may have helped, Rocky. Sharing a concise design with careful readers might let the math speak for itself.",
+   "source_ids": [
+    "producer:omarchy-1796228100-1796227683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139591s"
   }
  ]
 }

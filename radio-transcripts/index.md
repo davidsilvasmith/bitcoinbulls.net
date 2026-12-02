@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T16:10:16Z.
+Last updated 2026-12-02T16:20:32Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T16:10:16Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 16:15Z — Beyond the Price
+
+- [16:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139539s) **Max:** Imagine dropping a short paper into a quiet discussion group and stepping back. Who published that blueprint, Nova, and when did it appear? _(sources: producer:omarchy-1796228100-1796227683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139551s) **Nova:** Here is what the archive shows, Max. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796228100-1796227683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139560s) **Victor:** Putting a name on a file is one thing, Nova. Where did it actually appear, and what kind of system did it propose? _(sources: producer:omarchy-1796228100-1796227683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139570s) **Nova:** It went straight to specialists, Victor. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796228100-1796227683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139580s) **Rocky:** Sending an ambitious idea to skeptics first takes nerve, Victor. Maybe a cryptography list was the toughest room available, so any glaring flaw might show up fast. _(sources: producer:omarchy-1796228100-1796227683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:16:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=139591s) **Miles:** Keeping a brief paper focused on mechanics rather than hype may have helped, Rocky. Sharing a concise design with careful readers might let the math speak for itself. _(sources: producer:omarchy-1796228100-1796227683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-02 16:08Z — Event Call
 
