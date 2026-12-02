@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T02:20:16Z.
+Last updated 2026-12-02T02:30:41Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-02T02:20:16Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 02:30Z — Bull vs Bear
+
+- [02:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90035s) **Max:** Most big tech launches arrive with billboards and press tours, not a quiet post to a niche mailing list. When did Bitcoin's blueprint first appear? _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [02:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90043s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [02:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90052s) **Rocky:** Launching on Halloween might have looked like a spooky riddle to outsiders, Nova, yet bulls may read that modest debut as proof an idea can spread on design alone. _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [02:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=90061s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796178600-1796177296, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-02 02:15Z — Beyond the Price
 
