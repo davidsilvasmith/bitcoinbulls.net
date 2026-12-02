@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T03:20:28Z.
+Last updated 2026-12-02T03:30:26Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,11 @@ Last updated 2026-12-02T03:20:28Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 03:30Z — Bull vs Bear
+
+- [03:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93635s) **Max:** Most mints print extra notes whenever a committee votes for it, yet one network runs on a strict countdown written in code. How does new bitcoin issuance slow down over time? _(sources: producer:omarchy-1796182200-1796180892, evergreen.halving.1, evergreen.halving.2)_
+- [03:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=93644s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796182200-1796180892, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-02 03:16Z — Event Call
 
