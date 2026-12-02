@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T04:30:54Z.
+Last updated 2026-12-02T04:41:00Z.
 
 ## Sources and Credits
 
@@ -16,6 +16,12 @@ Last updated 2026-12-02T04:30:54Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 04:35Z — Event Call
+
+- [04:35:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97554s) **Max:** The price just reached the top of the chart window at sixty thousand one hundred eighty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796186123, observed:window_high)_
+- [04:35:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97560s) **Rocky:** Buys are sixty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796186123, observed:window_high)_
+- [04:35:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97564s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796186123, observed:window_high)_
+
 ## 2026-12-02 04:30Z — Bull vs Bear
 
 - [04:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97236s) **Miles:** Walk into a corner store for a loaf of bread and nobody hands over a whole bar of gold. How small can one slice of a bitcoin actually get? _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
@@ -23,6 +29,7 @@ Last updated 2026-12-02T04:30:54Z.
 - [04:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97253s) **Rocky:** Counting in tiny pieces might change how newcomers think, Miles. Instead of staring at one whole coin, someone could just picture stacking small units over time. _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 - [04:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97263s) **Victor:** Dividing a pie into smaller slices never creates more pie, Rocky. A smaller unit may look friendlier on paper, though that alone does not settle what it is worth. _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 - [04:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97273s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=97284s) **Rocky:** Fair point on the pie math, Victor. Still, having a unit named after the mysterious founder sounds much catchier than asking for zero point zero zero zero one. _(sources: producer:omarchy-1796185800-1796184500, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-02 04:21Z — Event Call
 
