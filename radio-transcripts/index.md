@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T03:50:53Z.
+Last updated 2026-12-02T04:10:12Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-02T03:50:53Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 04:00Z — Market Pulse
+
+- [04:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=95440s) **Max:** Before we hand back to the music, where does our chart stand as of this moment? _(sources: producer:omarchy-1796184000-1796180892, market.change, market.price)_
+- [04:00:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=95447s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty nine thousand seven hundred seventy one dollars. _(sources: producer:omarchy-1796184000-1796180892, market.change, market.price)_
+- [04:00:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=95453s) **Victor:** Across the displayed window the rate is up zero point two nine percent. _(sources: producer:omarchy-1796184000-1796180892, market.change, market.price)_
+- [04:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=95460s) **Miles:** A slight green tilt right now, though a brief live glance never tells us where traders step next. _(sources: producer:omarchy-1796184000-1796180892, market.change, market.price)_
+- [04:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=95466s) **Rocky:** Calm enough on the screen that Victor does not even have to reach for his calculator. _(sources: producer:omarchy-1796184000-1796180892, market.change, market.price)_
 
 ## 2026-12-02 03:45Z — Bitcoin Lounge
 
