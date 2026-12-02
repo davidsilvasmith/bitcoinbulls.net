@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T17:10:40Z",
+ "generated": "2026-12-02T17:20:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -13974,6 +13974,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=142831s"
+  },
+  {
+   "ts": "2026-12-02T17:15:10Z",
+   "segment_id": "20261202T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine paying a debt with something nobody in the room can lift. How did people actually trade with giant rocks, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796231700-1796231284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143136s"
+  },
+  {
+   "ts": "2026-12-02T17:15:22Z",
+   "segment_id": "20261202T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "History gives us a clear example, Miles. On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796231700-1796231284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143148s"
+  },
+  {
+   "ts": "2026-12-02T17:15:32Z",
+   "segment_id": "20261202T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, Nova, if a stone disc sits in a field like a monument, how does anyone hand it over without hiring a whole crew?",
+   "source_ids": [
+    "producer:omarchy-1796231700-1796231284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143158s"
+  },
+  {
+   "ts": "2026-12-02T17:15:42Z",
+   "segment_id": "20261202T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "They did not haul the rock at all, Rocky. Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796231700-1796231284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143168s"
+  },
+  {
+   "ts": "2026-12-02T17:15:51Z",
+   "segment_id": "20261202T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "So the stone itself was just a marker while memory did the real accounting, Nova. Maybe shared local agreement mattered more than physical possession.",
+   "source_ids": [
+    "producer:omarchy-1796231700-1796231284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143177s"
+  },
+  {
+   "ts": "2026-12-02T17:16:02Z",
+   "segment_id": "20261202T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That is a helpful way to think about it, Victor. Perhaps money can work whenever a whole community agrees on who owns what, even without moving anything.",
+   "source_ids": [
+    "producer:omarchy-1796231700-1796231284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143188s"
   }
  ]
 }

@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T17:10:40Z.
+Last updated 2026-12-02T17:20:32Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T17:10:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 17:15Z — Beyond the Price
+
+- [17:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143136s) **Miles:** Imagine paying a debt with something nobody in the room can lift. How did people actually trade with giant rocks, Nova? _(sources: producer:omarchy-1796231700-1796231284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [17:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143148s) **Nova:** History gives us a clear example, Miles. On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796231700-1796231284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [17:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143158s) **Rocky:** Wait, Nova, if a stone disc sits in a field like a monument, how does anyone hand it over without hiring a whole crew? _(sources: producer:omarchy-1796231700-1796231284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [17:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143168s) **Nova:** They did not haul the rock at all, Rocky. Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796231700-1796231284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [17:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143177s) **Victor:** So the stone itself was just a marker while memory did the real accounting, Nova. Maybe shared local agreement mattered more than physical possession. _(sources: producer:omarchy-1796231700-1796231284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [17:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=143188s) **Miles:** That is a helpful way to think about it, Victor. Perhaps money can work whenever a whole community agrees on who owns what, even without moving anything. _(sources: producer:omarchy-1796231700-1796231284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-02 17:09Z — Event Call
 
