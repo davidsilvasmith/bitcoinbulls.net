@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T12:20:26Z.
+Last updated 2026-12-02T12:30:37Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,19 @@ Last updated 2026-12-02T12:20:26Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 12:30Z — Bull vs Bear
+
+- [12:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126036s) **Max:** Imagine keeping an old dinner receipt that turns into folklore. Why does one early pizza order still spark debate among observers, Nova? _(sources: producer:omarchy-1796214600-1796213299, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [12:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126044s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796214600-1796213299, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [12:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126053s) **Rocky:** Wait, Nova, that sounds wild until you ask what a brand new network is worth if nobody ever spends it. Maybe someone had to prove those coins could actually buy dinner. _(sources: producer:omarchy-1796214600-1796213299, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [12:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=126062s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796214600-1796213299, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+
+## 2026-12-02 12:21Z — Event Call
+
+- [12:21:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125503s) **Max:** The price just reached the top of the chart window at sixty thousand eighty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796214073, observed:window_high)_
+- [12:21:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125508s) **Rocky:** Buys are seventy percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796214073, observed:window_high)_
+- [12:21:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=125511s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796214073, observed:window_high)_
 
 ## 2026-12-02 12:15Z — Beyond the Price
 
