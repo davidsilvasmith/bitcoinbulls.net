@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T00:40:53Z",
+ "generated": "2026-12-02T00:50:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7828,6 +7828,84 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=82885s"
+  },
+  {
+   "ts": "2026-12-02T00:45:11Z",
+   "segment_id": "20261202T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Imagine a fictional waiting room at a small railway station where travelers hope to claim a seat on the next departure. What happens when more riders arrive than seats exist?",
+   "source_ids": [
+    "producer:omarchy-1796172300-1796170084",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83737s"
+  },
+  {
+   "ts": "2026-12-02T00:45:22Z",
+   "segment_id": "20261202T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796172300-1796170084",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83748s"
+  },
+  {
+   "ts": "2026-12-02T00:45:33Z",
+   "segment_id": "20261202T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In our imaginary waiting room, the conductor runs a quiet auction for each spot, so folks in a rush might offer more while patient riders could simply keep reading their paper.",
+   "source_ids": [
+    "producer:omarchy-1796172300-1796170084",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83759s"
+  },
+  {
+   "ts": "2026-12-02T00:45:42Z",
+   "segment_id": "20261202T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796172300-1796170084",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83768s"
+  },
+  {
+   "ts": "2026-12-02T00:45:51Z",
+   "segment_id": "20261202T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Notice that space matters just as much as the bid itself, Rocky. In this fictional lobby, someone carrying bulky luggage takes up room that might fit several lighter passengers.",
+   "source_ids": [
+    "producer:omarchy-1796172300-1796170084",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83777s"
+  },
+  {
+   "ts": "2026-12-02T00:46:02Z",
+   "segment_id": "20261202T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And that is why packing light in an imaginary queue can be just as clever as flashing a bigger tip at the ticket window.",
+   "source_ids": [
+    "producer:omarchy-1796172300-1796170084",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83788s"
   }
  ]
 }

@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T00:40:53Z.
+Last updated 2026-12-02T00:50:10Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T00:40:53Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 00:45Z — Bitcoin Lounge
+
+- [00:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83737s) **Miles:** Imagine a fictional waiting room at a small railway station where travelers hope to claim a seat on the next departure. What happens when more riders arrive than seats exist? _(sources: producer:omarchy-1796172300-1796170084, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83748s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796172300-1796170084, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83759s) **Rocky:** In our imaginary waiting room, the conductor runs a quiet auction for each spot, so folks in a rush might offer more while patient riders could simply keep reading their paper. _(sources: producer:omarchy-1796172300-1796170084, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83768s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796172300-1796170084, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83777s) **Victor:** Notice that space matters just as much as the bid itself, Rocky. In this fictional lobby, someone carrying bulky luggage takes up room that might fit several lighter passengers. _(sources: producer:omarchy-1796172300-1796170084, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=83788s) **Miles:** And that is why packing light in an imaginary queue can be just as clever as flashing a bigger tip at the ticket window. _(sources: producer:omarchy-1796172300-1796170084, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-02 00:30Z — Bull vs Bear
 
