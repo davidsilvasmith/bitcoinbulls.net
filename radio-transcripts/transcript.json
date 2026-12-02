@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T02:10:28Z",
+ "generated": "2026-12-02T02:20:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8355,6 +8355,120 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88267s"
+  },
+  {
+   "ts": "2026-12-02T02:10:30Z",
+   "segment_id": "20261202T021026Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand five hundred fifty three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796177426",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88856s"
+  },
+  {
+   "ts": "2026-12-02T02:10:34Z",
+   "segment_id": "20261202T021026Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796177426",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88860s"
+  },
+  {
+   "ts": "2026-12-02T02:10:38Z",
+   "segment_id": "20261202T021026Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796177426",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88864s"
+  },
+  {
+   "ts": "2026-12-02T02:15:11Z",
+   "segment_id": "20261202T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose someone hands you a coat check ticket from a theater across town and says it is just as warm as your winter parka. What are you actually holding when a token travels onto a different chain?",
+   "source_ids": [
+    "producer:omarchy-1796177700-1796177296",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89137s"
+  },
+  {
+   "ts": "2026-12-02T02:15:23Z",
+   "segment_id": "20261202T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796177700-1796177296",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89149s"
+  },
+  {
+   "ts": "2026-12-02T02:15:32Z",
+   "segment_id": "20261202T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Think of it like a passport stamp letting value visit another neighborhood, Nova. People might use it because they want apps on another chain without leaving bitcoin exposure behind.",
+   "source_ids": [
+    "producer:omarchy-1796177700-1796177296",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89158s"
+  },
+  {
+   "ts": "2026-12-02T02:15:42Z",
+   "segment_id": "20261202T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Hold on, Rocky, a coat check ticket is only as good as the clerk behind the counter. If that second chain or the vault holding the original coins stumbles, the promise could look shaky.",
+   "source_ids": [
+    "producer:omarchy-1796177700-1796177296",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89168s"
+  },
+  {
+   "ts": "2026-12-02T02:15:53Z",
+   "segment_id": "20261202T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796177700-1796177296",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89179s"
+  },
+  {
+   "ts": "2026-12-02T02:16:02Z",
+   "segment_id": "20261202T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Good thing nobody asks a coat check clerk to explain smart contracts in the lobby, Victor. Still, remembering who holds the spare key makes the whole trip clearer.",
+   "source_ids": [
+    "producer:omarchy-1796177700-1796177296",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89188s"
   }
  ]
 }

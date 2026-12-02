@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T02:10:28Z.
+Last updated 2026-12-02T02:20:16Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-02T02:10:28Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 02:15Z — Beyond the Price
+
+- [02:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89137s) **Miles:** Suppose someone hands you a coat check ticket from a theater across town and says it is just as warm as your winter parka. What are you actually holding when a token travels onto a different chain? _(sources: producer:omarchy-1796177700-1796177296, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89149s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796177700-1796177296, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89158s) **Rocky:** Think of it like a passport stamp letting value visit another neighborhood, Nova. People might use it because they want apps on another chain without leaving bitcoin exposure behind. _(sources: producer:omarchy-1796177700-1796177296, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89168s) **Victor:** Hold on, Rocky, a coat check ticket is only as good as the clerk behind the counter. If that second chain or the vault holding the original coins stumbles, the promise could look shaky. _(sources: producer:omarchy-1796177700-1796177296, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89179s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796177700-1796177296, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=89188s) **Miles:** Good thing nobody asks a coat check clerk to explain smart contracts in the lobby, Victor. Still, remembering who holds the spare key makes the whole trip clearer. _(sources: producer:omarchy-1796177700-1796177296, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+
+## 2026-12-02 02:10Z — Event Call
+
+- [02:10:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88856s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand five hundred fifty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796177426, observed:window_low)_
+- [02:10:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88860s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796177426, observed:window_low)_
+- [02:10:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88864s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796177426, observed:window_low)_
 
 ## 2026-12-02 02:00Z — Market Pulse
 
