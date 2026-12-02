@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T22:31:04Z.
+Last updated 2026-12-02T22:40:37Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,7 @@ Last updated 2026-12-02T22:31:04Z.
 - [22:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162056s) **Rocky:** Wait a second, Nova, nobody is slipping a boulder into a coin purse! If those discs stayed parked on the ground, how did anyone actually spend one? _(sources: producer:omarchy-1796250600-1796249300, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 - [22:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162066s) **Nova:** They did not have to lift them, Rocky. Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796250600-1796249300, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 - [22:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162078s) **Victor:** Shared memory works smoothly in a small community where neighbors know every stone, Rocky. Yet relying on oral agreement might break down fast once strangers enter the trade and nobody agrees on the ledger. _(sources: producer:omarchy-1796250600-1796249300, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [22:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162093s) **Miles:** Perhaps that is why the story endures, Victor. Whether carved in limestone or recorded in software, money may depend less on what you hold in your hand than on who agrees it is yours. _(sources: producer:omarchy-1796250600-1796249300, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-02 22:15Z — Beyond the Price
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T22:31:04Z",
+ "generated": "2026-12-02T22:40:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -15878,6 +15878,19 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162078s"
+  },
+  {
+   "ts": "2026-12-02T22:31:07Z",
+   "segment_id": "20261202T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Perhaps that is why the story endures, Victor. Whether carved in limestone or recorded in software, money may depend less on what you hold in your hand than on who agrees it is yours.",
+   "source_ids": [
+    "producer:omarchy-1796250600-1796249300",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162093s"
   }
  ]
 }
