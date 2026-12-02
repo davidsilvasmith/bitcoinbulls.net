@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T12:50:22Z.
+Last updated 2026-12-02T13:00:59Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,19 @@ Last updated 2026-12-02T12:50:22Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 13:00Z — Event Call
+
+- [13:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=127868s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand eight hundred seventy three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796216434, observed:window_low)_
+- [13:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=127874s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796216434, observed:window_low)_
+- [13:00:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=127877s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796216434, observed:window_low)_
+
+## 2026-12-02 13:00Z — Market Pulse
+
+- [13:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=127834s) **Max:** Before the next record spins, Rocky, where does our live chart stand right now? _(sources: producer:omarchy-1796216400-1796213299, market.change, market.price)_
+- [13:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=127843s) **Rocky:** Bitcoin on our chart is trading at about fifty nine thousand nine hundred eighty six dollars as of this moment. _(sources: producer:omarchy-1796216400-1796213299, market.change, market.price)_
+- [13:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=127852s) **Victor:** As of this moment, across the displayed window the rate is up zero point five one percent. _(sources: producer:omarchy-1796216400-1796213299, market.change, market.price)_
+- [13:00:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=127861s) **Miles:** Quick check complete, Victor, and nothing added beyond the live board. Back to the music. _(sources: producer:omarchy-1796216400-1796213299, market.change, market.price)_
 
 ## 2026-12-02 12:45Z — Bitcoin Lounge
 
