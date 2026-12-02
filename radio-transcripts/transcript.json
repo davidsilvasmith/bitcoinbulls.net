@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T07:00:30Z",
+ "generated": "2026-12-02T07:10:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -10269,6 +10269,68 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=106248s"
+  },
+  {
+   "ts": "2026-12-02T07:00:32Z",
+   "segment_id": "20261202T070000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Barely a ripple on the screen, though calm readings never tell us which way the next swing might lean.",
+   "source_ids": [
+    "producer:omarchy-1796194800-1796191685",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=106258s"
+  },
+  {
+   "ts": "2026-12-02T07:00:39Z",
+   "segment_id": "20261202T070000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Fair enough, Miles, even Victor can hardly complain about a move that quiet.",
+   "source_ids": [
+    "producer:omarchy-1796194800-1796191685",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=106265s"
+  },
+  {
+   "ts": "2026-12-02T07:09:42Z",
+   "segment_id": "20261202T070936Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand six hundred eighty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796195376",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=106808s"
+  },
+  {
+   "ts": "2026-12-02T07:09:47Z",
+   "segment_id": "20261202T070936Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796195376",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=106813s"
+  },
+  {
+   "ts": "2026-12-02T07:09:52Z",
+   "segment_id": "20261202T070936Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796195376",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=106818s"
   }
  ]
 }
