@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T05:50:17Z",
+ "generated": "2026-12-02T06:00:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -9895,6 +9895,71 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=101909s"
+  },
+  {
+   "ts": "2026-12-02T06:00:07Z",
+   "segment_id": "20261202T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before we wrap this hour, let us glance at the live board. Where does the market sit right now?",
+   "source_ids": [
+    "producer:omarchy-1796191200-1796188091",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102633s"
+  },
+  {
+   "ts": "2026-12-02T06:00:15Z",
+   "segment_id": "20261202T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about sixty thousand seventy dollars.",
+   "source_ids": [
+    "producer:omarchy-1796191200-1796188091",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102641s"
+  },
+  {
+   "ts": "2026-12-02T06:00:22Z",
+   "segment_id": "20261202T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is up zero point three two percent.",
+   "source_ids": [
+    "producer:omarchy-1796191200-1796188091",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102648s"
+  },
+  {
+   "ts": "2026-12-02T06:00:29Z",
+   "segment_id": "20261202T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "A modest green reading for now, though a calm snapshot never promises where the next trade leans.",
+   "source_ids": [
+    "producer:omarchy-1796191200-1796188091",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102655s"
+  },
+  {
+   "ts": "2026-12-02T06:00:35Z",
+   "segment_id": "20261202T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "At least this gentle bounce keeps Victor from frowning at his ledger for a minute.",
+   "source_ids": [
+    "producer:omarchy-1796191200-1796188091",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102661s"
   }
  ]
 }

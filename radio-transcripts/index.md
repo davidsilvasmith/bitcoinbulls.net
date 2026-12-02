@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T05:50:17Z.
+Last updated 2026-12-02T06:00:40Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-02T05:50:17Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 06:00Z — Market Pulse
+
+- [06:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102633s) **Max:** Before we wrap this hour, let us glance at the live board. Where does the market sit right now? _(sources: producer:omarchy-1796191200-1796188091, market.change, market.price)_
+- [06:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102641s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about sixty thousand seventy dollars. _(sources: producer:omarchy-1796191200-1796188091, market.change, market.price)_
+- [06:00:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102648s) **Victor:** Across the displayed window the rate is up zero point three two percent. _(sources: producer:omarchy-1796191200-1796188091, market.change, market.price)_
+- [06:00:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102655s) **Miles:** A modest green reading for now, though a calm snapshot never promises where the next trade leans. _(sources: producer:omarchy-1796191200-1796188091, market.change, market.price)_
+- [06:00:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=102661s) **Rocky:** At least this gentle bounce keeps Victor from frowning at his ledger for a minute. _(sources: producer:omarchy-1796191200-1796188091, market.change, market.price)_
 
 ## 2026-12-02 05:47Z — Event Call
 
