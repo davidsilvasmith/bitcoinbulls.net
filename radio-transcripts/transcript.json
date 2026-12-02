@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T01:20:19Z",
+ "generated": "2026-12-02T01:30:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8085,6 +8085,32 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=85582s"
+  },
+  {
+   "ts": "2026-12-02T01:30:13Z",
+   "segment_id": "20261202T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "We often hear loud debates about software changes, yet some of the biggest shifts happen without much fanfare at all. Which two quiet upgrades reshaped how bitcoin transactions work?",
+   "source_ids": [
+    "producer:omarchy-1796175000-1796173684",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86439s"
+  },
+  {
+   "ts": "2026-12-02T01:30:26Z",
+   "segment_id": "20261202T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796175000-1796173684",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86452s"
   }
  ]
 }
