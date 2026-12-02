@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T06:40:40Z",
+ "generated": "2026-12-02T06:50:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -10152,6 +10152,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=104802s"
+  },
+  {
+   "ts": "2026-12-02T06:45:10Z",
+   "segment_id": "20261202T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Builders sometimes tuck a folded newspaper behind a cornerstone so future visitors know when the work began. Did Bitcoin's earliest block leave a similar clue?",
+   "source_ids": [
+    "producer:omarchy-1796193900-1796191685",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105336s"
+  },
+  {
+   "ts": "2026-12-02T06:45:19Z",
+   "segment_id": "20261202T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796193900-1796191685",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105345s"
+  },
+  {
+   "ts": "2026-12-02T06:45:25Z",
+   "segment_id": "20261202T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "January sets the calendar date, Nova. What exact message did that first block carry inside its coinbase field?",
+   "source_ids": [
+    "producer:omarchy-1796193900-1796191685",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105351s"
+  },
+  {
+   "ts": "2026-12-02T06:45:31Z",
+   "segment_id": "20261202T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796193900-1796191685",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105357s"
+  },
+  {
+   "ts": "2026-12-02T06:45:41Z",
+   "segment_id": "20261202T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Skeptics might view that quote simply as proof the block did not exist before that morning's paper, Miles. Still, others could easily read it as sharp commentary on bank rescues.",
+   "source_ids": [
+    "producer:omarchy-1796193900-1796191685",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105367s"
+  },
+  {
+   "ts": "2026-12-02T06:45:53Z",
+   "segment_id": "20261202T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Either way, Victor, tucking front page news inside the opening block makes for a memorable debut. Maybe both the timestamp and the nudge were part of the point.",
+   "source_ids": [
+    "producer:omarchy-1796193900-1796191685",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105379s"
   }
  ]
 }

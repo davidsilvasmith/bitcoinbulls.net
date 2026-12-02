@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T06:40:40Z.
+Last updated 2026-12-02T06:50:45Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T06:40:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 06:45Z — Bitcoin Lounge
+
+- [06:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105336s) **Miles:** Builders sometimes tuck a folded newspaper behind a cornerstone so future visitors know when the work began. Did Bitcoin's earliest block leave a similar clue? _(sources: producer:omarchy-1796193900-1796191685, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105345s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796193900-1796191685, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105351s) **Max:** January sets the calendar date, Nova. What exact message did that first block carry inside its coinbase field? _(sources: producer:omarchy-1796193900-1796191685, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105357s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796193900-1796191685, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105367s) **Victor:** Skeptics might view that quote simply as proof the block did not exist before that morning's paper, Miles. Still, others could easily read it as sharp commentary on bank rescues. _(sources: producer:omarchy-1796193900-1796191685, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:45:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=105379s) **Rocky:** Either way, Victor, tucking front page news inside the opening block makes for a memorable debut. Maybe both the timestamp and the nudge were part of the point. _(sources: producer:omarchy-1796193900-1796191685, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-02 06:36Z — Event Call
 
