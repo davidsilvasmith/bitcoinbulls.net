@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T05:00:39Z.
+Last updated 2026-12-02T05:20:59Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T05:00:39Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 05:15Z — Beyond the Price
+
+- [05:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99938s) **Miles:** Imagine a busy ferry lounge where dozens of travelers want onto the next boat, yet deck space is tight. Where do pending bitcoin payments wait before boarding a block? _(sources: producer:omarchy-1796188500-1796188091, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99948s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796188500-1796188091, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99957s) **Victor:** A waiting pool sounds polite enough, Nova, until everyone wants to cross at once. How does a miner decide who gets a seat first? _(sources: producer:omarchy-1796188500-1796188091, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99965s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796188500-1796188091, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99973s) **Rocky:** So it works a bit like bidding for a spot when the ferry is nearly full, Victor. Still, nobody knows ahead of time how eager the rest of the crowd might be. _(sources: producer:omarchy-1796188500-1796188091, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=99984s) **Victor:** Notice it is fee per unit of space, Rocky, not just raw size. A bulky transaction might need a bigger offer, though quiet hours could clear both quickly. _(sources: producer:omarchy-1796188500-1796188091, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-02 05:00Z — Market Pulse
 
