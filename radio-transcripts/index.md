@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-01T23:50:36Z.
+Last updated 2026-12-02T00:00:59Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-01T23:50:36Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 00:00Z — Market Pulse
+
+- [00:00:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81037s) **Max:** Before we sign off this hour, where does the chart sit as of this moment? _(sources: producer:omarchy-1796169600-1796166497, market.change, market.price)_
+- [00:00:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81046s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty nine thousand seven hundred four dollars. _(sources: producer:omarchy-1796169600-1796166497, market.change, market.price)_
+- [00:00:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81053s) **Victor:** Across the displayed window the rate is down zero point seven nine percent. _(sources: producer:omarchy-1796169600-1796166497, market.change, market.price)_
+- [00:00:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81061s) **Miles:** That pullback keeps things tilted lower right now, though a brief window snapshot never settles the broader mood. _(sources: producer:omarchy-1796169600-1796166497, market.change, market.price)_
+- [00:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81068s) **Victor:** At least the numbers on the board are clear enough without needing a magnifying glass, Miles. _(sources: producer:omarchy-1796169600-1796166497, market.change, market.price)_
 
 ## 2026-12-01 23:45Z — Bitcoin Lounge
 

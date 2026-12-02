@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-01T23:50:36Z",
+ "generated": "2026-12-02T00:00:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -7571,6 +7571,71 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=80170s"
+  },
+  {
+   "ts": "2026-12-02T00:00:11Z",
+   "segment_id": "20261202T000000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before we sign off this hour, where does the chart sit as of this moment?",
+   "source_ids": [
+    "producer:omarchy-1796169600-1796166497",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81037s"
+  },
+  {
+   "ts": "2026-12-02T00:00:20Z",
+   "segment_id": "20261202T000000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about fifty nine thousand seven hundred four dollars.",
+   "source_ids": [
+    "producer:omarchy-1796169600-1796166497",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81046s"
+  },
+  {
+   "ts": "2026-12-02T00:00:27Z",
+   "segment_id": "20261202T000000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is down zero point seven nine percent.",
+   "source_ids": [
+    "producer:omarchy-1796169600-1796166497",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81053s"
+  },
+  {
+   "ts": "2026-12-02T00:00:35Z",
+   "segment_id": "20261202T000000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "That pullback keeps things tilted lower right now, though a brief window snapshot never settles the broader mood.",
+   "source_ids": [
+    "producer:omarchy-1796169600-1796166497",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81061s"
+  },
+  {
+   "ts": "2026-12-02T00:00:42Z",
+   "segment_id": "20261202T000000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "At least the numbers on the board are clear enough without needing a magnifying glass, Miles.",
+   "source_ids": [
+    "producer:omarchy-1796169600-1796166497",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=81068s"
   }
  ]
 }
