@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T09:31:00Z.
+Last updated 2026-12-02T09:40:55Z.
 
 ## Sources and Credits
 
@@ -16,6 +16,12 @@ Last updated 2026-12-02T09:31:00Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 09:38Z — Event Call
+
+- [09:38:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115753s) **Miles:** The price just touched the bottom of the chart window at fifty nine thousand seven hundred forty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796204321, observed:window_low)_
+- [09:38:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115759s) **Victor:** Buys are thirty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796204321, observed:window_low)_
+- [09:38:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115763s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796204321, observed:window_low)_
+
 ## 2026-12-02 09:30Z — Bull vs Bear
 
 - [09:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115240s) **Max:** Nova, welcome to the interview chair. Many newcomers picture a bitcoin payment landing instantaneously, yet there is a waiting area before settlement. Where do pending transfers sit first? _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
@@ -23,6 +29,7 @@ Last updated 2026-12-02T09:31:00Z.
 - [09:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115258s) **Max:** So everyone sits in the same lobby, Nova, waiting for the next block to open its doors. How does a miner decide who gets a seat when space is tight? _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 - [09:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115264s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 - [09:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115275s) **Victor:** Notice the arithmetic there, Max, because it is not just the raw fee amount that matters, it seems to be the fee relative to data size. A compact entry might outbid a sprawling one without spending more total coins. _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [09:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115290s) **Rocky:** Right, Victor, it feels a bit like bidding for legroom on a packed flight, though nobody can predict how crowded the next round gets. Paying more might speed up confirmation, or maybe traffic clears on its own. _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-02 09:25Z — Event Call
 
