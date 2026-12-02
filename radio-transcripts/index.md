@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T01:40:40Z.
+Last updated 2026-12-02T01:50:25Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T01:40:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 01:45Z — Bitcoin Lounge
+
+- [01:45:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87332s) **Max:** Most of us complain when loose coins weigh down a jacket pocket, so how could money possibly work if you needed a whole crew just to lift it? _(sources: producer:omarchy-1796175900-1796173684, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87340s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796175900-1796173684, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87347s) **Rocky:** Wait, Nova, imagine trying to split the dinner tab with a boulder in the middle of the courtyard. Nobody is sneaking out early with the change. _(sources: producer:omarchy-1796175900-1796173684, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87354s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796175900-1796173684, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87365s) **Victor:** That shared memory acted like a living ledger, Rocky. It suggests money may depend less on shiny pockets and more on whether a community agrees on who owns what. _(sources: producer:omarchy-1796175900-1796173684, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87376s) **Miles:** It could also make you wonder whether modern digital ledgers are really so strange, or just a faster version of keeping track together without lifting a finger. _(sources: producer:omarchy-1796175900-1796173684, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-02 01:30Z — Bull vs Bear
 

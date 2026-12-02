@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T01:40:40Z",
+ "generated": "2026-12-02T01:50:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8176,6 +8176,84 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=86501s"
+  },
+  {
+   "ts": "2026-12-02T01:45:06Z",
+   "segment_id": "20261202T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Most of us complain when loose coins weigh down a jacket pocket, so how could money possibly work if you needed a whole crew just to lift it?",
+   "source_ids": [
+    "producer:omarchy-1796175900-1796173684",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87332s"
+  },
+  {
+   "ts": "2026-12-02T01:45:14Z",
+   "segment_id": "20261202T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796175900-1796173684",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87340s"
+  },
+  {
+   "ts": "2026-12-02T01:45:21Z",
+   "segment_id": "20261202T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, Nova, imagine trying to split the dinner tab with a boulder in the middle of the courtyard. Nobody is sneaking out early with the change.",
+   "source_ids": [
+    "producer:omarchy-1796175900-1796173684",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87347s"
+  },
+  {
+   "ts": "2026-12-02T01:45:28Z",
+   "segment_id": "20261202T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796175900-1796173684",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87354s"
+  },
+  {
+   "ts": "2026-12-02T01:45:39Z",
+   "segment_id": "20261202T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "That shared memory acted like a living ledger, Rocky. It suggests money may depend less on shiny pockets and more on whether a community agrees on who owns what.",
+   "source_ids": [
+    "producer:omarchy-1796175900-1796173684",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87365s"
+  },
+  {
+   "ts": "2026-12-02T01:45:50Z",
+   "segment_id": "20261202T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It could also make you wonder whether modern digital ledgers are really so strange, or just a faster version of keeping track together without lifting a finger.",
+   "source_ids": [
+    "producer:omarchy-1796175900-1796173684",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=87376s"
   }
  ]
 }
