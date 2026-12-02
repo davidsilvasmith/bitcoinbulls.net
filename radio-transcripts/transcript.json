@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T02:00:30Z",
+ "generated": "2026-12-02T02:10:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -8329,6 +8329,32 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88250s"
+  },
+  {
+   "ts": "2026-12-02T02:00:34Z",
+   "segment_id": "20261202T020000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Barely a nudge higher right now, though a brief live snapshot never reveals where sentiment drifts next.",
+   "source_ids": [
+    "producer:omarchy-1796176800-1796173684",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88260s"
+  },
+  {
+   "ts": "2026-12-02T02:00:41Z",
+   "segment_id": "20261202T020000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Steady enough that nobody needs to spill their coffee over the ticker, Victor.",
+   "source_ids": [
+    "producer:omarchy-1796176800-1796173684",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=88267s"
   }
  ]
 }
