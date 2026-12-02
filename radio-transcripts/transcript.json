@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T21:01:03Z",
+ "generated": "2026-12-02T21:20:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -15465,6 +15465,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=156670s"
+  },
+  {
+   "ts": "2026-12-02T21:15:14Z",
+   "segment_id": "20261202T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine tucking a folded front page inside wet cement before a bridge even opens. Why do people still talk about what was written inside the very first Bitcoin block, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796246100-1796245700",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157540s"
+  },
+  {
+   "ts": "2026-12-02T21:15:24Z",
+   "segment_id": "20261202T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796246100-1796245700",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157550s"
+  },
+  {
+   "ts": "2026-12-02T21:15:32Z",
+   "segment_id": "20261202T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Starting a brand new network in January sounds quiet enough, Nova. What sort of message ended up tucked inside that opening block?",
+   "source_ids": [
+    "producer:omarchy-1796246100-1796245700",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157558s"
+  },
+  {
+   "ts": "2026-12-02T21:15:38Z",
+   "segment_id": "20261202T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796246100-1796245700",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157564s"
+  },
+  {
+   "ts": "2026-12-02T21:15:50Z",
+   "segment_id": "20261202T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A dated newspaper line might simply prove the block did not exist before that morning, Rocky. Still, choosing that particular headline could also reflect frustration with bank rescues, though intent is hard to prove.",
+   "source_ids": [
+    "producer:omarchy-1796246100-1796245700",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157576s"
+  },
+  {
+   "ts": "2026-12-02T21:16:04Z",
+   "segment_id": "20261202T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Perhaps both ideas sit comfortably together, Victor. Whether it served as a timestamp or a quiet protest, that single line turned technical code into a piece of human history.",
+   "source_ids": [
+    "producer:omarchy-1796246100-1796245700",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157590s"
   }
  ]
 }

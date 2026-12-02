@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T21:01:03Z.
+Last updated 2026-12-02T21:20:45Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T21:01:03Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 21:15Z — Beyond the Price
+
+- [21:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157540s) **Miles:** Imagine tucking a folded front page inside wet cement before a bridge even opens. Why do people still talk about what was written inside the very first Bitcoin block, Nova? _(sources: producer:omarchy-1796246100-1796245700, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [21:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157550s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796246100-1796245700, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [21:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157558s) **Rocky:** Starting a brand new network in January sounds quiet enough, Nova. What sort of message ended up tucked inside that opening block? _(sources: producer:omarchy-1796246100-1796245700, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [21:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157564s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796246100-1796245700, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [21:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157576s) **Victor:** A dated newspaper line might simply prove the block did not exist before that morning, Rocky. Still, choosing that particular headline could also reflect frustration with bank rescues, though intent is hard to prove. _(sources: producer:omarchy-1796246100-1796245700, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [21:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=157590s) **Miles:** Perhaps both ideas sit comfortably together, Victor. Whether it served as a timestamp or a quiet protest, that single line turned technical code into a piece of human history. _(sources: producer:omarchy-1796246100-1796245700, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-02 21:00Z — Event Call
 
