@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T08:21:03Z.
+Last updated 2026-12-02T08:30:57Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-02T08:21:03Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 08:30Z — Bull vs Bear
+
+- [08:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111637s) **Max:** When extra runners join a race, records usually tumble. If more mining machines plug into Bitcoin, why does the network not race through its blocks at runaway speed? _(sources: producer:omarchy-1796200200-1796198898, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [08:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111646s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796200200-1796198898, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [08:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111656s) **Victor:** In other words, Max, the puzzle itself seems to get heavier when the crowd grows, and lighter if miners unplug. What target pace is that thermostat actually chasing? _(sources: producer:omarchy-1796200200-1796198898, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [08:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111666s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796200200-1796198898, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [08:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111675s) **Rocky:** I love that automatic governor, Victor, because it might keep issuance steady without any committee voting on it. Still, who knows how smooth individual blocks feel day to day? _(sources: producer:omarchy-1796200200-1796198898, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-02 08:15Z — Beyond the Price
 

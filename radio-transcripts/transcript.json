@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T08:21:03Z",
+ "generated": "2026-12-02T08:30:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -10777,6 +10777,71 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110785s"
+  },
+  {
+   "ts": "2026-12-02T08:30:11Z",
+   "segment_id": "20261202T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "When extra runners join a race, records usually tumble. If more mining machines plug into Bitcoin, why does the network not race through its blocks at runaway speed?",
+   "source_ids": [
+    "producer:omarchy-1796200200-1796198898",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111637s"
+  },
+  {
+   "ts": "2026-12-02T08:30:20Z",
+   "segment_id": "20261202T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796200200-1796198898",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111646s"
+  },
+  {
+   "ts": "2026-12-02T08:30:30Z",
+   "segment_id": "20261202T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "In other words, Max, the puzzle itself seems to get heavier when the crowd grows, and lighter if miners unplug. What target pace is that thermostat actually chasing?",
+   "source_ids": [
+    "producer:omarchy-1796200200-1796198898",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111656s"
+  },
+  {
+   "ts": "2026-12-02T08:30:40Z",
+   "segment_id": "20261202T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796200200-1796198898",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111666s"
+  },
+  {
+   "ts": "2026-12-02T08:30:49Z",
+   "segment_id": "20261202T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I love that automatic governor, Victor, because it might keep issuance steady without any committee voting on it. Still, who knows how smooth individual blocks feel day to day?",
+   "source_ids": [
+    "producer:omarchy-1796200200-1796198898",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111675s"
   }
  ]
 }
