@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T19:21:07Z",
+ "generated": "2026-12-02T19:30:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -14732,6 +14732,68 @@
     "news.1.headline"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=150412s"
+  },
+  {
+   "ts": "2026-12-02T19:26:48Z",
+   "segment_id": "20261202T192643Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand seven hundred twenty seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796239603",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151034s"
+  },
+  {
+   "ts": "2026-12-02T19:26:53Z",
+   "segment_id": "20261202T192643Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796239603",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151039s"
+  },
+  {
+   "ts": "2026-12-02T19:26:56Z",
+   "segment_id": "20261202T192643Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796239603",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151042s"
+  },
+  {
+   "ts": "2026-12-02T19:30:13Z",
+   "segment_id": "20261202T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Imagine handing your winter coat to a coat check and getting a numbered ticket to use across town. When people talk about a wrapped bitcoin, Nova, what is that ticket actually doing?",
+   "source_ids": [
+    "producer:omarchy-1796239800-1796238491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151239s"
+  },
+  {
+   "ts": "2026-12-02T19:30:22Z",
+   "segment_id": "20261202T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796239800-1796238491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151248s"
   }
  ]
 }

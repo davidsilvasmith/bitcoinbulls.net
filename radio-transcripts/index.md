@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T19:21:07Z.
+Last updated 2026-12-02T19:30:30Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-02T19:21:07Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 19:30Z — Bull vs Bear
+
+- [19:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151239s) **Max:** Imagine handing your winter coat to a coat check and getting a numbered ticket to use across town. When people talk about a wrapped bitcoin, Nova, what is that ticket actually doing? _(sources: producer:omarchy-1796239800-1796238491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [19:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151248s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796239800-1796238491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+
+## 2026-12-02 19:26Z — Event Call
+
+- [19:26:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151034s) **Max:** The price just reached the top of the chart window at fifty nine thousand seven hundred twenty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796239603, observed:window_high)_
+- [19:26:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151039s) **Rocky:** Buys are fifty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796239603, observed:window_high)_
+- [19:26:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=151042s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796239603, observed:window_high)_
 
 ## 2026-12-02 19:15Z — Beyond the Price
 
