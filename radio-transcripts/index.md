@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T08:01:05Z.
+Last updated 2026-12-02T08:21:03Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T08:01:05Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 08:15Z — Beyond the Price
+
+- [08:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110740s) **Miles:** Most currencies stretch like an elastic waistband whenever governments print a fresh batch. What changes when a money system builds a hard ceiling right into its rules? _(sources: producer:omarchy-1796199300-1796198898, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [08:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110750s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796199300-1796198898, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [08:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110757s) **Rocky:** Wait, Miles, a strict cap like that might comfort folks who hate watching their savings shrink, though I am never sure how much that rule alone drives trust. _(sources: producer:omarchy-1796199300-1796198898, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [08:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110767s) **Victor:** Hold on, Rocky, knowing the total cap is one thing, yet how quickly does the network actually reach that finish line? Are new coins pouring out fast? _(sources: producer:omarchy-1796199300-1796198898, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [08:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110776s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796199300-1796198898, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [08:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110785s) **Victor:** That slow runway suggests scarcity is baked in over generations, Nova, yet a fixed supply cannot guarantee demand on its own. People still have to want it. _(sources: producer:omarchy-1796199300-1796198898, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-02 08:00Z — Event Call
 

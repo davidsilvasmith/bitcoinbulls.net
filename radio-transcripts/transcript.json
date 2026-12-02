@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T08:01:05Z",
+ "generated": "2026-12-02T08:21:03Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -10699,6 +10699,84 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=109858s"
+  },
+  {
+   "ts": "2026-12-02T08:15:14Z",
+   "segment_id": "20261202T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Most currencies stretch like an elastic waistband whenever governments print a fresh batch. What changes when a money system builds a hard ceiling right into its rules?",
+   "source_ids": [
+    "producer:omarchy-1796199300-1796198898",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110740s"
+  },
+  {
+   "ts": "2026-12-02T08:15:24Z",
+   "segment_id": "20261202T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796199300-1796198898",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110750s"
+  },
+  {
+   "ts": "2026-12-02T08:15:31Z",
+   "segment_id": "20261202T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, Miles, a strict cap like that might comfort folks who hate watching their savings shrink, though I am never sure how much that rule alone drives trust.",
+   "source_ids": [
+    "producer:omarchy-1796199300-1796198898",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110757s"
+  },
+  {
+   "ts": "2026-12-02T08:15:41Z",
+   "segment_id": "20261202T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Hold on, Rocky, knowing the total cap is one thing, yet how quickly does the network actually reach that finish line? Are new coins pouring out fast?",
+   "source_ids": [
+    "producer:omarchy-1796199300-1796198898",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110767s"
+  },
+  {
+   "ts": "2026-12-02T08:15:50Z",
+   "segment_id": "20261202T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796199300-1796198898",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110776s"
+  },
+  {
+   "ts": "2026-12-02T08:15:59Z",
+   "segment_id": "20261202T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That slow runway suggests scarcity is baked in over generations, Nova, yet a fixed supply cannot guarantee demand on its own. People still have to want it.",
+   "source_ids": [
+    "producer:omarchy-1796199300-1796198898",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=110785s"
   }
  ]
 }
