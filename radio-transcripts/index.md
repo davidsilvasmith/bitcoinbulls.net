@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T17:40:27Z.
+Last updated 2026-12-02T17:50:14Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T17:40:27Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 17:45Z — Bitcoin Lounge
+
+- [17:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144938s) **Rocky:** Most currencies let central planners change their minds whenever times get busy. How does Bitcoin stick to a strict slowdown instead, Nova? _(sources: producer:omarchy-1796233500-1796231284, evergreen.halving.1, evergreen.halving.2)_
+- [17:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144949s) **Nova:** It is written straight into the block schedule, Rocky. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796233500-1796231284, evergreen.halving.1, evergreen.halving.2)_
+- [17:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144959s) **Miles:** That sounds steady on paper, Nova. How far has that reward actually dropped since the network began? _(sources: producer:omarchy-1796233500-1796231284, evergreen.halving.1, evergreen.halving.2)_
+- [17:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144968s) **Nova:** Here are the exact milestones, Miles. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796233500-1796231284, evergreen.halving.1, evergreen.halving.2)_
+- [17:45:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144979s) **Victor:** Cutting new issuance on a rigid count makes the supply curve predictable, Nova. Still, knowing how many coins enter each block might not tell you how much anyone wants them. _(sources: producer:omarchy-1796233500-1796231284, evergreen.halving.1, evergreen.halving.2)_
+- [17:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=144990s) **Miles:** True enough, Victor, a rulebook only sets the pace of new coins. Perhaps people watch that rhythm simply because it never bends for headlines. _(sources: producer:omarchy-1796233500-1796231284, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-02 17:30Z — Bull vs Bear
 
