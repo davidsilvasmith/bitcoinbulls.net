@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T19:40:14Z.
+Last updated 2026-12-02T19:50:20Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-02T19:40:14Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 19:48Z — Event Call
+
+- [19:48:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152361s) **Max:** The price just reached the top of the chart window at fifty nine thousand seven hundred fifty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796240930, observed:window_high)_
+- [19:48:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152365s) **Rocky:** Buys are sixty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796240930, observed:window_high)_
+- [19:49:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152369s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796240930, observed:window_high)_
+
+## 2026-12-02 19:45Z — Bitcoin Lounge
+
+- [19:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152138s) **Miles:** Picture building a brand new radio transmitter in a quiet workshop and wondering if anyone else will tune in. Who was the first person on the receiving end of a bitcoin payment, Nova? _(sources: producer:omarchy-1796240700-1796238491, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [19:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152149s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796240700-1796238491, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [19:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152158s) **Rocky:** That must have felt like hearing the first clear tap back on a brand new telegraph line, Miles. Can anyone still point to where that early test lives in the ledger, Nova? _(sources: producer:omarchy-1796240700-1796238491, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [19:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152166s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796240700-1796238491, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [19:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152177s) **Victor:** Before anyone could argue about what the network might become, Rocky, moving a balance between two independent computers may have been the real proof. A simple test showed the rules worked outside one machine. _(sources: producer:omarchy-1796240700-1796238491, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [19:46:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=152191s) **Miles:** A quiet milestone with no fanfare at the time, Victor. Looking back, it is striking how a brief test between two cryptographers became a permanent chapter in the record. _(sources: producer:omarchy-1796240700-1796238491, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-02 19:37Z — Event Call
 
