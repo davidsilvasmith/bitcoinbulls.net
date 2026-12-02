@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T22:40:37Z",
+ "generated": "2026-12-02T22:50:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -15891,6 +15891,84 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162093s"
+  },
+  {
+   "ts": "2026-12-02T22:45:11Z",
+   "segment_id": "20261202T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Most currencies expand whenever policy makers or miners find more of them, which makes total volume a moving target. Where does Bitcoin draw a hard boundary on its total count, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796251500-1796249300",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162937s"
+  },
+  {
+   "ts": "2026-12-02T22:45:23Z",
+   "segment_id": "20261202T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The rule sits in the base code, Victor. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796251500-1796249300",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162949s"
+  },
+  {
+   "ts": "2026-12-02T22:45:32Z",
+   "segment_id": "20261202T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A firm cap is easy enough to picture, Nova, yet the calendar side sounds much further off. Roughly how far into the future does that issuance stretch?",
+   "source_ids": [
+    "producer:omarchy-1796251500-1796249300",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162958s"
+  },
+  {
+   "ts": "2026-12-02T22:45:42Z",
+   "segment_id": "20261202T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It stretches well past our lifetimes, Miles. The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796251500-1796249300",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162968s"
+  },
+  {
+   "ts": "2026-12-02T22:45:51Z",
+   "segment_id": "20261202T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That distant date sounds like science fiction, Miles, and I have no clue what the world will look like by then! Still, having a visible ceiling might reassure folks who dislike surprise dilution.",
+   "source_ids": [
+    "producer:omarchy-1796251500-1796249300",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162977s"
+  },
+  {
+   "ts": "2026-12-02T22:46:02Z",
+   "segment_id": "20261202T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A fixed ceiling sets clear arithmetic upfront, Rocky, though Victor would remind us that scarcity alone never guarantees lasting value. We will only know how that long runway plays out as decades pass.",
+   "source_ids": [
+    "producer:omarchy-1796251500-1796249300",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162988s"
   }
  ]
 }

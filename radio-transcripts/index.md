@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T22:40:37Z.
+Last updated 2026-12-02T22:50:32Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T22:40:37Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 22:45Z — Bitcoin Lounge
+
+- [22:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162937s) **Victor:** Most currencies expand whenever policy makers or miners find more of them, which makes total volume a moving target. Where does Bitcoin draw a hard boundary on its total count, Nova? _(sources: producer:omarchy-1796251500-1796249300, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [22:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162949s) **Nova:** The rule sits in the base code, Victor. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796251500-1796249300, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [22:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162958s) **Miles:** A firm cap is easy enough to picture, Nova, yet the calendar side sounds much further off. Roughly how far into the future does that issuance stretch? _(sources: producer:omarchy-1796251500-1796249300, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [22:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162968s) **Nova:** It stretches well past our lifetimes, Miles. The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796251500-1796249300, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [22:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162977s) **Rocky:** That distant date sounds like science fiction, Miles, and I have no clue what the world will look like by then! Still, having a visible ceiling might reassure folks who dislike surprise dilution. _(sources: producer:omarchy-1796251500-1796249300, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [22:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=162988s) **Max:** A fixed ceiling sets clear arithmetic upfront, Rocky, though Victor would remind us that scarcity alone never guarantees lasting value. We will only know how that long runway plays out as decades pass. _(sources: producer:omarchy-1796251500-1796249300, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-02 22:30Z — Bull vs Bear
 
