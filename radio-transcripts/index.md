@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T10:00:20Z.
+Last updated 2026-12-02T10:10:40Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,18 @@ Last updated 2026-12-02T10:00:20Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-02 10:01Z — Event Call
+
+- [10:01:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117109s) **Miles:** The price just touched the bottom of the chart window at fifty nine thousand five hundred forty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796205678, observed:window_low)_
+- [10:01:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117115s) **Victor:** Buys are thirty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796205678, observed:window_low)_
+- [10:01:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117118s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796205678, observed:window_low)_
+
 ## 2026-12-02 10:00Z — Market Pulse
 
 - [10:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117041s) **Max:** Time for a quick glance at the live board before we wrap up. Rocky, what figure is sitting on the screen right now? _(sources: producer:omarchy-1796205600-1796202484, market.change, market.price)_
+- [10:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117049s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty nine thousand eight hundred fifty five dollars. _(sources: producer:omarchy-1796205600-1796202484, market.change, market.price)_
+- [10:00:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117057s) **Victor:** And as of this moment, across the displayed window the rate is down zero point eight percent. _(sources: producer:omarchy-1796205600-1796202484, market.change, market.price)_
+- [10:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=117063s) **Miles:** Clean numbers, Victor, and no need to overread a single snapshot. Back to the show. _(sources: producer:omarchy-1796205600-1796202484, market.change, market.price)_
 
 ## 2026-12-02 09:45Z — Bitcoin Lounge
 
