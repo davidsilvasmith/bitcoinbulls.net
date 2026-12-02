@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T22:00:21Z",
+ "generated": "2026-12-02T22:10:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -15709,6 +15709,32 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=160245s"
+  },
+  {
+   "ts": "2026-12-02T22:00:29Z",
+   "segment_id": "20261202T220000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "And alongside that reading as of this moment, Rocky. Across the displayed window the rate is down zero point four three percent.",
+   "source_ids": [
+    "producer:omarchy-1796248800-1796245700",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=160255s"
+  },
+  {
+   "ts": "2026-12-02T22:00:37Z",
+   "segment_id": "20261202T220000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "That wraps up our live check as of this moment, thank you both. Back to the rest of the hour.",
+   "source_ids": [
+    "producer:omarchy-1796248800-1796245700",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=160263s"
   }
  ]
 }
