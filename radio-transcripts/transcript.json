@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T10:40:38Z",
+ "generated": "2026-12-02T10:50:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -11643,6 +11643,84 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=118901s"
+  },
+  {
+   "ts": "2026-12-02T10:45:11Z",
+   "segment_id": "20261202T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Cornerstones on old buildings often hide a dated coin or a folded newspaper inside the mortar. When Bitcoin's ledger took its very first breath, when was that opening stone actually laid?",
+   "source_ids": [
+    "producer:omarchy-1796208300-1796206083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119737s"
+  },
+  {
+   "ts": "2026-12-02T10:45:23Z",
+   "segment_id": "20261202T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796208300-1796206083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119749s"
+  },
+  {
+   "ts": "2026-12-02T10:45:29Z",
+   "segment_id": "20261202T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Clean timestamp, Nova, yet builders sometimes tuck a message inside the foundation as well. What exact note sits inside that opening block?",
+   "source_ids": [
+    "producer:omarchy-1796208300-1796206083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119755s"
+  },
+  {
+   "ts": "2026-12-02T10:45:36Z",
+   "segment_id": "20261202T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796208300-1796206083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119762s"
+  },
+  {
+   "ts": "2026-12-02T10:45:47Z",
+   "segment_id": "20261202T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Notice how practical that quote is, Max. Even without knowing the author's mood, citing a dated newspaper might simply prove the block could not have been precomputed weeks earlier, though it may double as dry commentary.",
+   "source_ids": [
+    "producer:omarchy-1796208300-1796206083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119773s"
+  },
+  {
+   "ts": "2026-12-02T10:46:00Z",
+   "segment_id": "20261202T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Prove the clock and poke the banks in a single line, Victor. That feels like peak multi tasking to me, though nobody can prove whether it was meant as a protest sign or just a clever receipt.",
+   "source_ids": [
+    "producer:omarchy-1796208300-1796206083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119786s"
   }
  ]
 }

@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T10:40:38Z.
+Last updated 2026-12-02T10:50:31Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-02T10:40:38Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 10:45Z — Bitcoin Lounge
+
+- [10:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119737s) **Miles:** Cornerstones on old buildings often hide a dated coin or a folded newspaper inside the mortar. When Bitcoin's ledger took its very first breath, when was that opening stone actually laid? _(sources: producer:omarchy-1796208300-1796206083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119749s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796208300-1796206083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119755s) **Max:** Clean timestamp, Nova, yet builders sometimes tuck a message inside the foundation as well. What exact note sits inside that opening block? _(sources: producer:omarchy-1796208300-1796206083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119762s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796208300-1796206083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119773s) **Victor:** Notice how practical that quote is, Max. Even without knowing the author's mood, citing a dated newspaper might simply prove the block could not have been precomputed weeks earlier, though it may double as dry commentary. _(sources: producer:omarchy-1796208300-1796206083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=119786s) **Rocky:** Prove the clock and poke the banks in a single line, Victor. That feels like peak multi tasking to me, though nobody can prove whether it was meant as a protest sign or just a clever receipt. _(sources: producer:omarchy-1796208300-1796206083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-02 10:30Z — Bull vs Bear
 
