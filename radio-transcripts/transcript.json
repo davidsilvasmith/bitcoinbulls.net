@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T21:31:01Z",
+ "generated": "2026-12-02T21:40:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -15608,6 +15608,19 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158473s"
+  },
+  {
+   "ts": "2026-12-02T21:31:01Z",
+   "segment_id": "20261202T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "And maybe that quiet pace is part of the story, Victor. Upgrades that change how bitcoin is spent might look unremarkable at first, yet gradual shifts can reshape habits over years.",
+   "source_ids": [
+    "producer:omarchy-1796247000-1796245700",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158487s"
   }
  ]
 }

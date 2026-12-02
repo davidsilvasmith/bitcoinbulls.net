@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T21:31:01Z.
+Last updated 2026-12-02T21:40:32Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,7 @@ Last updated 2026-12-02T21:31:01Z.
 - [21:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158457s) **Max:** That was back in twenty seventeen, Nova. How long did the network wait before the next major spending upgrade arrived? _(sources: producer:omarchy-1796247000-1796245700, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 - [21:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158463s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796247000-1796245700, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 - [21:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158473s) **Victor:** More than four years between those two milestones tells you something, Max. Shared rules probably have to move slowly when nobody owns an override switch, though slow caution can test patience too. _(sources: producer:omarchy-1796247000-1796245700, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [21:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=158487s) **Miles:** And maybe that quiet pace is part of the story, Victor. Upgrades that change how bitcoin is spent might look unremarkable at first, yet gradual shifts can reshape habits over years. _(sources: producer:omarchy-1796247000-1796245700, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-02 21:15Z — Beyond the Price
 
