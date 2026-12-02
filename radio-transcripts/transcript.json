@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T18:20:40Z",
+ "generated": "2026-12-02T18:30:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -14338,6 +14338,71 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=146785s"
+  },
+  {
+   "ts": "2026-12-02T18:30:10Z",
+   "segment_id": "20261202T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Imagine a race where more runners keep joining the track, yet the finish line still has to arrive on schedule. How does Bitcoin hold that pace, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796236200-1796234895",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147636s"
+  },
+  {
+   "ts": "2026-12-02T18:30:20Z",
+   "segment_id": "20261202T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The puzzle itself gets recalibrated, Max. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796236200-1796234895",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147646s"
+  },
+  {
+   "ts": "2026-12-02T18:30:29Z",
+   "segment_id": "20261202T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, so the network checks its own stopwatch and turns the dial up or down? What pace is that adjustment actually aiming for, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796236200-1796234895",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147655s"
+  },
+  {
+   "ts": "2026-12-02T18:30:37Z",
+   "segment_id": "20261202T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It targets a steady rhythm, Rocky. The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796236200-1796234895",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147663s"
+  },
+  {
+   "ts": "2026-12-02T18:30:46Z",
+   "segment_id": "20261202T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A self-tuning clock with no boss in charge seems pretty clever to me, Victor. Maybe that steady target is why the schedule feels so dependable.",
+   "source_ids": [
+    "producer:omarchy-1796236200-1796234895",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147672s"
   }
  ]
 }

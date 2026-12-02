@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T18:20:40Z.
+Last updated 2026-12-02T18:30:53Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-02T18:20:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 18:30Z — Bull vs Bear
+
+- [18:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147636s) **Max:** Imagine a race where more runners keep joining the track, yet the finish line still has to arrive on schedule. How does Bitcoin hold that pace, Nova? _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [18:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147646s) **Nova:** The puzzle itself gets recalibrated, Max. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [18:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147655s) **Rocky:** Wait, so the network checks its own stopwatch and turns the dial up or down? What pace is that adjustment actually aiming for, Nova? _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [18:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147663s) **Nova:** It targets a steady rhythm, Rocky. The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [18:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=147672s) **Rocky:** A self-tuning clock with no boss in charge seems pretty clever to me, Victor. Maybe that steady target is why the schedule feels so dependable. _(sources: producer:omarchy-1796236200-1796234895, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-02 18:15Z — Beyond the Price
 
