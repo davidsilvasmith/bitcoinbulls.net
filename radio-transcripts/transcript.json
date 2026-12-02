@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T08:30:57Z",
+ "generated": "2026-12-02T08:40:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -10842,6 +10842,19 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111675s"
+  },
+  {
+   "ts": "2026-12-02T08:31:02Z",
+   "segment_id": "20261202T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Exactly my point, Rocky, an average is never a promise for the very next block. Random luck could still bring a quick pair or a long wait before things balance out.",
+   "source_ids": [
+    "producer:omarchy-1796200200-1796198898",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=111688s"
   }
  ]
 }
