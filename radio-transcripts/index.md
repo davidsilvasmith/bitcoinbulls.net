@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-02T09:20:57Z.
+Last updated 2026-12-02T09:31:00Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,20 @@ Last updated 2026-12-02T09:20:57Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-02 09:30Z — Bull vs Bear
+
+- [09:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115240s) **Max:** Nova, welcome to the interview chair. Many newcomers picture a bitcoin payment landing instantaneously, yet there is a waiting area before settlement. Where do pending transfers sit first? _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [09:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115250s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [09:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115258s) **Max:** So everyone sits in the same lobby, Nova, waiting for the next block to open its doors. How does a miner decide who gets a seat when space is tight? _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [09:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115264s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [09:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115275s) **Victor:** Notice the arithmetic there, Max, because it is not just the raw fee amount that matters, it seems to be the fee relative to data size. A compact entry might outbid a sprawling one without spending more total coins. _(sources: producer:omarchy-1796203800-1796202484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+
+## 2026-12-02 09:25Z — Event Call
+
+- [09:25:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114981s) **Miles:** The price just touched the bottom of the chart window at fifty nine thousand eight hundred nineteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796203550, observed:window_low)_
+- [09:26:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114987s) **Victor:** Buys are thirty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796203550, observed:window_low)_
+- [09:26:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114990s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796203550, observed:window_low)_
 
 ## 2026-12-02 09:15Z — Beyond the Price
 

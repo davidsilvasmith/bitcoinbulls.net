@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-02T09:20:57Z",
+ "generated": "2026-12-02T09:31:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -11135,6 +11135,107 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114390s"
+  },
+  {
+   "ts": "2026-12-02T09:25:55Z",
+   "segment_id": "20261202T092550Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand eight hundred nineteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796203550",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114981s"
+  },
+  {
+   "ts": "2026-12-02T09:26:01Z",
+   "segment_id": "20261202T092550Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are thirty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796203550",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114987s"
+  },
+  {
+   "ts": "2026-12-02T09:26:04Z",
+   "segment_id": "20261202T092550Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796203550",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=114990s"
+  },
+  {
+   "ts": "2026-12-02T09:30:14Z",
+   "segment_id": "20261202T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Nova, welcome to the interview chair. Many newcomers picture a bitcoin payment landing instantaneously, yet there is a waiting area before settlement. Where do pending transfers sit first?",
+   "source_ids": [
+    "producer:omarchy-1796203800-1796202484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115240s"
+  },
+  {
+   "ts": "2026-12-02T09:30:24Z",
+   "segment_id": "20261202T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796203800-1796202484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115250s"
+  },
+  {
+   "ts": "2026-12-02T09:30:32Z",
+   "segment_id": "20261202T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So everyone sits in the same lobby, Nova, waiting for the next block to open its doors. How does a miner decide who gets a seat when space is tight?",
+   "source_ids": [
+    "producer:omarchy-1796203800-1796202484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115258s"
+  },
+  {
+   "ts": "2026-12-02T09:30:38Z",
+   "segment_id": "20261202T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796203800-1796202484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115264s"
+  },
+  {
+   "ts": "2026-12-02T09:30:49Z",
+   "segment_id": "20261202T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Notice the arithmetic there, Max, because it is not just the raw fee amount that matters, it seems to be the fee relative to data size. A compact entry might outbid a sprawling one without spending more total coins.",
+   "source_ids": [
+    "producer:omarchy-1796203800-1796202484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=115275s"
   }
  ]
 }
