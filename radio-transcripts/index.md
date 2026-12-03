@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T13:30:37Z.
+Last updated 2026-12-03T13:40:44Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,21 @@ Last updated 2026-12-03T13:30:37Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-03 13:36Z — Event Call
+
+- [13:36:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216401s) **Max:** Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from fifty one thousand eight hundred seventy eight dollars to fifty one thousand six hundred dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796304966, observed:price_move)_
+- [13:36:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216412s) **Victor:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796304966, observed:price_move)_
+- [13:36:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216416s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796304966, observed:price_move)_
+
 ## 2026-12-03 13:30Z — Bull vs Bear
 
 - [13:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216042s) **Rocky:** If you wanted to launch a radical money experiment, would you rent a billboard or drop a quiet note into a sleepy email thread on Halloween? How did Bitcoin actually begin? _(sources: producer:omarchy-1796304600-1796303291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [13:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216052s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796304600-1796303291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216066s) **Victor:** Posting on a holiday sounds catchy, Rocky, yet most big claims online vanish without a trace. Where did that document even land so people took it seriously? _(sources: producer:omarchy-1796304600-1796303291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216076s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796304600-1796303291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216087s) **Miles:** Sharing it with cryptographers first probably meant tough questions right away, because that crowd tends to poke holes in math before praising big ideas. _(sources: producer:omarchy-1796304600-1796303291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:31:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216098s) **Rocky:** Fair enough, Victor, though calling it electronic cash might have sounded like science fiction until running code backed up the words. _(sources: producer:omarchy-1796304600-1796303291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:31:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216106s) **Max:** Funny how a quiet email attachment can outlast louder launches when the blueprint holds together. _(sources: producer:omarchy-1796304600-1796303291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-03 13:15Z — Beyond the Price
 

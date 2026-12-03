@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T13:30:37Z",
+ "generated": "2026-12-03T13:40:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -21618,6 +21618,107 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216052s"
+  },
+  {
+   "ts": "2026-12-03T13:30:40Z",
+   "segment_id": "20261203T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Posting on a holiday sounds catchy, Rocky, yet most big claims online vanish without a trace. Where did that document even land so people took it seriously?",
+   "source_ids": [
+    "producer:omarchy-1796304600-1796303291",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216066s"
+  },
+  {
+   "ts": "2026-12-03T13:30:50Z",
+   "segment_id": "20261203T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796304600-1796303291",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216076s"
+  },
+  {
+   "ts": "2026-12-03T13:31:01Z",
+   "segment_id": "20261203T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Sharing it with cryptographers first probably meant tough questions right away, because that crowd tends to poke holes in math before praising big ideas.",
+   "source_ids": [
+    "producer:omarchy-1796304600-1796303291",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216087s"
+  },
+  {
+   "ts": "2026-12-03T13:31:12Z",
+   "segment_id": "20261203T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fair enough, Victor, though calling it electronic cash might have sounded like science fiction until running code backed up the words.",
+   "source_ids": [
+    "producer:omarchy-1796304600-1796303291",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216098s"
+  },
+  {
+   "ts": "2026-12-03T13:31:20Z",
+   "segment_id": "20261203T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Funny how a quiet email attachment can outlast louder launches when the blueprint holds together.",
+   "source_ids": [
+    "producer:omarchy-1796304600-1796303291",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216106s"
+  },
+  {
+   "ts": "2026-12-03T13:36:15Z",
+   "segment_id": "20261203T133606Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from fifty one thousand eight hundred seventy eight dollars to fifty one thousand six hundred dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796304966",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216401s"
+  },
+  {
+   "ts": "2026-12-03T13:36:26Z",
+   "segment_id": "20261203T133606Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796304966",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216412s"
+  },
+  {
+   "ts": "2026-12-03T13:36:30Z",
+   "segment_id": "20261203T133606Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796304966",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=216416s"
   }
  ]
 }
