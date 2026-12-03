@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T01:20:09Z",
+ "generated": "2026-12-03T01:30:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -16910,6 +16910,120 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171984s"
+  },
+  {
+   "ts": "2026-12-03T01:24:47Z",
+   "segment_id": "20261203T012443Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand three hundred twenty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796261083",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172513s"
+  },
+  {
+   "ts": "2026-12-03T01:24:52Z",
+   "segment_id": "20261203T012443Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796261083",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172518s"
+  },
+  {
+   "ts": "2026-12-03T01:24:55Z",
+   "segment_id": "20261203T012443Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796261083",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172521s"
+  },
+  {
+   "ts": "2026-12-03T01:30:10Z",
+   "segment_id": "20261203T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Builders sometimes press a date or initials into wet concrete before it dries. When was Bitcoin's opening block created, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796261400-1796260096",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172836s"
+  },
+  {
+   "ts": "2026-12-03T01:30:17Z",
+   "segment_id": "20261203T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796261400-1796260096",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172843s"
+  },
+  {
+   "ts": "2026-12-03T01:30:22Z",
+   "segment_id": "20261203T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "And what was pressed into that very first ledger entry, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796261400-1796260096",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172848s"
+  },
+  {
+   "ts": "2026-12-03T01:30:28Z",
+   "segment_id": "20261203T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796261400-1796260096",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172854s"
+  },
+  {
+   "ts": "2026-12-03T01:30:37Z",
+   "segment_id": "20261203T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Tucking a bank bailout headline into the concrete sounds like pure drama, Miles! Maybe it was a cheeky reminder of why the code existed at all.",
+   "source_ids": [
+    "producer:omarchy-1796261400-1796260096",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172863s"
+  },
+  {
+   "ts": "2026-12-03T01:30:47Z",
+   "segment_id": "20261203T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Steady on, Rocky, it could simply have been an unforgeable newspaper timestamp proving nobody started mining early. Code rarely reveals full intent.",
+   "source_ids": [
+    "producer:omarchy-1796261400-1796260096",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172873s"
   }
  ]
 }

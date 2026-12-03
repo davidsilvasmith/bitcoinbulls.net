@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T01:20:09Z.
+Last updated 2026-12-03T01:30:59Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-03T01:20:09Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 01:30Z — Bull vs Bear
+
+- [01:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172836s) **Max:** Builders sometimes press a date or initials into wet concrete before it dries. When was Bitcoin's opening block created, Nova? _(sources: producer:omarchy-1796261400-1796260096, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172843s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796261400-1796260096, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172848s) **Miles:** And what was pressed into that very first ledger entry, Nova? _(sources: producer:omarchy-1796261400-1796260096, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172854s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796261400-1796260096, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172863s) **Rocky:** Tucking a bank bailout headline into the concrete sounds like pure drama, Miles! Maybe it was a cheeky reminder of why the code existed at all. _(sources: producer:omarchy-1796261400-1796260096, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172873s) **Victor:** Steady on, Rocky, it could simply have been an unforgeable newspaper timestamp proving nobody started mining early. Code rarely reveals full intent. _(sources: producer:omarchy-1796261400-1796260096, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+
+## 2026-12-03 01:24Z — Event Call
+
+- [01:24:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172513s) **Max:** The price just reached the top of the chart window at fifty nine thousand three hundred twenty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796261083, observed:window_high)_
+- [01:24:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172518s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796261083, observed:window_high)_
+- [01:24:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172521s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796261083, observed:window_high)_
 
 ## 2026-12-03 01:15Z — Beyond the Price
 
