@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T08:10:27Z.
+Last updated 2026-12-03T08:20:23Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,11 @@ Last updated 2026-12-03T08:10:27Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 08:15Z — Beyond the Price
+
+- [08:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=197142s) **Max:** Big software shifts usually arrive with fireworks, yet Bitcoin's biggest spending changes landed quietly. Why do upgrades separated by four years still shape how coins move? _(sources: producer:omarchy-1796285700-1796285300, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [08:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=197152s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796285700-1796285300, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-03 08:00Z — Market Pulse
 
