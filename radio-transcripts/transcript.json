@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T02:10:40Z",
+ "generated": "2026-12-03T02:21:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -17262,6 +17262,84 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=174816s"
+  },
+  {
+   "ts": "2026-12-03T02:15:08Z",
+   "segment_id": "20261203T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine replacing the engine on a moving train without waking the passengers. Which two quiet upgrades reshaped how bitcoin gets spent, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796264100-1796263704",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175534s"
+  },
+  {
+   "ts": "2026-12-03T02:15:18Z",
+   "segment_id": "20261203T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Here is where that track work started, Miles. Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796264100-1796263704",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175544s"
+  },
+  {
+   "ts": "2026-12-03T02:15:26Z",
+   "segment_id": "20261203T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, Segregated Witness sounds like a courtroom thriller! Did that change immediately overhaul how everyday wallets worked, or did another upgrade follow?",
+   "source_ids": [
+    "producer:omarchy-1796264100-1796263704",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175552s"
+  },
+  {
+   "ts": "2026-12-03T02:15:35Z",
+   "segment_id": "20261203T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A second milestone arrived a few years later. The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796264100-1796263704",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175561s"
+  },
+  {
+   "ts": "2026-12-03T02:15:45Z",
+   "segment_id": "20261203T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Slow spacing between upgrades might suggest caution rather than speed. Changing shared rules could require broad agreement before wallet builders even begin.",
+   "source_ids": [
+    "producer:omarchy-1796264100-1796263704",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175571s"
+  },
+  {
+   "ts": "2026-12-03T02:15:54Z",
+   "segment_id": "20261203T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Good point, Victor. Quiet changes under the hood may matter more over years of wallet design than on activation day itself.",
+   "source_ids": [
+    "producer:omarchy-1796264100-1796263704",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175580s"
   }
  ]
 }

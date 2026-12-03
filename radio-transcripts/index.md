@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T02:10:40Z.
+Last updated 2026-12-03T02:21:07Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-03T02:10:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 02:15Z — Beyond the Price
+
+- [02:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175534s) **Miles:** Imagine replacing the engine on a moving train without waking the passengers. Which two quiet upgrades reshaped how bitcoin gets spent, Nova? _(sources: producer:omarchy-1796264100-1796263704, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:15:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175544s) **Nova:** Here is where that track work started, Miles. Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796264100-1796263704, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175552s) **Rocky:** Wait, Segregated Witness sounds like a courtroom thriller! Did that change immediately overhaul how everyday wallets worked, or did another upgrade follow? _(sources: producer:omarchy-1796264100-1796263704, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175561s) **Nova:** A second milestone arrived a few years later. The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796264100-1796263704, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175571s) **Victor:** Slow spacing between upgrades might suggest caution rather than speed. Changing shared rules could require broad agreement before wallet builders even begin. _(sources: producer:omarchy-1796264100-1796263704, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175580s) **Max:** Good point, Victor. Quiet changes under the hood may matter more over years of wallet design than on activation day itself. _(sources: producer:omarchy-1796264100-1796263704, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-03 02:03Z — Event Call
 
