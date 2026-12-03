@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T05:40:50Z",
+ "generated": "2026-12-03T05:50:58Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -18519,6 +18519,120 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187274s"
+  },
+  {
+   "ts": "2026-12-03T05:41:37Z",
+   "segment_id": "20261203T054131Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at fifty seven thousand three hundred thirty seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796276491",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187923s"
+  },
+  {
+   "ts": "2026-12-03T05:41:43Z",
+   "segment_id": "20261203T054131Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are thirty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796276491",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187929s"
+  },
+  {
+   "ts": "2026-12-03T05:41:47Z",
+   "segment_id": "20261203T054131Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796276491",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187933s"
+  },
+  {
+   "ts": "2026-12-03T05:45:06Z",
+   "segment_id": "20261203T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "When someone hits send on a bitcoin transfer, it does not teleport straight into the ledger. Where does it sit while it waits?",
+   "source_ids": [
+    "producer:omarchy-1796276700-1796274487",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=188132s"
+  },
+  {
+   "ts": "2026-12-03T05:45:15Z",
+   "segment_id": "20261203T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796276700-1796274487",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=188141s"
+  },
+  {
+   "ts": "2026-12-03T05:45:24Z",
+   "segment_id": "20261203T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "So it is basically a crowded waiting room without a ticket taker! How do miners decide who gets called up next?",
+   "source_ids": [
+    "producer:omarchy-1796276700-1796274487",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=188150s"
+  },
+  {
+   "ts": "2026-12-03T05:45:33Z",
+   "segment_id": "20261203T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796276700-1796274487",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=188159s"
+  },
+  {
+   "ts": "2026-12-03T05:45:44Z",
+   "segment_id": "20261203T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Notice it is fee per space, not fee per dollar sent. A small transfer with messy data might cost more than a huge simple one, or so the math suggests.",
+   "source_ids": [
+    "producer:omarchy-1796276700-1796274487",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=188170s"
+  },
+  {
+   "ts": "2026-12-03T05:45:54Z",
+   "segment_id": "20261203T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That way, patience may save you money when things are calm, while hurry carries a price tag when everyone wants a seat at once.",
+   "source_ids": [
+    "producer:omarchy-1796276700-1796274487",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=188180s"
   }
  ]
 }
