@@ -8,8 +8,16 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T16:10:40Z.
+Last updated 2026-12-03T16:20:40Z.
 
+
+## 2026-12-03 16:15Z — Beyond the Price
+
+- [16:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=225939s) **Nova:** According to the White House, the release headline is: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities. _(sources: producer:omarchy-1796314500-1796313336, news.0.headline, gdelt:weblegacy-ngram:20261203154600:43)_
+- [16:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=225952s) **Victor:** That is only a title on its face, Nova. Does the headline tell us who joined the statement or whether digital assets appear inside? _(sources: producer:omarchy-1796314500-1796313336, news.0.headline, gdelt:weblegacy-ngram:20261203154600:43)_
+- [16:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=225968s) **Nova:** Not from the headline alone, and we should not guess what sits inside the text. Still, when the White House highlights cryptographic advances, investors might watch closely because modern digital networks depend on strong cryptography. _(sources: producer:omarchy-1796314500-1796313336, news.0.headline, gdelt:weblegacy-ngram:20261203154600:43)_
+- [16:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=225984s) **Rocky:** Even without the full text, cryptography and cybersecurity usually catch attention around Bitcoin. Perhaps markets read signals about security standards into headlines like this, though it could have nothing to do with coins at all. _(sources: producer:omarchy-1796314500-1796313336, news.0.headline, gdelt:weblegacy-ngram:20261203154600:43)_
+- [16:16:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226003s) **Miles:** That uncertainty feels like the honest takeaway for listeners. For anyone following long term resilience, official focus on cybersecurity may matter over time, yet a title by itself leaves the real substance an open question. _(sources: producer:omarchy-1796314500-1796313336, news.0.headline, gdelt:weblegacy-ngram:20261203154600:43)_
 
 ## 2026-12-03 16:00Z — Market Pulse
 

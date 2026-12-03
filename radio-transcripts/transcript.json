@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T16:10:40Z",
+ "generated": "2026-12-03T16:20:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -22816,6 +22816,71 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796313599"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=225100s"
+  },
+  {
+   "ts": "2026-12-03T16:15:13Z",
+   "segment_id": "20261203T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "According to the White House, the release headline is: Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities.",
+   "source_ids": [
+    "producer:omarchy-1796314500-1796313336",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261203154600:43"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=225939s"
+  },
+  {
+   "ts": "2026-12-03T16:15:26Z",
+   "segment_id": "20261203T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That is only a title on its face, Nova. Does the headline tell us who joined the statement or whether digital assets appear inside?",
+   "source_ids": [
+    "producer:omarchy-1796314500-1796313336",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261203154600:43"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=225952s"
+  },
+  {
+   "ts": "2026-12-03T16:15:42Z",
+   "segment_id": "20261203T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Not from the headline alone, and we should not guess what sits inside the text. Still, when the White House highlights cryptographic advances, investors might watch closely because modern digital networks depend on strong cryptography.",
+   "source_ids": [
+    "producer:omarchy-1796314500-1796313336",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261203154600:43"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=225968s"
+  },
+  {
+   "ts": "2026-12-03T16:15:58Z",
+   "segment_id": "20261203T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Even without the full text, cryptography and cybersecurity usually catch attention around Bitcoin. Perhaps markets read signals about security standards into headlines like this, though it could have nothing to do with coins at all.",
+   "source_ids": [
+    "producer:omarchy-1796314500-1796313336",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261203154600:43"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=225984s"
+  },
+  {
+   "ts": "2026-12-03T16:16:17Z",
+   "segment_id": "20261203T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That uncertainty feels like the honest takeaway for listeners. For anyone following long term resilience, official focus on cybersecurity may matter over time, yet a title by itself leaves the real substance an open question.",
+   "source_ids": [
+    "producer:omarchy-1796314500-1796313336",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261203154600:43"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226003s"
   }
  ]
 }
