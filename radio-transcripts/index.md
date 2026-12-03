@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T08:00:29Z.
+Last updated 2026-12-03T08:10:27Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,10 @@ Last updated 2026-12-03T08:00:29Z.
 ## 2026-12-03 08:00Z — Market Pulse
 
 - [08:00:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=196237s) **Miles:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796284799)_
+- [08:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=196263s) **Miles:** Bitcoin on our chart is trading at fifty six thousand eighty seven dollars. Over the past sixty minutes the range is fifty five thousand seven hundred forty seven dollars to fifty six thousand seven hundred ten dollars, and we're down zero point eight four percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796284799)_
+- [08:00:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=196282s) **Rocky:** Let me add some color. Compared with our last quarter hour, when it was at fifty six thousand one hundred eighty one dollars, it's down zero point one seven percent. Buy side is forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796284799)_
+- [08:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=196297s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is fifty five thousand eight hundred twenty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796284799)_
+- [08:01:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=196307s) **Miles:** More ahead, with music in between. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796284799)_
 
 ## 2026-12-03 07:54Z — Event Call
 
