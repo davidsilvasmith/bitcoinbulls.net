@@ -8,8 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T16:20:40Z.
+Last updated 2026-12-03T16:30:45Z.
 
+
+## 2026-12-03 16:30Z — Bull vs Bear
+
+- [16:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226846s) **Victor:** Imagine trading a gold coin at the door for a paper claim check so you can spend it inside a different arcade. Does that paper slip carry the same guarantee as the metal itself? _(sources: producer:omarchy-1796315400-1796313336, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226857s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796315400-1796313336, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+
+## 2026-12-03 16:21Z — Event Call
+
+- [16:21:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226294s) **Max:** Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from fifty four thousand five hundred ten dollars to fifty four thousand two hundred six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796314855, observed:price_move)_
+- [16:21:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226304s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796314855, observed:price_move)_
+- [16:21:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226308s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796314855, observed:price_move)_
 
 ## 2026-12-03 16:15Z — Beyond the Price
 

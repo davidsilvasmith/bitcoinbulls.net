@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T16:20:40Z",
+ "generated": "2026-12-03T16:30:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -22881,6 +22881,68 @@
     "gdelt:weblegacy-ngram:20261203154600:43"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226003s"
+  },
+  {
+   "ts": "2026-12-03T16:21:08Z",
+   "segment_id": "20261203T162055Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from fifty four thousand five hundred ten dollars to fifty four thousand two hundred six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796314855",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226294s"
+  },
+  {
+   "ts": "2026-12-03T16:21:18Z",
+   "segment_id": "20261203T162055Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796314855",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226304s"
+  },
+  {
+   "ts": "2026-12-03T16:21:22Z",
+   "segment_id": "20261203T162055Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796314855",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226308s"
+  },
+  {
+   "ts": "2026-12-03T16:30:20Z",
+   "segment_id": "20261203T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Imagine trading a gold coin at the door for a paper claim check so you can spend it inside a different arcade. Does that paper slip carry the same guarantee as the metal itself?",
+   "source_ids": [
+    "producer:omarchy-1796315400-1796313336",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226846s"
+  },
+  {
+   "ts": "2026-12-03T16:30:31Z",
+   "segment_id": "20261203T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796315400-1796313336",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226857s"
   }
  ]
 }
