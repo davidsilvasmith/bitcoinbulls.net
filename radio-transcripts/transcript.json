@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T03:40:18Z",
+ "generated": "2026-12-03T03:50:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -17792,6 +17792,97 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180096s"
+  },
+  {
+   "ts": "2026-12-03T03:45:07Z",
+   "segment_id": "20261203T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "You do not have to buy a whole gold bar just to own a gram of gold. How small can someone slice a single bitcoin, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796269500-1796267299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180933s"
+  },
+  {
+   "ts": "2026-12-03T03:45:17Z",
+   "segment_id": "20261203T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The protocol divides each coin into tiny pieces. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796269500-1796267299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180943s"
+  },
+  {
+   "ts": "2026-12-03T03:45:26Z",
+   "segment_id": "20261203T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That is a lot of tiny slices inside one coin! Suddenly owning a sliver feels much more approachable, even if my mental math still needs a napkin.",
+   "source_ids": [
+    "producer:omarchy-1796269500-1796267299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180952s"
+  },
+  {
+   "ts": "2026-12-03T03:45:34Z",
+   "segment_id": "20261203T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It certainly changes how people talk about small amounts, Rocky. Where did that name satoshi come from in the first place, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796269500-1796267299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180960s"
+  },
+  {
+   "ts": "2026-12-03T03:45:42Z",
+   "segment_id": "20261203T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It honors the origins of the network. The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796269500-1796267299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180968s"
+  },
+  {
+   "ts": "2026-12-03T03:45:51Z",
+   "segment_id": "20261203T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Naming the smallest piece keeps the history visible, yet the label itself changes nothing about the math. Whether you count in whole coins or tiny units might just come down to habit.",
+   "source_ids": [
+    "producer:omarchy-1796269500-1796267299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180977s"
+  },
+  {
+   "ts": "2026-12-03T03:46:04Z",
+   "segment_id": "20261203T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Habit carries real weight, Victor. Thinking in smaller units could make everyday numbers feel less daunting to newcomers over time.",
+   "source_ids": [
+    "producer:omarchy-1796269500-1796267299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180990s"
   }
  ]
 }

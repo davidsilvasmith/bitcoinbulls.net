@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T03:40:18Z.
+Last updated 2026-12-03T03:50:26Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-03T03:40:18Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 03:45Z — Bitcoin Lounge
+
+- [03:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180933s) **Max:** You do not have to buy a whole gold bar just to own a gram of gold. How small can someone slice a single bitcoin, Nova? _(sources: producer:omarchy-1796269500-1796267299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180943s) **Nova:** The protocol divides each coin into tiny pieces. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796269500-1796267299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180952s) **Rocky:** That is a lot of tiny slices inside one coin! Suddenly owning a sliver feels much more approachable, even if my mental math still needs a napkin. _(sources: producer:omarchy-1796269500-1796267299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180960s) **Miles:** It certainly changes how people talk about small amounts, Rocky. Where did that name satoshi come from in the first place, Nova? _(sources: producer:omarchy-1796269500-1796267299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180968s) **Nova:** It honors the origins of the network. The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796269500-1796267299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180977s) **Victor:** Naming the smallest piece keeps the history visible, yet the label itself changes nothing about the math. Whether you count in whole coins or tiny units might just come down to habit. _(sources: producer:omarchy-1796269500-1796267299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180990s) **Miles:** Habit carries real weight, Victor. Thinking in smaller units could make everyday numbers feel less daunting to newcomers over time. _(sources: producer:omarchy-1796269500-1796267299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-03 03:30Z — Bull vs Bear
 
