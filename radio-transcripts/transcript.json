@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T09:10:49Z",
+ "generated": "2026-12-03T09:20:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -19782,6 +19782,120 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=199879s"
+  },
+  {
+   "ts": "2026-12-03T09:15:09Z",
+   "segment_id": "20261203T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "My pockets already feel too heavy when I carry spare coins. Imagine trying to buy lunch with money nobody on your street can even budge.",
+   "source_ids": [
+    "producer:omarchy-1796289300-1796288899",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200735s"
+  },
+  {
+   "ts": "2026-12-03T09:15:17Z",
+   "segment_id": "20261203T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796289300-1796288899",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200743s"
+  },
+  {
+   "ts": "2026-12-03T09:15:24Z",
+   "segment_id": "20261203T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Hold on, Nova. If a stone stays parked right where it sits, how does anyone know it actually changed hands?",
+   "source_ids": [
+    "producer:omarchy-1796289300-1796288899",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200750s"
+  },
+  {
+   "ts": "2026-12-03T09:15:31Z",
+   "segment_id": "20261203T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796289300-1796288899",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200757s"
+  },
+  {
+   "ts": "2026-12-03T09:15:40Z",
+   "segment_id": "20261203T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That suggests the ledger lived in shared memory rather than in anyone's pocket. It probably works fine until a dispute tests who remembers best.",
+   "source_ids": [
+    "producer:omarchy-1796289300-1796288899",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200766s"
+  },
+  {
+   "ts": "2026-12-03T09:15:51Z",
+   "segment_id": "20261203T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Maybe money has always been a social promise first and an object second. When neighbors agree on the record, the weight of the stone stops mattering.",
+   "source_ids": [
+    "producer:omarchy-1796289300-1796288899",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200777s"
+  },
+  {
+   "ts": "2026-12-03T09:19:27Z",
+   "segment_id": "20261203T091921Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at fifty five thousand five hundred sixty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796289561",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200993s"
+  },
+  {
+   "ts": "2026-12-03T09:19:33Z",
+   "segment_id": "20261203T091921Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796289561",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200999s"
+  },
+  {
+   "ts": "2026-12-03T09:19:37Z",
+   "segment_id": "20261203T091921Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796289561",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201003s"
   }
  ]
 }

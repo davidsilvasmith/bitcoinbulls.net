@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T09:10:49Z.
+Last updated 2026-12-03T09:20:52Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-03T09:10:49Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 09:19Z — Event Call
+
+- [09:19:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200993s) **Miles:** The price just touched the bottom of the chart window at fifty five thousand five hundred sixty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796289561, observed:window_low)_
+- [09:19:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200999s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796289561, observed:window_low)_
+- [09:19:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201003s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796289561, observed:window_low)_
+
+## 2026-12-03 09:15Z — Beyond the Price
+
+- [09:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200735s) **Rocky:** My pockets already feel too heavy when I carry spare coins. Imagine trying to buy lunch with money nobody on your street can even budge. _(sources: producer:omarchy-1796289300-1796288899, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [09:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200743s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796289300-1796288899, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [09:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200750s) **Max:** Hold on, Nova. If a stone stays parked right where it sits, how does anyone know it actually changed hands? _(sources: producer:omarchy-1796289300-1796288899, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [09:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200757s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796289300-1796288899, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [09:15:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200766s) **Victor:** That suggests the ledger lived in shared memory rather than in anyone's pocket. It probably works fine until a dispute tests who remembers best. _(sources: producer:omarchy-1796289300-1796288899, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [09:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=200777s) **Miles:** Maybe money has always been a social promise first and an object second. When neighbors agree on the record, the weight of the stone stops mattering. _(sources: producer:omarchy-1796289300-1796288899, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-03 09:00Z — Market Pulse
 
