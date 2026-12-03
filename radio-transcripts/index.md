@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T06:10:12Z.
+Last updated 2026-12-03T06:21:01Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-03T06:10:12Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 06:17Z — Event Call
+
+- [06:17:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190082s) **Miles:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from fifty six thousand five hundred twenty one dollars to fifty six thousand two hundred thirty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796278646, observed:price_move)_
+- [06:17:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190095s) **Victor:** Buys are forty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796278646, observed:price_move)_
+- [06:17:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190099s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796278646, observed:price_move)_
+
+## 2026-12-03 06:15Z — Beyond the Price
+
+- [06:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=189939s) **Rocky:** When people talk about carrying bitcoin onto a completely different network, how does that even work? Can a coin really pack a suitcase and move across chains? _(sources: producer:omarchy-1796278500-1796278091, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [06:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=189950s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796278500-1796278091, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [06:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=189958s) **Max:** So you are holding a stand in on a separate ledger, Rocky. What is the real catch behind that convenience? _(sources: producer:omarchy-1796278500-1796278091, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [06:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=189968s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796278500-1796278091, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [06:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=189983s) **Victor:** That seems to add extra layers of trust right where people might expect pure protocol rules. If an issuer or contract stumbles, the promise could bend even if Bitcoin keeps humming. _(sources: producer:omarchy-1796278500-1796278091, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [06:16:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=189998s) **Miles:** Perhaps the label wrapped can make two very different arrangements sound identical at a glance. Knowing who guards the bridge may matter just as much as the coin it stands for. _(sources: producer:omarchy-1796278500-1796278091, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-03 06:01Z — Event Call
 
