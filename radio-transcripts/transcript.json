@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T21:20:09Z",
+ "generated": "2026-12-03T21:31:05Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -24958,6 +24958,130 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244100s"
+  },
+  {
+   "ts": "2026-12-03T21:22:43Z",
+   "segment_id": "20261203T212230Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up two point five percent in the last five minutes, from fifty two thousand two hundred ninety eight dollars to fifty three thousand six hundred twenty three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796332950",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244389s"
+  },
+  {
+   "ts": "2026-12-03T21:22:53Z",
+   "segment_id": "20261203T212230Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796332950",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244399s"
+  },
+  {
+   "ts": "2026-12-03T21:22:56Z",
+   "segment_id": "20261203T212230Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796332950",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244402s"
+  },
+  {
+   "ts": "2026-12-03T21:28:39Z",
+   "segment_id": "20261203T212829Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point eight three percent in the last five minutes, from fifty four thousand one hundred thirty eight dollars to fifty three thousand six hundred eighty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796333308",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244745s"
+  },
+  {
+   "ts": "2026-12-03T21:28:49Z",
+   "segment_id": "20261203T212829Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796333308",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244755s"
+  },
+  {
+   "ts": "2026-12-03T21:28:54Z",
+   "segment_id": "20261203T212829Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796333308",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244760s"
+  },
+  {
+   "ts": "2026-12-03T21:30:21Z",
+   "segment_id": "20261203T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Builders sometimes slip a morning newspaper inside a cornerstone before pouring concrete. If you were launching a new digital ledger, why tuck a headline into the opening line?",
+   "source_ids": [
+    "producer:omarchy-1796333400-1796332088",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244847s"
+  },
+  {
+   "ts": "2026-12-03T21:30:31Z",
+   "segment_id": "20261203T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796333400-1796332088",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244857s"
+  },
+  {
+   "ts": "2026-12-03T21:30:45Z",
+   "segment_id": "20261203T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Starting in quiet winter days like that, Rocky, a builder might want a clear mark on the calendar. Perhaps a dated clue helps show the foundation was not laid in secret months earlier.",
+   "source_ids": [
+    "producer:omarchy-1796333400-1796332088",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244871s"
+  },
+  {
+   "ts": "2026-12-03T21:30:57Z",
+   "segment_id": "20261203T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796333400-1796332088",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244883s"
   }
  ]
 }

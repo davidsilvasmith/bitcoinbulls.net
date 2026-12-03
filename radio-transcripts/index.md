@@ -8,8 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T21:20:09Z.
+Last updated 2026-12-03T21:31:05Z.
 
+
+## 2026-12-03 21:30Z — Bull vs Bear
+
+- [21:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244847s) **Rocky:** Builders sometimes slip a morning newspaper inside a cornerstone before pouring concrete. If you were launching a new digital ledger, why tuck a headline into the opening line? _(sources: producer:omarchy-1796333400-1796332088, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [21:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244857s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796333400-1796332088, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [21:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244871s) **Miles:** Starting in quiet winter days like that, Rocky, a builder might want a clear mark on the calendar. Perhaps a dated clue helps show the foundation was not laid in secret months earlier. _(sources: producer:omarchy-1796333400-1796332088, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [21:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244883s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796333400-1796332088, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+
+## 2026-12-03 21:28Z — Event Call
+
+- [21:28:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244745s) **Max:** Alert from the desk. The price has dropped, down zero point eight three percent in the last five minutes, from fifty four thousand one hundred thirty eight dollars to fifty three thousand six hundred eighty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796333308, observed:price_move)_
+- [21:28:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244755s) **Victor:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796333308, observed:price_move)_
+- [21:28:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244760s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796333308, observed:price_move)_
+
+## 2026-12-03 21:22Z — Event Call
+
+- [21:22:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244389s) **Max:** Alert from the desk. The price has jumped, up two point five percent in the last five minutes, from fifty two thousand two hundred ninety eight dollars to fifty three thousand six hundred twenty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796332950, observed:price_move)_
+- [21:22:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244399s) **Rocky:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796332950, observed:price_move)_
+- [21:22:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244402s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796332950, observed:price_move)_
 
 ## 2026-12-03 21:17Z — Event Call
 
