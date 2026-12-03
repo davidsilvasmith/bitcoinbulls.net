@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T08:40:18Z.
+Last updated 2026-12-03T08:50:26Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-03T08:40:18Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 08:45Z — Bitcoin Lounge
+
+- [08:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198935s) **Max:** Imagine a fictional afternoon on a park bench where Rocky asks Victor a simple question. Do you really need enough cash for a whole coin before you can touch bitcoin? _(sources: producer:omarchy-1796287500-1796285300, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [08:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198947s) **Victor:** In this little story, I hand him my pencil and tell him to stop thinking in whole pies. You do not walk past an orchard just because you only want one slice. _(sources: producer:omarchy-1796287500-1796285300, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [08:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198957s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796287500-1796285300, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+
+## 2026-12-03 08:44Z — Event Call
+
+- [08:44:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198896s) **Miles:** Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty five thousand eight hundred fifty nine dollars to fifty six thousand one hundred thirty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796287460, observed:price_move)_
 
 ## 2026-12-03 08:30Z — Bull vs Bear
 

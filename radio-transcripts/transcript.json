@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T08:40:18Z",
+ "generated": "2026-12-03T08:50:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -19643,6 +19643,57 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198044s"
+  },
+  {
+   "ts": "2026-12-03T08:44:30Z",
+   "segment_id": "20261203T084420Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty five thousand eight hundred fifty nine dollars to fifty six thousand one hundred thirty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796287460",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198896s"
+  },
+  {
+   "ts": "2026-12-03T08:45:09Z",
+   "segment_id": "20261203T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Imagine a fictional afternoon on a park bench where Rocky asks Victor a simple question. Do you really need enough cash for a whole coin before you can touch bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1796287500-1796285300",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198935s"
+  },
+  {
+   "ts": "2026-12-03T08:45:21Z",
+   "segment_id": "20261203T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In this little story, I hand him my pencil and tell him to stop thinking in whole pies. You do not walk past an orchard just because you only want one slice.",
+   "source_ids": [
+    "producer:omarchy-1796287500-1796285300",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198947s"
+  },
+  {
+   "ts": "2026-12-03T08:45:31Z",
+   "segment_id": "20261203T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796287500-1796285300",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198957s"
   }
  ]
 }
