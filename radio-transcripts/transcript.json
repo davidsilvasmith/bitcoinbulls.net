@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T12:30:37Z",
+ "generated": "2026-12-03T12:40:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -21172,6 +21172,104 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212457s"
+  },
+  {
+   "ts": "2026-12-03T12:30:40Z",
+   "segment_id": "20261203T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796301000-1796299691",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212466s"
+  },
+  {
+   "ts": "2026-12-03T12:30:48Z",
+   "segment_id": "20261203T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "To me, that automated thermostat might be the cleverest part, since nobody has to call a meeting to rebalance the rules.",
+   "source_ids": [
+    "producer:omarchy-1796301000-1796299691",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212474s"
+  },
+  {
+   "ts": "2026-12-03T12:30:59Z",
+   "segment_id": "20261203T123048Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty one thousand nine hundred sixty two dollars to fifty one thousand seven hundred forty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796301047",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212485s"
+  },
+  {
+   "ts": "2026-12-03T12:31:10Z",
+   "segment_id": "20261203T123048Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796301047",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212496s"
+  },
+  {
+   "ts": "2026-12-03T12:31:14Z",
+   "segment_id": "20261203T123048Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796301047",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212500s"
+  },
+  {
+   "ts": "2026-12-03T12:37:51Z",
+   "segment_id": "20261203T123742Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty one thousand nine hundred seventy two dollars to fifty one thousand seven hundred eleven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796301462",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212897s"
+  },
+  {
+   "ts": "2026-12-03T12:38:03Z",
+   "segment_id": "20261203T123742Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796301462",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212909s"
+  },
+  {
+   "ts": "2026-12-03T12:38:07Z",
+   "segment_id": "20261203T123742Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796301462",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212913s"
   }
  ]
 }

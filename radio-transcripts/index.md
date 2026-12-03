@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T12:30:37Z.
+Last updated 2026-12-03T12:40:44Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,25 @@ Last updated 2026-12-03T12:30:37Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-03 12:37Z — Event Call
+
+- [12:37:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212897s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty one thousand nine hundred seventy two dollars to fifty one thousand seven hundred eleven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796301462, observed:price_move)_
+- [12:38:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212909s) **Victor:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796301462, observed:price_move)_
+- [12:38:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212913s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796301462, observed:price_move)_
+
+## 2026-12-03 12:30Z — Event Call
+
+- [12:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212485s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty one thousand nine hundred sixty two dollars to fifty one thousand seven hundred forty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796301047, observed:price_move)_
+- [12:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212496s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796301047, observed:price_move)_
+- [12:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212500s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796301047, observed:price_move)_
+
 ## 2026-12-03 12:30Z — Bull vs Bear
 
 - [12:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212440s) **Rocky:** If thousands of extra machines join a race overnight, wouldn't the finish line turn into a blur? How does the network keep a steady rhythm? _(sources: producer:omarchy-1796301000-1796299691, evergreen.difficulty.1, evergreen.difficulty.2)_
 - [12:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212448s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796301000-1796299691, evergreen.difficulty.1, evergreen.difficulty.2)_
 - [12:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212457s) **Victor:** Two weeks is a long stretch if hardware rushes in or drops off at once. What target is that reset actually trying to hit? _(sources: producer:omarchy-1796301000-1796299691, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [12:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212466s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796301000-1796299691, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [12:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212474s) **Rocky:** To me, that automated thermostat might be the cleverest part, since nobody has to call a meeting to rebalance the rules. _(sources: producer:omarchy-1796301000-1796299691, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-03 12:15Z — Beyond the Price
 
