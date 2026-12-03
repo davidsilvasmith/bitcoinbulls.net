@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T11:40:45Z",
+ "generated": "2026-12-03T11:50:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -20824,6 +20824,97 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209245s"
+  },
+  {
+   "ts": "2026-12-03T11:45:13Z",
+   "segment_id": "20261203T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Suppose you sit down to sketch a monetary rulebook meant to outlive your grandchildren. Would you leave the ceiling open or bolt it shut from day one?",
+   "source_ids": [
+    "producer:omarchy-1796298300-1796296099",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209739s"
+  },
+  {
+   "ts": "2026-12-03T11:45:21Z",
+   "segment_id": "20261203T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796298300-1796296099",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209747s"
+  },
+  {
+   "ts": "2026-12-03T11:45:28Z",
+   "segment_id": "20261203T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "That sounds final, yet how long does it actually take to reach the roof?",
+   "source_ids": [
+    "producer:omarchy-1796298300-1796296099",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209754s"
+  },
+  {
+   "ts": "2026-12-03T11:45:34Z",
+   "segment_id": "20261203T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796298300-1796296099",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209760s"
+  },
+  {
+   "ts": "2026-12-03T11:45:42Z",
+   "segment_id": "20261203T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Maybe knowing the room will never silently expand gives savers a clear boundary, even if that ceiling sits more than a century away.",
+   "source_ids": [
+    "producer:omarchy-1796298300-1796296099",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209768s"
+  },
+  {
+   "ts": "2026-12-03T11:45:53Z",
+   "segment_id": "20261203T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "True, though a fixed lid probably leaves no slack if coins vanish forever or if future users argue over changing the blueprint.",
+   "source_ids": [
+    "producer:omarchy-1796298300-1796296099",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209779s"
+  },
+  {
+   "ts": "2026-12-03T11:46:02Z",
+   "segment_id": "20261203T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Funny how a single number written early on can keep people debating a century before the clock runs out.",
+   "source_ids": [
+    "producer:omarchy-1796298300-1796296099",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209788s"
   }
  ]
 }

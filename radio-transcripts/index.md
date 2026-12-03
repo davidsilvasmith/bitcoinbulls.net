@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T11:40:45Z.
+Last updated 2026-12-03T11:50:57Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-03T11:40:45Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 11:45Z — Bitcoin Lounge
+
+- [11:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209739s) **Miles:** Suppose you sit down to sketch a monetary rulebook meant to outlive your grandchildren. Would you leave the ceiling open or bolt it shut from day one? _(sources: producer:omarchy-1796298300-1796296099, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209747s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796298300-1796296099, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209754s) **Victor:** That sounds final, yet how long does it actually take to reach the roof? _(sources: producer:omarchy-1796298300-1796296099, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209760s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796298300-1796296099, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209768s) **Rocky:** Maybe knowing the room will never silently expand gives savers a clear boundary, even if that ceiling sits more than a century away. _(sources: producer:omarchy-1796298300-1796296099, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:45:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209779s) **Victor:** True, though a fixed lid probably leaves no slack if coins vanish forever or if future users argue over changing the blueprint. _(sources: producer:omarchy-1796298300-1796296099, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209788s) **Miles:** Funny how a single number written early on can keep people debating a century before the clock runs out. _(sources: producer:omarchy-1796298300-1796296099, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-03 11:36Z — Event Call
 
