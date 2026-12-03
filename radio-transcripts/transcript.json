@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T12:20:34Z",
+ "generated": "2026-12-03T12:30:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -21133,6 +21133,45 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211602s"
+  },
+  {
+   "ts": "2026-12-03T12:30:14Z",
+   "segment_id": "20261203T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "If thousands of extra machines join a race overnight, wouldn't the finish line turn into a blur? How does the network keep a steady rhythm?",
+   "source_ids": [
+    "producer:omarchy-1796301000-1796299691",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212440s"
+  },
+  {
+   "ts": "2026-12-03T12:30:22Z",
+   "segment_id": "20261203T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796301000-1796299691",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212448s"
+  },
+  {
+   "ts": "2026-12-03T12:30:31Z",
+   "segment_id": "20261203T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Two weeks is a long stretch if hardware rushes in or drops off at once. What target is that reset actually trying to hit?",
+   "source_ids": [
+    "producer:omarchy-1796301000-1796299691",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212457s"
   }
  ]
 }

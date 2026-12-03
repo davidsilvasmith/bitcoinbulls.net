@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T12:20:34Z.
+Last updated 2026-12-03T12:30:37Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,12 @@ Last updated 2026-12-03T12:20:34Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 12:30Z — Bull vs Bear
+
+- [12:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212440s) **Rocky:** If thousands of extra machines join a race overnight, wouldn't the finish line turn into a blur? How does the network keep a steady rhythm? _(sources: producer:omarchy-1796301000-1796299691, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [12:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212448s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796301000-1796299691, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [12:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212457s) **Victor:** Two weeks is a long stretch if hardware rushes in or drops off at once. What target is that reset actually trying to hit? _(sources: producer:omarchy-1796301000-1796299691, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-03 12:15Z — Beyond the Price
 
