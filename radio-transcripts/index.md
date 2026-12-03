@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T00:00:34Z.
+Last updated 2026-12-03T00:11:02Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,9 @@ Last updated 2026-12-03T00:00:34Z.
 ## 2026-12-03 00:00Z — Market Pulse
 
 - [00:00:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=167448s) **Max:** Let us pause for a brief live check as of this moment, Rocky. Where does the chart stand right now? _(sources: producer:omarchy-1796256000-1796252884, market.change, market.price)_
+- [00:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=167462s) **Rocky:** Looking at the live reading as of this moment, Max. Bitcoin on our chart is trading at about fifty nine thousand one hundred thirty four dollars. _(sources: producer:omarchy-1796256000-1796252884, market.change, market.price)_
+- [00:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=167474s) **Victor:** And pairing that with the window move as of this moment, Rocky. Across the displayed window the rate is down zero point two seven percent. _(sources: producer:omarchy-1796256000-1796252884, market.change, market.price)_
+- [00:00:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=167483s) **Miles:** Thank you both for that clean reading as of this moment. Back to our wider lineup for the hour. _(sources: producer:omarchy-1796256000-1796252884, market.change, market.price)_
 
 ## 2026-12-02 23:45Z — Bitcoin Lounge
 
