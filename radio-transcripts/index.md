@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T10:20:35Z.
+Last updated 2026-12-03T10:30:23Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-03T10:20:35Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 10:30Z — Bull vs Bear
+
+- [10:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205240s) **Max:** Software releases usually start with dry technical notes, not front page politics. Why did Bitcoin open its very first ledger entry with a newspaper line? _(sources: producer:omarchy-1796293800-1796292483, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+
+## 2026-12-03 10:24Z — Event Call
+
+- [10:24:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204892s) **Miles:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty three thousand seven hundred ninety three dollars to fifty three thousand five hundred sixteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796293456, observed:price_move)_
+- [10:24:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204905s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796293456, observed:price_move)_
+- [10:24:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204911s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796293456, observed:price_move)_
 
 ## 2026-12-03 10:15Z — Beyond the Price
 
