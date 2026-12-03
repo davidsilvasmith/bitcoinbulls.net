@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T12:40:44Z.
+Last updated 2026-12-03T12:50:29Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-03T12:40:44Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 12:45Z — Bitcoin Lounge
+
+- [12:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213334s) **Max:** Imagine two commuters on a quiet train platform debating whole coins. What follows is an imaginary scene for fun, pure fiction. _(sources: producer:omarchy-1796301900-1796299691, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213344s) **Rocky:** Look at the sticker price on one full coin, Victor. Doesn't a big number like that shut out anyone just starting with pocket change? _(sources: producer:omarchy-1796301900-1796299691, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213352s) **Victor:** Only if you forget how fractions work and insist on buying an entire gold bar instead of a coin. _(sources: producer:omarchy-1796301900-1796299691, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213359s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796301900-1796299691, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213366s) **Rocky:** Wait, a hundred million pieces inside one coin? Who did that tiny unit get its name from? _(sources: producer:omarchy-1796301900-1796299691, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213372s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796301900-1796299691, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213378s) **Miles:** Counting in smaller units might shift how newcomers feel, even when the underlying slice of the pie stays the same. _(sources: producer:omarchy-1796301900-1796299691, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213386s) **Victor:** Likely so, because a scary whole unit price seems gentler once you see you can hold a tiny fraction instead. _(sources: producer:omarchy-1796301900-1796299691, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-03 12:37Z — Event Call
 

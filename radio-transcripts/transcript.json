@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T12:40:44Z",
+ "generated": "2026-12-03T12:50:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -21270,6 +21270,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=212913s"
+  },
+  {
+   "ts": "2026-12-03T12:45:08Z",
+   "segment_id": "20261203T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Imagine two commuters on a quiet train platform debating whole coins. What follows is an imaginary scene for fun, pure fiction.",
+   "source_ids": [
+    "producer:omarchy-1796301900-1796299691",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213334s"
+  },
+  {
+   "ts": "2026-12-03T12:45:18Z",
+   "segment_id": "20261203T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Look at the sticker price on one full coin, Victor. Doesn't a big number like that shut out anyone just starting with pocket change?",
+   "source_ids": [
+    "producer:omarchy-1796301900-1796299691",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213344s"
+  },
+  {
+   "ts": "2026-12-03T12:45:26Z",
+   "segment_id": "20261203T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Only if you forget how fractions work and insist on buying an entire gold bar instead of a coin.",
+   "source_ids": [
+    "producer:omarchy-1796301900-1796299691",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213352s"
+  },
+  {
+   "ts": "2026-12-03T12:45:33Z",
+   "segment_id": "20261203T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796301900-1796299691",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213359s"
+  },
+  {
+   "ts": "2026-12-03T12:45:40Z",
+   "segment_id": "20261203T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, a hundred million pieces inside one coin? Who did that tiny unit get its name from?",
+   "source_ids": [
+    "producer:omarchy-1796301900-1796299691",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213366s"
+  },
+  {
+   "ts": "2026-12-03T12:45:46Z",
+   "segment_id": "20261203T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796301900-1796299691",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213372s"
+  },
+  {
+   "ts": "2026-12-03T12:45:52Z",
+   "segment_id": "20261203T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Counting in smaller units might shift how newcomers feel, even when the underlying slice of the pie stays the same.",
+   "source_ids": [
+    "producer:omarchy-1796301900-1796299691",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213378s"
+  },
+  {
+   "ts": "2026-12-03T12:46:00Z",
+   "segment_id": "20261203T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Likely so, because a scary whole unit price seems gentler once you see you can hold a tiny fraction instead.",
+   "source_ids": [
+    "producer:omarchy-1796301900-1796299691",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=213386s"
   }
  ]
 }
