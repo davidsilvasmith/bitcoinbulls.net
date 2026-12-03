@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T05:20:33Z.
+Last updated 2026-12-03T05:30:28Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,18 @@ Last updated 2026-12-03T05:20:33Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 05:30Z — Bull vs Bear
+
+- [05:30:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187234s) **Rocky:** If you wanted to launch a new kind of money, would you rent a billboard or slip a short paper into a quiet corner of the internet? _(sources: producer:omarchy-1796275800-1796274487, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [05:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187242s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796275800-1796274487, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [05:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187249s) **Max:** And where did it actually land, Nova? Who was even reading it that day? _(sources: producer:omarchy-1796275800-1796274487, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
+## 2026-12-03 05:23Z — Event Call
+
+- [05:23:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=186824s) **Miles:** Alert from the desk. The price has dropped, down zero point six five percent in the last five minutes, from fifty eight thousand three hundred eighty one dollars to fifty seven thousand nine hundred ninety nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796275391, observed:price_move)_
+- [05:23:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=186837s) **Victor:** Buys are twenty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796275391, observed:price_move)_
+- [05:23:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=186841s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796275391, observed:price_move)_
 
 ## 2026-12-03 05:17Z — Event Call
 
