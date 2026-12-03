@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T09:20:52Z",
+ "generated": "2026-12-03T09:30:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -19896,6 +19896,68 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201003s"
+  },
+  {
+   "ts": "2026-12-03T09:24:32Z",
+   "segment_id": "20261203T092422Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty five thousand five hundred ninety dollars to fifty five thousand three hundred ten dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796289862",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201298s"
+  },
+  {
+   "ts": "2026-12-03T09:24:43Z",
+   "segment_id": "20261203T092422Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796289862",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201309s"
+  },
+  {
+   "ts": "2026-12-03T09:24:47Z",
+   "segment_id": "20261203T092422Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796289862",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201313s"
+  },
+  {
+   "ts": "2026-12-03T09:30:14Z",
+   "segment_id": "20261203T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Most big financial launches arrive with glossy brochures and loud press tours. How did a quiet technical note manage to spark a whole new network?",
+   "source_ids": [
+    "producer:omarchy-1796290200-1796288899",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201640s"
+  },
+  {
+   "ts": "2026-12-03T09:30:24Z",
+   "segment_id": "20261203T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796290200-1796288899",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201650s"
   }
  ]
 }

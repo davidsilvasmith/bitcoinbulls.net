@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T09:20:52Z.
+Last updated 2026-12-03T09:30:27Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-03T09:20:52Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 09:30Z — Bull vs Bear
+
+- [09:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201640s) **Miles:** Most big financial launches arrive with glossy brochures and loud press tours. How did a quiet technical note manage to spark a whole new network? _(sources: producer:omarchy-1796290200-1796288899, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [09:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201650s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796290200-1796288899, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
+## 2026-12-03 09:24Z — Event Call
+
+- [09:24:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201298s) **Miles:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty five thousand five hundred ninety dollars to fifty five thousand three hundred ten dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796289862, observed:price_move)_
+- [09:24:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201309s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796289862, observed:price_move)_
+- [09:24:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201313s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796289862, observed:price_move)_
 
 ## 2026-12-03 09:19Z — Event Call
 
