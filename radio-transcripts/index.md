@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T10:30:23Z.
+Last updated 2026-12-03T10:40:43Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,21 @@ Last updated 2026-12-03T10:30:23Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-03 10:32Z — Event Call
+
+- [10:32:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205369s) **Miles:** Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from fifty three thousand five hundred seventy one dollars to fifty three thousand two hundred eighty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796293929, observed:price_move)_
+- [10:32:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205384s) **Victor:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796293929, observed:price_move)_
+- [10:32:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205388s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796293929, observed:price_move)_
+
 ## 2026-12-03 10:30Z — Bull vs Bear
 
 - [10:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205240s) **Max:** Software releases usually start with dry technical notes, not front page politics. Why did Bitcoin open its very first ledger entry with a newspaper line? _(sources: producer:omarchy-1796293800-1796292483, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205251s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796293800-1796292483, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205257s) **Rocky:** Hold on, what exact words ended up tucked inside that opening block? _(sources: producer:omarchy-1796293800-1796292483, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205266s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796293800-1796292483, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205278s) **Rocky:** To me that reads like a pointed statement carved straight into the ledger. Maybe the creator wanted to capture the frustration of that moment. _(sources: producer:omarchy-1796293800-1796292483, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205295s) **Victor:** Or it might mainly be a clever timestamp proving the chain was not mined in secret earlier. A newspaper date is hard to fake, regardless of the politics. _(sources: producer:omarchy-1796293800-1796292483, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:31:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205309s) **Miles:** Perhaps both ideas fit together. One line on the page can anchor the calendar while still leaving us wondering about the mood in the room. _(sources: producer:omarchy-1796293800-1796292483, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-03 10:24Z — Event Call
 

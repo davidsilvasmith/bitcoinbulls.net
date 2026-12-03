@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T10:30:23Z",
+ "generated": "2026-12-03T10:40:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -20342,6 +20342,120 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205240s"
+  },
+  {
+   "ts": "2026-12-03T10:30:25Z",
+   "segment_id": "20261203T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796293800-1796292483",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205251s"
+  },
+  {
+   "ts": "2026-12-03T10:30:31Z",
+   "segment_id": "20261203T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Hold on, what exact words ended up tucked inside that opening block?",
+   "source_ids": [
+    "producer:omarchy-1796293800-1796292483",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205257s"
+  },
+  {
+   "ts": "2026-12-03T10:30:40Z",
+   "segment_id": "20261203T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796293800-1796292483",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205266s"
+  },
+  {
+   "ts": "2026-12-03T10:30:52Z",
+   "segment_id": "20261203T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "To me that reads like a pointed statement carved straight into the ledger. Maybe the creator wanted to capture the frustration of that moment.",
+   "source_ids": [
+    "producer:omarchy-1796293800-1796292483",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205278s"
+  },
+  {
+   "ts": "2026-12-03T10:31:09Z",
+   "segment_id": "20261203T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Or it might mainly be a clever timestamp proving the chain was not mined in secret earlier. A newspaper date is hard to fake, regardless of the politics.",
+   "source_ids": [
+    "producer:omarchy-1796293800-1796292483",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205295s"
+  },
+  {
+   "ts": "2026-12-03T10:31:23Z",
+   "segment_id": "20261203T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Perhaps both ideas fit together. One line on the page can anchor the calendar while still leaving us wondering about the mood in the room.",
+   "source_ids": [
+    "producer:omarchy-1796293800-1796292483",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205309s"
+  },
+  {
+   "ts": "2026-12-03T10:32:23Z",
+   "segment_id": "20261203T103210Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from fifty three thousand five hundred seventy one dollars to fifty three thousand two hundred eighty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796293929",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205369s"
+  },
+  {
+   "ts": "2026-12-03T10:32:38Z",
+   "segment_id": "20261203T103210Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796293929",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205384s"
+  },
+  {
+   "ts": "2026-12-03T10:32:42Z",
+   "segment_id": "20261203T103210Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796293929",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=205388s"
   }
  ]
 }
