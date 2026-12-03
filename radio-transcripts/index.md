@@ -8,8 +8,18 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T23:30:15Z.
+Last updated 2026-12-03T23:41:01Z.
 
+
+## 2026-12-03 23:30Z — Event Call
+
+- [23:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252061s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty three thousand four dollars to fifty two thousand seven hundred forty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796340619, observed:price_move)_
+- [23:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252070s) **Victor:** Buys are forty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796340619, observed:price_move)_
+- [23:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252075s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796340619, observed:price_move)_
+
+## 2026-12-03 23:30Z — Bull vs Bear
+
+- [23:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252046s) **Victor:** Most systems let human committees print extra units during a storm, yet software can lock the door completely. Is a rigid ceiling a safeguard or a straitjacket? _(sources: producer:omarchy-1796340600-1796339284, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-03 23:25Z — Event Call
 

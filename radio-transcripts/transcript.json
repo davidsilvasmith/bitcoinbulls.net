@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T23:30:15Z",
+ "generated": "2026-12-03T23:41:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -25859,6 +25859,55 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251754s"
+  },
+  {
+   "ts": "2026-12-03T23:30:20Z",
+   "segment_id": "20261203T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Most systems let human committees print extra units during a storm, yet software can lock the door completely. Is a rigid ceiling a safeguard or a straitjacket?",
+   "source_ids": [
+    "producer:omarchy-1796340600-1796339284",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252046s"
+  },
+  {
+   "ts": "2026-12-03T23:30:35Z",
+   "segment_id": "20261203T233020Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty three thousand four dollars to fifty two thousand seven hundred forty three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796340619",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252061s"
+  },
+  {
+   "ts": "2026-12-03T23:30:44Z",
+   "segment_id": "20261203T233020Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796340619",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252070s"
+  },
+  {
+   "ts": "2026-12-03T23:30:49Z",
+   "segment_id": "20261203T233020Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796340619",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252075s"
   }
  ]
 }
