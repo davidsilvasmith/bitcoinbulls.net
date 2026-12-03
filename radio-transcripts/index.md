@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T00:11:02Z.
+Last updated 2026-12-03T00:20:48Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,19 @@ Last updated 2026-12-03T00:11:02Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 00:20Z — Event Call
+
+- [00:20:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168664s) **Max:** The price just reached the top of the chart window at fifty nine thousand eighty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796257232, observed:window_high)_
+
+## 2026-12-03 00:15Z — Beyond the Price
+
+- [00:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168341s) **Miles:** Picture handing your winter coat to a theater attendant and carrying the paper claim stub into another building across town. Why do people carry a stand in token onto a separate network instead of bringing bitcoin itself, Nova? _(sources: producer:omarchy-1796256900-1796256491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [00:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168355s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796256900-1796256491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [00:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168365s) **Rocky:** A stand in sounds super handy if you want to explore a whole different neighborhood without leaving your suitcase behind! Wait, if that paper ticket promises the coat is still hanging safely on the rack, what could go wrong? _(sources: producer:omarchy-1796256900-1796256491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [00:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168376s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796256900-1796256491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [00:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168389s) **Victor:** That is the extra layer of trust people sometimes overlook, Rocky. Even if the underlying ledger stays solid, a flaw in a bridge contract or a vault run by an issuer could break the promise behind that ticket. _(sources: producer:omarchy-1796256900-1796256491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [00:16:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168403s) **Max:** So convenience on another chain may come with an added dependency, Victor. Listeners weighing a stand in might want to look closely at who holds the underlying coins and how the rules are enforced. _(sources: producer:omarchy-1796256900-1796256491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-03 00:00Z — Market Pulse
 

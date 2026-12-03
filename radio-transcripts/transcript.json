@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T00:11:02Z",
+ "generated": "2026-12-03T00:20:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -16389,6 +16389,96 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=167483s"
+  },
+  {
+   "ts": "2026-12-03T00:15:15Z",
+   "segment_id": "20261203T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Picture handing your winter coat to a theater attendant and carrying the paper claim stub into another building across town. Why do people carry a stand in token onto a separate network instead of bringing bitcoin itself, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796256900-1796256491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168341s"
+  },
+  {
+   "ts": "2026-12-03T00:15:29Z",
+   "segment_id": "20261203T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796256900-1796256491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168355s"
+  },
+  {
+   "ts": "2026-12-03T00:15:39Z",
+   "segment_id": "20261203T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A stand in sounds super handy if you want to explore a whole different neighborhood without leaving your suitcase behind! Wait, if that paper ticket promises the coat is still hanging safely on the rack, what could go wrong?",
+   "source_ids": [
+    "producer:omarchy-1796256900-1796256491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168365s"
+  },
+  {
+   "ts": "2026-12-03T00:15:50Z",
+   "segment_id": "20261203T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796256900-1796256491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168376s"
+  },
+  {
+   "ts": "2026-12-03T00:16:03Z",
+   "segment_id": "20261203T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That is the extra layer of trust people sometimes overlook, Rocky. Even if the underlying ledger stays solid, a flaw in a bridge contract or a vault run by an issuer could break the promise behind that ticket.",
+   "source_ids": [
+    "producer:omarchy-1796256900-1796256491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168389s"
+  },
+  {
+   "ts": "2026-12-03T00:16:17Z",
+   "segment_id": "20261203T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "So convenience on another chain may come with an added dependency, Victor. Listeners weighing a stand in might want to look closely at who holds the underlying coins and how the rules are enforced.",
+   "source_ids": [
+    "producer:omarchy-1796256900-1796256491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168403s"
+  },
+  {
+   "ts": "2026-12-03T00:20:38Z",
+   "segment_id": "20261203T002033Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand eighty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796257232",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168664s"
   }
  ]
 }
