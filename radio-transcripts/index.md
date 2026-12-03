@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T14:41:03Z.
+Last updated 2026-12-03T14:50:33Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-03T14:41:03Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 14:45Z — Bitcoin Lounge
+
+- [14:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=220540s) **Miles:** Imagine inventing a brand new token before any store shelf or price tag exists. How does something move from code on a screen to buying dinner? _(sources: producer:omarchy-1796309100-1796306900, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=220552s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796309100-1796306900, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=220563s) **Rocky:** Two pizzas for ten thousand coins makes every takeout receipt look tiny. I wonder if anyone at the table guessed that swap would become folklore. _(sources: producer:omarchy-1796309100-1796306900, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=220571s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796309100-1796306900, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:45:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=220583s) **Victor:** Folklore aside, Miles, the math starts only when two people trade something real. Without that first swap, it is hard to say how anyone would have tested real world value. _(sources: producer:omarchy-1796309100-1796306900, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=220598s) **Miles:** Perhaps that is why the story endures so well. A casual meal may have marked the moment an abstract network crossed into everyday life. _(sources: producer:omarchy-1796309100-1796306900, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+
+## 2026-12-03 14:44Z — Event Call
+
+- [14:44:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=220511s) **Max:** Alert from the desk. The price has dropped, down one point five percent in the last five minutes, from fifty three thousand five hundred twelve dollars to fifty two thousand seven hundred twenty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796309076, observed:price_move)_
+- [14:44:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=220521s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796309076, observed:price_move)_
+- [14:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=220526s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796309076, observed:price_move)_
 
 ## 2026-12-03 14:36Z — Event Call
 
