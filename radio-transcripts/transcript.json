@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T19:30:38Z",
+ "generated": "2026-12-03T19:40:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -24255,6 +24255,58 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237651s"
+  },
+  {
+   "ts": "2026-12-03T19:30:40Z",
+   "segment_id": "20261203T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That waiting pool sounds polite on paper, Rocky, though a queue without fixed rules could turn messy fast. Maybe the real sorting happens through price rather than arrival time.",
+   "source_ids": [
+    "producer:omarchy-1796326200-1796324896",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237666s"
+  },
+  {
+   "ts": "2026-12-03T19:30:52Z",
+   "segment_id": "20261203T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796326200-1796324896",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237678s"
+  },
+  {
+   "ts": "2026-12-03T19:31:05Z",
+   "segment_id": "20261203T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Paying for space instead of just waiting in line changes the mood, Victor. Perhaps an open auction keeps urgent transfers moving, even if it might leave smaller everyday payments waiting on the bench.",
+   "source_ids": [
+    "producer:omarchy-1796326200-1796324896",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237691s"
+  },
+  {
+   "ts": "2026-12-03T19:31:17Z",
+   "segment_id": "20261203T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Priority boarding for whoever bids highest, Miles, and plenty of patience required for everyone else.",
+   "source_ids": [
+    "producer:omarchy-1796326200-1796324896",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237703s"
   }
  ]
 }

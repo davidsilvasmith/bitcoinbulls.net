@@ -8,13 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T19:30:38Z.
+Last updated 2026-12-03T19:40:27Z.
 
 
 ## 2026-12-03 19:30Z — Bull vs Bear
 
 - [19:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237641s) **Rocky:** Nobody loves sitting in a crowded waiting room wondering whose name gets called next. When a rush of transfers shows up at once, who actually picks the order? _(sources: producer:omarchy-1796326200-1796324896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 - [19:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237651s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796326200-1796324896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [19:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237666s) **Victor:** That waiting pool sounds polite on paper, Rocky, though a queue without fixed rules could turn messy fast. Maybe the real sorting happens through price rather than arrival time. _(sources: producer:omarchy-1796326200-1796324896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [19:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237678s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796326200-1796324896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [19:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237691s) **Miles:** Paying for space instead of just waiting in line changes the mood, Victor. Perhaps an open auction keeps urgent transfers moving, even if it might leave smaller everyday payments waiting on the bench. _(sources: producer:omarchy-1796326200-1796324896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [19:31:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237703s) **Max:** Priority boarding for whoever bids highest, Miles, and plenty of patience required for everyone else. _(sources: producer:omarchy-1796326200-1796324896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-03 19:26Z — Event Call
 
