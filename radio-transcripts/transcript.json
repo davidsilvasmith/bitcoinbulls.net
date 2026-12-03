@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T06:21:01Z",
+ "generated": "2026-12-03T06:30:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -18816,6 +18816,71 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190099s"
+  },
+  {
+   "ts": "2026-12-03T06:30:13Z",
+   "segment_id": "20261203T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "If you were launching an experimental software ledger from scratch, would you tuck a newspaper line into its very first record? Why leave a clue like that behind?",
+   "source_ids": [
+    "producer:omarchy-1796279400-1796278091",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190839s"
+  },
+  {
+   "ts": "2026-12-03T06:30:23Z",
+   "segment_id": "20261203T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796279400-1796278091",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190849s"
+  },
+  {
+   "ts": "2026-12-03T06:30:28Z",
+   "segment_id": "20261203T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "And what exactly sits inside that opening block, Nova? People mention a clipping from London.",
+   "source_ids": [
+    "producer:omarchy-1796279400-1796278091",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190854s"
+  },
+  {
+   "ts": "2026-12-03T06:30:34Z",
+   "segment_id": "20261203T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796279400-1796278091",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190860s"
+  },
+  {
+   "ts": "2026-12-03T06:30:43Z",
+   "segment_id": "20261203T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Come on, Victor, that sounds like a pointed jab at bank rescues! You do not pick a bailout headline by pure chance when building an alternative.",
+   "source_ids": [
+    "producer:omarchy-1796279400-1796278091",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190869s"
   }
  ]
 }

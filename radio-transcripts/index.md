@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T06:21:01Z.
+Last updated 2026-12-03T06:30:53Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,14 @@ Last updated 2026-12-03T06:21:01Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 06:30Z — Bull vs Bear
+
+- [06:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190839s) **Miles:** If you were launching an experimental software ledger from scratch, would you tuck a newspaper line into its very first record? Why leave a clue like that behind? _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190849s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190854s) **Max:** And what exactly sits inside that opening block, Nova? People mention a clipping from London. _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190860s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190869s) **Rocky:** Come on, Victor, that sounds like a pointed jab at bank rescues! You do not pick a bailout headline by pure chance when building an alternative. _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-03 06:17Z — Event Call
 
