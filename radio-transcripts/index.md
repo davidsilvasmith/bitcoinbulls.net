@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T02:30:29Z.
+Last updated 2026-12-03T02:40:21Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,20 @@ Last updated 2026-12-03T02:30:29Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-03 02:31Z — Event Call
+
+- [02:31:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176507s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand two hundred eighty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796265075, observed:window_low)_
+- [02:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176512s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796265075, observed:window_low)_
+- [02:31:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176516s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796265075, observed:window_low)_
+
 ## 2026-12-03 02:30Z — Bull vs Bear
 
 - [02:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176438s) **Rocky:** Picture an orchard whose trees drop half as much fruit every few autumns like clockwork. Why does new bitcoin get scarcer on a fixed schedule, Nova? _(sources: producer:omarchy-1796265000-1796263704, evergreen.halving.1, evergreen.halving.2)_
 - [02:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176450s) **Nova:** That schedule is written right into the issuance rule. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796265000-1796263704, evergreen.halving.1, evergreen.halving.2)_
+- [02:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176460s) **Victor:** Clockwork sounds tidy, Rocky, yet starting numbers matter when you keep slicing by two. Where did that payout start, and where did the latest cut leave it? _(sources: producer:omarchy-1796265000-1796263704, evergreen.halving.1, evergreen.halving.2)_
+- [02:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176470s) **Nova:** Here are the documented bookends on that rule. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796265000-1796263704, evergreen.halving.1, evergreen.halving.2)_
+- [02:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176481s) **Rocky:** Think about how predictable that feels! Knowing future issuance shrinks on schedule might give long term builders steadier footing than surprise policy shifts. _(sources: producer:omarchy-1796265000-1796263704, evergreen.halving.1, evergreen.halving.2)_
+- [02:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176493s) **Victor:** Hold on, Rocky, predictable supply is only half the ledger. Shrinking new coins alone may not offset shifting interest, or tighter miner margins down the road. _(sources: producer:omarchy-1796265000-1796263704, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-03 02:15Z — Beyond the Price
 

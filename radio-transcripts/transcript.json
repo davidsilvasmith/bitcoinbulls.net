@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T02:30:29Z",
+ "generated": "2026-12-03T02:40:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -17366,6 +17366,94 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176450s"
+  },
+  {
+   "ts": "2026-12-03T02:30:34Z",
+   "segment_id": "20261203T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Clockwork sounds tidy, Rocky, yet starting numbers matter when you keep slicing by two. Where did that payout start, and where did the latest cut leave it?",
+   "source_ids": [
+    "producer:omarchy-1796265000-1796263704",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176460s"
+  },
+  {
+   "ts": "2026-12-03T02:30:44Z",
+   "segment_id": "20261203T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Here are the documented bookends on that rule. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796265000-1796263704",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176470s"
+  },
+  {
+   "ts": "2026-12-03T02:30:55Z",
+   "segment_id": "20261203T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Think about how predictable that feels! Knowing future issuance shrinks on schedule might give long term builders steadier footing than surprise policy shifts.",
+   "source_ids": [
+    "producer:omarchy-1796265000-1796263704",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176481s"
+  },
+  {
+   "ts": "2026-12-03T02:31:07Z",
+   "segment_id": "20261203T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hold on, Rocky, predictable supply is only half the ledger. Shrinking new coins alone may not offset shifting interest, or tighter miner margins down the road.",
+   "source_ids": [
+    "producer:omarchy-1796265000-1796263704",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176493s"
+  },
+  {
+   "ts": "2026-12-03T02:31:21Z",
+   "segment_id": "20261203T023116Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty nine thousand two hundred eighty seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796265075",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176507s"
+  },
+  {
+   "ts": "2026-12-03T02:31:26Z",
+   "segment_id": "20261203T023116Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796265075",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176512s"
+  },
+  {
+   "ts": "2026-12-03T02:31:30Z",
+   "segment_id": "20261203T023116Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796265075",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176516s"
   }
  ]
 }
