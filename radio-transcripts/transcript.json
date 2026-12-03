@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T09:00:54Z",
+ "generated": "2026-12-03T09:10:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -19769,6 +19769,19 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=199871s"
+  },
+  {
+   "ts": "2026-12-03T09:00:53Z",
+   "segment_id": "20261203T090027Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Short and clear on the desk, and we will check back in after a few tracks.",
+   "source_ids": [
+    "producer:omarchy-1796288400-1796285300",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=199879s"
   }
  ]
 }
