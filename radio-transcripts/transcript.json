@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T02:40:21Z",
+ "generated": "2026-12-03T02:50:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -17454,6 +17454,58 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176516s"
+  },
+  {
+   "ts": "2026-12-03T02:45:13Z",
+   "segment_id": "20261203T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Imagine a concert hall where every seat is bolted down on opening night and nobody can squeeze in extra folding chairs. What hard ceiling sits inside Bitcoin, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796265900-1796263704",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177339s"
+  },
+  {
+   "ts": "2026-12-03T02:45:24Z",
+   "segment_id": "20261203T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That limit is part of the core ruleset. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796265900-1796263704",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177350s"
+  },
+  {
+   "ts": "2026-12-03T02:45:34Z",
+   "segment_id": "20261203T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Twenty one million sounds finite, yet the issuance stretches out over a long span. When is that final batch of coins expected to arrive, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796265900-1796263704",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177360s"
+  },
+  {
+   "ts": "2026-12-03T02:45:45Z",
+   "segment_id": "20261203T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The timeline reaches well past our generation. The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796265900-1796263704",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177371s"
   }
  ]
 }

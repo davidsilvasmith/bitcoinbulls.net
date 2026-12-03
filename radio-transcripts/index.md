@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T02:40:21Z.
+Last updated 2026-12-03T02:50:57Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-03T02:40:21Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 02:45Z — Bitcoin Lounge
+
+- [02:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177339s) **Max:** Imagine a concert hall where every seat is bolted down on opening night and nobody can squeeze in extra folding chairs. What hard ceiling sits inside Bitcoin, Nova? _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [02:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177350s) **Nova:** That limit is part of the core ruleset. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [02:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177360s) **Miles:** Twenty one million sounds finite, yet the issuance stretches out over a long span. When is that final batch of coins expected to arrive, Nova? _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [02:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177371s) **Nova:** The timeline reaches well past our generation. The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-03 02:31Z — Event Call
 
