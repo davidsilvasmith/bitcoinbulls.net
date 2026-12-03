@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T10:50:54Z.
+Last updated 2026-12-03T11:10:53Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,20 @@ Last updated 2026-12-03T10:50:54Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 11:05Z — Event Call
+
+- [11:05:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207384s) **Max:** Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty two thousand eight hundred nine dollars to fifty three thousand eighty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796295951, observed:price_move)_
+- [11:06:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207394s) **Rocky:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796295951, observed:price_move)_
+- [11:06:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207400s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796295951, observed:price_move)_
+
+## 2026-12-03 11:00Z — Market Pulse
+
+- [11:00:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207037s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796295599)_
+- [11:00:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207053s) **Max:** Bitcoin on our chart is trading at fifty two thousand eight hundred twenty dollars. Over the past sixty minutes the range is fifty two thousand seven hundred sixty four dollars to fifty three thousand eight hundred thirty dollars, and we're down one point three percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796295599)_
+- [11:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207068s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at fifty three thousand sixty nine dollars, it's down zero point four seven percent. Buy side is forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796295599)_
+- [11:00:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207082s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is fifty thousand thirty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796295599)_
+- [11:01:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207091s) **Max:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796295599)_
 
 ## 2026-12-03 10:45Z — Event Call
 
