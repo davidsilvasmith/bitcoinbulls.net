@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T03:21:01Z",
+ "generated": "2026-12-03T03:40:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -17714,6 +17714,84 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=179188s"
+  },
+  {
+   "ts": "2026-12-03T03:30:18Z",
+   "segment_id": "20261203T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Imagine a drummer trying to keep the exact same tempo while bandmates constantly sprint on and off stage. How does Bitcoin keep its rhythm from racing ahead, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796268600-1796267299",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180044s"
+  },
+  {
+   "ts": "2026-12-03T03:30:28Z",
+   "segment_id": "20261203T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "There is a built in target for block spacing. The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796268600-1796267299",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180054s"
+  },
+  {
+   "ts": "2026-12-03T03:30:37Z",
+   "segment_id": "20261203T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Ten minutes is the goal, sure, yet computers join and leave all the time. How often does the puzzle actually recalibrate to match that pace?",
+   "source_ids": [
+    "producer:omarchy-1796268600-1796267299",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180063s"
+  },
+  {
+   "ts": "2026-12-03T03:30:48Z",
+   "segment_id": "20261203T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It checks the clock at fixed block intervals rather than calendar dates. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796268600-1796267299",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180074s"
+  },
+  {
+   "ts": "2026-12-03T03:30:59Z",
+   "segment_id": "20261203T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Waiting for that checkpoint means sudden swings in mining power might briefly speed up or slow down blocks before the dial resets. That lag could make short stretches feel uneven.",
+   "source_ids": [
+    "producer:omarchy-1796268600-1796267299",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180085s"
+  },
+  {
+   "ts": "2026-12-03T03:31:10Z",
+   "segment_id": "20261203T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fair point, Victor, yet zooming out makes it impressive! A self adjusting thermostat could be why faster chips never broke the long term pace.",
+   "source_ids": [
+    "producer:omarchy-1796268600-1796267299",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180096s"
   }
  ]
 }

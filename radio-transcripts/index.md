@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T03:21:01Z.
+Last updated 2026-12-03T03:40:18Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-03T03:21:01Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 03:30Z — Bull vs Bear
+
+- [03:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180044s) **Rocky:** Imagine a drummer trying to keep the exact same tempo while bandmates constantly sprint on and off stage. How does Bitcoin keep its rhythm from racing ahead, Nova? _(sources: producer:omarchy-1796268600-1796267299, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180054s) **Nova:** There is a built in target for block spacing. The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796268600-1796267299, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180063s) **Victor:** Ten minutes is the goal, sure, yet computers join and leave all the time. How often does the puzzle actually recalibrate to match that pace? _(sources: producer:omarchy-1796268600-1796267299, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180074s) **Nova:** It checks the clock at fixed block intervals rather than calendar dates. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796268600-1796267299, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180085s) **Victor:** Waiting for that checkpoint means sudden swings in mining power might briefly speed up or slow down blocks before the dial resets. That lag could make short stretches feel uneven. _(sources: producer:omarchy-1796268600-1796267299, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=180096s) **Rocky:** Fair point, Victor, yet zooming out makes it impressive! A self adjusting thermostat could be why faster chips never broke the long term pace. _(sources: producer:omarchy-1796268600-1796267299, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-03 03:15Z — Beyond the Price
 
