@@ -8,8 +8,14 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T17:20:58Z.
+Last updated 2026-12-03T17:30:14Z.
 
+
+## 2026-12-03 17:23Z — Event Call
+
+- [17:23:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230044s) **Max:** The price just touched the bottom of the chart window at fifty three thousand six hundred thirty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796318612, observed:window_low)_
+- [17:23:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230051s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796318612, observed:window_low)_
+- [17:23:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230055s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796318612, observed:window_low)_
 
 ## 2026-12-03 17:15Z — Beyond the Price
 
