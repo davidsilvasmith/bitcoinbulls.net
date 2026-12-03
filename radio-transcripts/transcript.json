@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T14:10:33Z",
+ "generated": "2026-12-03T14:20:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -21937,6 +21937,120 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796306399"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=217907s"
+  },
+  {
+   "ts": "2026-12-03T14:10:59Z",
+   "segment_id": "20261203T141048Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point nine one percent in the last five minutes, from fifty two thousand eight hundred forty nine dollars to fifty three thousand three hundred twenty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796307048",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218485s"
+  },
+  {
+   "ts": "2026-12-03T14:11:09Z",
+   "segment_id": "20261203T141048Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796307048",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218495s"
+  },
+  {
+   "ts": "2026-12-03T14:11:14Z",
+   "segment_id": "20261203T141048Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796307048",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218500s"
+  },
+  {
+   "ts": "2026-12-03T14:15:13Z",
+   "segment_id": "20261203T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Ever worry about dropping your wallet between couch cushions? What kind of money is so massive that nobody could ever pocket it and run?",
+   "source_ids": [
+    "producer:omarchy-1796307300-1796306900",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218739s"
+  },
+  {
+   "ts": "2026-12-03T14:15:25Z",
+   "segment_id": "20261203T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796307300-1796306900",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218751s"
+  },
+  {
+   "ts": "2026-12-03T14:15:40Z",
+   "segment_id": "20261203T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That solves pickpocketing, Nova, though it creates an obvious headache. If nobody hauls a boulder to the market, how did anyone know who owned which stone?",
+   "source_ids": [
+    "producer:omarchy-1796307300-1796306900",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218766s"
+  },
+  {
+   "ts": "2026-12-03T14:15:53Z",
+   "segment_id": "20261203T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796307300-1796306900",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218779s"
+  },
+  {
+   "ts": "2026-12-03T14:16:06Z",
+   "segment_id": "20261203T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "It makes you think the real ledger might have lived in shared memory rather than in the rock itself. Perhaps value depends less on weight and more on trust.",
+   "source_ids": [
+    "producer:omarchy-1796307300-1796306900",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218792s"
+  },
+  {
+   "ts": "2026-12-03T14:16:20Z",
+   "segment_id": "20261203T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Funny how a digital entry and an immovable boulder might share the same secret. Neither needs to move an inch when everyone agrees on the record.",
+   "source_ids": [
+    "producer:omarchy-1796307300-1796306900",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218806s"
   }
  ]
 }
