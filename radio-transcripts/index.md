@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T02:50:57Z.
+Last updated 2026-12-03T03:00:46Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,22 @@ Last updated 2026-12-03T02:50:57Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 03:00Z — Market Pulse
+
+- [03:00:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=178238s) **Max:** Let us glance at the live desk numbers as of this moment, Rocky. Where is our chart sitting right now? _(sources: producer:omarchy-1796266800-1796263704, market.change, market.price)_
+- [03:00:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=178247s) **Rocky:** Checking the screen as of this moment, Max. Bitcoin on our chart is trading at about fifty nine thousand five hundred thirty seven dollars. _(sources: producer:omarchy-1796266800-1796263704, market.change, market.price)_
+- [03:00:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=178256s) **Victor:** And the window move as of this moment sits slightly green. Across the displayed window the rate is up zero point four nine percent. _(sources: producer:omarchy-1796266800-1796263704, market.change, market.price)_
+- [03:00:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=178264s) **Miles:** Thank you both for that snapshot as of this moment. Let us glide back into the lounge conversation. _(sources: producer:omarchy-1796266800-1796263704, market.change, market.price)_
+
+## 2026-12-03 02:54Z — Bitcoin Lounge
+
+- [02:54:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177903s) **Max:** Imagine a concert hall where every seat is bolted down on opening night and nobody can squeeze in extra folding chairs. What hard ceiling sits inside Bitcoin, Nova? _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [02:54:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177913s) **Nova:** That limit is part of the core ruleset. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [02:54:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177921s) **Miles:** Twenty one million sounds finite, yet the issuance stretches out over a long span. When is that final batch of coins expected to arrive, Nova? _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [02:55:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177931s) **Nova:** The timeline reaches well past our generation. The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [02:55:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177941s) **Victor:** A fixed ceiling could help savers measure their slice of the pie, though it might also test whether transaction demand alone can sustain security later. _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [02:55:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=177949s) **Rocky:** True, Victor, we cannot see a century ahead! Still, a clear rulebook today may explain why people debate that ceiling so passionately. _(sources: producer:omarchy-1796265900-1796263704, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-03 02:45Z — Bitcoin Lounge
 
