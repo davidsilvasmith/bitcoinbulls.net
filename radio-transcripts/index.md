@@ -8,8 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T16:40:21Z.
+Last updated 2026-12-03T16:50:28Z.
 
+
+## 2026-12-03 16:48Z — Event Call
+
+- [16:48:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227936s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from fifty four thousand four hundred eighty one dollars to fifty four thousand two hundred one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796316502, observed:price_move)_
+- [16:48:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227947s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796316502, observed:price_move)_
+- [16:48:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227951s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796316502, observed:price_move)_
+
+## 2026-12-03 16:45Z — Bitcoin Lounge
+
+- [16:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227740s) **Miles:** Here is a short work of fiction for you. Imagine our hosts in an imaginary rehearsal room, trying to keep a steady beat while extra drummers keep walking in. _(sources: producer:omarchy-1796316300-1796313336, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227753s) **Rocky:** Wait, if a whole crowd of drummers sits down at once, wouldn't the song sprint out of control? How does the actual network keep its pace without someone yelling from the podium? _(sources: producer:omarchy-1796316300-1796313336, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227763s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796316300-1796313336, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227772s) **Victor:** So the imaginary drummers only get their tempo checked every couple of weeks. What target is the metronome even trying to hit? _(sources: producer:omarchy-1796316300-1796313336, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227780s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796316300-1796313336, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:46:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227796s) **Victor:** In our imaginary room, that could mean brief sprints or slowdowns whenever people arrive or pack up early. Yet over time, the puzzle seems built to nudge the tempo back toward center. _(sources: producer:omarchy-1796316300-1796313336, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227810s) **Miles:** That feels like the quiet payoff of the scene. Instead of a conductor waving a baton, the music appears to answer its own speed limit and settle back into its heartbeat. _(sources: producer:omarchy-1796316300-1796313336, evergreen.difficulty.1, evergreen.difficulty.2)_
+
+## 2026-12-03 16:43Z — Event Call
+
+- [16:43:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227616s) **Max:** Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty four thousand two hundred nineteen dollars to fifty four thousand four hundred ninety two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796316181, observed:price_move)_
+- [16:43:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227626s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796316181, observed:price_move)_
+- [16:43:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=227629s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796316181, observed:price_move)_
 
 ## 2026-12-03 16:30Z — Bull vs Bear
 
