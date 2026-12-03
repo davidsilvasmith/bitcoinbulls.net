@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T11:10:53Z.
+Last updated 2026-12-03T11:20:53Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-03T11:10:53Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 11:15Z — Beyond the Price
+
+- [11:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207937s) **Miles:** Picture leaving a suitcase in one city's locker and carrying the claim ticket to another town. How does a digital asset cross into a different network? _(sources: producer:omarchy-1796296500-1796296099, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207946s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796296500-1796296099, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207955s) **Rocky:** So you might get speed and extra tools on that second road without giving up exposure to the original asset, at least in theory. _(sources: producer:omarchy-1796296500-1796296099, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:15:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207966s) **Victor:** Hold on, a claim ticket is only as good as the clerk holding the bag. Who actually guarantees that promise when you cross over? _(sources: producer:omarchy-1796296500-1796296099, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207976s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796296500-1796296099, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207983s) **Max:** That likely adds extra checkpoints where code or custody could stumble, even when the original ledger runs fine. _(sources: producer:omarchy-1796296500-1796296099, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:16:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207991s) **Miles:** Convenience often asks for a second signature on the receipt, and it helps to know whose pen wrote it. _(sources: producer:omarchy-1796296500-1796296099, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-03 11:05Z — Event Call
 

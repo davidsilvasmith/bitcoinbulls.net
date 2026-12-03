@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T11:10:53Z",
+ "generated": "2026-12-03T11:20:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -20609,6 +20609,97 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207400s"
+  },
+  {
+   "ts": "2026-12-03T11:15:11Z",
+   "segment_id": "20261203T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Picture leaving a suitcase in one city's locker and carrying the claim ticket to another town. How does a digital asset cross into a different network?",
+   "source_ids": [
+    "producer:omarchy-1796296500-1796296099",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207937s"
+  },
+  {
+   "ts": "2026-12-03T11:15:20Z",
+   "segment_id": "20261203T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796296500-1796296099",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207946s"
+  },
+  {
+   "ts": "2026-12-03T11:15:29Z",
+   "segment_id": "20261203T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "So you might get speed and extra tools on that second road without giving up exposure to the original asset, at least in theory.",
+   "source_ids": [
+    "producer:omarchy-1796296500-1796296099",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207955s"
+  },
+  {
+   "ts": "2026-12-03T11:15:40Z",
+   "segment_id": "20261203T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Hold on, a claim ticket is only as good as the clerk holding the bag. Who actually guarantees that promise when you cross over?",
+   "source_ids": [
+    "producer:omarchy-1796296500-1796296099",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207966s"
+  },
+  {
+   "ts": "2026-12-03T11:15:50Z",
+   "segment_id": "20261203T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796296500-1796296099",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207976s"
+  },
+  {
+   "ts": "2026-12-03T11:15:57Z",
+   "segment_id": "20261203T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That likely adds extra checkpoints where code or custody could stumble, even when the original ledger runs fine.",
+   "source_ids": [
+    "producer:omarchy-1796296500-1796296099",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207983s"
+  },
+  {
+   "ts": "2026-12-03T11:16:05Z",
+   "segment_id": "20261203T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Convenience often asks for a second signature on the receipt, and it helps to know whose pen wrote it.",
+   "source_ids": [
+    "producer:omarchy-1796296500-1796296099",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=207991s"
   }
  ]
 }
