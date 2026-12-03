@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T16:30:45Z",
+ "generated": "2026-12-03T16:40:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -22943,6 +22943,58 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226857s"
+  },
+  {
+   "ts": "2026-12-03T16:30:47Z",
+   "segment_id": "20261203T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "For people who want to use bitcoin value inside tools built elsewhere, that representation could feel like a handy passport. Maybe the appeal is simply putting idle value to work without leaving another ecosystem.",
+   "source_ids": [
+    "producer:omarchy-1796315400-1796313336",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226873s"
+  },
+  {
+   "ts": "2026-12-03T16:30:59Z",
+   "segment_id": "20261203T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796315400-1796313336",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226885s"
+  },
+  {
+   "ts": "2026-12-03T16:31:16Z",
+   "segment_id": "20261203T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "And that extra layer is where the debate really lives, Rocky. Portability may sound convenient, yet you seem to trade single network simplicity for fresh assumptions about who holds the backing and how the code behaves.",
+   "source_ids": [
+    "producer:omarchy-1796315400-1796313336",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226902s"
+  },
+  {
+   "ts": "2026-12-03T16:31:30Z",
+   "segment_id": "20261203T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Both sides appear to be weighing reach against directness. Whether that promise feels worth it probably depends on how comfortable someone is with the bridge carrying the label.",
+   "source_ids": [
+    "producer:omarchy-1796315400-1796313336",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226916s"
   }
  ]
 }

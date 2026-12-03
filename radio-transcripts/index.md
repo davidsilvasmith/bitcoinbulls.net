@@ -8,13 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T16:30:45Z.
+Last updated 2026-12-03T16:40:21Z.
 
 
 ## 2026-12-03 16:30Z — Bull vs Bear
 
 - [16:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226846s) **Victor:** Imagine trading a gold coin at the door for a paper claim check so you can spend it inside a different arcade. Does that paper slip carry the same guarantee as the metal itself? _(sources: producer:omarchy-1796315400-1796313336, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 - [16:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226857s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796315400-1796313336, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226873s) **Rocky:** For people who want to use bitcoin value inside tools built elsewhere, that representation could feel like a handy passport. Maybe the appeal is simply putting idle value to work without leaving another ecosystem. _(sources: producer:omarchy-1796315400-1796313336, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226885s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796315400-1796313336, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226902s) **Victor:** And that extra layer is where the debate really lives, Rocky. Portability may sound convenient, yet you seem to trade single network simplicity for fresh assumptions about who holds the backing and how the code behaves. _(sources: producer:omarchy-1796315400-1796313336, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:31:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=226916s) **Miles:** Both sides appear to be weighing reach against directness. Whether that promise feels worth it probably depends on how comfortable someone is with the bridge carrying the label. _(sources: producer:omarchy-1796315400-1796313336, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-03 16:21Z — Event Call
 
