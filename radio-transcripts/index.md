@@ -8,8 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T17:50:56Z.
+Last updated 2026-12-03T18:00:33Z.
 
+
+## 2026-12-03 18:00Z — Market Pulse
+
+- [18:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=232234s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796320800)_
+- [18:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=232251s) **Max:** Bitcoin on our chart is trading at fifty two thousand seven hundred seventy four dollars. Over the past sixty minutes the range is fifty two thousand seven hundred fifty dollars to fifty four thousand nine dollars, and we're down two point one percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796320800)_
+
+## 2026-12-03 17:57Z — Event Call
+
+- [17:57:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=232075s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty three thousand eighty seven dollars to fifty two thousand eight hundred twenty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796320641, observed:price_move)_
+- [17:57:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=232085s) **Victor:** Buys are forty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796320641, observed:price_move)_
+- [17:57:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=232089s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796320641, observed:price_move)_
 
 ## 2026-12-03 17:46Z — Event Call
 
