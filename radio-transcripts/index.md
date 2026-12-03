@@ -8,8 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T20:10:27Z.
+Last updated 2026-12-03T20:20:25Z.
 
+
+## 2026-12-03 20:18Z — Event Call
+
+- [20:18:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240536s) **Max:** Alert from the desk. The price has jumped, up zero point six seven percent in the last five minutes, from fifty two thousand two hundred eighty two dollars to fifty two thousand six hundred thirty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796329100, observed:price_move)_
+- [20:18:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240546s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796329100, observed:price_move)_
+- [20:18:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240549s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796329100, observed:price_move)_
+
+## 2026-12-03 20:15Z — Beyond the Price
+
+- [20:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240342s) **Miles:** Suppose you carry a coat check ticket into a different theater down the street. Why would anyone trust a claim check issued outside the original room? _(sources: producer:omarchy-1796328900-1796328483, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [20:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240352s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796328900-1796328483, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [20:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240362s) **Rocky:** It sounds handy when people want to move fast across neighborhoods, Miles. Maybe that bridge feels seamless until someone asks who actually holds the coat. _(sources: producer:omarchy-1796328900-1796328483, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [20:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240373s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796328900-1796328483, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [20:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240389s) **Victor:** That extra layer changes the arithmetic, Rocky. Perhaps the promise holds up fine in calm weather, yet code bugs or custodian decisions could matter just as much as the underlying asset. _(sources: producer:omarchy-1796328900-1796328483, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [20:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240400s) **Max:** Good reminder, Victor. A matching label never guarantees the exact same vault behind the counter. _(sources: producer:omarchy-1796328900-1796328483, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+
+## 2026-12-03 20:11Z — Event Call
+
+- [20:11:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240104s) **Max:** Alert from the desk. The price has jumped, up two point nine percent in the last five minutes, from fifty one thousand two hundred fifty six dollars to fifty two thousand seven hundred fifty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796328667, observed:price_move)_
+- [20:11:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240114s) **Rocky:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796328667, observed:price_move)_
+- [20:11:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240117s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796328667, observed:price_move)_
 
 ## 2026-12-03 20:00Z — Market Pulse
 

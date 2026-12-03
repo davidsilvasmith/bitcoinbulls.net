@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T20:10:27Z",
+ "generated": "2026-12-03T20:20:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -24476,6 +24476,156 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796327999"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=239510s"
+  },
+  {
+   "ts": "2026-12-03T20:11:18Z",
+   "segment_id": "20261203T201108Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up two point nine percent in the last five minutes, from fifty one thousand two hundred fifty six dollars to fifty two thousand seven hundred fifty three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796328667",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240104s"
+  },
+  {
+   "ts": "2026-12-03T20:11:28Z",
+   "segment_id": "20261203T201108Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796328667",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240114s"
+  },
+  {
+   "ts": "2026-12-03T20:11:31Z",
+   "segment_id": "20261203T201108Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796328667",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240117s"
+  },
+  {
+   "ts": "2026-12-03T20:15:16Z",
+   "segment_id": "20261203T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose you carry a coat check ticket into a different theater down the street. Why would anyone trust a claim check issued outside the original room?",
+   "source_ids": [
+    "producer:omarchy-1796328900-1796328483",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240342s"
+  },
+  {
+   "ts": "2026-12-03T20:15:26Z",
+   "segment_id": "20261203T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796328900-1796328483",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240352s"
+  },
+  {
+   "ts": "2026-12-03T20:15:36Z",
+   "segment_id": "20261203T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "It sounds handy when people want to move fast across neighborhoods, Miles. Maybe that bridge feels seamless until someone asks who actually holds the coat.",
+   "source_ids": [
+    "producer:omarchy-1796328900-1796328483",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240362s"
+  },
+  {
+   "ts": "2026-12-03T20:15:47Z",
+   "segment_id": "20261203T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796328900-1796328483",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240373s"
+  },
+  {
+   "ts": "2026-12-03T20:16:03Z",
+   "segment_id": "20261203T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That extra layer changes the arithmetic, Rocky. Perhaps the promise holds up fine in calm weather, yet code bugs or custodian decisions could matter just as much as the underlying asset.",
+   "source_ids": [
+    "producer:omarchy-1796328900-1796328483",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240389s"
+  },
+  {
+   "ts": "2026-12-03T20:16:14Z",
+   "segment_id": "20261203T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Good reminder, Victor. A matching label never guarantees the exact same vault behind the counter.",
+   "source_ids": [
+    "producer:omarchy-1796328900-1796328483",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240400s"
+  },
+  {
+   "ts": "2026-12-03T20:18:30Z",
+   "segment_id": "20261203T201820Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point six seven percent in the last five minutes, from fifty two thousand two hundred eighty two dollars to fifty two thousand six hundred thirty two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796329100",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240536s"
+  },
+  {
+   "ts": "2026-12-03T20:18:40Z",
+   "segment_id": "20261203T201820Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796329100",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240546s"
+  },
+  {
+   "ts": "2026-12-03T20:18:43Z",
+   "segment_id": "20261203T201820Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796329100",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=240549s"
   }
  ]
 }
