@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T08:50:26Z.
+Last updated 2026-12-03T09:00:54Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,18 @@ Last updated 2026-12-03T08:50:26Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 09:00Z — Market Pulse
+
+- [09:00:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=199857s) **Max:** Before the music rolls on, where does the board stand right now, Rocky? _(sources: producer:omarchy-1796288400-1796285300, market.change, market.price)_
+- [09:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=199865s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty six thousand one hundred fifty seven dollars. _(sources: producer:omarchy-1796288400-1796285300, market.change, market.price)_
+- [09:00:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=199871s) **Victor:** And as of this moment, across the displayed window the rate is down zero point three percent. _(sources: producer:omarchy-1796288400-1796285300, market.change, market.price)_
+
+## 2026-12-03 09:00Z — Event Call
+
+- [09:00:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=199837s) **Miles:** The price just touched the bottom of the chart window at fifty five thousand eight hundred eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796288398, observed:window_low)_
+- [09:00:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=199846s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796288398, observed:window_low)_
+- [09:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=199851s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796288398, observed:window_low)_
 
 ## 2026-12-03 08:45Z — Bitcoin Lounge
 
