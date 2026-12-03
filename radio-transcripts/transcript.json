@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T15:31:07Z",
+ "generated": "2026-12-03T15:40:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -22549,6 +22549,68 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223274s"
+  },
+  {
+   "ts": "2026-12-03T15:31:15Z",
+   "segment_id": "20261203T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Those steps drop fast on a spreadsheet, Rocky. Whether you cheer the scarcity or worry about shrinking rewards, miners still seem forced to adapt their math every cycle.",
+   "source_ids": [
+    "producer:omarchy-1796311800-1796310484",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223301s"
+  },
+  {
+   "ts": "2026-12-03T15:31:29Z",
+   "segment_id": "20261203T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Perhaps that steady step down is the real story. Instead of guessing what a committee might do next, everyone watches the same public clock tick forward.",
+   "source_ids": [
+    "producer:omarchy-1796311800-1796310484",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223315s"
+  },
+  {
+   "ts": "2026-12-03T15:36:17Z",
+   "segment_id": "20261203T153606Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five eight percent in the last five minutes, from fifty three thousand eight hundred forty four dollars to fifty four thousand one hundred fifty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796312166",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223603s"
+  },
+  {
+   "ts": "2026-12-03T15:36:27Z",
+   "segment_id": "20261203T153606Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796312166",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223613s"
+  },
+  {
+   "ts": "2026-12-03T15:36:32Z",
+   "segment_id": "20261203T153606Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796312166",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223618s"
   }
  ]
 }
