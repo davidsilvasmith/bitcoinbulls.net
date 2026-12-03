@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T07:50:34Z.
+Last updated 2026-12-03T08:00:29Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-03T07:50:34Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 08:00Z — Market Pulse
+
+- [08:00:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=196237s) **Miles:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796284799)_
+
+## 2026-12-03 07:54Z — Event Call
+
+- [07:54:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195894s) **Miles:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from fifty six thousand three hundred six dollars to fifty six thousand twenty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796284459, observed:price_move)_
+- [07:54:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195906s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796284459, observed:price_move)_
+- [07:54:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195910s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796284459, observed:price_move)_
 
 ## 2026-12-03 07:45Z — Bitcoin Lounge
 
