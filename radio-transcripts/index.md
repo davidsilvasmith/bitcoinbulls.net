@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T06:40:42Z.
+Last updated 2026-12-03T06:50:24Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,27 @@ Last updated 2026-12-03T06:40:42Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 06:48Z — Event Call
+
+- [06:48:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191937s) **Miles:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty seven thousand two hundred twenty six dollars to fifty six thousand nine hundred thirty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796280498, observed:price_move)_
+- [06:48:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191951s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796280498, observed:price_move)_
+- [06:48:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191955s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796280498, observed:price_move)_
+
+## 2026-12-03 06:45Z — Bitcoin Lounge
+
+- [06:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191738s) **Rocky:** Imagine offering a heap of experimental digital tokens for dinner before almost anyone knew they existed. Would anyone actually take that trade? _(sources: producer:omarchy-1796280300-1796278091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [06:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191749s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796280300-1796278091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [06:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191760s) **Victor:** Two pies for ten thousand coins is quite a receipt to frame on the wall, Rocky. Most folks only remember what they ate yesterday if it gave them heartburn. _(sources: producer:omarchy-1796280300-1796278091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [06:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191769s) **Max:** Joking aside, Nova, why does that single dinner still come up every year in Bitcoin history? _(sources: producer:omarchy-1796280300-1796278091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [06:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191776s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796280300-1796278091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [06:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191786s) **Miles:** Before anyone trades an object for a new form of money, it might just be a curiosity on a screen. That swap may have helped show people it could cross into real life. _(sources: producer:omarchy-1796280300-1796278091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+
+## 2026-12-03 06:42Z — Event Call
+
+- [06:42:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191576s) **Miles:** Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from fifty seven thousand four hundred thirty four dollars to fifty seven thousand one hundred twenty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796280138, observed:price_move)_
+- [06:42:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191590s) **Victor:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796280138, observed:price_move)_
+- [06:42:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191594s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796280138, observed:price_move)_
 
 ## 2026-12-03 06:36Z — Event Call
 
