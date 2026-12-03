@@ -8,8 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T18:10:42Z.
+Last updated 2026-12-03T18:20:12Z.
 
+
+## 2026-12-03 18:15Z — Beyond the Price
+
+- [18:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233135s) **Rocky:** Quick trivia before lunch, Victor. What kind of dinner turns a simple delivery receipt into a permanent chapter of software history? _(sources: producer:omarchy-1796321700-1796321288, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [18:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233145s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796321700-1796321288, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [18:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233160s) **Victor:** Paying that much for dinner sounds wild today, Rocky, though back then nobody could be sure those coins meant anything outside a hobbyist circle. Maybe trading them for actual crust and cheese was a practical way to test if the whole idea worked. _(sources: producer:omarchy-1796321700-1796321288, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [18:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233174s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796321700-1796321288, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [18:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233186s) **Miles:** That might explain why people still smile at the story, Victor. Software numbers feel abstract until someone trades them for something warm on a table, even if neither side could guess how history would judge the receipt. _(sources: producer:omarchy-1796321700-1796321288, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [18:16:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233199s) **Max:** Expensive takeout or a priceless proof of concept, Miles, it certainly beat leaving the coins idle on a drive. Just do not ask Victor to split that tab. _(sources: producer:omarchy-1796321700-1796321288, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-03 18:05Z — Event Call
 

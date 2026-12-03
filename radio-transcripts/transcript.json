@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T18:10:42Z",
+ "generated": "2026-12-03T18:20:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -23682,6 +23682,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=232585s"
+  },
+  {
+   "ts": "2026-12-03T18:15:09Z",
+   "segment_id": "20261203T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Quick trivia before lunch, Victor. What kind of dinner turns a simple delivery receipt into a permanent chapter of software history?",
+   "source_ids": [
+    "producer:omarchy-1796321700-1796321288",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233135s"
+  },
+  {
+   "ts": "2026-12-03T18:15:19Z",
+   "segment_id": "20261203T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796321700-1796321288",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233145s"
+  },
+  {
+   "ts": "2026-12-03T18:15:34Z",
+   "segment_id": "20261203T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Paying that much for dinner sounds wild today, Rocky, though back then nobody could be sure those coins meant anything outside a hobbyist circle. Maybe trading them for actual crust and cheese was a practical way to test if the whole idea worked.",
+   "source_ids": [
+    "producer:omarchy-1796321700-1796321288",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233160s"
+  },
+  {
+   "ts": "2026-12-03T18:15:48Z",
+   "segment_id": "20261203T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796321700-1796321288",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233174s"
+  },
+  {
+   "ts": "2026-12-03T18:16:00Z",
+   "segment_id": "20261203T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That might explain why people still smile at the story, Victor. Software numbers feel abstract until someone trades them for something warm on a table, even if neither side could guess how history would judge the receipt.",
+   "source_ids": [
+    "producer:omarchy-1796321700-1796321288",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233186s"
+  },
+  {
+   "ts": "2026-12-03T18:16:13Z",
+   "segment_id": "20261203T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Expensive takeout or a priceless proof of concept, Miles, it certainly beat leaving the coins idle on a drive. Just do not ask Victor to split that tab.",
+   "source_ids": [
+    "producer:omarchy-1796321700-1796321288",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233199s"
   }
  ]
 }
