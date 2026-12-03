@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T11:20:53Z.
+Last updated 2026-12-03T11:30:44Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,12 @@ Last updated 2026-12-03T11:20:53Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 11:30Z — Bull vs Bear
+
+- [11:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208841s) **Max:** Most currencies let a committee decide when to tighten the tap, often behind closed doors. What happens when the slowdown is written in ink years ahead? _(sources: producer:omarchy-1796297400-1796296099, evergreen.halving.1, evergreen.halving.2)_
+- [11:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208852s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796297400-1796296099, evergreen.halving.1, evergreen.halving.2)_
+- [11:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208860s) **Rocky:** Wait, how sharp has that drop been since the very first blocks rolled out? _(sources: producer:omarchy-1796297400-1796296099, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-03 11:15Z — Beyond the Price
 
