@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T04:00:57Z.
+Last updated 2026-12-03T04:20:29Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,19 @@ Last updated 2026-12-03T04:00:57Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 04:17Z — Event Call
+
+- [04:17:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=182876s) **Max:** The price just touched the bottom of the chart window at fifty nine thousand two hundred five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796271445, observed:window_low)_
+- [04:17:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=182883s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796271445, observed:window_low)_
+- [04:17:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=182888s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796271445, observed:window_low)_
+
+## 2026-12-03 04:15Z — Beyond the Price
+
+- [04:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=182730s) **Max:** Coming up, Beyond the Price. _(sources: news:https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers)_
+- [04:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=182746s) **Nova:** I'm Nova. Today's live chain data item. According to the Securities and Exchange Commission, a release on December two was titled: SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers. _(sources: news:https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers)_
+- [04:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=182761s) **Nova:** That is the headline only. We're not adding a view on what it means for Bitcoin. _(sources: news:https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers)_
+- [04:15:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=182766s) **Victor:** The full release is on the source's own site. _(sources: news:https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers)_
 
 ## 2026-12-03 04:00Z — Market Pulse
 
