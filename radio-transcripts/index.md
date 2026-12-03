@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T12:11:01Z.
+Last updated 2026-12-03T12:20:34Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-03T12:11:01Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 12:15Z — Beyond the Price
+
+- [12:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211542s) **Miles:** Picture checking your coat at a busy theater, only to find the lobby empty after the final curtain. Where did early bitcoin holders learn that lesson? _(sources: producer:omarchy-1796300100-1796299691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [12:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211553s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796300100-1796299691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [12:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211563s) **Rocky:** Ouch, leaving coins on someone else's shelf back then must have stung. Did that wipe out trust in the whole idea, or just in middlemen? _(sources: producer:omarchy-1796300100-1796299691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [12:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211570s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796300100-1796299691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [12:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211582s) **Victor:** Perhaps the hard part is that holding your own keys likely trades counterparty risk for personal responsibility, and losing a backup still hurts. _(sources: producer:omarchy-1796300100-1796299691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [12:16:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211594s) **Max:** Either way, convenience might always tempt folks toward custodians until a shock reminds them how possession works. _(sources: producer:omarchy-1796300100-1796299691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [12:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211602s) **Miles:** Seems like a receipt only feels comforting right up until you ask who holds the key to the coatroom. _(sources: producer:omarchy-1796300100-1796299691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-03 12:07Z — Event Call
 

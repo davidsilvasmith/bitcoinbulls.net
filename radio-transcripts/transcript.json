@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T12:11:01Z",
+ "generated": "2026-12-03T12:20:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -21042,6 +21042,97 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211087s"
+  },
+  {
+   "ts": "2026-12-03T12:15:16Z",
+   "segment_id": "20261203T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Picture checking your coat at a busy theater, only to find the lobby empty after the final curtain. Where did early bitcoin holders learn that lesson?",
+   "source_ids": [
+    "producer:omarchy-1796300100-1796299691",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211542s"
+  },
+  {
+   "ts": "2026-12-03T12:15:27Z",
+   "segment_id": "20261203T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796300100-1796299691",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211553s"
+  },
+  {
+   "ts": "2026-12-03T12:15:37Z",
+   "segment_id": "20261203T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Ouch, leaving coins on someone else's shelf back then must have stung. Did that wipe out trust in the whole idea, or just in middlemen?",
+   "source_ids": [
+    "producer:omarchy-1796300100-1796299691",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211563s"
+  },
+  {
+   "ts": "2026-12-03T12:15:44Z",
+   "segment_id": "20261203T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796300100-1796299691",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211570s"
+  },
+  {
+   "ts": "2026-12-03T12:15:56Z",
+   "segment_id": "20261203T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Perhaps the hard part is that holding your own keys likely trades counterparty risk for personal responsibility, and losing a backup still hurts.",
+   "source_ids": [
+    "producer:omarchy-1796300100-1796299691",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211582s"
+  },
+  {
+   "ts": "2026-12-03T12:16:08Z",
+   "segment_id": "20261203T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Either way, convenience might always tempt folks toward custodians until a shock reminds them how possession works.",
+   "source_ids": [
+    "producer:omarchy-1796300100-1796299691",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211594s"
+  },
+  {
+   "ts": "2026-12-03T12:16:16Z",
+   "segment_id": "20261203T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Seems like a receipt only feels comforting right up until you ask who holds the key to the coatroom.",
+   "source_ids": [
+    "producer:omarchy-1796300100-1796299691",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=211602s"
   }
  ]
 }
