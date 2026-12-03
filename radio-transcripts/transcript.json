@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T13:10:30Z",
+ "generated": "2026-12-03T13:20:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -21465,6 +21465,133 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796302799"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214318s"
+  },
+  {
+   "ts": "2026-12-03T13:10:55Z",
+   "segment_id": "20261203T131048Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty one thousand eight hundred nine dollars to fifty two thousand seventy eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796303447",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214881s"
+  },
+  {
+   "ts": "2026-12-03T13:11:05Z",
+   "segment_id": "20261203T131048Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796303447",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214891s"
+  },
+  {
+   "ts": "2026-12-03T13:11:08Z",
+   "segment_id": "20261203T131048Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796303447",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214894s"
+  },
+  {
+   "ts": "2026-12-03T13:15:14Z",
+   "segment_id": "20261203T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine renovating a bridge while traffic still rolls across every lane without pausing. How does a shared ledger pull off a rule change like that without splitting the road?",
+   "source_ids": [
+    "producer:omarchy-1796303700-1796303291",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215140s"
+  },
+  {
+   "ts": "2026-12-03T13:15:23Z",
+   "segment_id": "20261203T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796303700-1796303291",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215149s"
+  },
+  {
+   "ts": "2026-12-03T13:15:33Z",
+   "segment_id": "20261203T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Segregated Witness sounds like a courtroom drama, Nova. Did users suddenly wake up to a brand new dashboard, or did that change mostly live under the hood?",
+   "source_ids": [
+    "producer:omarchy-1796303700-1796303291",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215159s"
+  },
+  {
+   "ts": "2026-12-03T13:15:46Z",
+   "segment_id": "20261203T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Perhaps the real point is how quiet it stayed, because changing how signature data sits in a transaction likely mattered more to wallet engineers than everyday headlines.",
+   "source_ids": [
+    "producer:omarchy-1796303700-1796303291",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215172s"
+  },
+  {
+   "ts": "2026-12-03T13:15:55Z",
+   "segment_id": "20261203T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796303700-1796303291",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215181s"
+  },
+  {
+   "ts": "2026-12-03T13:16:06Z",
+   "segment_id": "20261203T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Waiting years between upgrades sounds slow compared to phone apps, though careful consensus might be the tradeoff for keeping old software compatible.",
+   "source_ids": [
+    "producer:omarchy-1796303700-1796303291",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215192s"
+  },
+  {
+   "ts": "2026-12-03T13:16:15Z",
+   "segment_id": "20261203T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Maybe the quietest upgrades are the ones that work best, since nobody notices the bridge beams while crossing.",
+   "source_ids": [
+    "producer:omarchy-1796303700-1796303291",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215201s"
   }
  ]
 }

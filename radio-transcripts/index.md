@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T13:10:30Z.
+Last updated 2026-12-03T13:20:50Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,22 @@ Last updated 2026-12-03T13:10:30Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 13:15Z — Beyond the Price
+
+- [13:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215140s) **Miles:** Imagine renovating a bridge while traffic still rolls across every lane without pausing. How does a shared ledger pull off a rule change like that without splitting the road? _(sources: producer:omarchy-1796303700-1796303291, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [13:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215149s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796303700-1796303291, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [13:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215159s) **Rocky:** Segregated Witness sounds like a courtroom drama, Nova. Did users suddenly wake up to a brand new dashboard, or did that change mostly live under the hood? _(sources: producer:omarchy-1796303700-1796303291, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [13:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215172s) **Victor:** Perhaps the real point is how quiet it stayed, because changing how signature data sits in a transaction likely mattered more to wallet engineers than everyday headlines. _(sources: producer:omarchy-1796303700-1796303291, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [13:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215181s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796303700-1796303291, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [13:16:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215192s) **Max:** Waiting years between upgrades sounds slow compared to phone apps, though careful consensus might be the tradeoff for keeping old software compatible. _(sources: producer:omarchy-1796303700-1796303291, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [13:16:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=215201s) **Miles:** Maybe the quietest upgrades are the ones that work best, since nobody notices the bridge beams while crossing. _(sources: producer:omarchy-1796303700-1796303291, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+
+## 2026-12-03 13:10Z — Event Call
+
+- [13:10:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214881s) **Max:** Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty one thousand eight hundred nine dollars to fifty two thousand seventy eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796303447, observed:price_move)_
+- [13:11:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214891s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796303447, observed:price_move)_
+- [13:11:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214894s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796303447, observed:price_move)_
 
 ## 2026-12-03 13:00Z — Market Pulse
 
