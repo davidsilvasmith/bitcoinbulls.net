@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T06:50:24Z.
+Last updated 2026-12-03T07:00:43Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,11 @@ Last updated 2026-12-03T06:50:24Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 07:00Z — Market Pulse
+
+- [07:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=192641s) **Max:** Time for a quick check on the live board before we roll on. Rocky, where does the chart stand right this second? _(sources: producer:omarchy-1796281200-1796278091, market.change, market.price)_
+- [07:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=192651s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty six thousand five hundred sixty nine dollars. _(sources: producer:omarchy-1796281200-1796278091, market.change, market.price)_
 
 ## 2026-12-03 06:48Z — Event Call
 
