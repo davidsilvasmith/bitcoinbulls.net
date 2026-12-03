@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T07:30:26Z.
+Last updated 2026-12-03T07:40:36Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,21 @@ Last updated 2026-12-03T07:30:26Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-03 07:37Z — Event Call
+
+- [07:37:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194855s) **Miles:** Alert from the desk. The price has jumped, up zero point seven one percent in the last five minutes, from fifty five thousand eight hundred twenty nine dollars to fifty six thousand two hundred twenty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796283418, observed:price_move)_
+- [07:37:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194869s) **Rocky:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796283418, observed:price_move)_
+- [07:37:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194872s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796283418, observed:price_move)_
+
 ## 2026-12-03 07:30Z — Bull vs Bear
 
 - [07:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194441s) **Rocky:** Most currencies expand whenever a committee votes for more. What happens when a digital asset runs on an issuance clock nobody gets to vote on? _(sources: producer:omarchy-1796283000-1796281691, evergreen.halving.1, evergreen.halving.2)_
+- [07:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194454s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796283000-1796281691, evergreen.halving.1, evergreen.halving.2)_
+- [07:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194462s) **Max:** How steep has that drop been since the very start, Nova? _(sources: producer:omarchy-1796283000-1796281691, evergreen.halving.1, evergreen.halving.2)_
+- [07:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194469s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796283000-1796281691, evergreen.halving.1, evergreen.halving.2)_
+- [07:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194479s) **Rocky:** Cutting new supply on a calendar might make scarcity feel concrete, Victor, though I admit demand still calls its own tune. _(sources: producer:omarchy-1796283000-1796281691, evergreen.halving.1, evergreen.halving.2)_
+- [07:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194491s) **Victor:** Fair enough, Rocky, yet miners still have to pay power bills with fewer new coins coming in. A tighter faucet alone may not settle what buyers will pay. _(sources: producer:omarchy-1796283000-1796281691, evergreen.halving.1, evergreen.halving.2)_
+- [07:31:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194503s) **Miles:** Maybe the schedule is best seen as a steady drumbeat rather than a promise of price. You know what enters the world, even if everything else remains open. _(sources: producer:omarchy-1796283000-1796281691, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-03 07:15Z — Beyond the Price
 
