@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T00:41:06Z",
+ "generated": "2026-12-03T00:50:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -16666,6 +16666,120 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169847s"
+  },
+  {
+   "ts": "2026-12-03T00:45:10Z",
+   "segment_id": "20261203T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Before we begin, imagine a purely fictional boarding gate where our hosts are travelers waiting for the next express train. In that imaginary scene, how does a real bitcoin transfer wait for its turn, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796258700-1796256491",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170136s"
+  },
+  {
+   "ts": "2026-12-03T00:45:23Z",
+   "segment_id": "20261203T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796258700-1796256491",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170149s"
+  },
+  {
+   "ts": "2026-12-03T00:45:32Z",
+   "segment_id": "20261203T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In our imaginary station, I am already peering down the tracks wondering if my ticket gets me onto the very next train! What decides who boards first when the platform gets crowded, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796258700-1796256491",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170158s"
+  },
+  {
+   "ts": "2026-12-03T00:45:43Z",
+   "segment_id": "20261203T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796258700-1796256491",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170169s"
+  },
+  {
+   "ts": "2026-12-03T00:45:51Z",
+   "segment_id": "20261203T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Notice the catch in that imaginary gate, Rocky. A bulky suitcase takes up extra bench room, so paying more only helps relative to how much data space a transfer demands.",
+   "source_ids": [
+    "producer:omarchy-1796258700-1796256491",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170177s"
+  },
+  {
+   "ts": "2026-12-03T00:46:02Z",
+   "segment_id": "20261203T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That might mean patience sometimes trades off against urgency, Victor. Travelers in no rush could offer less and wait longer, while urgent riders might bid up for the next departure.",
+   "source_ids": [
+    "producer:omarchy-1796258700-1796256491",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170188s"
+  },
+  {
+   "ts": "2026-12-03T00:46:51Z",
+   "segment_id": "20261203T004648Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand two hundred fifteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796258808",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170237s"
+  },
+  {
+   "ts": "2026-12-03T00:46:56Z",
+   "segment_id": "20261203T004648Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796258808",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170242s"
+  },
+  {
+   "ts": "2026-12-03T00:46:59Z",
+   "segment_id": "20261203T004648Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796258808",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170245s"
   }
  ]
 }

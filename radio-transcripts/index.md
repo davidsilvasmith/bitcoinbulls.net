@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T00:41:06Z.
+Last updated 2026-12-03T00:50:45Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-03T00:41:06Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 00:46Z — Event Call
+
+- [00:46:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170237s) **Max:** The price just reached the top of the chart window at fifty nine thousand two hundred fifteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796258808, observed:window_high)_
+- [00:46:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170242s) **Rocky:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796258808, observed:window_high)_
+- [00:46:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170245s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796258808, observed:window_high)_
+
+## 2026-12-03 00:45Z — Bitcoin Lounge
+
+- [00:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170136s) **Miles:** Before we begin, imagine a purely fictional boarding gate where our hosts are travelers waiting for the next express train. In that imaginary scene, how does a real bitcoin transfer wait for its turn, Nova? _(sources: producer:omarchy-1796258700-1796256491, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170149s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796258700-1796256491, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170158s) **Rocky:** In our imaginary station, I am already peering down the tracks wondering if my ticket gets me onto the very next train! What decides who boards first when the platform gets crowded, Nova? _(sources: producer:omarchy-1796258700-1796256491, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170169s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796258700-1796256491, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170177s) **Victor:** Notice the catch in that imaginary gate, Rocky. A bulky suitcase takes up extra bench room, so paying more only helps relative to how much data space a transfer demands. _(sources: producer:omarchy-1796258700-1796256491, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170188s) **Max:** That might mean patience sometimes trades off against urgency, Victor. Travelers in no rush could offer less and wait longer, while urgent riders might bid up for the next departure. _(sources: producer:omarchy-1796258700-1796256491, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-03 00:40Z — Event Call
 
