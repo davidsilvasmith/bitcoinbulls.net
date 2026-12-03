@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T21:40:14Z",
+ "generated": "2026-12-03T21:50:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -25108,6 +25108,97 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244912s"
+  },
+  {
+   "ts": "2026-12-03T21:45:09Z",
+   "segment_id": "20261203T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Time for a quick history question around the table. Before anyone ever priced a coin on a screen, who received the very first bitcoin transfer from its creator?",
+   "source_ids": [
+    "producer:omarchy-1796334300-1796332088",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245735s"
+  },
+  {
+   "ts": "2026-12-03T21:45:18Z",
+   "segment_id": "20261203T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Put me on the spot, Max! I am guessing it was not a big bank executive, though I could easily blank on the name.",
+   "source_ids": [
+    "producer:omarchy-1796334300-1796332088",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245744s"
+  },
+  {
+   "ts": "2026-12-03T21:45:26Z",
+   "segment_id": "20261203T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796334300-1796332088",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245752s"
+  },
+  {
+   "ts": "2026-12-03T21:45:36Z",
+   "segment_id": "20261203T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Good instinct, Rocky, at least on the crowd. Perhaps sending a small batch like that was simply a quiet test to see whether the software worked across separate machines.",
+   "source_ids": [
+    "producer:omarchy-1796334300-1796332088",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245762s"
+  },
+  {
+   "ts": "2026-12-03T21:45:47Z",
+   "segment_id": "20261203T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796334300-1796332088",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245773s"
+  },
+  {
+   "ts": "2026-12-03T21:45:55Z",
+   "segment_id": "20261203T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not even the first handful of blocks, Miles. That timing suggests the earliest days might have been more about patient debugging than grand fanfare.",
+   "source_ids": [
+    "producer:omarchy-1796334300-1796332088",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245781s"
+  },
+  {
+   "ts": "2026-12-03T21:46:04Z",
+   "segment_id": "20261203T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Clean score for the trivia ledger, Victor. As for Rocky, he still owes us a full name next round.",
+   "source_ids": [
+    "producer:omarchy-1796334300-1796332088",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245790s"
   }
  ]
 }

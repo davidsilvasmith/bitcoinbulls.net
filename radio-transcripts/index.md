@@ -8,8 +8,18 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T21:40:14Z.
+Last updated 2026-12-03T21:50:26Z.
 
+
+## 2026-12-03 21:45Z — Bitcoin Lounge
+
+- [21:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245735s) **Max:** Time for a quick history question around the table. Before anyone ever priced a coin on a screen, who received the very first bitcoin transfer from its creator? _(sources: producer:omarchy-1796334300-1796332088, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [21:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245744s) **Rocky:** Put me on the spot, Max! I am guessing it was not a big bank executive, though I could easily blank on the name. _(sources: producer:omarchy-1796334300-1796332088, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [21:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245752s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796334300-1796332088, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [21:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245762s) **Miles:** Good instinct, Rocky, at least on the crowd. Perhaps sending a small batch like that was simply a quiet test to see whether the software worked across separate machines. _(sources: producer:omarchy-1796334300-1796332088, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [21:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245773s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796334300-1796332088, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [21:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245781s) **Victor:** Not even the first handful of blocks, Miles. That timing suggests the earliest days might have been more about patient debugging than grand fanfare. _(sources: producer:omarchy-1796334300-1796332088, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [21:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=245790s) **Max:** Clean score for the trivia ledger, Victor. As for Rocky, he still owes us a full name next round. _(sources: producer:omarchy-1796334300-1796332088, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-03 21:30Z — Bull vs Bear
 
