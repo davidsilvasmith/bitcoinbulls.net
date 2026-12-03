@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T06:30:53Z",
+ "generated": "2026-12-03T06:40:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -18881,6 +18881,68 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190869s"
+  },
+  {
+   "ts": "2026-12-03T06:30:57Z",
+   "segment_id": "20261203T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Or it could just be an unforgeable date stamp showing the block came after that issue hit print. Both motives might fit, and we cannot ask the author.",
+   "source_ids": [
+    "producer:omarchy-1796279400-1796278091",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190883s"
+  },
+  {
+   "ts": "2026-12-03T06:31:08Z",
+   "segment_id": "20261203T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Either way, that single line turned dry computer history into an ongoing argument. Maybe a good riddle lasts longer than a speech.",
+   "source_ids": [
+    "producer:omarchy-1796279400-1796278091",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190894s"
+  },
+  {
+   "ts": "2026-12-03T06:36:31Z",
+   "segment_id": "20261203T063626Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at fifty seven thousand four hundred eighteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796279786",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191217s"
+  },
+  {
+   "ts": "2026-12-03T06:36:37Z",
+   "segment_id": "20261203T063626Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796279786",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191223s"
+  },
+  {
+   "ts": "2026-12-03T06:36:41Z",
+   "segment_id": "20261203T063626Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796279786",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191227s"
   }
  ]
 }

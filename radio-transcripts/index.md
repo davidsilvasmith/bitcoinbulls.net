@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T06:30:53Z.
+Last updated 2026-12-03T06:40:42Z.
 
 ## Sources and Credits
 
@@ -16,6 +16,12 @@ Last updated 2026-12-03T06:30:53Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-03 06:36Z — Event Call
+
+- [06:36:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191217s) **Miles:** The price just reached the top of the chart window at fifty seven thousand four hundred eighteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796279786, observed:window_high)_
+- [06:36:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191223s) **Rocky:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796279786, observed:window_high)_
+- [06:36:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=191227s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796279786, observed:window_high)_
+
 ## 2026-12-03 06:30Z — Bull vs Bear
 
 - [06:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190839s) **Miles:** If you were launching an experimental software ledger from scratch, would you tuck a newspaper line into its very first record? Why leave a clue like that behind? _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
@@ -23,6 +29,8 @@ Last updated 2026-12-03T06:30:53Z.
 - [06:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190854s) **Max:** And what exactly sits inside that opening block, Nova? People mention a clipping from London. _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [06:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190860s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [06:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190869s) **Rocky:** Come on, Victor, that sounds like a pointed jab at bank rescues! You do not pick a bailout headline by pure chance when building an alternative. _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190883s) **Victor:** Or it could just be an unforgeable date stamp showing the block came after that issue hit print. Both motives might fit, and we cannot ask the author. _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:31:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=190894s) **Max:** Either way, that single line turned dry computer history into an ongoing argument. Maybe a good riddle lasts longer than a speech. _(sources: producer:omarchy-1796279400-1796278091, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-03 06:17Z — Event Call
 
