@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T14:50:33Z.
+Last updated 2026-12-03T15:00:33Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,17 @@ Last updated 2026-12-03T14:50:33Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 15:00Z — Market Pulse
+
+- [15:00:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=221437s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796309999)_
+- [15:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=221452s) **Max:** Bitcoin on our chart is trading at fifty two thousand seven hundred twenty three dollars. Over the past sixty minutes the range is fifty two thousand one hundred eighty three dollars to fifty three thousand six hundred ninety two dollars, and we're down one point five percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796309999)_
+
+## 2026-12-03 14:57Z — Event Call
+
+- [14:57:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=221257s) **Max:** Alert from the desk. The price has jumped, up one point one percent in the last five minutes, from fifty two thousand four hundred thirty eight dollars to fifty three thousand seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796309820, observed:price_move)_
+- [14:57:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=221267s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796309820, observed:price_move)_
+- [14:57:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=221270s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796309820, observed:price_move)_
 
 ## 2026-12-03 14:45Z — Bitcoin Lounge
 
