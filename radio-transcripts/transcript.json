@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T01:40:19Z",
+ "generated": "2026-12-03T01:50:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -17060,6 +17060,120 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172951s"
+  },
+  {
+   "ts": "2026-12-03T01:41:22Z",
+   "segment_id": "20261203T014118Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand four hundred thirty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796262078",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173508s"
+  },
+  {
+   "ts": "2026-12-03T01:41:27Z",
+   "segment_id": "20261203T014118Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796262078",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173513s"
+  },
+  {
+   "ts": "2026-12-03T01:41:31Z",
+   "segment_id": "20261203T014118Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796262078",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173517s"
+  },
+  {
+   "ts": "2026-12-03T01:45:10Z",
+   "segment_id": "20261203T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Pop quiz for the lounge: before anyone dreamed up slick checkout apps, what ordinary dinner became Bitcoin's most famous early receipt, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796262300-1796260096",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173736s"
+  },
+  {
+   "ts": "2026-12-03T01:45:20Z",
+   "segment_id": "20261203T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796262300-1796260096",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173746s"
+  },
+  {
+   "ts": "2026-12-03T01:45:27Z",
+   "segment_id": "20261203T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Ten thousand units for a pair of pies, Rocky. I hope they at least threw in extra garlic knots for that kind of menu math.",
+   "source_ids": [
+    "producer:omarchy-1796262300-1796260096",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173753s"
+  },
+  {
+   "ts": "2026-12-03T01:45:34Z",
+   "segment_id": "20261203T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Humor aside, why does that single dinner order still echo years later, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796262300-1796260096",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173760s"
+  },
+  {
+   "ts": "2026-12-03T01:45:40Z",
+   "segment_id": "20261203T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796262300-1796260096",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173766s"
+  },
+  {
+   "ts": "2026-12-03T01:45:49Z",
+   "segment_id": "20261203T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Good trivia, everyone. An everyday meal might have looked small at the time, yet it possibly showed digital tokens could actually cross into dinner tables.",
+   "source_ids": [
+    "producer:omarchy-1796262300-1796260096",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173775s"
   }
  ]
 }

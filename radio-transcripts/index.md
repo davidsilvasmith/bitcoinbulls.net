@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T01:40:19Z.
+Last updated 2026-12-03T01:50:36Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-03T01:40:19Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 01:45Z — Bitcoin Lounge
+
+- [01:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173736s) **Rocky:** Pop quiz for the lounge: before anyone dreamed up slick checkout apps, what ordinary dinner became Bitcoin's most famous early receipt, Nova? _(sources: producer:omarchy-1796262300-1796260096, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173746s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796262300-1796260096, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173753s) **Victor:** Ten thousand units for a pair of pies, Rocky. I hope they at least threw in extra garlic knots for that kind of menu math. _(sources: producer:omarchy-1796262300-1796260096, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173760s) **Miles:** Humor aside, why does that single dinner order still echo years later, Nova? _(sources: producer:omarchy-1796262300-1796260096, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173766s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796262300-1796260096, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173775s) **Max:** Good trivia, everyone. An everyday meal might have looked small at the time, yet it possibly showed digital tokens could actually cross into dinner tables. _(sources: producer:omarchy-1796262300-1796260096, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+
+## 2026-12-03 01:41Z — Event Call
+
+- [01:41:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173508s) **Max:** The price just reached the top of the chart window at fifty nine thousand four hundred thirty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796262078, observed:window_high)_
+- [01:41:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173513s) **Rocky:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796262078, observed:window_high)_
+- [01:41:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=173517s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796262078, observed:window_high)_
 
 ## 2026-12-03 01:31Z — Event Call
 
