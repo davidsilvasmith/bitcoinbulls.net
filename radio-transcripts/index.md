@@ -8,8 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T18:40:12Z.
+Last updated 2026-12-03T18:50:57Z.
 
+
+## 2026-12-03 18:48Z — Event Call
+
+- [18:48:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235164s) **Max:** Alert from the desk. The price has dropped, down zero point five five percent in the last five minutes, from fifty two thousand one hundred ninety one dollars to fifty one thousand nine hundred three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796323728, observed:price_move)_
+- [18:49:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235175s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796323728, observed:price_move)_
+- [18:49:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235180s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796323728, observed:price_move)_
+
+## 2026-12-03 18:45Z — Bitcoin Lounge
+
+- [18:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234941s) **Max:** Central banks argue behind closed doors before changing how fast new currency appears. How does Bitcoin slow down its fresh supply without a committee? _(sources: producer:omarchy-1796323500-1796321288, evergreen.halving.1, evergreen.halving.2)_
+- [18:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234951s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796323500-1796321288, evergreen.halving.1, evergreen.halving.2)_
+- [18:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234964s) **Rocky:** Wait, Max, that means anyone reading the code can see the supply tap tightening years ahead of time. Maybe that predictability is why folks debate it so much, though nobody knows how future demand will treat a smaller drip. _(sources: producer:omarchy-1796323500-1796321288, evergreen.halving.1, evergreen.halving.2)_
+- [18:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234976s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796323500-1796321288, evergreen.halving.1, evergreen.halving.2)_
+- [18:46:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234994s) **Victor:** Look at the math on how steep those repeated cuts get over time, Rocky. Each step down may squeeze operators with thin margins, and it remains unclear whether future transaction demand will ever cover the gap. _(sources: producer:omarchy-1796323500-1796321288, evergreen.halving.1, evergreen.halving.2)_
+- [18:46:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235008s) **Miles:** One rulebook written in advance, and two very different ways to read the calendar, Victor. Sometimes a fixed rhythm creates more questions than comfort. _(sources: producer:omarchy-1796323500-1796321288, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-03 18:30Z — Bull vs Bear
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T18:40:12Z",
+ "generated": "2026-12-03T18:50:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -23874,6 +23874,120 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234102s"
+  },
+  {
+   "ts": "2026-12-03T18:45:15Z",
+   "segment_id": "20261203T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Central banks argue behind closed doors before changing how fast new currency appears. How does Bitcoin slow down its fresh supply without a committee?",
+   "source_ids": [
+    "producer:omarchy-1796323500-1796321288",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234941s"
+  },
+  {
+   "ts": "2026-12-03T18:45:25Z",
+   "segment_id": "20261203T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796323500-1796321288",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234951s"
+  },
+  {
+   "ts": "2026-12-03T18:45:38Z",
+   "segment_id": "20261203T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, Max, that means anyone reading the code can see the supply tap tightening years ahead of time. Maybe that predictability is why folks debate it so much, though nobody knows how future demand will treat a smaller drip.",
+   "source_ids": [
+    "producer:omarchy-1796323500-1796321288",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234964s"
+  },
+  {
+   "ts": "2026-12-03T18:45:50Z",
+   "segment_id": "20261203T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796323500-1796321288",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234976s"
+  },
+  {
+   "ts": "2026-12-03T18:46:08Z",
+   "segment_id": "20261203T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Look at the math on how steep those repeated cuts get over time, Rocky. Each step down may squeeze operators with thin margins, and it remains unclear whether future transaction demand will ever cover the gap.",
+   "source_ids": [
+    "producer:omarchy-1796323500-1796321288",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234994s"
+  },
+  {
+   "ts": "2026-12-03T18:46:22Z",
+   "segment_id": "20261203T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "One rulebook written in advance, and two very different ways to read the calendar, Victor. Sometimes a fixed rhythm creates more questions than comfort.",
+   "source_ids": [
+    "producer:omarchy-1796323500-1796321288",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235008s"
+  },
+  {
+   "ts": "2026-12-03T18:48:58Z",
+   "segment_id": "20261203T184849Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five five percent in the last five minutes, from fifty two thousand one hundred ninety one dollars to fifty one thousand nine hundred three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796323728",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235164s"
+  },
+  {
+   "ts": "2026-12-03T18:49:09Z",
+   "segment_id": "20261203T184849Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796323728",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235175s"
+  },
+  {
+   "ts": "2026-12-03T18:49:14Z",
+   "segment_id": "20261203T184849Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796323728",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235180s"
   }
  ]
 }
