@@ -8,8 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T17:40:29Z.
+Last updated 2026-12-03T17:50:56Z.
 
+
+## 2026-12-03 17:46Z — Event Call
+
+- [17:46:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231405s) **Max:** The price just touched the bottom of the chart window at fifty three thousand forty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796319975, observed:window_low)_
+- [17:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231410s) **Victor:** Buys are forty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796319975, observed:window_low)_
+- [17:46:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231414s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796319975, observed:window_low)_
+
+## 2026-12-03 17:45Z — Bitcoin Lounge
+
+- [17:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231338s) **Victor:** Software usually opens with a dry version number and a blank log. Why did Bitcoin's earliest record carry a line straight out of a British newspaper? _(sources: producer:omarchy-1796319900-1796317696, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231347s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796319900-1796317696, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231354s) **Rocky:** Okay, January set the calendar, Nova, so what exact message got tucked inside that opening block? _(sources: producer:omarchy-1796319900-1796317696, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231361s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796319900-1796317696, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231373s) **Miles:** That single line could have worked as both a date stamp and a pointed note on the banking climate, Rocky. Nobody can prove every motive, yet the contrast feels deliberate. _(sources: producer:omarchy-1796319900-1796317696, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231385s) **Max:** Quite a contrast from the usual hello world greeting in a fresh codebase, Miles. _(sources: producer:omarchy-1796319900-1796317696, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-03 17:30Z — Bull vs Bear
 

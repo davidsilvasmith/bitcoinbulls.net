@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T17:40:29Z",
+ "generated": "2026-12-03T17:50:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -23441,6 +23441,120 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230499s"
+  },
+  {
+   "ts": "2026-12-03T17:45:12Z",
+   "segment_id": "20261203T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Software usually opens with a dry version number and a blank log. Why did Bitcoin's earliest record carry a line straight out of a British newspaper?",
+   "source_ids": [
+    "producer:omarchy-1796319900-1796317696",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231338s"
+  },
+  {
+   "ts": "2026-12-03T17:45:21Z",
+   "segment_id": "20261203T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796319900-1796317696",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231347s"
+  },
+  {
+   "ts": "2026-12-03T17:45:28Z",
+   "segment_id": "20261203T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Okay, January set the calendar, Nova, so what exact message got tucked inside that opening block?",
+   "source_ids": [
+    "producer:omarchy-1796319900-1796317696",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231354s"
+  },
+  {
+   "ts": "2026-12-03T17:45:35Z",
+   "segment_id": "20261203T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796319900-1796317696",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231361s"
+  },
+  {
+   "ts": "2026-12-03T17:45:47Z",
+   "segment_id": "20261203T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That single line could have worked as both a date stamp and a pointed note on the banking climate, Rocky. Nobody can prove every motive, yet the contrast feels deliberate.",
+   "source_ids": [
+    "producer:omarchy-1796319900-1796317696",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231373s"
+  },
+  {
+   "ts": "2026-12-03T17:45:59Z",
+   "segment_id": "20261203T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Quite a contrast from the usual hello world greeting in a fresh codebase, Miles.",
+   "source_ids": [
+    "producer:omarchy-1796319900-1796317696",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231385s"
+  },
+  {
+   "ts": "2026-12-03T17:46:19Z",
+   "segment_id": "20261203T174615Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty three thousand forty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796319975",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231405s"
+  },
+  {
+   "ts": "2026-12-03T17:46:24Z",
+   "segment_id": "20261203T174615Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796319975",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231410s"
+  },
+  {
+   "ts": "2026-12-03T17:46:28Z",
+   "segment_id": "20261203T174615Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796319975",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=231414s"
   }
  ]
 }
