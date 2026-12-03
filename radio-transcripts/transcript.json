@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T22:30:56Z",
+ "generated": "2026-12-03T22:40:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -25517,6 +25517,32 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248476s"
+  },
+  {
+   "ts": "2026-12-03T22:31:05Z",
+   "segment_id": "20261203T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That is the quiet irony, Victor. Perhaps every early network needs someone curious enough to trade for something warm and ordinary, even if future onlookers might wince at the receipt.",
+   "source_ids": [
+    "producer:omarchy-1796337000-1796335686",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248491s"
+  },
+  {
+   "ts": "2026-12-03T22:31:18Z",
+   "segment_id": "20261203T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Bold appetite, Miles, and an unforgettable receipt. Sometimes proof of concept tastes better with extra cheese.",
+   "source_ids": [
+    "producer:omarchy-1796337000-1796335686",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248504s"
   }
  ]
 }

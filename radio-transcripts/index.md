@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T22:30:56Z.
+Last updated 2026-12-03T22:40:44Z.
 
 
 ## 2026-12-03 22:30Z — Bull vs Bear
@@ -17,6 +17,8 @@ Last updated 2026-12-03T22:30:56Z.
 - [22:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248450s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796337000-1796335686, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [22:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248464s) **Victor:** Ten thousand coins for two pies sounds painful in hindsight, Rocky. Still, without someone willing to treat it like actual spending money, maybe the whole idea might have stayed a dusty math experiment. _(sources: producer:omarchy-1796337000-1796335686, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [22:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248476s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796337000-1796335686, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248491s) **Miles:** That is the quiet irony, Victor. Perhaps every early network needs someone curious enough to trade for something warm and ordinary, even if future onlookers might wince at the receipt. _(sources: producer:omarchy-1796337000-1796335686, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:31:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248504s) **Max:** Bold appetite, Miles, and an unforgettable receipt. Sometimes proof of concept tastes better with extra cheese. _(sources: producer:omarchy-1796337000-1796335686, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-03 22:28Z — Event Call
 
