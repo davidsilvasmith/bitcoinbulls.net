@@ -8,8 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T20:40:24Z.
+Last updated 2026-12-03T20:50:43Z.
 
+
+## 2026-12-03 20:45Z — Bitcoin Lounge
+
+- [20:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=242135s) **Max:** Imagine a fictional evening ferry ride where our hosts trade stories while watching the harbor lights. Who ever said you had to buy a whole coin just to step aboard? _(sources: producer:omarchy-1796330700-1796328483, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [20:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=242144s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796330700-1796328483, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [20:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=242155s) **Rocky:** Even out here on this imaginary deck, Max, slicing one coin into a hundred million pieces makes sticker shock look silly. Maybe small units help newcomers dip a toe in slowly. _(sources: producer:omarchy-1796330700-1796328483, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [20:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=242165s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796330700-1796328483, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [20:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=242175s) **Victor:** Changing the unit label does not change the total slice you own, Rocky. Still, counting in tiny pieces might make everyday math feel less intimidating if people ever compare small amounts. _(sources: producer:omarchy-1796330700-1796328483, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [20:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=242186s) **Miles:** Quite right, Victor. Even on a fictional boat, nobody asks for a whole loaf when all they want is a slice. _(sources: producer:omarchy-1796330700-1796328483, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-03 20:30Z — Bull vs Bear
 
