@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T04:40:34Z.
+Last updated 2026-12-03T04:50:45Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-03T04:40:34Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 04:45Z — Bitcoin Lounge
+
+- [04:45:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=184529s) **Max:** Coming up, Bitcoin Lounge. _(sources: trivia:t_period)_
+- [04:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=184534s) **Max:** Trivia time. After how many blocks does mining difficulty adjust? _(sources: trivia:t_period)_
+- [04:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=184553s) **Max:** The answer: Every two thousand sixteen blocks. _(sources: trivia:t_period)_
+- [04:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=184557s) **Nova:** Keep that one in your back pocket. _(sources: trivia:t_period)_
 
 ## 2026-12-03 04:36Z — Event Call
 
