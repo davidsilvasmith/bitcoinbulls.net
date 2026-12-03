@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T01:00:56Z",
+ "generated": "2026-12-03T01:20:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -16832,6 +16832,84 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171059s"
+  },
+  {
+   "ts": "2026-12-03T01:15:13Z",
+   "segment_id": "20261203T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose you leave your house keys with a busy valet and return to find the booth locked. Which famous collapse still shapes how bitcoin holders think about custody, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796260500-1796260096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171939s"
+  },
+  {
+   "ts": "2026-12-03T01:15:23Z",
+   "segment_id": "20261203T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796260500-1796260096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171949s"
+  },
+  {
+   "ts": "2026-12-03T01:15:31Z",
+   "segment_id": "20261203T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Oof, waking up to a locked front door is every saver's nightmare! Did that shock actually change how everyday people store their coins afterward?",
+   "source_ids": [
+    "producer:omarchy-1796260500-1796260096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171957s"
+  },
+  {
+   "ts": "2026-12-03T01:15:39Z",
+   "segment_id": "20261203T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796260500-1796260096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171965s"
+  },
+  {
+   "ts": "2026-12-03T01:15:48Z",
+   "segment_id": "20261203T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Hold on, Rocky, holding your own keys trades one risk for another. Maybe a platform can freeze withdrawals, yet losing a personal backup might hurt just as much.",
+   "source_ids": [
+    "producer:omarchy-1796260500-1796260096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171974s"
+  },
+  {
+   "ts": "2026-12-03T01:15:58Z",
+   "segment_id": "20261203T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Fair challenge, Victor. Custody might always come down to which failure mode a person feels better prepared to manage.",
+   "source_ids": [
+    "producer:omarchy-1796260500-1796260096",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171984s"
   }
  ]
 }

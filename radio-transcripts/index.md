@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T01:00:56Z.
+Last updated 2026-12-03T01:20:09Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-03T01:00:56Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 01:15Z — Beyond the Price
+
+- [01:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171939s) **Miles:** Suppose you leave your house keys with a busy valet and return to find the booth locked. Which famous collapse still shapes how bitcoin holders think about custody, Nova? _(sources: producer:omarchy-1796260500-1796260096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171949s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796260500-1796260096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171957s) **Rocky:** Oof, waking up to a locked front door is every saver's nightmare! Did that shock actually change how everyday people store their coins afterward? _(sources: producer:omarchy-1796260500-1796260096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171965s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796260500-1796260096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171974s) **Victor:** Hold on, Rocky, holding your own keys trades one risk for another. Maybe a platform can freeze withdrawals, yet losing a personal backup might hurt just as much. _(sources: producer:omarchy-1796260500-1796260096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [01:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171984s) **Max:** Fair challenge, Victor. Custody might always come down to which failure mode a person feels better prepared to manage. _(sources: producer:omarchy-1796260500-1796260096, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-03 01:00Z — Market Pulse
 
