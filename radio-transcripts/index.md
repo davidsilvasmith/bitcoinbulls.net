@@ -8,8 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T19:40:27Z.
+Last updated 2026-12-03T19:51:12Z.
 
+
+## 2026-12-03 19:45Z — Bitcoin Lounge
+
+- [19:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=238539s) **Max:** Picture cruise control holding steady even as a steep hill turns into a flat highway. How does a decentralized network keep a steady beat when miners constantly power machines on and off? _(sources: producer:omarchy-1796327100-1796324896, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=238550s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796327100-1796324896, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=238563s) **Rocky:** That periodic reset is like checking the odometer and tuning the pace, Max. Maybe spacing out those checkpoints keeps the network from overreacting to every brief surge in hardware. _(sources: producer:omarchy-1796327100-1796324896, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=238573s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796327100-1796324896, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=238586s) **Victor:** Steady averages look neat on paper, Rocky, though waiting between checkpoints still leaves room for bumpy stretches. A sudden drop in active machines could slow blocks down until the next reset arrives. _(sources: producer:omarchy-1796327100-1796324896, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:46:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=238599s) **Miles:** A stubborn metronome, Victor, never quite rushing, never quite panicking, just recalibrating when the room shifts. _(sources: producer:omarchy-1796327100-1796324896, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-03 19:30Z — Bull vs Bear
 
