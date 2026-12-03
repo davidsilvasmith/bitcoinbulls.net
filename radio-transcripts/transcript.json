@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T09:30:27Z",
+ "generated": "2026-12-03T09:40:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -19958,6 +19958,58 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201650s"
+  },
+  {
+   "ts": "2026-12-03T09:30:36Z",
+   "segment_id": "20261203T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, no billboard, no launch party, just a document dropped into an inbox? I barely read my own emails on a Friday, let alone a manifesto.",
+   "source_ids": [
+    "producer:omarchy-1796290200-1796288899",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201662s"
+  },
+  {
+   "ts": "2026-12-03T09:30:44Z",
+   "segment_id": "20261203T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796290200-1796288899",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201670s"
+  },
+  {
+   "ts": "2026-12-03T09:30:56Z",
+   "segment_id": "20261203T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A specialist list seems like a modest filter, though perhaps rough ideas survive better there than in a crowd. Still, a short paper leaves plenty of room for debate.",
+   "source_ids": [
+    "producer:omarchy-1796290200-1796288899",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201682s"
+  },
+  {
+   "ts": "2026-12-03T09:31:09Z",
+   "segment_id": "20261203T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "It may be that keeping the pitch concise let readers focus on the mechanics instead of hype. Either way, that brief blueprint still anchors the conversation.",
+   "source_ids": [
+    "producer:omarchy-1796290200-1796288899",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201695s"
   }
  ]
 }

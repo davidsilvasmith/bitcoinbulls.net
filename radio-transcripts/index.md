@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T09:30:27Z.
+Last updated 2026-12-03T09:40:37Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,10 @@ Last updated 2026-12-03T09:30:27Z.
 
 - [09:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201640s) **Miles:** Most big financial launches arrive with glossy brochures and loud press tours. How did a quiet technical note manage to spark a whole new network? _(sources: producer:omarchy-1796290200-1796288899, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [09:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201650s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796290200-1796288899, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [09:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201662s) **Rocky:** Wait, no billboard, no launch party, just a document dropped into an inbox? I barely read my own emails on a Friday, let alone a manifesto. _(sources: producer:omarchy-1796290200-1796288899, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [09:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201670s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796290200-1796288899, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [09:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201682s) **Victor:** A specialist list seems like a modest filter, though perhaps rough ideas survive better there than in a crowd. Still, a short paper leaves plenty of room for debate. _(sources: producer:omarchy-1796290200-1796288899, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [09:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201695s) **Max:** It may be that keeping the pitch concise let readers focus on the mechanics instead of hype. Either way, that brief blueprint still anchors the conversation. _(sources: producer:omarchy-1796290200-1796288899, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-03 09:24Z — Event Call
 
