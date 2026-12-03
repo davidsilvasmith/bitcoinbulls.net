@@ -8,8 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T19:20:36Z.
+Last updated 2026-12-03T19:30:38Z.
 
+
+## 2026-12-03 19:30Z — Bull vs Bear
+
+- [19:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237641s) **Rocky:** Nobody loves sitting in a crowded waiting room wondering whose name gets called next. When a rush of transfers shows up at once, who actually picks the order? _(sources: producer:omarchy-1796326200-1796324896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [19:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237651s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796326200-1796324896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+
+## 2026-12-03 19:26Z — Event Call
+
+- [19:26:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237401s) **Max:** Alert from the desk. The price has jumped, up zero point seven seven percent in the last five minutes, from fifty one thousand three hundred forty three dollars to fifty one thousand seven hundred thirty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796325963, observed:price_move)_
+- [19:26:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237412s) **Rocky:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796325963, observed:price_move)_
+- [19:26:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237416s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796325963, observed:price_move)_
 
 ## 2026-12-03 19:18Z — Event Call
 

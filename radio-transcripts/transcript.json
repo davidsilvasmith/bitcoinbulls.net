@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T19:20:36Z",
+ "generated": "2026-12-03T19:30:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -24193,6 +24193,68 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236950s"
+  },
+  {
+   "ts": "2026-12-03T19:26:15Z",
+   "segment_id": "20261203T192604Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point seven seven percent in the last five minutes, from fifty one thousand three hundred forty three dollars to fifty one thousand seven hundred thirty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796325963",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237401s"
+  },
+  {
+   "ts": "2026-12-03T19:26:26Z",
+   "segment_id": "20261203T192604Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796325963",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237412s"
+  },
+  {
+   "ts": "2026-12-03T19:26:30Z",
+   "segment_id": "20261203T192604Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796325963",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237416s"
+  },
+  {
+   "ts": "2026-12-03T19:30:15Z",
+   "segment_id": "20261203T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Nobody loves sitting in a crowded waiting room wondering whose name gets called next. When a rush of transfers shows up at once, who actually picks the order?",
+   "source_ids": [
+    "producer:omarchy-1796326200-1796324896",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237641s"
+  },
+  {
+   "ts": "2026-12-03T19:30:25Z",
+   "segment_id": "20261203T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796326200-1796324896",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=237651s"
   }
  ]
 }
