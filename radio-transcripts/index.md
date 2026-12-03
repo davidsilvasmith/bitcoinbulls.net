@@ -8,8 +8,14 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T23:20:41Z.
+Last updated 2026-12-03T23:30:15Z.
 
+
+## 2026-12-03 23:25Z — Event Call
+
+- [23:25:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251739s) **Max:** Alert from the desk. The price has dropped, down zero point six five percent in the last five minutes, from fifty three thousand three hundred thirty two dollars to fifty two thousand nine hundred eighty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796340303, observed:price_move)_
+- [23:25:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251750s) **Victor:** Buys are forty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796340303, observed:price_move)_
+- [23:25:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251754s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796340303, observed:price_move)_
 
 ## 2026-12-03 23:20Z — Event Call
 
