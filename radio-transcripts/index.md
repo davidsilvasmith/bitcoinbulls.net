@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T03:00:46Z.
+Last updated 2026-12-03T03:21:01Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-03T03:00:46Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 03:15Z — Beyond the Price
+
+- [03:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=179137s) **Miles:** What good is money if you cannot even lift it off the ground? Which Pacific island turned massive immobile objects into everyday currency, Nova? _(sources: producer:omarchy-1796267700-1796267299, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [03:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=179148s) **Nova:** That tradition is well documented in Pacific history. On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796267700-1796267299, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [03:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=179158s) **Rocky:** Giant stone discs sound impossible to misplace! Still, if nobody can haul them around, how did anyone actually pay a neighbor? _(sources: producer:omarchy-1796267700-1796267299, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [03:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=179167s) **Nova:** People tracked the ledger together in memory. Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796267700-1796267299, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [03:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=179177s) **Victor:** Village consensus might hold when neighbors see each other daily. Across wider distances with strangers, though, relying on memory alone could invite messy disputes. _(sources: producer:omarchy-1796267700-1796267299, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [03:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=179188s) **Miles:** Perhaps that is the enduring lesson here. Moving metal or paper may matter less than getting everyone to agree on whose name sits beside the entry. _(sources: producer:omarchy-1796267700-1796267299, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-03 03:00Z — Market Pulse
 
