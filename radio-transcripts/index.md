@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T07:20:48Z.
+Last updated 2026-12-03T07:30:26Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,10 @@ Last updated 2026-12-03T07:20:48Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 07:30Z — Bull vs Bear
+
+- [07:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194441s) **Rocky:** Most currencies expand whenever a committee votes for more. What happens when a digital asset runs on an issuance clock nobody gets to vote on? _(sources: producer:omarchy-1796283000-1796281691, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-03 07:15Z — Beyond the Price
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T07:20:48Z",
+ "generated": "2026-12-03T07:30:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -19259,6 +19259,19 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=193580s"
+  },
+  {
+   "ts": "2026-12-03T07:30:15Z",
+   "segment_id": "20261203T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Most currencies expand whenever a committee votes for more. What happens when a digital asset runs on an issuance clock nobody gets to vote on?",
+   "source_ids": [
+    "producer:omarchy-1796283000-1796281691",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194441s"
   }
  ]
 }
