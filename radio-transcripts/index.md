@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T15:20:54Z.
+Last updated 2026-12-03T15:31:07Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-03T15:20:54Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 15:30Z — Bull vs Bear
+
+- [15:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223241s) **Max:** Most commodities speed up when prices rise and slow down when mines run thin. What changes when new supply follows a strict calendar written into code? _(sources: producer:omarchy-1796311800-1796310484, evergreen.halving.1, evergreen.halving.2)_
+- [15:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223251s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796311800-1796310484, evergreen.halving.1, evergreen.halving.2)_
+- [15:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223262s) **Rocky:** Getting a scheduled pay cut like clockwork sounds wild at first. Still, knowing the exact timetable upfront might actually calm a lot of nerves. _(sources: producer:omarchy-1796311800-1796310484, evergreen.halving.1, evergreen.halving.2)_
+- [15:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223274s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796311800-1796310484, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-03 15:15Z — Beyond the Price
 
