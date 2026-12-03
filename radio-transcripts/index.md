@@ -8,8 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T21:10:58Z.
+Last updated 2026-12-03T21:20:09Z.
 
+
+## 2026-12-03 21:17Z — Event Call
+
+- [21:17:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244086s) **Max:** Alert from the desk. The price has jumped, up zero point five five percent in the last five minutes, from fifty two thousand forty eight dollars to fifty two thousand three hundred thirty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796332650, observed:price_move)_
+- [21:17:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244096s) **Rocky:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796332650, observed:price_move)_
+- [21:17:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244100s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796332650, observed:price_move)_
+
+## 2026-12-03 21:15Z — Beyond the Price
+
+- [21:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=243938s) **Miles:** Picture a bustling hotel where every guest hands their room key to a single overworked front desk clerk. What happens to everyone's peace of mind if that desk suddenly locks its doors? _(sources: producer:omarchy-1796332500-1796332088, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=243951s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796332500-1796332088, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=243963s) **Rocky:** Ouch, Miles, that kind of shock could wake up a whole neighborhood fast. I am not certain everyone learns the lesson right away, though convenience always feels tempting until the lobby lights go dark. _(sources: producer:omarchy-1796332500-1796332088, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=243974s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796332500-1796332088, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=243986s) **Victor:** Convenience has a sneaky price tag, Rocky. Perhaps trusting a middleman looks simpler on paper, yet managing your own backup might carry its own quiet risk of human error. _(sources: producer:omarchy-1796332500-1796332088, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:16:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=243997s) **Max:** Fair tradeoff to weigh, Victor. Either way, knowing who actually holds the spare key makes all the difference. _(sources: producer:omarchy-1796332500-1796332088, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-03 21:00Z — Market Pulse
 
