@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T14:20:23Z",
+ "generated": "2026-12-03T14:31:02Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -22051,6 +22051,71 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=218806s"
+  },
+  {
+   "ts": "2026-12-03T14:30:15Z",
+   "segment_id": "20261203T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Builders sometimes tuck a time capsule inside a new bridge before anyone walks across. Why does Bitcoin's earliest record carry a front page quote?",
+   "source_ids": [
+    "producer:omarchy-1796308200-1796306900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=219641s"
+  },
+  {
+   "ts": "2026-12-03T14:30:23Z",
+   "segment_id": "20261203T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796308200-1796306900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=219649s"
+  },
+  {
+   "ts": "2026-12-03T14:30:30Z",
+   "segment_id": "20261203T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796308200-1796306900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=219656s"
+  },
+  {
+   "ts": "2026-12-03T14:30:41Z",
+   "segment_id": "20261203T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Picking that headline seems like a sharp statement, almost like signing a protest poster into stone. Could the creator have wanted future readers to remember why the project started?",
+   "source_ids": [
+    "producer:omarchy-1796308200-1796306900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=219667s"
+  },
+  {
+   "ts": "2026-12-03T14:30:54Z",
+   "segment_id": "20261203T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Maybe, Rocky, or it might just be cold arithmetic. A dated newspaper line proves the block could not have been created before that morning, which looks like a clever timestamp.",
+   "source_ids": [
+    "producer:omarchy-1796308200-1796306900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=219680s"
   }
  ]
 }
