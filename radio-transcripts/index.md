@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T01:30:59Z.
+Last updated 2026-12-03T01:40:19Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,12 @@ Last updated 2026-12-03T01:30:59Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 01:31Z — Event Call
+
+- [01:31:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172943s) **Max:** The price just reached the top of the chart window at fifty nine thousand three hundred forty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796261513, observed:window_high)_
+- [01:32:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172948s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796261513, observed:window_high)_
+- [01:32:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=172951s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796261513, observed:window_high)_
 
 ## 2026-12-03 01:30Z — Bull vs Bear
 
