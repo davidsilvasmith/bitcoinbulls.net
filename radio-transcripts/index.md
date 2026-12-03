@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T15:10:11Z.
+Last updated 2026-12-03T15:20:54Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,21 @@ Last updated 2026-12-03T15:10:11Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 15:15Z — Beyond the Price
+
+- [15:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222337s) **Rocky:** Picture a busy ferry dock where everyone hopes to catch the very next boat. When dozens of bitcoin transfers arrive at once, how does anyone decide who boards first? _(sources: producer:omarchy-1796310900-1796310484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [15:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222348s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796310900-1796310484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [15:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222362s) **Victor:** A waiting pool sounds tidy on paper, Nova, yet boats have finite seats. If nobody hands out numbered tickets at the gate, what settles the order? _(sources: producer:omarchy-1796310900-1796310484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [15:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222372s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796310900-1796310484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [15:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222385s) **Miles:** That seems less like a polite line and more like an open auction for space. If you are not in a rush, perhaps patience lets you offer less and still get across eventually. _(sources: producer:omarchy-1796310900-1796310484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [15:16:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222397s) **Max:** And when urgency spikes, riders might bid up just to claim a seat. Either way, that shared waiting room turns scarce block space into a simple price signal. _(sources: producer:omarchy-1796310900-1796310484, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+
+## 2026-12-03 15:14Z — Event Call
+
+- [15:14:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222294s) **Max:** Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty two thousand six hundred sixty one dollars to fifty two thousand nine hundred twenty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796310858, observed:price_move)_
+- [15:14:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222304s) **Rocky:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796310858, observed:price_move)_
+- [15:14:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222308s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796310858, observed:price_move)_
 
 ## 2026-12-03 15:00Z — Market Pulse
 

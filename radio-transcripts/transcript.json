@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T15:10:11Z",
+ "generated": "2026-12-03T15:20:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -22383,6 +22383,120 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796309999"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=221497s"
+  },
+  {
+   "ts": "2026-12-03T15:14:28Z",
+   "segment_id": "20261203T151419Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty two thousand six hundred sixty one dollars to fifty two thousand nine hundred twenty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796310858",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222294s"
+  },
+  {
+   "ts": "2026-12-03T15:14:38Z",
+   "segment_id": "20261203T151419Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796310858",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222304s"
+  },
+  {
+   "ts": "2026-12-03T15:14:42Z",
+   "segment_id": "20261203T151419Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796310858",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222308s"
+  },
+  {
+   "ts": "2026-12-03T15:15:11Z",
+   "segment_id": "20261203T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Picture a busy ferry dock where everyone hopes to catch the very next boat. When dozens of bitcoin transfers arrive at once, how does anyone decide who boards first?",
+   "source_ids": [
+    "producer:omarchy-1796310900-1796310484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222337s"
+  },
+  {
+   "ts": "2026-12-03T15:15:22Z",
+   "segment_id": "20261203T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796310900-1796310484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222348s"
+  },
+  {
+   "ts": "2026-12-03T15:15:36Z",
+   "segment_id": "20261203T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A waiting pool sounds tidy on paper, Nova, yet boats have finite seats. If nobody hands out numbered tickets at the gate, what settles the order?",
+   "source_ids": [
+    "producer:omarchy-1796310900-1796310484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222362s"
+  },
+  {
+   "ts": "2026-12-03T15:15:46Z",
+   "segment_id": "20261203T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796310900-1796310484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222372s"
+  },
+  {
+   "ts": "2026-12-03T15:15:59Z",
+   "segment_id": "20261203T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That seems less like a polite line and more like an open auction for space. If you are not in a rush, perhaps patience lets you offer less and still get across eventually.",
+   "source_ids": [
+    "producer:omarchy-1796310900-1796310484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222385s"
+  },
+  {
+   "ts": "2026-12-03T15:16:11Z",
+   "segment_id": "20261203T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "And when urgency spikes, riders might bid up just to claim a seat. Either way, that shared waiting room turns scarce block space into a simple price signal.",
+   "source_ids": [
+    "producer:omarchy-1796310900-1796310484",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=222397s"
   }
  ]
 }
