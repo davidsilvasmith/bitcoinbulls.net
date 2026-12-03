@@ -8,8 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T17:10:46Z.
+Last updated 2026-12-03T17:20:58Z.
 
+
+## 2026-12-03 17:15Z — Beyond the Price
+
+- [17:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229539s) **Miles:** When a brand new network starts running, someone has to be the very first person on the receiving end of a test. Who actually got that opening send? _(sources: producer:omarchy-1796318100-1796317696, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [17:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229549s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796318100-1796317696, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [17:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229563s) **Rocky:** Imagine checking your inbox and seeing an experimental digital coin show up from a pseudonymous builder. That early handshake might have felt tiny then, yet it probably proved the software could pass value between two desks. _(sources: producer:omarchy-1796318100-1796317696, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [17:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229576s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796318100-1796317696, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [17:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229586s) **Victor:** Early on, Rocky, nobody could have known where the ledger would go from there. Perhaps the real milestone was simply two people verifying that the software worked beyond a single computer. _(sources: producer:omarchy-1796318100-1796317696, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [17:16:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229601s) **Miles:** It sounds less like a grand launch and more like two engineers tapping a microphone to see if the room hears it. Sometimes history begins with a quiet check. _(sources: producer:omarchy-1796318100-1796317696, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-03 17:00Z — Market Pulse
 

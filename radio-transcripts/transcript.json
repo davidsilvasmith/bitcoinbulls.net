@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T17:10:46Z",
+ "generated": "2026-12-03T17:20:58Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -23249,6 +23249,84 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796317199"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=228715s"
+  },
+  {
+   "ts": "2026-12-03T17:15:13Z",
+   "segment_id": "20261203T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "When a brand new network starts running, someone has to be the very first person on the receiving end of a test. Who actually got that opening send?",
+   "source_ids": [
+    "producer:omarchy-1796318100-1796317696",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229539s"
+  },
+  {
+   "ts": "2026-12-03T17:15:23Z",
+   "segment_id": "20261203T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796318100-1796317696",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229549s"
+  },
+  {
+   "ts": "2026-12-03T17:15:37Z",
+   "segment_id": "20261203T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Imagine checking your inbox and seeing an experimental digital coin show up from a pseudonymous builder. That early handshake might have felt tiny then, yet it probably proved the software could pass value between two desks.",
+   "source_ids": [
+    "producer:omarchy-1796318100-1796317696",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229563s"
+  },
+  {
+   "ts": "2026-12-03T17:15:50Z",
+   "segment_id": "20261203T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796318100-1796317696",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229576s"
+  },
+  {
+   "ts": "2026-12-03T17:16:00Z",
+   "segment_id": "20261203T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Early on, Rocky, nobody could have known where the ledger would go from there. Perhaps the real milestone was simply two people verifying that the software worked beyond a single computer.",
+   "source_ids": [
+    "producer:omarchy-1796318100-1796317696",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229586s"
+  },
+  {
+   "ts": "2026-12-03T17:16:15Z",
+   "segment_id": "20261203T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "It sounds less like a grand launch and more like two engineers tapping a microphone to see if the room hears it. Sometimes history begins with a quiet check.",
+   "source_ids": [
+    "producer:omarchy-1796318100-1796317696",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=229601s"
   }
  ]
 }
