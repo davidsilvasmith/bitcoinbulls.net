@@ -8,13 +8,16 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T19:00:53Z.
+Last updated 2026-12-03T19:11:03Z.
 
 
 ## 2026-12-03 19:00Z — Market Pulse
 
 - [19:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235845s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796324399)_
 - [19:00:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235867s) **Max:** Bitcoin on our chart is trading at fifty one thousand seven hundred ninety eight dollars. Over the past sixty minutes the range is fifty one thousand four hundred thirty eight dollars to fifty two thousand two hundred twenty nine dollars, and we're down zero point one two percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796324399)_
+- [19:01:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235887s) **Rocky:** Let me add some color. Compared with our last quarter hour, when it was at fifty two thousand sixty eight dollars, it's down zero point five two percent. Buy side is fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796324399)_
+- [19:01:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235902s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is forty nine thousand forty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796324399)_
+- [19:01:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235911s) **Max:** We'll be back at the next quarter hour. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796324399)_
 
 ## 2026-12-03 18:48Z — Event Call
 
