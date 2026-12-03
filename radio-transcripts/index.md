@@ -8,8 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T22:20:11Z.
+Last updated 2026-12-03T22:30:56Z.
 
+
+## 2026-12-03 22:30Z — Bull vs Bear
+
+- [22:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248438s) **Rocky:** Here is a tough debate for the table. If you owned an untested digital token, would you trade a mountain of it just to see if it buys dinner? _(sources: producer:omarchy-1796337000-1796335686, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248450s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796337000-1796335686, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248464s) **Victor:** Ten thousand coins for two pies sounds painful in hindsight, Rocky. Still, without someone willing to treat it like actual spending money, maybe the whole idea might have stayed a dusty math experiment. _(sources: producer:omarchy-1796337000-1796335686, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248476s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796337000-1796335686, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+
+## 2026-12-03 22:28Z — Event Call
+
+- [22:28:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248360s) **Max:** The price just reached the top of the chart window at fifty four thousand fifty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796336928, observed:window_high)_
+- [22:28:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248365s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796336928, observed:window_high)_
+- [22:29:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248370s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796336928, observed:window_high)_
+
+## 2026-12-03 22:23Z — Event Call
+
+- [22:23:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248013s) **Max:** The price just reached the top of the chart window at fifty four thousand seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796336583, observed:window_high)_
+- [22:23:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248017s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796336583, observed:window_high)_
+- [22:23:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248021s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796336583, observed:window_high)_
 
 ## 2026-12-03 22:17Z — Event Call
 
