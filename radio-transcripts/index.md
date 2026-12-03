@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T00:30:09Z.
+Last updated 2026-12-03T00:41:06Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,22 @@ Last updated 2026-12-03T00:30:09Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 00:40Z — Event Call
+
+- [00:40:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169838s) **Max:** The price just reached the top of the chart window at fifty nine thousand one hundred ninety five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796258408, observed:window_high)_
+- [00:40:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169843s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796258408, observed:window_high)_
+- [00:40:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169847s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796258408, observed:window_high)_
+
+## 2026-12-03 00:30Z — Bull vs Bear
+
+- [00:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169240s) **Max:** Most ambitious blueprints arrive in thick binders, yet Bitcoin began as a slim technical paper passed around quietly online. When did that short document first appear, Nova? _(sources: producer:omarchy-1796257800-1796256491, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169250s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796257800-1796256491, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169257s) **Rocky:** A technical paper arriving on Halloween sounds almost like a campfire tale, Nova! Where did Satoshi actually drop it for people to read? _(sources: producer:omarchy-1796257800-1796256491, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169265s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796257800-1796256491, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169273s) **Rocky:** Posting a tight design straight to skeptical cryptographers seems fearless to me, Max. Keeping the proposal brief might have helped people actually read it and test the code right away. _(sources: producer:omarchy-1796257800-1796256491, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169284s) **Victor:** A short paper leaves plenty of hard questions unanswered, Rocky, and I doubt brevity alone proves durability. Years of debate over scaling and upgrades may trace back to details that brief sketch only hinted at. _(sources: producer:omarchy-1796257800-1796256491, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:31:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169298s) **Miles:** Perhaps both views belong together, Victor. A concise spark can invite people into the room, while the long conversation afterward decides how the idea holds up. _(sources: producer:omarchy-1796257800-1796256491, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-03 00:26Z — Event Call
 

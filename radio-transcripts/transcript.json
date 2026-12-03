@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T00:30:09Z",
+ "generated": "2026-12-03T00:41:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -16539,6 +16539,133 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169022s"
+  },
+  {
+   "ts": "2026-12-03T00:30:14Z",
+   "segment_id": "20261203T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Most ambitious blueprints arrive in thick binders, yet Bitcoin began as a slim technical paper passed around quietly online. When did that short document first appear, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796257800-1796256491",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169240s"
+  },
+  {
+   "ts": "2026-12-03T00:30:24Z",
+   "segment_id": "20261203T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796257800-1796256491",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169250s"
+  },
+  {
+   "ts": "2026-12-03T00:30:31Z",
+   "segment_id": "20261203T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A technical paper arriving on Halloween sounds almost like a campfire tale, Nova! Where did Satoshi actually drop it for people to read?",
+   "source_ids": [
+    "producer:omarchy-1796257800-1796256491",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169257s"
+  },
+  {
+   "ts": "2026-12-03T00:30:39Z",
+   "segment_id": "20261203T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796257800-1796256491",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169265s"
+  },
+  {
+   "ts": "2026-12-03T00:30:47Z",
+   "segment_id": "20261203T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Posting a tight design straight to skeptical cryptographers seems fearless to me, Max. Keeping the proposal brief might have helped people actually read it and test the code right away.",
+   "source_ids": [
+    "producer:omarchy-1796257800-1796256491",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169273s"
+  },
+  {
+   "ts": "2026-12-03T00:30:58Z",
+   "segment_id": "20261203T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A short paper leaves plenty of hard questions unanswered, Rocky, and I doubt brevity alone proves durability. Years of debate over scaling and upgrades may trace back to details that brief sketch only hinted at.",
+   "source_ids": [
+    "producer:omarchy-1796257800-1796256491",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169284s"
+  },
+  {
+   "ts": "2026-12-03T00:31:12Z",
+   "segment_id": "20261203T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Perhaps both views belong together, Victor. A concise spark can invite people into the room, while the long conversation afterward decides how the idea holds up.",
+   "source_ids": [
+    "producer:omarchy-1796257800-1796256491",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169298s"
+  },
+  {
+   "ts": "2026-12-03T00:40:12Z",
+   "segment_id": "20261203T004008Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at fifty nine thousand one hundred ninety five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796258408",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169838s"
+  },
+  {
+   "ts": "2026-12-03T00:40:17Z",
+   "segment_id": "20261203T004008Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796258408",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169843s"
+  },
+  {
+   "ts": "2026-12-03T00:40:21Z",
+   "segment_id": "20261203T004008Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796258408",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169847s"
   }
  ]
 }
