@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T22:40:44Z",
+ "generated": "2026-12-03T22:50:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -25543,6 +25543,84 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=248504s"
+  },
+  {
+   "ts": "2026-12-03T22:45:12Z",
+   "segment_id": "20261203T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Picture a kitchen faucet where nobody can turn the handle by hand, yet the flow shrinks automatically on a strict calendar. What happens when supply follows math instead of a committee vote?",
+   "source_ids": [
+    "producer:omarchy-1796337900-1796335686",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249338s"
+  },
+  {
+   "ts": "2026-12-03T22:45:22Z",
+   "segment_id": "20261203T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796337900-1796335686",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249348s"
+  },
+  {
+   "ts": "2026-12-03T22:45:36Z",
+   "segment_id": "20261203T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A fixed rule removes guesswork, Max, though it also tightens the math for miners. Every step down could squeeze operators with higher costs, or at least force them to rethink their margins.",
+   "source_ids": [
+    "producer:omarchy-1796337900-1796335686",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249362s"
+  },
+  {
+   "ts": "2026-12-03T22:45:50Z",
+   "segment_id": "20261203T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796337900-1796335686",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249376s"
+  },
+  {
+   "ts": "2026-12-03T22:46:01Z",
+   "segment_id": "20261203T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "From fifty down to just over three sounds dramatic, Victor! Maybe knowing the schedule in advance helps people plan around it, though I am never certain how cleanly markets absorb a known cliff.",
+   "source_ids": [
+    "producer:omarchy-1796337900-1796335686",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249387s"
+  },
+  {
+   "ts": "2026-12-03T22:46:12Z",
+   "segment_id": "20261203T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Clockwork rules do not ask anyone for permission, Rocky. They simply keep ticking whether the room cheers or squints.",
+   "source_ids": [
+    "producer:omarchy-1796337900-1796335686",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249398s"
   }
  ]
 }

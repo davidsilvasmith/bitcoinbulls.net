@@ -8,8 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T22:40:44Z.
+Last updated 2026-12-03T22:50:50Z.
 
+
+## 2026-12-03 22:45Z — Bitcoin Lounge
+
+- [22:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249338s) **Max:** Picture a kitchen faucet where nobody can turn the handle by hand, yet the flow shrinks automatically on a strict calendar. What happens when supply follows math instead of a committee vote? _(sources: producer:omarchy-1796337900-1796335686, evergreen.halving.1, evergreen.halving.2)_
+- [22:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249348s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796337900-1796335686, evergreen.halving.1, evergreen.halving.2)_
+- [22:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249362s) **Victor:** A fixed rule removes guesswork, Max, though it also tightens the math for miners. Every step down could squeeze operators with higher costs, or at least force them to rethink their margins. _(sources: producer:omarchy-1796337900-1796335686, evergreen.halving.1, evergreen.halving.2)_
+- [22:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249376s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796337900-1796335686, evergreen.halving.1, evergreen.halving.2)_
+- [22:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249387s) **Rocky:** From fifty down to just over three sounds dramatic, Victor! Maybe knowing the schedule in advance helps people plan around it, though I am never certain how cleanly markets absorb a known cliff. _(sources: producer:omarchy-1796337900-1796335686, evergreen.halving.1, evergreen.halving.2)_
+- [22:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=249398s) **Miles:** Clockwork rules do not ask anyone for permission, Rocky. They simply keep ticking whether the room cheers or squints. _(sources: producer:omarchy-1796337900-1796335686, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-03 22:30Z — Bull vs Bear
 
