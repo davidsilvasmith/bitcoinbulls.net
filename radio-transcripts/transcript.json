@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T04:31:02Z",
+ "generated": "2026-12-03T04:40:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -18142,6 +18142,42 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796272199"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=183679s"
+  },
+  {
+   "ts": "2026-12-03T04:36:37Z",
+   "segment_id": "20261203T043633Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty eight thousand nine hundred twenty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796272593",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=184023s"
+  },
+  {
+   "ts": "2026-12-03T04:36:42Z",
+   "segment_id": "20261203T043633Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796272593",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=184028s"
+  },
+  {
+   "ts": "2026-12-03T04:36:46Z",
+   "segment_id": "20261203T043633Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796272593",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=184032s"
   }
  ]
 }
