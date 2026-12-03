@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T23:10:47Z",
+ "generated": "2026-12-03T23:20:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -25709,6 +25709,120 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=250392s"
+  },
+  {
+   "ts": "2026-12-03T23:15:14Z",
+   "segment_id": "20261203T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose a town decided its money should sit outside in the rain, far too heavy for any single traveler to lift. How could people trade when nobody can hand over the coin?",
+   "source_ids": [
+    "producer:omarchy-1796339700-1796339284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251140s"
+  },
+  {
+   "ts": "2026-12-03T23:15:25Z",
+   "segment_id": "20261203T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796339700-1796339284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251151s"
+  },
+  {
+   "ts": "2026-12-03T23:15:36Z",
+   "segment_id": "20261203T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, Miles, carrying change for lunch sounds like a team weightlifting event! Maybe the whole point was that nobody could easily pocket the town treasury and run, though I could be reading that wrong.",
+   "source_ids": [
+    "producer:omarchy-1796339700-1796339284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251162s"
+  },
+  {
+   "ts": "2026-12-03T23:15:46Z",
+   "segment_id": "20261203T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796339700-1796339284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251172s"
+  },
+  {
+   "ts": "2026-12-03T23:16:00Z",
+   "segment_id": "20261203T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That puts the ledger inside everyone's memory rather than inside a vault, Rocky. It might work neatly in a tight community where neighbors know the story, though I wonder how fragile oral consensus gets as circles grow.",
+   "source_ids": [
+    "producer:omarchy-1796339700-1796339284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251186s"
+  },
+  {
+   "ts": "2026-12-03T23:16:14Z",
+   "segment_id": "20261203T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Heavy rocks, lighter footprints, Victor. Either way, trust and shared memory can outlast what fits in a pocket.",
+   "source_ids": [
+    "producer:omarchy-1796339700-1796339284",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251200s"
+  },
+  {
+   "ts": "2026-12-03T23:20:11Z",
+   "segment_id": "20261203T232004Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty three thousand two hundred seventy four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796340003",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251437s"
+  },
+  {
+   "ts": "2026-12-03T23:20:17Z",
+   "segment_id": "20261203T232004Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796340003",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251443s"
+  },
+  {
+   "ts": "2026-12-03T23:20:21Z",
+   "segment_id": "20261203T232004Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796340003",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251447s"
   }
  ]
 }

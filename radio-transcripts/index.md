@@ -8,8 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T23:10:47Z.
+Last updated 2026-12-03T23:20:41Z.
 
+
+## 2026-12-03 23:20Z — Event Call
+
+- [23:20:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251437s) **Max:** The price just touched the bottom of the chart window at fifty three thousand two hundred seventy four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796340003, observed:window_low)_
+- [23:20:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251443s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796340003, observed:window_low)_
+- [23:20:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251447s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796340003, observed:window_low)_
+
+## 2026-12-03 23:15Z — Beyond the Price
+
+- [23:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251140s) **Miles:** Suppose a town decided its money should sit outside in the rain, far too heavy for any single traveler to lift. How could people trade when nobody can hand over the coin? _(sources: producer:omarchy-1796339700-1796339284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [23:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251151s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796339700-1796339284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [23:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251162s) **Rocky:** Wait, Miles, carrying change for lunch sounds like a team weightlifting event! Maybe the whole point was that nobody could easily pocket the town treasury and run, though I could be reading that wrong. _(sources: producer:omarchy-1796339700-1796339284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [23:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251172s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796339700-1796339284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [23:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251186s) **Victor:** That puts the ledger inside everyone's memory rather than inside a vault, Rocky. It might work neatly in a tight community where neighbors know the story, though I wonder how fragile oral consensus gets as circles grow. _(sources: producer:omarchy-1796339700-1796339284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [23:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=251200s) **Max:** Heavy rocks, lighter footprints, Victor. Either way, trust and shared memory can outlast what fits in a pocket. _(sources: producer:omarchy-1796339700-1796339284, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-03 23:02Z — Event Call
 
