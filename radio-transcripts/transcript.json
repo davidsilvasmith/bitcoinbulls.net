@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T09:40:37Z",
+ "generated": "2026-12-03T09:51:02Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -20010,6 +20010,120 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=201695s"
+  },
+  {
+   "ts": "2026-12-03T09:44:33Z",
+   "segment_id": "20261203T094420Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down one point five percent in the last five minutes, from fifty four thousand seven hundred seventy nine dollars to fifty three thousand nine hundred seventy five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796291060",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202499s"
+  },
+  {
+   "ts": "2026-12-03T09:44:45Z",
+   "segment_id": "20261203T094420Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796291060",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202511s"
+  },
+  {
+   "ts": "2026-12-03T09:44:49Z",
+   "segment_id": "20261203T094420Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796291060",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202515s"
+  },
+  {
+   "ts": "2026-12-03T09:45:18Z",
+   "segment_id": "20261203T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Quick trivia for the room before we move on. Who was the very first person on the receiving end when Bitcoin's creator tested a live transfer?",
+   "source_ids": [
+    "producer:omarchy-1796291100-1796288899",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202544s"
+  },
+  {
+   "ts": "2026-12-03T09:45:28Z",
+   "segment_id": "20261203T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "My guess is somebody who had no idea they were making history at the keyboard. Probably just checking whether the software actually worked.",
+   "source_ids": [
+    "producer:omarchy-1796291100-1796288899",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202554s"
+  },
+  {
+   "ts": "2026-12-03T09:45:39Z",
+   "segment_id": "20261203T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796291100-1796288899",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202565s"
+  },
+  {
+   "ts": "2026-12-03T09:45:52Z",
+   "segment_id": "20261203T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Ten coins sounds generous now, though back then it was basically a software ping. Do we even know which block holds that first receipt?",
+   "source_ids": [
+    "producer:omarchy-1796291100-1796288899",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202578s"
+  },
+  {
+   "ts": "2026-12-03T09:46:01Z",
+   "segment_id": "20261203T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796291100-1796288899",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202587s"
+  },
+  {
+   "ts": "2026-12-03T09:46:15Z",
+   "segment_id": "20261203T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "There is something fitting about a quiet test between two people becoming permanent history. Perhaps big experiments usually start with a simple check to see if the signal goes through.",
+   "source_ids": [
+    "producer:omarchy-1796291100-1796288899",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202601s"
   }
  ]
 }
