@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T07:10:53Z.
+Last updated 2026-12-03T07:20:48Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-03T07:10:53Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 07:15Z — Beyond the Price
+
+- [07:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=193537s) **Miles:** Picture handing your house keys to a valet so you never have to carry them. What happens to your peace of mind if that valet closes up shop overnight? _(sources: producer:omarchy-1796282100-1796281691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=193547s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796282100-1796281691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=193555s) **Rocky:** Wait, Nova, why did a single exchange going under change how people think about storing bitcoin years later? _(sources: producer:omarchy-1796282100-1796281691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=193562s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796282100-1796281691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=193570s) **Victor:** Holding your own keys might remove the middleman, though it could also shift every mistake onto your own shoulders. Neither path seems risk free. _(sources: producer:omarchy-1796282100-1796281691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=193580s) **Max:** Convenience may tempt folks to leave coins on a platform until something breaks. Perhaps custody is really a choice about which risk feels easier to manage. _(sources: producer:omarchy-1796282100-1796281691, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-03 07:03Z — Event Call
 
