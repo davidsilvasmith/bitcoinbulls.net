@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T11:30:44Z.
+Last updated 2026-12-03T11:40:45Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,24 @@ Last updated 2026-12-03T11:30:44Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-03 11:36Z — Event Call
+
+- [11:36:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209237s) **Max:** The price just touched the bottom of the chart window at fifty two thousand five hundred twenty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796297806, observed:window_low)_
+- [11:36:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209242s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796297806, observed:window_low)_
+- [11:36:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209245s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796297806, observed:window_low)_
+
+## 2026-12-03 11:31Z — Event Call
+
+- [11:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208889s) **Max:** Alert from the desk. The price has dropped, down zero point five seven percent in the last five minutes, from fifty two thousand nine hundred thirty one dollars to fifty two thousand six hundred seventy four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796297447, observed:price_move)_
+- [11:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208900s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796297447, observed:price_move)_
+- [11:31:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208905s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796297447, observed:price_move)_
+
 ## 2026-12-03 11:30Z — Bull vs Bear
 
 - [11:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208841s) **Max:** Most currencies let a committee decide when to tighten the tap, often behind closed doors. What happens when the slowdown is written in ink years ahead? _(sources: producer:omarchy-1796297400-1796296099, evergreen.halving.1, evergreen.halving.2)_
 - [11:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208852s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796297400-1796296099, evergreen.halving.1, evergreen.halving.2)_
 - [11:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208860s) **Rocky:** Wait, how sharp has that drop been since the very first blocks rolled out? _(sources: producer:omarchy-1796297400-1796296099, evergreen.halving.1, evergreen.halving.2)_
+- [11:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=208874s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796297400-1796296099, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-03 11:15Z — Beyond the Price
 
