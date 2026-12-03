@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T08:20:23Z.
+Last updated 2026-12-03T08:40:18Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,10 @@ Last updated 2026-12-03T08:20:23Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 08:30Z — Bull vs Bear
+
+- [08:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198044s) **Victor:** Suppose a wave of new machines joins the network overnight, or shuts down in a storm. How does a decentralized clock stop itself from racing ahead or stalling out? _(sources: producer:omarchy-1796286600-1796285300, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-03 08:15Z — Beyond the Price
 

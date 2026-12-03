@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T08:20:23Z",
+ "generated": "2026-12-03T08:40:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -19630,6 +19630,19 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=197152s"
+  },
+  {
+   "ts": "2026-12-03T08:30:18Z",
+   "segment_id": "20261203T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Suppose a wave of new machines joins the network overnight, or shuts down in a storm. How does a decentralized clock stop itself from racing ahead or stalling out?",
+   "source_ids": [
+    "producer:omarchy-1796286600-1796285300",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=198044s"
   }
  ]
 }
