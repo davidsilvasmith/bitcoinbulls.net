@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T05:30:28Z.
+Last updated 2026-12-03T05:40:50Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,9 @@ Last updated 2026-12-03T05:30:28Z.
 - [05:30:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187234s) **Rocky:** If you wanted to launch a new kind of money, would you rent a billboard or slip a short paper into a quiet corner of the internet? _(sources: producer:omarchy-1796275800-1796274487, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [05:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187242s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796275800-1796274487, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [05:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187249s) **Max:** And where did it actually land, Nova? Who was even reading it that day? _(sources: producer:omarchy-1796275800-1796274487, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [05:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187258s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796275800-1796274487, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [05:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187265s) **Victor:** Maybe sharing it there was a stress test. Cryptographers love poking holes in ideas, so surviving that room could have mattered most. _(sources: producer:omarchy-1796275800-1796274487, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [05:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187274s) **Miles:** And perhaps a small specialist crowd was enough. Sometimes big shifts start with a plain document read by people who check the gears. _(sources: producer:omarchy-1796275800-1796274487, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-03 05:23Z — Event Call
 

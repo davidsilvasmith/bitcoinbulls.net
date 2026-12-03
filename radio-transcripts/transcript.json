@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T05:30:28Z",
+ "generated": "2026-12-03T05:40:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -18480,6 +18480,45 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187249s"
+  },
+  {
+   "ts": "2026-12-03T05:30:32Z",
+   "segment_id": "20261203T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796275800-1796274487",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187258s"
+  },
+  {
+   "ts": "2026-12-03T05:30:39Z",
+   "segment_id": "20261203T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Maybe sharing it there was a stress test. Cryptographers love poking holes in ideas, so surviving that room could have mattered most.",
+   "source_ids": [
+    "producer:omarchy-1796275800-1796274487",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187265s"
+  },
+  {
+   "ts": "2026-12-03T05:30:48Z",
+   "segment_id": "20261203T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "And perhaps a small specialist crowd was enough. Sometimes big shifts start with a plain document read by people who check the gears.",
+   "source_ids": [
+    "producer:omarchy-1796275800-1796274487",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=187274s"
   }
  ]
 }
