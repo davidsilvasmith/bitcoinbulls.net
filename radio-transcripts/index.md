@@ -8,12 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T23:00:17Z.
+Last updated 2026-12-03T23:10:47Z.
 
+
+## 2026-12-03 23:02Z — Event Call
+
+- [23:02:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=250383s) **Max:** The price just touched the bottom of the chart window at fifty three thousand four hundred forty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796338952, observed:window_low)_
+- [23:02:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=250389s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796338952, observed:window_low)_
+- [23:02:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=250392s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796338952, observed:window_low)_
 
 ## 2026-12-03 23:00Z — Market Pulse
 
 - [23:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=250234s) **Max:** Quick check on the live board before we move on. Where does our chart stand right now? _(sources: producer:omarchy-1796338800-1796335686, market.change, market.price)_
+- [23:00:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=250248s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty three thousand five hundred forty seven dollars. _(sources: producer:omarchy-1796338800-1796335686, market.change, market.price)_
+- [23:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=250259s) **Victor:** Across the displayed window the rate is down one point three four percent as of this moment. _(sources: producer:omarchy-1796338800-1796335686, market.change, market.price)_
+- [23:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=250266s) **Max:** Sharp snapshot, both of you. We will keep watching the board as the hour unfolds. _(sources: producer:omarchy-1796338800-1796335686, market.change, market.price)_
 
 ## 2026-12-03 22:45Z — Bitcoin Lounge
 
