@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T00:50:45Z",
+ "generated": "2026-12-03T01:00:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -16780,6 +16780,58 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=170245s"
+  },
+  {
+   "ts": "2026-12-03T01:00:05Z",
+   "segment_id": "20261203T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Checking our live board as of this moment, Rocky, what price is on the ticker right now?",
+   "source_ids": [
+    "producer:omarchy-1796259600-1796256491",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171031s"
+  },
+  {
+   "ts": "2026-12-03T01:00:15Z",
+   "segment_id": "20261203T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Max, here is the reading. Bitcoin on our chart is trading at about fifty nine thousand forty three dollars.",
+   "source_ids": [
+    "producer:omarchy-1796259600-1796256491",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171041s"
+  },
+  {
+   "ts": "2026-12-03T01:00:24Z",
+   "segment_id": "20261203T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Here is the window direction as of this moment, Max. Across the displayed window the rate is down zero point one six percent.",
+   "source_ids": [
+    "producer:omarchy-1796259600-1796256491",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171050s"
+  },
+  {
+   "ts": "2026-12-03T01:00:33Z",
+   "segment_id": "20261203T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "That wraps our live desk check as of this moment. Let us step back into the rest of the hour.",
+   "source_ids": [
+    "producer:omarchy-1796259600-1796256491",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171059s"
   }
  ]
 }

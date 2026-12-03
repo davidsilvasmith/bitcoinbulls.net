@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T00:50:45Z.
+Last updated 2026-12-03T01:00:56Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,13 @@ Last updated 2026-12-03T00:50:45Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 01:00Z — Market Pulse
+
+- [01:00:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171031s) **Max:** Checking our live board as of this moment, Rocky, what price is on the ticker right now? _(sources: producer:omarchy-1796259600-1796256491, market.change, market.price)_
+- [01:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171041s) **Rocky:** As of this moment, Max, here is the reading. Bitcoin on our chart is trading at about fifty nine thousand forty three dollars. _(sources: producer:omarchy-1796259600-1796256491, market.change, market.price)_
+- [01:00:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171050s) **Victor:** Here is the window direction as of this moment, Max. Across the displayed window the rate is down zero point one six percent. _(sources: producer:omarchy-1796259600-1796256491, market.change, market.price)_
+- [01:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=171059s) **Miles:** That wraps our live desk check as of this moment. Let us step back into the rest of the hour. _(sources: producer:omarchy-1796259600-1796256491, market.change, market.price)_
 
 ## 2026-12-03 00:46Z — Event Call
 
