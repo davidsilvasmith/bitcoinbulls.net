@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T11:50:57Z",
+ "generated": "2026-12-03T12:00:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -20915,6 +20915,53 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=209788s"
+  },
+  {
+   "ts": "2026-12-03T11:55:26Z",
+   "segment_id": "20261203T115517Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty two thousand eight hundred twenty one dollars to fifty two thousand five hundred fifty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796298917",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=210352s"
+  },
+  {
+   "ts": "2026-12-03T11:55:37Z",
+   "segment_id": "20261203T115517Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796298917",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=210363s"
+  },
+  {
+   "ts": "2026-12-03T11:55:41Z",
+   "segment_id": "20261203T115517Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796298917",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=210367s"
+  },
+  {
+   "ts": "2026-12-03T12:00:07Z",
+   "segment_id": "20261203T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin Bulls Radio. Market Pulse.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796299199"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=210633s"
   }
  ]
 }

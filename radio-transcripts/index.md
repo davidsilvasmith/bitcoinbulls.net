@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T11:50:57Z.
+Last updated 2026-12-03T12:00:26Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,16 @@ Last updated 2026-12-03T11:50:57Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 12:00Z — Market Pulse
+
+- [12:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=210633s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796299199)_
+
+## 2026-12-03 11:55Z — Event Call
+
+- [11:55:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=210352s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty two thousand eight hundred twenty one dollars to fifty two thousand five hundred fifty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796298917, observed:price_move)_
+- [11:55:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=210363s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796298917, observed:price_move)_
+- [11:55:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=210367s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796298917, observed:price_move)_
 
 ## 2026-12-03 11:45Z — Bitcoin Lounge
 
