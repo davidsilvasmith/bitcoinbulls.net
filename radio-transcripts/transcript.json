@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T17:30:14Z",
+ "generated": "2026-12-03T17:40:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -23363,6 +23363,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230055s"
+  },
+  {
+   "ts": "2026-12-03T17:30:20Z",
+   "segment_id": "20261203T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "People talk about software updates on phones every week, yet Bitcoin rarely changes its rules. When did the network last make big shifts to how coins get spent?",
+   "source_ids": [
+    "producer:omarchy-1796319000-1796317696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230446s"
+  },
+  {
+   "ts": "2026-12-03T17:30:29Z",
+   "segment_id": "20261203T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796319000-1796317696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230455s"
+  },
+  {
+   "ts": "2026-12-03T17:30:41Z",
+   "segment_id": "20261203T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Notice how slow that pace seems compared with ordinary apps, Rocky. Years can pass between changes, possibly because altering spending rules requires broad caution across independent participants.",
+   "source_ids": [
+    "producer:omarchy-1796319000-1796317696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230467s"
+  },
+  {
+   "ts": "2026-12-03T17:30:54Z",
+   "segment_id": "20261203T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796319000-1796317696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230480s"
+  },
+  {
+   "ts": "2026-12-03T17:31:04Z",
+   "segment_id": "20261203T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Years apart, and neither sounded like an overnight overhaul. Maybe quiet upgrades matter because ordinary routines keep working while spending tools gain room to evolve.",
+   "source_ids": [
+    "producer:omarchy-1796319000-1796317696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230490s"
+  },
+  {
+   "ts": "2026-12-03T17:31:13Z",
+   "segment_id": "20261203T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Fair point, Victor. Sometimes the best engineering story is the one where nothing breaks on Tuesday morning.",
+   "source_ids": [
+    "producer:omarchy-1796319000-1796317696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230499s"
   }
  ]
 }

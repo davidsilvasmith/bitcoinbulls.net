@@ -8,8 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T17:30:14Z.
+Last updated 2026-12-03T17:40:29Z.
 
+
+## 2026-12-03 17:30Z — Bull vs Bear
+
+- [17:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230446s) **Rocky:** People talk about software updates on phones every week, yet Bitcoin rarely changes its rules. When did the network last make big shifts to how coins get spent? _(sources: producer:omarchy-1796319000-1796317696, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [17:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230455s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796319000-1796317696, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [17:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230467s) **Victor:** Notice how slow that pace seems compared with ordinary apps, Rocky. Years can pass between changes, possibly because altering spending rules requires broad caution across independent participants. _(sources: producer:omarchy-1796319000-1796317696, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [17:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230480s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796319000-1796317696, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [17:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230490s) **Max:** Years apart, and neither sounded like an overnight overhaul. Maybe quiet upgrades matter because ordinary routines keep working while spending tools gain room to evolve. _(sources: producer:omarchy-1796319000-1796317696, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [17:31:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=230499s) **Miles:** Fair point, Victor. Sometimes the best engineering story is the one where nothing breaks on Tuesday morning. _(sources: producer:omarchy-1796319000-1796317696, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-03 17:23Z — Event Call
 
