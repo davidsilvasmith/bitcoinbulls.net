@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T18:30:28Z",
+ "generated": "2026-12-03T18:40:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -23809,6 +23809,71 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234041s"
+  },
+  {
+   "ts": "2026-12-03T18:30:28Z",
+   "segment_id": "20261203T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796322600-1796321288",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234054s"
+  },
+  {
+   "ts": "2026-12-03T18:30:39Z",
+   "segment_id": "20261203T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Now that is my kind of heavy savings account, Miles. You might argue a giant rock forces everyone to slow down and agree on who owns what, because nobody is sneaking one out the back door at midnight.",
+   "source_ids": [
+    "producer:omarchy-1796322600-1796321288",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234065s"
+  },
+  {
+   "ts": "2026-12-03T18:30:50Z",
+   "segment_id": "20261203T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796322600-1796321288",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234076s"
+  },
+  {
+   "ts": "2026-12-03T18:31:02Z",
+   "segment_id": "20261203T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Still, Rocky, relying purely on memory and local agreement might break down once a village grows too large to know every neighbor. Perhaps people eventually want a record they can verify without trusting everyone at the dock.",
+   "source_ids": [
+    "producer:omarchy-1796322600-1796321288",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234088s"
+  },
+  {
+   "ts": "2026-12-03T18:31:16Z",
+   "segment_id": "20261203T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Either way, Victor, moving a balance by word alone sounds a lot easier on the lower back than hauling boulders down the beach.",
+   "source_ids": [
+    "producer:omarchy-1796322600-1796321288",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234102s"
   }
  ]
 }

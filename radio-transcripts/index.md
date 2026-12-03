@@ -8,12 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T18:30:28Z.
+Last updated 2026-12-03T18:40:12Z.
 
 
 ## 2026-12-03 18:30Z — Bull vs Bear
 
 - [18:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234041s) **Miles:** We usually assume money has to fit inside a pocket or a vault. What happens when a community picks something you can barely budge? _(sources: producer:omarchy-1796322600-1796321288, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [18:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234054s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796322600-1796321288, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [18:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234065s) **Rocky:** Now that is my kind of heavy savings account, Miles. You might argue a giant rock forces everyone to slow down and agree on who owns what, because nobody is sneaking one out the back door at midnight. _(sources: producer:omarchy-1796322600-1796321288, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [18:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234076s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796322600-1796321288, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [18:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234088s) **Victor:** Still, Rocky, relying purely on memory and local agreement might break down once a village grows too large to know every neighbor. Perhaps people eventually want a record they can verify without trusting everyone at the dock. _(sources: producer:omarchy-1796322600-1796321288, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [18:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234102s) **Max:** Either way, Victor, moving a balance by word alone sounds a lot easier on the lower back than hauling boulders down the beach. _(sources: producer:omarchy-1796322600-1796321288, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-03 18:25Z — Event Call
 
