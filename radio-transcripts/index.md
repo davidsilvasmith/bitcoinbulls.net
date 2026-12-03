@@ -8,8 +8,18 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T18:20:12Z.
+Last updated 2026-12-03T18:30:28Z.
 
+
+## 2026-12-03 18:30Z — Bull vs Bear
+
+- [18:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234041s) **Miles:** We usually assume money has to fit inside a pocket or a vault. What happens when a community picks something you can barely budge? _(sources: producer:omarchy-1796322600-1796321288, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+
+## 2026-12-03 18:25Z — Event Call
+
+- [18:25:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233753s) **Max:** Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty one thousand six hundred ninety seven dollars to fifty one thousand nine hundred sixty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796322318, observed:price_move)_
+- [18:25:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233764s) **Rocky:** Buys are forty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796322318, observed:price_move)_
+- [18:25:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233768s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796322318, observed:price_move)_
 
 ## 2026-12-03 18:15Z — Beyond the Price
 

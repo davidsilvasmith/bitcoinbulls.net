@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T18:20:12Z",
+ "generated": "2026-12-03T18:30:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -23760,6 +23760,55 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233199s"
+  },
+  {
+   "ts": "2026-12-03T18:25:27Z",
+   "segment_id": "20261203T182518Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty one thousand six hundred ninety seven dollars to fifty one thousand nine hundred sixty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796322318",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233753s"
+  },
+  {
+   "ts": "2026-12-03T18:25:38Z",
+   "segment_id": "20261203T182518Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796322318",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233764s"
+  },
+  {
+   "ts": "2026-12-03T18:25:42Z",
+   "segment_id": "20261203T182518Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796322318",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=233768s"
+  },
+  {
+   "ts": "2026-12-03T18:30:15Z",
+   "segment_id": "20261203T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "We usually assume money has to fit inside a pocket or a vault. What happens when a community picks something you can barely budge?",
+   "source_ids": [
+    "producer:omarchy-1796322600-1796321288",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=234041s"
   }
  ]
 }
