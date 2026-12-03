@@ -8,8 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T16:50:28Z.
+Last updated 2026-12-03T17:00:45Z.
 
+
+## 2026-12-03 17:00Z — Market Pulse
+
+- [17:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=228641s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796317199)_
+- [17:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=228659s) **Max:** Bitcoin on our chart is trading at fifty four thousand twelve dollars. Over the past sixty minutes the range is fifty three thousand nine hundred sixty dollars to fifty four thousand six hundred thirty six dollars, and we're down zero point nine one percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796317199)_
+
+## 2026-12-03 16:59Z — Event Call
+
+- [16:59:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=228566s) **Max:** The price just touched the bottom of the chart window at fifty four thousand fourteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796317135, observed:window_low)_
+- [16:59:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=228573s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796317135, observed:window_low)_
+- [16:59:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=228577s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796317135, observed:window_low)_
 
 ## 2026-12-03 16:48Z — Event Call
 
