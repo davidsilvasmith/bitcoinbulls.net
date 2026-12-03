@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T02:21:07Z",
+ "generated": "2026-12-03T02:30:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -17340,6 +17340,32 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=175580s"
+  },
+  {
+   "ts": "2026-12-03T02:30:12Z",
+   "segment_id": "20261203T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Picture an orchard whose trees drop half as much fruit every few autumns like clockwork. Why does new bitcoin get scarcer on a fixed schedule, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796265000-1796263704",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176438s"
+  },
+  {
+   "ts": "2026-12-03T02:30:24Z",
+   "segment_id": "20261203T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That schedule is written right into the issuance rule. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796265000-1796263704",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176450s"
   }
  ]
 }

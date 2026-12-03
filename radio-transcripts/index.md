@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T02:21:07Z.
+Last updated 2026-12-03T02:30:29Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,11 @@ Last updated 2026-12-03T02:21:07Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 02:30Z — Bull vs Bear
+
+- [02:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176438s) **Rocky:** Picture an orchard whose trees drop half as much fruit every few autumns like clockwork. Why does new bitcoin get scarcer on a fixed schedule, Nova? _(sources: producer:omarchy-1796265000-1796263704, evergreen.halving.1, evergreen.halving.2)_
+- [02:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=176450s) **Nova:** That schedule is written right into the issuance rule. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796265000-1796263704, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-03 02:15Z — Beyond the Price
 
