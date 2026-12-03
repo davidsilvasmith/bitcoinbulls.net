@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T00:20:48Z.
+Last updated 2026-12-03T00:30:09Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,17 @@ Last updated 2026-12-03T00:20:48Z.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
 
+## 2026-12-03 00:26Z — Event Call
+
+- [00:26:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169014s) **Max:** The price just reached the top of the chart window at fifty nine thousand one hundred seventy five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796257584, observed:window_high)_
+- [00:26:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169019s) **Rocky:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796257584, observed:window_high)_
+- [00:26:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=169022s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796257584, observed:window_high)_
+
 ## 2026-12-03 00:20Z — Event Call
 
 - [00:20:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168664s) **Max:** The price just reached the top of the chart window at fifty nine thousand eighty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796257232, observed:window_high)_
+- [00:20:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168674s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796257232, observed:window_high)_
+- [00:20:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=168677s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796257232, observed:window_high)_
 
 ## 2026-12-03 00:15Z — Beyond the Price
 
