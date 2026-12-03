@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T09:51:02Z",
+ "generated": "2026-12-03T10:10:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -20124,6 +20124,97 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=202601s"
+  },
+  {
+   "ts": "2026-12-03T10:00:24Z",
+   "segment_id": "20261203T095958Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up three point three percent in the last five minutes, from fifty thousand one hundred fifty two dollars to fifty one thousand eight hundred one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796291998",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=203450s"
+  },
+  {
+   "ts": "2026-12-03T10:00:36Z",
+   "segment_id": "20261203T095958Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796291998",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=203462s"
+  },
+  {
+   "ts": "2026-12-03T10:00:42Z",
+   "segment_id": "20261203T095958Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796291998",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=203468s"
+  },
+  {
+   "ts": "2026-12-03T10:00:49Z",
+   "segment_id": "20261203T100046Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Bitcoin Bulls Radio. Market Pulse.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796292045"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=203475s"
+  },
+  {
+   "ts": "2026-12-03T10:01:07Z",
+   "segment_id": "20261203T100046Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Bitcoin on our chart is trading at fifty one thousand seven hundred thirty one dollars. Over the past sixty minutes the range is forty nine thousand three hundred fifty six dollars to fifty four thousand one hundred eighty two dollars, and we're down four point four percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796292045"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=203493s"
+  },
+  {
+   "ts": "2026-12-03T10:01:25Z",
+   "segment_id": "20261203T100046Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Let me add some color. Compared with our last quarter hour, when it was at fifty three thousand nine hundred fifty two dollars, it's down four point one percent. Buy side is forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796292045"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=203511s"
+  },
+  {
+   "ts": "2026-12-03T10:01:39Z",
+   "segment_id": "20261203T100046Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is fifty thousand thirty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796292045"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=203525s"
+  },
+  {
+   "ts": "2026-12-03T10:01:48Z",
+   "segment_id": "20261203T100046Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "More ahead, with music in between.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796292045"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=203534s"
   }
  ]
 }
