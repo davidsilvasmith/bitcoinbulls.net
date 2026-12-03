@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T10:10:18Z.
+Last updated 2026-12-03T10:20:35Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,15 @@ Last updated 2026-12-03T10:10:18Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 10:15Z — Beyond the Price
+
+- [10:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204340s) **Rocky:** Picture a crowded boarding gate where every passenger wants the next flight out. How does a decentralized network pick who gets on board first? _(sources: producer:omarchy-1796292900-1796292483, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204352s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796292900-1796292483, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204362s) **Victor:** Wait, so it is not first come, first served in that waiting room? What actually moves someone to the front of the line? _(sources: producer:omarchy-1796292900-1796292483, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204369s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796292900-1796292483, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204378s) **Max:** Notice it is about the space you occupy, not the size of your transfer. That probably makes the fee market feel more like bidding for luggage room than paying a percentage. _(sources: producer:omarchy-1796292900-1796292483, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204388s) **Miles:** Maybe patience is its own kind of currency there. If your errand can wait, you might sit quietly in the lounge while hurried travelers outbid each other. _(sources: producer:omarchy-1796292900-1796292483, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-03 10:00Z — Market Pulse
 

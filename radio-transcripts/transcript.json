@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T10:10:18Z",
+ "generated": "2026-12-03T10:20:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -20215,6 +20215,84 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796292045"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=203534s"
+  },
+  {
+   "ts": "2026-12-03T10:15:14Z",
+   "segment_id": "20261203T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Picture a crowded boarding gate where every passenger wants the next flight out. How does a decentralized network pick who gets on board first?",
+   "source_ids": [
+    "producer:omarchy-1796292900-1796292483",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204340s"
+  },
+  {
+   "ts": "2026-12-03T10:15:26Z",
+   "segment_id": "20261203T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796292900-1796292483",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204352s"
+  },
+  {
+   "ts": "2026-12-03T10:15:36Z",
+   "segment_id": "20261203T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Wait, so it is not first come, first served in that waiting room? What actually moves someone to the front of the line?",
+   "source_ids": [
+    "producer:omarchy-1796292900-1796292483",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204362s"
+  },
+  {
+   "ts": "2026-12-03T10:15:43Z",
+   "segment_id": "20261203T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796292900-1796292483",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204369s"
+  },
+  {
+   "ts": "2026-12-03T10:15:52Z",
+   "segment_id": "20261203T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Notice it is about the space you occupy, not the size of your transfer. That probably makes the fee market feel more like bidding for luggage room than paying a percentage.",
+   "source_ids": [
+    "producer:omarchy-1796292900-1796292483",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204378s"
+  },
+  {
+   "ts": "2026-12-03T10:16:02Z",
+   "segment_id": "20261203T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Maybe patience is its own kind of currency there. If your errand can wait, you might sit quietly in the lounge while hurried travelers outbid each other.",
+   "source_ids": [
+    "producer:omarchy-1796292900-1796292483",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=204388s"
   }
  ]
 }
