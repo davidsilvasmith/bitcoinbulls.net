@@ -8,8 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T19:11:03Z.
+Last updated 2026-12-03T19:20:36Z.
 
+
+## 2026-12-03 19:18Z — Event Call
+
+- [19:18:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236936s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty one thousand seven hundred eighty three dollars to fifty one thousand five hundred fifteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796325500, observed:price_move)_
+- [19:18:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236947s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796325500, observed:price_move)_
+- [19:18:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236950s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796325500, observed:price_move)_
+
+## 2026-12-03 19:15Z — Beyond the Price
+
+- [19:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236739s) **Miles:** Most things people treat as scarce still keep turning up whenever someone digs deeper. How does software draw a hard line and refuse to mint another coin? _(sources: producer:omarchy-1796325300-1796324896, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:15:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236747s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796325300-1796324896, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236760s) **Rocky:** That ceiling is bold, Miles, because nobody can vote in an emergency batch when times get tight. Perhaps that strict cap is what draws savers in, though it is hard to say how future crowds will react. _(sources: producer:omarchy-1796325300-1796324896, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236771s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796325300-1796324896, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236784s) **Victor:** Look how far out that horizon sits, Rocky. A schedule stretching across generations might give the network plenty of time to adapt, yet it remains unclear whether transaction fees alone could carry everything once new issuance ends. _(sources: producer:omarchy-1796325300-1796324896, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:16:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236799s) **Max:** Either way, Victor, a rulebook built to outlast several generations certainly raises the stakes for whoever checks that final chapter. _(sources: producer:omarchy-1796325300-1796324896, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+
+## 2026-12-03 19:11Z — Event Call
+
+- [19:11:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236506s) **Max:** Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from fifty one thousand nine hundred thirty four dollars to fifty one thousand six hundred fifty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796325067, observed:price_move)_
+- [19:11:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236517s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796325067, observed:price_move)_
+- [19:11:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236522s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796325067, observed:price_move)_
 
 ## 2026-12-03 19:00Z — Market Pulse
 

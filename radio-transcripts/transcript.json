@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T19:11:03Z",
+ "generated": "2026-12-03T19:20:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -24043,6 +24043,156 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796324399"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=235911s"
+  },
+  {
+   "ts": "2026-12-03T19:11:20Z",
+   "segment_id": "20261203T191108Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from fifty one thousand nine hundred thirty four dollars to fifty one thousand six hundred fifty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796325067",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236506s"
+  },
+  {
+   "ts": "2026-12-03T19:11:31Z",
+   "segment_id": "20261203T191108Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796325067",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236517s"
+  },
+  {
+   "ts": "2026-12-03T19:11:36Z",
+   "segment_id": "20261203T191108Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796325067",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236522s"
+  },
+  {
+   "ts": "2026-12-03T19:15:13Z",
+   "segment_id": "20261203T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Most things people treat as scarce still keep turning up whenever someone digs deeper. How does software draw a hard line and refuse to mint another coin?",
+   "source_ids": [
+    "producer:omarchy-1796325300-1796324896",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236739s"
+  },
+  {
+   "ts": "2026-12-03T19:15:21Z",
+   "segment_id": "20261203T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796325300-1796324896",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236747s"
+  },
+  {
+   "ts": "2026-12-03T19:15:34Z",
+   "segment_id": "20261203T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "That ceiling is bold, Miles, because nobody can vote in an emergency batch when times get tight. Perhaps that strict cap is what draws savers in, though it is hard to say how future crowds will react.",
+   "source_ids": [
+    "producer:omarchy-1796325300-1796324896",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236760s"
+  },
+  {
+   "ts": "2026-12-03T19:15:45Z",
+   "segment_id": "20261203T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796325300-1796324896",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236771s"
+  },
+  {
+   "ts": "2026-12-03T19:15:58Z",
+   "segment_id": "20261203T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Look how far out that horizon sits, Rocky. A schedule stretching across generations might give the network plenty of time to adapt, yet it remains unclear whether transaction fees alone could carry everything once new issuance ends.",
+   "source_ids": [
+    "producer:omarchy-1796325300-1796324896",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236784s"
+  },
+  {
+   "ts": "2026-12-03T19:16:13Z",
+   "segment_id": "20261203T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Either way, Victor, a rulebook built to outlast several generations certainly raises the stakes for whoever checks that final chapter.",
+   "source_ids": [
+    "producer:omarchy-1796325300-1796324896",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236799s"
+  },
+  {
+   "ts": "2026-12-03T19:18:30Z",
+   "segment_id": "20261203T191820Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty one thousand seven hundred eighty three dollars to fifty one thousand five hundred fifteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796325500",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236936s"
+  },
+  {
+   "ts": "2026-12-03T19:18:41Z",
+   "segment_id": "20261203T191820Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796325500",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236947s"
+  },
+  {
+   "ts": "2026-12-03T19:18:44Z",
+   "segment_id": "20261203T191820Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796325500",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=236950s"
   }
  ]
 }
