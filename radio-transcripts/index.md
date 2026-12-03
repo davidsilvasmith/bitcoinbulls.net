@@ -8,8 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T23:41:01Z.
+Last updated 2026-12-03T23:50:38Z.
 
+
+## 2026-12-03 23:45Z — Bitcoin Lounge
+
+- [23:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252936s) **Max:** An orchestra watches a conductor so the tempo stays steady even when extra musicians join the stage. How does a decentralized network keep pace with nobody waving a baton? _(sources: producer:omarchy-1796341500-1796339284, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252946s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796341500-1796339284, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252957s) **Rocky:** Wait, Max, a two week checkpoint sounds like a self adjusting treadmill! Maybe if fresh hardware piles on and races ahead, the puzzle simply gets heavier so the crowd cannot sprint past the schedule, though I am guessing at the mechanics. _(sources: producer:omarchy-1796341500-1796339284, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252970s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796341500-1796339284, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252981s) **Victor:** Notice the word average, Rocky, because individual blocks can still arrive early or late. Between checkpoints, a sudden swing in mining power could briefly stretch or compress that rhythm before the math catches up. _(sources: producer:omarchy-1796341500-1796339284, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [23:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=252995s) **Miles:** Steady averages over jumpy moments, Victor. That quiet recalibration is how the clock finds its balance again. _(sources: producer:omarchy-1796341500-1796339284, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-03 23:30Z — Event Call
 
