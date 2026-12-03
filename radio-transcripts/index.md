@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T13:00:55Z.
+Last updated 2026-12-03T13:10:30Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,9 @@ Last updated 2026-12-03T13:00:55Z.
 
 - [13:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214243s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796302799)_
 - [13:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214265s) **Max:** Bitcoin on our chart is trading at fifty one thousand two hundred sixty seven dollars. Over the past sixty minutes the range is forty eight thousand eight hundred sixty four dollars to fifty two thousand one hundred seventy one dollars, and we're down one point six percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796302799)_
+- [13:01:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214292s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at fifty one thousand five hundred forty one dollars, it's down zero point five three percent. Buy side is forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796302799)_
+- [13:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214308s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is forty nine thousand forty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796302799)_
+- [13:01:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=214318s) **Max:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796302799)_
 
 ## 2026-12-03 12:55Z — Event Call
 
