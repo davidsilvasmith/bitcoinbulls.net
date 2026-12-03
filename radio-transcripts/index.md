@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T14:00:37Z.
+Last updated 2026-12-03T14:10:33Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,9 @@ Last updated 2026-12-03T14:00:37Z.
 
 - [14:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=217841s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796306399)_
 - [14:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=217859s) **Max:** Bitcoin on our chart is trading at fifty two thousand three hundred ninety three dollars. Over the past sixty minutes the range is fifty one thousand four hundred sixty seven dollars to fifty two thousand seven hundred thirty four dollars, and we're up zero point nine eight percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796306399)_
+- [14:00:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=217879s) **Rocky:** Let me add some color. Compared with our last quarter hour, when it was at fifty two thousand one hundred six dollars, it's up zero point five five percent. Buy side is fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796306399)_
+- [14:01:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=217898s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is forty nine thousand forty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796306399)_
+- [14:01:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=217907s) **Max:** We'll be back at the next quarter hour. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796306399)_
 
 ## 2026-12-03 13:57Z — Event Call
 
