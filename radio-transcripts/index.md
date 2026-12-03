@@ -7,7 +7,7 @@ permalink: /radio-transcripts/
 # Bitcoin Bulls Radio transcripts
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
-Last updated 2026-12-03T07:40:36Z.
+Last updated 2026-12-03T07:50:34Z.
 
 ## Sources and Credits
 
@@ -15,6 +15,22 @@ Last updated 2026-12-03T07:40:36Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+
+## 2026-12-03 07:45Z — Bitcoin Lounge
+
+- [07:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195337s) **Victor:** We talk a lot about budgets, yet almost nothing in finance has a true finish line. Why did Bitcoin pick a hard ceiling from day one? _(sources: producer:omarchy-1796283900-1796281691, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195347s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796283900-1796281691, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195356s) **Miles:** There is something strangely calming about knowing the whole pie has a fixed size, even if a cap alone might not tell us how people value each slice. _(sources: producer:omarchy-1796283900-1796281691, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195365s) **Rocky:** Hold on, Nova, if the ceiling is fixed forever, how far into the future does the mining calendar actually stretch? _(sources: producer:omarchy-1796283900-1796281691, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195373s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796283900-1796281691, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:45:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195383s) **Victor:** Twenty one forty is a long runway for anyone checking the arithmetic, Rocky. That gives future generations plenty of time to argue over the decimal places. _(sources: producer:omarchy-1796283900-1796281691, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:46:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195393s) **Max:** And by that distant date, transaction fees may carry more weight than fresh coins. How that balance works out remains an open question. _(sources: producer:omarchy-1796283900-1796281691, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+
+## 2026-12-03 07:44Z — Event Call
+
+- [07:44:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195281s) **Miles:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty six thousand three hundred seventy nine dollars to fifty six thousand ninety six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796283846, observed:price_move)_
+- [07:44:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195293s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796283846, observed:price_move)_
+- [07:44:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195297s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796283846, observed:price_move)_
 
 ## 2026-12-03 07:37Z — Event Call
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T07:40:36Z",
+ "generated": "2026-12-03T07:50:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -19386,6 +19386,133 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=194872s"
+  },
+  {
+   "ts": "2026-12-03T07:44:15Z",
+   "segment_id": "20261203T074406Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty six thousand three hundred seventy nine dollars to fifty six thousand ninety six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796283846",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195281s"
+  },
+  {
+   "ts": "2026-12-03T07:44:27Z",
+   "segment_id": "20261203T074406Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796283846",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195293s"
+  },
+  {
+   "ts": "2026-12-03T07:44:31Z",
+   "segment_id": "20261203T074406Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796283846",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195297s"
+  },
+  {
+   "ts": "2026-12-03T07:45:11Z",
+   "segment_id": "20261203T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "We talk a lot about budgets, yet almost nothing in finance has a true finish line. Why did Bitcoin pick a hard ceiling from day one?",
+   "source_ids": [
+    "producer:omarchy-1796283900-1796281691",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195337s"
+  },
+  {
+   "ts": "2026-12-03T07:45:21Z",
+   "segment_id": "20261203T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796283900-1796281691",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195347s"
+  },
+  {
+   "ts": "2026-12-03T07:45:30Z",
+   "segment_id": "20261203T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "There is something strangely calming about knowing the whole pie has a fixed size, even if a cap alone might not tell us how people value each slice.",
+   "source_ids": [
+    "producer:omarchy-1796283900-1796281691",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195356s"
+  },
+  {
+   "ts": "2026-12-03T07:45:39Z",
+   "segment_id": "20261203T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on, Nova, if the ceiling is fixed forever, how far into the future does the mining calendar actually stretch?",
+   "source_ids": [
+    "producer:omarchy-1796283900-1796281691",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195365s"
+  },
+  {
+   "ts": "2026-12-03T07:45:47Z",
+   "segment_id": "20261203T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796283900-1796281691",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195373s"
+  },
+  {
+   "ts": "2026-12-03T07:45:57Z",
+   "segment_id": "20261203T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Twenty one forty is a long runway for anyone checking the arithmetic, Rocky. That gives future generations plenty of time to argue over the decimal places.",
+   "source_ids": [
+    "producer:omarchy-1796283900-1796281691",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195383s"
+  },
+  {
+   "ts": "2026-12-03T07:46:07Z",
+   "segment_id": "20261203T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "And by that distant date, transaction fees may carry more weight than fresh coins. How that balance works out remains an open question.",
+   "source_ids": [
+    "producer:omarchy-1796283900-1796281691",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=195393s"
   }
  ]
 }
