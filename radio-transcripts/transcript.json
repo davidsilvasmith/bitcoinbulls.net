@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T15:40:20Z",
+ "generated": "2026-12-03T15:50:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -22611,6 +22611,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=223618s"
+  },
+  {
+   "ts": "2026-12-03T15:44:43Z",
+   "segment_id": "20261203T154436Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point seven two percent in the last five minutes, from fifty three thousand nine hundred twenty three dollars to fifty four thousand three hundred ten dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796312676",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=224109s"
+  },
+  {
+   "ts": "2026-12-03T15:44:54Z",
+   "segment_id": "20261203T154436Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796312676",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=224120s"
+  },
+  {
+   "ts": "2026-12-03T15:44:57Z",
+   "segment_id": "20261203T154436Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796312676",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=224123s"
+  },
+  {
+   "ts": "2026-12-03T15:45:13Z",
+   "segment_id": "20261203T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "When a town builds inside an island shoreline, folks stop adding streets and start thinking harder about every lot. Could money work the same way with a hard border?",
+   "source_ids": [
+    "producer:omarchy-1796312700-1796310484",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=224139s"
+  },
+  {
+   "ts": "2026-12-03T15:45:23Z",
+   "segment_id": "20261203T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796312700-1796310484",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=224149s"
+  },
+  {
+   "ts": "2026-12-03T15:45:35Z",
+   "segment_id": "20261203T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "That headline number sounds neat, Nova, though it begs a practical question. If the ceiling never moves, how long does the minting runway even last?",
+   "source_ids": [
+    "producer:omarchy-1796312700-1796310484",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=224161s"
+  },
+  {
+   "ts": "2026-12-03T15:45:46Z",
+   "segment_id": "20261203T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796312700-1796310484",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=224172s"
+  },
+  {
+   "ts": "2026-12-03T15:45:56Z",
+   "segment_id": "20261203T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That target year is more than a century away, which makes the finish line feel almost abstract. Maybe that long runway shifts focus toward dividing existing coins instead of waiting for new ones.",
+   "source_ids": [
+    "producer:omarchy-1796312700-1796310484",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=224182s"
+  },
+  {
+   "ts": "2026-12-03T15:46:09Z",
+   "segment_id": "20261203T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "And without a central vault printing extra shares, any shift in value would seem to rest on demand and circulation alone. A fixed ceiling leaves plenty to debate for decades to come.",
+   "source_ids": [
+    "producer:omarchy-1796312700-1796310484",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=224195s"
   }
  ]
 }
