@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T22:10:16Z",
+ "generated": "2026-12-03T22:20:11Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -25279,6 +25279,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=246716s"
+  },
+  {
+   "ts": "2026-12-03T22:15:17Z",
+   "segment_id": "20261203T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine trying to upgrade the wiring inside a busy train station without ever locking the doors or halting a single train. Why would builders wait years between major changes to a live network?",
+   "source_ids": [
+    "producer:omarchy-1796336100-1796335686",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247543s"
+  },
+  {
+   "ts": "2026-12-03T22:15:29Z",
+   "segment_id": "20261203T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796336100-1796335686",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247555s"
+  },
+  {
+   "ts": "2026-12-03T22:15:41Z",
+   "segment_id": "20261203T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Moving slowly like that might look stubborn from the outside, Miles. Yet with real money at stake, caution could matter far more than chasing shiny new features every season.",
+   "source_ids": [
+    "producer:omarchy-1796336100-1796335686",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247567s"
+  },
+  {
+   "ts": "2026-12-03T22:15:52Z",
+   "segment_id": "20261203T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796336100-1796335686",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247578s"
+  },
+  {
+   "ts": "2026-12-03T22:16:03Z",
+   "segment_id": "20261203T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, Victor, four whole years between milestones sounds like an eternity in software! Maybe getting thousands of stubborn participants to agree takes longer than any code edit, though I am guessing here.",
+   "source_ids": [
+    "producer:omarchy-1796336100-1796335686",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247589s"
+  },
+  {
+   "ts": "2026-12-03T22:16:14Z",
+   "segment_id": "20261203T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Slow tracks, sturdy rails, Rocky. Either way, those quiet upgrades show how patience can outlast hype.",
+   "source_ids": [
+    "producer:omarchy-1796336100-1796335686",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247600s"
+  },
+  {
+   "ts": "2026-12-03T22:17:43Z",
+   "segment_id": "20261203T221735Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty three thousand six hundred twenty three dollars to fifty three thousand eight hundred ninety one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796336255",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247689s"
+  },
+  {
+   "ts": "2026-12-03T22:17:54Z",
+   "segment_id": "20261203T221735Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796336255",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247700s"
+  },
+  {
+   "ts": "2026-12-03T22:17:57Z",
+   "segment_id": "20261203T221735Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796336255",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247703s"
   }
  ]
 }

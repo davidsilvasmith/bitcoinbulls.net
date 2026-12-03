@@ -8,8 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-03T22:10:16Z.
+Last updated 2026-12-03T22:20:11Z.
 
+
+## 2026-12-03 22:17Z — Event Call
+
+- [22:17:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247689s) **Max:** Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty three thousand six hundred twenty three dollars to fifty three thousand eight hundred ninety one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796336255, observed:price_move)_
+- [22:17:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247700s) **Rocky:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796336255, observed:price_move)_
+- [22:17:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247703s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796336255, observed:price_move)_
+
+## 2026-12-03 22:15Z — Beyond the Price
+
+- [22:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247543s) **Miles:** Imagine trying to upgrade the wiring inside a busy train station without ever locking the doors or halting a single train. Why would builders wait years between major changes to a live network? _(sources: producer:omarchy-1796336100-1796335686, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [22:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247555s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796336100-1796335686, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [22:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247567s) **Victor:** Moving slowly like that might look stubborn from the outside, Miles. Yet with real money at stake, caution could matter far more than chasing shiny new features every season. _(sources: producer:omarchy-1796336100-1796335686, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [22:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247578s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796336100-1796335686, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [22:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247589s) **Rocky:** Wait, Victor, four whole years between milestones sounds like an eternity in software! Maybe getting thousands of stubborn participants to agree takes longer than any code edit, though I am guessing here. _(sources: producer:omarchy-1796336100-1796335686, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [22:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=247600s) **Max:** Slow tracks, sturdy rails, Rocky. Either way, those quiet upgrades show how patience can outlast hype. _(sources: producer:omarchy-1796336100-1796335686, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-03 22:01Z — Event Call
 
