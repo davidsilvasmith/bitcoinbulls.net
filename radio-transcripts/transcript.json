@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-03T21:31:05Z",
+ "generated": "2026-12-03T21:40:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -25082,6 +25082,32 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244883s"
+  },
+  {
+   "ts": "2026-12-03T21:31:15Z",
+   "segment_id": "20261203T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That choice reads like more than a simple date stamp, Miles. Maybe it was meant as dry commentary on legacy finance, though we cannot be sure which motive weighed heavier.",
+   "source_ids": [
+    "producer:omarchy-1796333400-1796332088",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244901s"
+  },
+  {
+   "ts": "2026-12-03T21:31:26Z",
+   "segment_id": "20261203T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Time capsule or sharp elbow, Victor, it makes a striking choice. That opening page certainly stayed memorable.",
+   "source_ids": [
+    "producer:omarchy-1796333400-1796332088",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=244912s"
   }
  ]
 }
