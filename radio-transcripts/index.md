@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T06:41:02Z.
+Last updated 2026-12-04T06:50:16Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 06:45Z — Bitcoin Lounge
+
+- [06:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278139s) **Victor:** Central banks debate supply changes behind closed doors whenever conditions shift. How does Bitcoin decide when to slow down the arrival of newly mined coins? _(sources: producer:omarchy-1796366700-1796364491, evergreen.halving.1, evergreen.halving.2)_
+- [06:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278149s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796366700-1796364491, evergreen.halving.1, evergreen.halving.2)_
+- [06:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278163s) **Miles:** There is a calm predictability to a rule written down in advance, Victor. It suggests anyone watching the network can anticipate supply slowing without guessing about committee votes. _(sources: producer:omarchy-1796366700-1796364491, evergreen.halving.1, evergreen.halving.2)_
+- [06:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278175s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796366700-1796364491, evergreen.halving.1, evergreen.halving.2)_
+- [06:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278185s) **Rocky:** That steady step down feels dramatic over time, Miles. Still, miners could face tighter margins after each cut unless fees or network demand help support their work. _(sources: producer:omarchy-1796366700-1796364491, evergreen.halving.1, evergreen.halving.2)_
+- [06:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278195s) **Max:** A strict metronome for supply, Rocky, even if everyone on the mining side still has to adjust to the beat. _(sources: producer:omarchy-1796366700-1796364491, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-04 06:39Z — Event Call
 

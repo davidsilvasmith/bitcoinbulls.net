@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T06:41:02Z",
+ "generated": "2026-12-04T06:50:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28594,6 +28594,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277820s"
+  },
+  {
+   "ts": "2026-12-04T06:45:13Z",
+   "segment_id": "20261204T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Central banks debate supply changes behind closed doors whenever conditions shift. How does Bitcoin decide when to slow down the arrival of newly mined coins?",
+   "source_ids": [
+    "producer:omarchy-1796366700-1796364491",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278139s"
+  },
+  {
+   "ts": "2026-12-04T06:45:23Z",
+   "segment_id": "20261204T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796366700-1796364491",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278149s"
+  },
+  {
+   "ts": "2026-12-04T06:45:37Z",
+   "segment_id": "20261204T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "There is a calm predictability to a rule written down in advance, Victor. It suggests anyone watching the network can anticipate supply slowing without guessing about committee votes.",
+   "source_ids": [
+    "producer:omarchy-1796366700-1796364491",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278163s"
+  },
+  {
+   "ts": "2026-12-04T06:45:49Z",
+   "segment_id": "20261204T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796366700-1796364491",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278175s"
+  },
+  {
+   "ts": "2026-12-04T06:45:59Z",
+   "segment_id": "20261204T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That steady step down feels dramatic over time, Miles. Still, miners could face tighter margins after each cut unless fees or network demand help support their work.",
+   "source_ids": [
+    "producer:omarchy-1796366700-1796364491",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278185s"
+  },
+  {
+   "ts": "2026-12-04T06:46:09Z",
+   "segment_id": "20261204T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A strict metronome for supply, Rocky, even if everyone on the mining side still has to adjust to the beat.",
+   "source_ids": [
+    "producer:omarchy-1796366700-1796364491",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=278195s"
   }
  ]
 }
