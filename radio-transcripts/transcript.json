@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T20:41:03Z",
+ "generated": "2026-12-04T20:50:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -33848,6 +33848,108 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327727s"
+  },
+  {
+   "ts": "2026-12-04T20:45:14Z",
+   "segment_id": "20261204T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "This next bit is fiction, so imagine we are in a clock workshop where every metronome wants its own tempo. How would you keep the whole room from racing or stalling?",
+   "source_ids": [
+    "producer:omarchy-1796417100-1796414891",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=328540s"
+  },
+  {
+   "ts": "2026-12-04T20:45:26Z",
+   "segment_id": "20261204T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796417100-1796414891",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=328552s"
+  },
+  {
+   "ts": "2026-12-04T20:45:38Z",
+   "segment_id": "20261204T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Every two weeks the shop retunes the springs? That sounds oddly calm, Nova. I like a clock that corrects itself, even if I cannot prove it never wobbles in between.",
+   "source_ids": [
+    "producer:omarchy-1796417100-1796414891",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=328564s"
+  },
+  {
+   "ts": "2026-12-04T20:45:49Z",
+   "segment_id": "20261204T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Two thousand sixteen blocks is a long wait for a tune-up, Rocky. Nova, does that retune even have a target beat?",
+   "source_ids": [
+    "producer:omarchy-1796417100-1796414891",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=328575s"
+  },
+  {
+   "ts": "2026-12-04T20:45:56Z",
+   "segment_id": "20261204T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796417100-1796414891",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=328582s"
+  },
+  {
+   "ts": "2026-12-04T20:46:06Z",
+   "segment_id": "20261204T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In this imagined shop, Miles, the clocks do not vote on the tempo. They get a periodic reset and the heartbeat tries to find its way home.",
+   "source_ids": [
+    "producer:omarchy-1796417100-1796414891",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=328592s"
+  },
+  {
+   "ts": "2026-12-04T20:50:23Z",
+   "segment_id": "20261204T205011Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point six six percent in the last five minutes, from forty seven thousand nine hundred eighty nine dollars to forty eight thousand three hundred eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796417411",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=328849s"
+  },
+  {
+   "ts": "2026-12-04T20:50:33Z",
+   "segment_id": "20261204T205011Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796417411",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=328859s"
   }
  ]
 }
