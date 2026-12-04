@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T05:20:18Z",
+ "generated": "2026-12-04T05:30:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28053,6 +28053,55 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=272795s"
+  },
+  {
+   "ts": "2026-12-04T05:21:00Z",
+   "segment_id": "20261204T052050Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty one thousand three hundred eighty eight dollars to fifty one thousand six hundred fifty seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796361650",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273086s"
+  },
+  {
+   "ts": "2026-12-04T05:21:14Z",
+   "segment_id": "20261204T052050Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796361650",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273100s"
+  },
+  {
+   "ts": "2026-12-04T05:21:17Z",
+   "segment_id": "20261204T052050Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796361650",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273103s"
+  },
+  {
+   "ts": "2026-12-04T05:30:11Z",
+   "segment_id": "20261204T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Builders sometimes tuck a folded newspaper inside a cornerstone to mark the day a project begins. Did Bitcoin start out with a time capsule like that?",
+   "source_ids": [
+    "producer:omarchy-1796362200-1796360896",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273637s"
   }
  ]
 }
