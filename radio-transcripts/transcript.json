@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T12:00:54Z",
+ "generated": "2026-12-04T12:20:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -30341,6 +30341,81 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297063s"
+  },
+  {
+   "ts": "2026-12-04T12:15:09Z",
+   "segment_id": "20261204T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Suppose you leave your valuables inside a shop's safe for convenience. What happens if that shop suddenly shuts its doors?",
+   "source_ids": [
+    "producer:omarchy-1796386500-1796386088",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297935s"
+  },
+  {
+   "ts": "2026-12-04T12:15:19Z",
+   "segment_id": "20261204T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796386500-1796386088",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297945s"
+  },
+  {
+   "ts": "2026-12-04T12:15:29Z",
+   "segment_id": "20261204T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Letting one giant platform hold everything sounds breezy at first. Yet that episode may show how fast convenience turns fragile when one gatekeeper stumbles.",
+   "source_ids": [
+    "producer:omarchy-1796386500-1796386088",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297955s"
+  },
+  {
+   "ts": "2026-12-04T12:15:40Z",
+   "segment_id": "20261204T121529Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from fifty one thousand thirty six dollars to fifty one thousand three hundred one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796386528",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297966s"
+  },
+  {
+   "ts": "2026-12-04T12:15:49Z",
+   "segment_id": "20261204T121529Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796386528",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297975s"
+  },
+  {
+   "ts": "2026-12-04T12:15:54Z",
+   "segment_id": "20261204T121529Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796386528",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297980s"
   }
  ]
 }
