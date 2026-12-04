@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T01:40:13Z",
+ "generated": "2026-12-04T01:50:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -26683,6 +26683,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259682s"
+  },
+  {
+   "ts": "2026-12-04T01:44:54Z",
+   "segment_id": "20261204T014444Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from fifty two thousand five hundred sixty two dollars to fifty two thousand eight hundred thirty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796348684",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260120s"
+  },
+  {
+   "ts": "2026-12-04T01:45:06Z",
+   "segment_id": "20261204T014444Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796348684",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260132s"
+  },
+  {
+   "ts": "2026-12-04T01:45:17Z",
+   "segment_id": "20261204T014444Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796348684",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260143s"
+  },
+  {
+   "ts": "2026-12-04T01:45:30Z",
+   "segment_id": "20261204T014520Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Before an invention ever reaches a crowd, somebody has to answer the very first doorbell ring. Who caught the opening pass on the Bitcoin network?",
+   "source_ids": [
+    "producer:omarchy-1796348700-1796346499",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260156s"
+  },
+  {
+   "ts": "2026-12-04T01:45:39Z",
+   "segment_id": "20261204T014520Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796348700-1796346499",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260165s"
+  },
+  {
+   "ts": "2026-12-04T01:45:51Z",
+   "segment_id": "20261204T014520Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It takes a curious neighbor to run brand new code from an unknown sender, Max. Perhaps having another cryptographer on the receiving end gave early tinkering some quiet credibility, though it is hard to know how casual that test felt.",
+   "source_ids": [
+    "producer:omarchy-1796348700-1796346499",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260177s"
+  },
+  {
+   "ts": "2026-12-04T01:46:06Z",
+   "segment_id": "20261204T014520Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796348700-1796346499",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260192s"
+  },
+  {
+   "ts": "2026-12-04T01:46:21Z",
+   "segment_id": "20261204T014520Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Block one hundred seventy sounds almost surreal compared to today, Miles! Maybe seeing a real transfer land between two separate computers proved the idea could walk on its own, even if nobody then knew how far it would go.",
+   "source_ids": [
+    "producer:omarchy-1796348700-1796346499",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260207s"
+  },
+  {
+   "ts": "2026-12-04T01:46:35Z",
+   "segment_id": "20261204T014520Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A tiny test run in plain sight, Rocky. Every long ledger starts with someone checking whether the mail actually arrived.",
+   "source_ids": [
+    "producer:omarchy-1796348700-1796346499",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260221s"
   }
  ]
 }

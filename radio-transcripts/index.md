@@ -8,8 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T01:40:13Z.
+Last updated 2026-12-04T01:50:21Z.
 
+
+## 2026-12-04 01:45Z — Bitcoin Lounge
+
+- [01:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260156s) **Max:** Before an invention ever reaches a crowd, somebody has to answer the very first doorbell ring. Who caught the opening pass on the Bitcoin network? _(sources: producer:omarchy-1796348700-1796346499, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [01:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260165s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796348700-1796346499, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [01:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260177s) **Miles:** It takes a curious neighbor to run brand new code from an unknown sender, Max. Perhaps having another cryptographer on the receiving end gave early tinkering some quiet credibility, though it is hard to know how casual that test felt. _(sources: producer:omarchy-1796348700-1796346499, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [01:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260192s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796348700-1796346499, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [01:46:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260207s) **Rocky:** Block one hundred seventy sounds almost surreal compared to today, Miles! Maybe seeing a real transfer land between two separate computers proved the idea could walk on its own, even if nobody then knew how far it would go. _(sources: producer:omarchy-1796348700-1796346499, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [01:46:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260221s) **Victor:** A tiny test run in plain sight, Rocky. Every long ledger starts with someone checking whether the mail actually arrived. _(sources: producer:omarchy-1796348700-1796346499, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+
+## 2026-12-04 01:44Z — Event Call
+
+- [01:44:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260120s) **Max:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from fifty two thousand five hundred sixty two dollars to fifty two thousand eight hundred thirty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796348684, observed:price_move)_
+- [01:45:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260132s) **Rocky:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796348684, observed:price_move)_
+- [01:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=260143s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796348684, observed:price_move)_
 
 ## 2026-12-04 01:37Z — Event Call
 
