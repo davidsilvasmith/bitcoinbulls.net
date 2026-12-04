@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T10:00:57Z.
+Last updated 2026-12-04T10:10:22Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,8 @@ Last updated 2026-12-04T10:00:57Z.
 - [10:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=289832s) **Miles:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796378399)_
 - [10:00:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=289854s) **Miles:** Bitcoin on our chart is trading at fifty thousand four hundred twenty six dollars. Over the past sixty minutes the range is fifty thousand three hundred seventy nine dollars to fifty one thousand one hundred sixty three dollars, and we're down one point three percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796378399)_
 - [10:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=289872s) **Rocky:** Here's the tape, Compared with our last quarter hour, when it was at fifty thousand seven hundred twenty six dollars, it's down zero point five nine percent. Buy side is forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796378399)_
+- [10:01:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=289888s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is forty nine thousand forty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796378399)_
+- [10:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=289897s) **Miles:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796378399)_
 
 ## 2026-12-04 09:55Z — Event Call
 
