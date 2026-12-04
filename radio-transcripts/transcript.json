@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T14:40:39Z",
+ "generated": "2026-12-04T14:50:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -31328,6 +31328,120 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306374s"
+  },
+  {
+   "ts": "2026-12-04T14:44:30Z",
+   "segment_id": "20261204T144426Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty one thousand three hundred fifteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796395466",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306896s"
+  },
+  {
+   "ts": "2026-12-04T14:44:37Z",
+   "segment_id": "20261204T144426Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796395466",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306903s"
+  },
+  {
+   "ts": "2026-12-04T14:44:41Z",
+   "segment_id": "20261204T144426Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796395466",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306907s"
+  },
+  {
+   "ts": "2026-12-04T14:45:18Z",
+   "segment_id": "20261204T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "When you order dinner on a quiet evening, you rarely expect the receipt to end up in a textbook. What made one simple pizza swap so memorable in Bitcoin history?",
+   "source_ids": [
+    "producer:omarchy-1796395500-1796393283",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306944s"
+  },
+  {
+   "ts": "2026-12-04T14:45:31Z",
+   "segment_id": "20261204T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796395500-1796393283",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306957s"
+  },
+  {
+   "ts": "2026-12-04T14:45:45Z",
+   "segment_id": "20261204T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Ten thousand units for two pies is quite a steep tab in hindsight, Rocky. Though at the time, turning abstract software entries into hot crust and cheese was no small trick.",
+   "source_ids": [
+    "producer:omarchy-1796395500-1796393283",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306971s"
+  },
+  {
+   "ts": "2026-12-04T14:45:56Z",
+   "segment_id": "20261204T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796395500-1796393283",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306982s"
+  },
+  {
+   "ts": "2026-12-04T14:46:10Z",
+   "segment_id": "20261204T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Someone has to take that first step out of pure theory and test whether strangers will trade real meals for digital tokens, Victor. Maybe that single dinner helped turn curiosity into commerce.",
+   "source_ids": [
+    "producer:omarchy-1796395500-1796393283",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306996s"
+  },
+  {
+   "ts": "2026-12-04T14:46:24Z",
+   "segment_id": "20261204T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Every experiment needs an early meal on the table to feel real, Miles. Looking back, two ordinary pizzas might remain the tastiest milestone on the entire timeline.",
+   "source_ids": [
+    "producer:omarchy-1796395500-1796393283",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=307010s"
   }
  ]
 }

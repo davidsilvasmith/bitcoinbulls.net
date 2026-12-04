@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T14:40:39Z.
+Last updated 2026-12-04T14:50:59Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 14:45Z — Bitcoin Lounge
+
+- [14:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306944s) **Rocky:** When you order dinner on a quiet evening, you rarely expect the receipt to end up in a textbook. What made one simple pizza swap so memorable in Bitcoin history? _(sources: producer:omarchy-1796395500-1796393283, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306957s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796395500-1796393283, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306971s) **Victor:** Ten thousand units for two pies is quite a steep tab in hindsight, Rocky. Though at the time, turning abstract software entries into hot crust and cheese was no small trick. _(sources: producer:omarchy-1796395500-1796393283, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306982s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796395500-1796393283, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:46:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306996s) **Miles:** Someone has to take that first step out of pure theory and test whether strangers will trade real meals for digital tokens, Victor. Maybe that single dinner helped turn curiosity into commerce. _(sources: producer:omarchy-1796395500-1796393283, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [14:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=307010s) **Max:** Every experiment needs an early meal on the table to feel real, Miles. Looking back, two ordinary pizzas might remain the tastiest milestone on the entire timeline. _(sources: producer:omarchy-1796395500-1796393283, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+
+## 2026-12-04 14:44Z — Event Call
+
+- [14:44:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306896s) **Max:** The price just touched the bottom of the chart window at fifty one thousand three hundred fifteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796395466, observed:window_low)_
+- [14:44:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306903s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796395466, observed:window_low)_
+- [14:44:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306907s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796395466, observed:window_low)_
 
 ## 2026-12-04 14:35Z — Event Call
 
