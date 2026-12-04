@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T00:20:13Z",
+ "generated": "2026-12-04T00:30:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -26155,6 +26155,104 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254801s"
+  },
+  {
+   "ts": "2026-12-04T00:22:32Z",
+   "segment_id": "20261204T002226Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty two thousand five hundred eighty five dollars to fifty two thousand eight hundred sixty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796343745",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255178s"
+  },
+  {
+   "ts": "2026-12-04T00:22:43Z",
+   "segment_id": "20261204T002226Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796343745",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255189s"
+  },
+  {
+   "ts": "2026-12-04T00:22:47Z",
+   "segment_id": "20261204T002226Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796343745",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255193s"
+  },
+  {
+   "ts": "2026-12-04T00:28:04Z",
+   "segment_id": "20261204T002752Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five four percent in the last five minutes, from fifty two thousand nine hundred twenty eight dollars to fifty three thousand two hundred thirteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796344072",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255510s"
+  },
+  {
+   "ts": "2026-12-04T00:28:14Z",
+   "segment_id": "20261204T002752Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796344072",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255520s"
+  },
+  {
+   "ts": "2026-12-04T00:28:18Z",
+   "segment_id": "20261204T002752Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796344072",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255524s"
+  },
+  {
+   "ts": "2026-12-04T00:30:22Z",
+   "segment_id": "20261204T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Plenty of grand financial ideas arrive inside thick books from big institutions, yet one famous network began as a short note sent to strangers online. Should anyone take a brief pseudonymous paper seriously?",
+   "source_ids": [
+    "producer:omarchy-1796344200-1796342901",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255648s"
+  },
+  {
+   "ts": "2026-12-04T00:30:36Z",
+   "segment_id": "20261204T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796344200-1796342901",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255662s"
   }
  ]
 }

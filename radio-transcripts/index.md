@@ -8,8 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T00:20:13Z.
+Last updated 2026-12-04T00:30:49Z.
 
+
+## 2026-12-04 00:30Z — Bull vs Bear
+
+- [00:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255648s) **Victor:** Plenty of grand financial ideas arrive inside thick books from big institutions, yet one famous network began as a short note sent to strangers online. Should anyone take a brief pseudonymous paper seriously? _(sources: producer:omarchy-1796344200-1796342901, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255662s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796344200-1796342901, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
+## 2026-12-04 00:28Z — Event Call
+
+- [00:28:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255510s) **Max:** Alert from the desk. The price has jumped, up zero point five four percent in the last five minutes, from fifty two thousand nine hundred twenty eight dollars to fifty three thousand two hundred thirteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796344072, observed:price_move)_
+- [00:28:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255520s) **Rocky:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796344072, observed:price_move)_
+- [00:28:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255524s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796344072, observed:price_move)_
+
+## 2026-12-04 00:22Z — Event Call
+
+- [00:22:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255178s) **Max:** Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from fifty two thousand five hundred eighty five dollars to fifty two thousand eight hundred sixty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796343745, observed:price_move)_
+- [00:22:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255189s) **Rocky:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796343745, observed:price_move)_
+- [00:22:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255193s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796343745, observed:price_move)_
 
 ## 2026-12-04 00:15Z — Beyond the Price
 
