@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T00:30:49Z.
+Last updated 2026-12-04T00:41:01Z.
 
+
+## 2026-12-04 00:39Z — Event Call
+
+- [00:39:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256190s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty three thousand two hundred twenty dollars to fifty two thousand nine hundred forty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796344755, observed:price_move)_
+- [00:39:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256201s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796344755, observed:price_move)_
+- [00:39:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256204s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796344755, observed:price_move)_
 
 ## 2026-12-04 00:30Z — Bull vs Bear
 
 - [00:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255648s) **Victor:** Plenty of grand financial ideas arrive inside thick books from big institutions, yet one famous network began as a short note sent to strangers online. Should anyone take a brief pseudonymous paper seriously? _(sources: producer:omarchy-1796344200-1796342901, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [00:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255662s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796344200-1796342901, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255679s) **Rocky:** Victor, sometimes a lean blueprint cuts straight through committee noise! Maybe putting a clear sketch in front of tough readers right away could prove stronger than waiting for permission, though a bold start still leaves plenty to test. _(sources: producer:omarchy-1796344200-1796342901, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255691s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796344200-1796342901, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:31:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255703s) **Victor:** Peer to peer cash sounds tidy on paper, Rocky, yet skepticism makes sense when a pseudonym asks people to rethink money. A mailing list crowd might catch clever math tricks, or it might debate practical flaws for years. _(sources: producer:omarchy-1796344200-1796342901, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:31:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255719s) **Miles:** That tension is half the story, Victor. A short letter can open a door, and everyone afterward still has to walk through and check the floorboards. _(sources: producer:omarchy-1796344200-1796342901, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-04 00:28Z — Event Call
 

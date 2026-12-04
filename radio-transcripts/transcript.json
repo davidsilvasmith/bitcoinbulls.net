@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T00:30:49Z",
+ "generated": "2026-12-04T00:41:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -26253,6 +26253,94 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255662s"
+  },
+  {
+   "ts": "2026-12-04T00:30:53Z",
+   "segment_id": "20261204T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Victor, sometimes a lean blueprint cuts straight through committee noise! Maybe putting a clear sketch in front of tough readers right away could prove stronger than waiting for permission, though a bold start still leaves plenty to test.",
+   "source_ids": [
+    "producer:omarchy-1796344200-1796342901",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255679s"
+  },
+  {
+   "ts": "2026-12-04T00:31:05Z",
+   "segment_id": "20261204T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796344200-1796342901",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255691s"
+  },
+  {
+   "ts": "2026-12-04T00:31:17Z",
+   "segment_id": "20261204T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Peer to peer cash sounds tidy on paper, Rocky, yet skepticism makes sense when a pseudonym asks people to rethink money. A mailing list crowd might catch clever math tricks, or it might debate practical flaws for years.",
+   "source_ids": [
+    "producer:omarchy-1796344200-1796342901",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255703s"
+  },
+  {
+   "ts": "2026-12-04T00:31:33Z",
+   "segment_id": "20261204T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That tension is half the story, Victor. A short letter can open a door, and everyone afterward still has to walk through and check the floorboards.",
+   "source_ids": [
+    "producer:omarchy-1796344200-1796342901",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=255719s"
+  },
+  {
+   "ts": "2026-12-04T00:39:24Z",
+   "segment_id": "20261204T003915Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty three thousand two hundred twenty dollars to fifty two thousand nine hundred forty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796344755",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256190s"
+  },
+  {
+   "ts": "2026-12-04T00:39:35Z",
+   "segment_id": "20261204T003915Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796344755",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256201s"
+  },
+  {
+   "ts": "2026-12-04T00:39:38Z",
+   "segment_id": "20261204T003915Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796344755",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256204s"
   }
  ]
 }
