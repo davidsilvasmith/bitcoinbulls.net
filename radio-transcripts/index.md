@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T12:20:18Z.
+Last updated 2026-12-04T12:30:36Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 12:30Z — Bull vs Bear
+
+- [12:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298842s) **Rocky:** If you wanted to rethink how money moves, would you rent a billboard or drop a quiet note to a few specialists? Which bet actually travels farther? _(sources: producer:omarchy-1796387400-1796386088, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298852s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796387400-1796386088, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
+## 2026-12-04 12:29Z — Event Call
+
+- [12:29:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298788s) **Max:** The price just reached the top of the chart window at fifty two thousand two hundred thirty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796387355, observed:window_high)_
+- [12:29:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298794s) **Rocky:** Buys are fifty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796387355, observed:window_high)_
+- [12:29:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298800s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796387355, observed:window_high)_
+
+## 2026-12-04 12:20Z — Event Call
+
+- [12:20:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298257s) **Max:** Alert from the desk. The price has jumped, up zero point eight two percent in the last five minutes, from fifty one thousand two hundred eighty two dollars to fifty one thousand seven hundred four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796386819, observed:price_move)_
+- [12:20:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298268s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796386819, observed:price_move)_
+- [12:20:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298271s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796386819, observed:price_move)_
 
 ## 2026-12-04 12:15Z — Event Call
 
