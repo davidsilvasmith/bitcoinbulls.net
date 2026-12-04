@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T21:31:01Z.
+Last updated 2026-12-04T21:40:22Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,7 @@ Last updated 2026-12-04T21:31:01Z.
 - [21:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=331257s) **Rocky:** That opening date already feels like another era, Miles. Maybe a message in the code was just a playful time capsule, though I cannot prove what mood was behind it. _(sources: producer:omarchy-1796419800-1796418486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [21:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=331267s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796419800-1796418486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [21:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=331277s) **Victor:** Or perhaps it served two jobs at once, Rocky. A dated front page might hint that the block was not built in secret years earlier, while still reading like a pointed nudge. _(sources: producer:omarchy-1796419800-1796418486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [21:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=331290s) **Max:** One headline, no footnote, and folks are still arguing over the tone years later. _(sources: producer:omarchy-1796419800-1796418486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-04 21:20Z — Event Call
 

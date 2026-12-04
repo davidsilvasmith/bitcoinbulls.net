@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T21:31:01Z",
+ "generated": "2026-12-04T21:40:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -34268,6 +34268,19 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=331277s"
+  },
+  {
+   "ts": "2026-12-04T21:31:04Z",
+   "segment_id": "20261204T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "One headline, no footnote, and folks are still arguing over the tone years later.",
+   "source_ids": [
+    "producer:omarchy-1796419800-1796418486",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=331290s"
   }
  ]
 }
