@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T23:30:27Z.
+Last updated 2026-12-04T23:40:28Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,12 @@ Last updated 2026-12-04T23:30:27Z.
 ## 2026-12-04 23:30Z — Bull vs Bear
 
 - [23:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338442s) **Victor:** If you upgrade the plumbing inside a house without touching the front porch, would anyone notice? Bitcoin seems to evolve much the same way. _(sources: producer:omarchy-1796427000-1796425695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [23:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338455s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796427000-1796425695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [23:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338465s) **Rocky:** That sounds pretty understated for a major network shift, Nova. When did the next quiet upgrade, Taproot, actually arrive? _(sources: producer:omarchy-1796427000-1796425695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [23:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338474s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796427000-1796425695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [23:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338487s) **Miles:** Moving slowly between milestones might look dull from afar, Rocky. Yet unhurried spacing could give builders room to test how coins are spent. _(sources: producer:omarchy-1796427000-1796425695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [23:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338501s) **Victor:** Caution makes sense here, Miles. Quiet changes to spending rules may not grab attention, though they probably shape daily use over time. _(sources: producer:omarchy-1796427000-1796425695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [23:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338512s) **Max:** Sturdy pipes, steady porch, and no loud renovation dust. Sometimes careful engineering works best by staying calm. _(sources: producer:omarchy-1796427000-1796425695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-04 23:26Z — Event Call
 

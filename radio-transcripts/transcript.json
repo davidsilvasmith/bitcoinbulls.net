@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T23:30:27Z",
+ "generated": "2026-12-04T23:40:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -35024,6 +35024,84 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338442s"
+  },
+  {
+   "ts": "2026-12-04T23:30:29Z",
+   "segment_id": "20261204T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796427000-1796425695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338455s"
+  },
+  {
+   "ts": "2026-12-04T23:30:39Z",
+   "segment_id": "20261204T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That sounds pretty understated for a major network shift, Nova. When did the next quiet upgrade, Taproot, actually arrive?",
+   "source_ids": [
+    "producer:omarchy-1796427000-1796425695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338465s"
+  },
+  {
+   "ts": "2026-12-04T23:30:48Z",
+   "segment_id": "20261204T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796427000-1796425695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338474s"
+  },
+  {
+   "ts": "2026-12-04T23:31:01Z",
+   "segment_id": "20261204T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Moving slowly between milestones might look dull from afar, Rocky. Yet unhurried spacing could give builders room to test how coins are spent.",
+   "source_ids": [
+    "producer:omarchy-1796427000-1796425695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338487s"
+  },
+  {
+   "ts": "2026-12-04T23:31:15Z",
+   "segment_id": "20261204T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Caution makes sense here, Miles. Quiet changes to spending rules may not grab attention, though they probably shape daily use over time.",
+   "source_ids": [
+    "producer:omarchy-1796427000-1796425695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338501s"
+  },
+  {
+   "ts": "2026-12-04T23:31:26Z",
+   "segment_id": "20261204T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Sturdy pipes, steady porch, and no loud renovation dust. Sometimes careful engineering works best by staying calm.",
+   "source_ids": [
+    "producer:omarchy-1796427000-1796425695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338512s"
   }
  ]
 }
