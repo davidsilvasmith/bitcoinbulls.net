@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T19:40:38Z.
+Last updated 2026-12-04T19:50:56Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 19:49Z — Event Call
+
+- [19:49:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325218s) **Max:** Alert from the desk. The price has dropped, down zero point six percent in the last five minutes, from forty nine thousand one hundred eighteen dollars to forty eight thousand eight hundred twenty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796413782, observed:price_move)_
+- [19:50:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325228s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796413782, observed:price_move)_
+- [19:50:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325235s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796413782, observed:price_move)_
+
+## 2026-12-04 19:45Z — Bitcoin Lounge
+
+- [19:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324939s) **Miles:** Most systems leave the final count open so someone can always print one more ticket. What changes in people's heads when a ledger draws a hard line at the top? _(sources: producer:omarchy-1796413500-1796411301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324948s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796413500-1796411301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324958s) **Rocky:** Twenty one million sounds tidy on paper, Miles, though it also forces everyone to share a fixed pie. Maybe a known boundary makes scarcity easier to picture than endless promises. _(sources: producer:omarchy-1796413500-1796411301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324971s) **Victor:** A boundary helps arithmetic, Rocky, yet a rigid cap could create headaches if an economy ever needs wiggle room. Still, how far out does that countdown actually stretch, Nova? _(sources: producer:omarchy-1796413500-1796411301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324982s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796413500-1796411301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324992s) **Max:** More than a century away, yet the ceiling is already part of every conversation today. Quite a long shadow for one number in code. _(sources: producer:omarchy-1796413500-1796411301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-04 19:30Z — Bull vs Bear
 
