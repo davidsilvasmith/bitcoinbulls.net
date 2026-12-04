@@ -8,8 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T02:40:59Z.
+Last updated 2026-12-04T02:50:49Z.
 
+
+## 2026-12-04 02:45Z — Bitcoin Lounge
+
+- [02:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263735s) **Max:** Most currencies expand or shrink when committees vote behind closed doors. How does Bitcoin slow down its own new supply without a boardroom? _(sources: producer:omarchy-1796352300-1796350091, evergreen.halving.1, evergreen.halving.2)_
+- [02:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263744s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796352300-1796350091, evergreen.halving.1, evergreen.halving.2)_
+- [02:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263754s) **Rocky:** A built in countdown timer feels wild compared to committee guesswork, Nova! Maybe a predictable four year rhythm helps people plan ahead, though nobody knows how miners adapt every cycle. _(sources: producer:omarchy-1796352300-1796350091, evergreen.halving.1, evergreen.halving.2)_
+- [02:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263765s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796352300-1796350091, evergreen.halving.1, evergreen.halving.2)_
+- [02:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263776s) **Victor:** Shrinking the block subsidy by half each era probably leaves far less cushion for high cost operators. Perhaps that steady squeeze pushes miners toward cheaper energy, though outcomes likely vary. _(sources: producer:omarchy-1796352300-1796350091, evergreen.halving.1, evergreen.halving.2)_
+- [02:46:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263789s) **Miles:** A quiet clock ticking in code rather than a noisy meeting room, Victor. Simple rules can carry a lot of weight over time. _(sources: producer:omarchy-1796352300-1796350091, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-04 02:40Z — Event Call
 

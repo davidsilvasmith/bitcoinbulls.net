@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T02:40:59Z",
+ "generated": "2026-12-04T02:50:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -27051,6 +27051,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263442s"
+  },
+  {
+   "ts": "2026-12-04T02:45:09Z",
+   "segment_id": "20261204T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Most currencies expand or shrink when committees vote behind closed doors. How does Bitcoin slow down its own new supply without a boardroom?",
+   "source_ids": [
+    "producer:omarchy-1796352300-1796350091",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263735s"
+  },
+  {
+   "ts": "2026-12-04T02:45:18Z",
+   "segment_id": "20261204T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796352300-1796350091",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263744s"
+  },
+  {
+   "ts": "2026-12-04T02:45:28Z",
+   "segment_id": "20261204T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A built in countdown timer feels wild compared to committee guesswork, Nova! Maybe a predictable four year rhythm helps people plan ahead, though nobody knows how miners adapt every cycle.",
+   "source_ids": [
+    "producer:omarchy-1796352300-1796350091",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263754s"
+  },
+  {
+   "ts": "2026-12-04T02:45:39Z",
+   "segment_id": "20261204T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796352300-1796350091",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263765s"
+  },
+  {
+   "ts": "2026-12-04T02:45:50Z",
+   "segment_id": "20261204T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Shrinking the block subsidy by half each era probably leaves far less cushion for high cost operators. Perhaps that steady squeeze pushes miners toward cheaper energy, though outcomes likely vary.",
+   "source_ids": [
+    "producer:omarchy-1796352300-1796350091",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263776s"
+  },
+  {
+   "ts": "2026-12-04T02:46:03Z",
+   "segment_id": "20261204T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A quiet clock ticking in code rather than a noisy meeting room, Victor. Simple rules can carry a lot of weight over time.",
+   "source_ids": [
+    "producer:omarchy-1796352300-1796350091",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263789s"
   }
  ]
 }
