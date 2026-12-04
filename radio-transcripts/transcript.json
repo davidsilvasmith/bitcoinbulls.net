@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T05:30:19Z",
+ "generated": "2026-12-04T05:40:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28102,6 +28102,107 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273637s"
+  },
+  {
+   "ts": "2026-12-04T05:30:22Z",
+   "segment_id": "20261204T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796362200-1796360896",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273648s"
+  },
+  {
+   "ts": "2026-12-04T05:30:33Z",
+   "segment_id": "20261204T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Starting a brand new ledger right after the new year feels deliberate, Rocky. Perhaps the creator wanted an unmistakable anchor showing when the chain first came alive.",
+   "source_ids": [
+    "producer:omarchy-1796362200-1796360896",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273659s"
+  },
+  {
+   "ts": "2026-12-04T05:30:44Z",
+   "segment_id": "20261204T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796362200-1796360896",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273670s"
+  },
+  {
+   "ts": "2026-12-04T05:30:54Z",
+   "segment_id": "20261204T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A newspaper line proves the block could not have been prepared months earlier, Miles. Still, picking that specific banking headline might also hint at skepticism toward rescues.",
+   "source_ids": [
+    "producer:omarchy-1796362200-1796360896",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273680s"
+  },
+  {
+   "ts": "2026-12-04T05:31:06Z",
+   "segment_id": "20261204T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Proof of date or quiet editorial, Victor, that single line of front page ink certainly gave historians a lot to unpack.",
+   "source_ids": [
+    "producer:omarchy-1796362200-1796360896",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=273692s"
+  },
+  {
+   "ts": "2026-12-04T05:36:34Z",
+   "segment_id": "20261204T053622Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty one thousand seven hundred twenty two dollars to fifty one thousand four hundred fifty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796362581",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274020s"
+  },
+  {
+   "ts": "2026-12-04T05:36:47Z",
+   "segment_id": "20261204T053622Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796362581",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274033s"
+  },
+  {
+   "ts": "2026-12-04T05:36:51Z",
+   "segment_id": "20261204T053622Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796362581",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274037s"
   }
  ]
 }
