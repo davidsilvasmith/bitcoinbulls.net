@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T06:10:16Z.
+Last updated 2026-12-04T06:20:36Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 06:15Z — Event Call
+
+- [06:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276375s) **Miles:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from fifty one thousand six hundred eighty three dollars to fifty one thousand nine hundred forty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796364934, observed:price_move)_
+- [06:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276388s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796364934, observed:price_move)_
+- [06:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276393s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796364934, observed:price_move)_
+
+## 2026-12-04 06:15Z — Beyond the Price
+
+- [06:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276340s) **Miles:** Imagine holding a train ticket from one railway company and wanting to ride on a completely separate track across town. How does a coin from Bitcoin ever travel onto a different blockchain? _(sources: producer:omarchy-1796364900-1796364491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [06:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276351s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796364900-1796364491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [06:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276361s) **Rocky:** So instead of rebuilding the train, Miles, you seem to get a matching pass issued on the new track. That could let people use other apps while still aiming to track bitcoin. _(sources: producer:omarchy-1796364900-1796364491, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-04 06:03Z — Event Call
 

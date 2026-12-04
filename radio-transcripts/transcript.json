@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T06:10:16Z",
+ "generated": "2026-12-04T06:20:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28369,6 +28369,81 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=275667s"
+  },
+  {
+   "ts": "2026-12-04T06:15:14Z",
+   "segment_id": "20261204T061500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine holding a train ticket from one railway company and wanting to ride on a completely separate track across town. How does a coin from Bitcoin ever travel onto a different blockchain?",
+   "source_ids": [
+    "producer:omarchy-1796364900-1796364491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276340s"
+  },
+  {
+   "ts": "2026-12-04T06:15:25Z",
+   "segment_id": "20261204T061500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796364900-1796364491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276351s"
+  },
+  {
+   "ts": "2026-12-04T06:15:35Z",
+   "segment_id": "20261204T061500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "So instead of rebuilding the train, Miles, you seem to get a matching pass issued on the new track. That could let people use other apps while still aiming to track bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796364900-1796364491",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276361s"
+  },
+  {
+   "ts": "2026-12-04T06:15:49Z",
+   "segment_id": "20261204T061535Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from fifty one thousand six hundred eighty three dollars to fifty one thousand nine hundred forty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796364934",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276375s"
+  },
+  {
+   "ts": "2026-12-04T06:16:02Z",
+   "segment_id": "20261204T061535Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796364934",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276388s"
+  },
+  {
+   "ts": "2026-12-04T06:16:07Z",
+   "segment_id": "20261204T061535Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796364934",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=276393s"
   }
  ]
 }
