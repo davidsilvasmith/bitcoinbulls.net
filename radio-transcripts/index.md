@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T16:10:53Z.
+Last updated 2026-12-04T16:20:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 16:15Z — Beyond the Price
+
+- [16:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=312340s) **Miles:** Picture a marathon pace car trying to keep the same gap ahead of runners whose shoes keep getting faster. How does Bitcoin keep a steady rhythm when total mining hardware keeps changing? _(sources: producer:omarchy-1796400900-1796400486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=312352s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796400900-1796400486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=312363s) **Rocky:** Wait, Miles, that sounds like a periodic checkup where the puzzle gets stiffer if miners sprint ahead. Maybe it keeps the cadence steady, though I am never sure how bumpy the stretch between resets can feel. _(sources: producer:omarchy-1796400900-1796400486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=312374s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796400900-1796400486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=312386s) **Victor:** Notice the word average, Rocky, because short term luck can still clump blocks together or stretch them out. Arithmetic like that might stabilize the long haul without promising clockwork on any single afternoon. _(sources: producer:omarchy-1796400900-1796400486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [16:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=312400s) **Max:** Clean math on the metronome, Victor, and no manual thumb on the pendulum. Whether the crew speeds up or slows down, that built in target keeps the beat steady. _(sources: producer:omarchy-1796400900-1796400486, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-04 16:00Z — Event Call
 
