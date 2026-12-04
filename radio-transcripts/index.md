@@ -8,8 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T01:10:58Z.
+Last updated 2026-12-04T01:20:26Z.
 
+
+## 2026-12-04 01:15Z — Event Call
+
+- [01:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=258358s) **Max:** Alert from the desk. The price has dropped, down zero point five five percent in the last five minutes, from fifty three thousand four hundred seventy five dollars to fifty three thousand one hundred fifty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796346920, observed:price_move)_
+- [01:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=258369s) **Victor:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796346920, observed:price_move)_
+- [01:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=258373s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796346920, observed:price_move)_
+
+## 2026-12-04 01:15Z — Beyond the Price
+
+- [01:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=258337s) **Victor:** Picture checking a coat at a venue and walking away with a numbered claim ticket. If that ticket trades across the street, what are you actually trusting? _(sources: producer:omarchy-1796346900-1796346499, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [01:15:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=258347s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796346900-1796346499, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-04 01:00Z — Market Pulse
 
