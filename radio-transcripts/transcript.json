@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T15:20:37Z",
+ "generated": "2026-12-04T15:30:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -31611,6 +31611,45 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=308804s"
+  },
+  {
+   "ts": "2026-12-04T15:30:17Z",
+   "segment_id": "20261204T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Picture a packed departure gate with only a handful of open seats left on the next flight out. How does Bitcoin decide whose transfer boards right away and whose waits by the window?",
+   "source_ids": [
+    "producer:omarchy-1796398200-1796396883",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=309643s"
+  },
+  {
+   "ts": "2026-12-04T15:30:28Z",
+   "segment_id": "20261204T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796398200-1796396883",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=309654s"
+  },
+  {
+   "ts": "2026-12-04T15:30:43Z",
+   "segment_id": "20261204T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Notice the bottleneck there, Rocky. When seats are limited, urgency probably turns into a bidding contest, though people who are not in a hurry might still wait comfortably without paying extra.",
+   "source_ids": [
+    "producer:omarchy-1796398200-1796396883",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=309669s"
   }
  ]
 }
