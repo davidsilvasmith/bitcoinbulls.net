@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T07:10:13Z.
+Last updated 2026-12-04T07:20:45Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 07:15Z — Beyond the Price
+
+- [07:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=279940s) **Victor:** Imagine handing your house keys to a busy hotel clerk and assuming the front desk can never lose them. What early Bitcoin shock turned that exact habit into a lasting warning? _(sources: producer:omarchy-1796368500-1796368091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=279951s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796368500-1796368091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=279962s) **Rocky:** Back then one hub handled so much traffic that convenience probably made leaving coins there feel normal. A single failure could suddenly turn a smooth shortcut into a harsh lesson. _(sources: producer:omarchy-1796368500-1796368091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=279973s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796368500-1796368091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=279984s) **Miles:** That trade off still lingers, Rocky. Holding your own keys may bring real peace of mind, yet it also asks ordinary people to become careful stewards of backups they might easily misplace. _(sources: producer:omarchy-1796368500-1796368091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:16:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=279995s) **Max:** Two different risks in the same pocket, Miles. Either you worry about the vault down the street, or you worry about losing your own keyring. _(sources: producer:omarchy-1796368500-1796368091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-04 07:03Z — Event Call
 
