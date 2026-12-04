@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T14:20:31Z.
+Last updated 2026-12-04T14:40:39Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 14:35Z — Event Call
+
+- [14:35:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306364s) **Max:** The price just touched the bottom of the chart window at fifty one thousand four hundred seventy one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796394931, observed:window_low)_
+- [14:35:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306370s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796394931, observed:window_low)_
+- [14:35:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306374s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796394931, observed:window_low)_
+
+## 2026-12-04 14:30Z — Event Call
+
+- [14:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306067s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty one thousand nine hundred nine dollars to fifty one thousand six hundred seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796394624, observed:price_move)_
+- [14:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306080s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796394624, observed:price_move)_
+- [14:31:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306106s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796394624, observed:price_move)_
+
+## 2026-12-04 14:30Z — Bull vs Bear
+
+- [14:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=306051s) **Victor:** Suppose someone claims they just paid you with a boulder sitting across town that neither of you can lift. Would you actually feel paid, or would you start asking questions? _(sources: producer:omarchy-1796394600-1796393283, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-04 14:15Z — Beyond the Price
 
