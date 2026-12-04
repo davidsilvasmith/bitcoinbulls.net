@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T19:10:36Z",
+ "generated": "2026-12-04T19:20:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -33210,6 +33210,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=322487s"
+  },
+  {
+   "ts": "2026-12-04T19:13:34Z",
+   "segment_id": "20261204T191323Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from forty nine thousand two hundred ninety nine dollars to forty nine thousand five hundred fifty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796411602",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323040s"
+  },
+  {
+   "ts": "2026-12-04T19:13:44Z",
+   "segment_id": "20261204T191323Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796411602",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323050s"
+  },
+  {
+   "ts": "2026-12-04T19:13:48Z",
+   "segment_id": "20261204T191323Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796411602",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323054s"
+  },
+  {
+   "ts": "2026-12-04T19:15:15Z",
+   "segment_id": "20261204T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, if your wallet weighed more than a small car, would you even bother bringing it shopping? Some places solved that problem without ever lifting a finger.",
+   "source_ids": [
+    "producer:omarchy-1796411700-1796411301",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323141s"
+  },
+  {
+   "ts": "2026-12-04T19:15:25Z",
+   "segment_id": "20261204T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796411700-1796411301",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323151s"
+  },
+  {
+   "ts": "2026-12-04T19:15:38Z",
+   "segment_id": "20261204T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Carved stone discs sound sturdy, Rocky, though terrible for making exact change. I suspect people might only tolerate clumsy money if everyone keeps strict mental books.",
+   "source_ids": [
+    "producer:omarchy-1796411700-1796411301",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323164s"
+  },
+  {
+   "ts": "2026-12-04T19:15:49Z",
+   "segment_id": "20261204T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796411700-1796411301",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323175s"
+  },
+  {
+   "ts": "2026-12-04T19:16:01Z",
+   "segment_id": "20261204T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "There is something quietly remarkable about leaving the stone right where it sits, Victor. Maybe money works less through physical motion and more through a community agreeing on who owns what.",
+   "source_ids": [
+    "producer:omarchy-1796411700-1796411301",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323187s"
+  },
+  {
+   "ts": "2026-12-04T19:16:14Z",
+   "segment_id": "20261204T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "No heavy lifting, no lost coins in the couch cushions, just shared agreement. Turns out an immobile rock can still keep an economy rolling.",
+   "source_ids": [
+    "producer:omarchy-1796411700-1796411301",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323200s"
   }
  ]
 }
