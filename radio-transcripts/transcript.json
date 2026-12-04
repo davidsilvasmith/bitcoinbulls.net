@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T18:20:18Z",
+ "generated": "2026-12-04T18:30:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -32865,6 +32865,45 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319612s"
+  },
+  {
+   "ts": "2026-12-04T18:30:15Z",
+   "segment_id": "20261204T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Be honest, if you traded digital coins for dinner back in the early days, would you brag about it or hide the receipt? One famous supper still sparks that exact argument.",
+   "source_ids": [
+    "producer:omarchy-1796409000-1796407695",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320441s"
+  },
+  {
+   "ts": "2026-12-04T18:30:27Z",
+   "segment_id": "20261204T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796409000-1796407695",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320453s"
+  },
+  {
+   "ts": "2026-12-04T18:30:42Z",
+   "segment_id": "20261204T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Ten thousand coins for two pies is rough arithmetic to look back on, Rocky. Even if nobody knew the future, someone might argue that holding on could have looked wiser than buying lunch.",
+   "source_ids": [
+    "producer:omarchy-1796409000-1796407695",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320468s"
   }
  ]
 }
