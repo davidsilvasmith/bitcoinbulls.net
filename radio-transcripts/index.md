@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T11:40:18Z.
+Last updated 2026-12-04T11:51:09Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 11:50Z — Event Call
+
+- [11:50:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=296445s) **Max:** Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from fifty one thousand one hundred ninety five dollars to fifty thousand nine hundred twenty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796385010, observed:price_move)_
+- [11:50:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=296456s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796385010, observed:price_move)_
+- [11:50:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=296460s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796385010, observed:price_move)_
+
+## 2026-12-04 11:45Z — Bitcoin Lounge
+
+- [11:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=296134s) **Rocky:** If thousands of new machines suddenly join the mining race overnight, why does the whole ledger not sprint through a month of blocks by lunch? _(sources: producer:omarchy-1796384700-1796382482, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=296142s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796384700-1796382482, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=296152s) **Miles:** It sounds like an automatic metronome that checks the tempo after a set number of measures instead of panicking on every stray beat. _(sources: producer:omarchy-1796384700-1796382482, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=296163s) **Victor:** Wait though, Miles. When the target resets on that schedule, what steady rhythm is the rulebook actually trying to protect? _(sources: producer:omarchy-1796384700-1796382482, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=296172s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796384700-1796382482, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=296180s) **Max:** That built in governor may prevent runaway bursts or stalls, though short term luck between resets can still make block times feel uneven. _(sources: producer:omarchy-1796384700-1796382482, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-04 11:30Z — Bull vs Bear
 
