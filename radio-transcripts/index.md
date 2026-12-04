@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T21:40:22Z.
+Last updated 2026-12-04T21:50:58Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 21:45Z — Bitcoin Lounge
+
+- [21:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=332136s) **Victor:** Why do people keep staring at the price of a single whole unit when nobody insists on buying gold by the ton? _(sources: producer:omarchy-1796420700-1796418486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=332145s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796420700-1796418486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=332155s) **Rocky:** That is a wild number of slices, Victor. Maybe whole numbers just feel cleaner in our heads, even though tiny fractions might make everyday math easier to live with. _(sources: producer:omarchy-1796420700-1796418486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=332164s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796420700-1796418486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=332176s) **Miles:** Giving those tiny slices their own name could help people stop thinking in whole coins, Nova. Then again, old counting habits tend to stick around longer than anyone expects. _(sources: producer:omarchy-1796420700-1796418486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=332187s) **Max:** Big label on the marquee, tiny pieces inside the jar. Pick whichever yardstick makes the math friendlier. _(sources: producer:omarchy-1796420700-1796418486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-04 21:30Z — Bull vs Bear
 
