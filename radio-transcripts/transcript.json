@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T09:10:31Z",
+ "generated": "2026-12-04T09:20:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -29307,6 +29307,31 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796374800"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=286303s"
+  },
+  {
+   "ts": "2026-12-04T09:10:54Z",
+   "segment_id": "20261204T091043Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from fifty one thousand one hundred seventeen dollars to fifty thousand eight hundred forty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796375443",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=286880s"
+  },
+  {
+   "ts": "2026-12-04T09:15:14Z",
+   "segment_id": "20261204T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Imagine trying to pay for dinner with something heavier than a parked truck. Why would a whole community treat an unmovable boulder as everyday currency?",
+   "source_ids": [
+    "producer:omarchy-1796375700-1796375300",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=287140s"
   }
  ]
 }
