@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T18:40:11Z.
+Last updated 2026-12-04T18:50:50Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 18:48Z — Event Call
+
+- [18:48:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321508s) **Max:** Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from forty nine thousand seven hundred forty five dollars to forty nine thousand four hundred eighty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796410072, observed:price_move)_
+- [18:48:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321519s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796410072, observed:price_move)_
+- [18:48:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321523s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796410072, observed:price_move)_
+
+## 2026-12-04 18:45Z — Bitcoin Lounge
+
+- [18:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321341s) **Max:** Nova, people talk about the launch of Bitcoin as if a whole network woke up at once, yet someone had to test the very first handshake. Who took that early call? _(sources: producer:omarchy-1796409900-1796407695, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [18:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321353s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796409900-1796407695, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [18:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321363s) **Max:** So we are talking about one creator sending coins straight to an independent cryptographer. Where does the ledger actually preserve that moment, Nova? _(sources: producer:omarchy-1796409900-1796407695, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [18:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321370s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796409900-1796407695, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [18:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321384s) **Miles:** Waiting until block one hundred seventy makes the whole scene feel quieter and more human, Nova. Maybe those early days were less about grand fanfare and more about two builders checking whether the math worked. _(sources: producer:omarchy-1796409900-1796407695, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [18:46:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321401s) **Victor:** From a purely skeptical angle, Miles, a system running on a single desk proves very little. Perhaps sending coins to a separate person was the simplest way to show the rules held up across two machines. _(sources: producer:omarchy-1796409900-1796407695, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [18:46:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=321414s) **Rocky:** A quick handshake across the wire just to see the gears turn! Honestly, that sounds like the calmest test drive a piece of software ever had. _(sources: producer:omarchy-1796409900-1796407695, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-04 18:30Z — Bull vs Bear
 
