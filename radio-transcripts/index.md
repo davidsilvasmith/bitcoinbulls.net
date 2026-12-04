@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T20:30:36Z.
+Last updated 2026-12-04T20:41:03Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,11 @@ Last updated 2026-12-04T20:30:36Z.
 
 - [20:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327641s) **Victor:** Could one paper on a specialist list really start a whole money argument, or is that just a tidy origin story we like to tell? _(sources: producer:omarchy-1796416200-1796414891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [20:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327651s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796416200-1796414891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327667s) **Rocky:** The last day of October in two thousand eight is a tidy timestamp, Victor. I like origin stories, though a date stamp is not the same as proof that one document caused everything after. _(sources: producer:omarchy-1796416200-1796414891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327678s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796416200-1796414891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327696s) **Victor:** It went to a cryptography mailing list, Rocky, which is a small room. Why treat a peer to peer electronic cash design as a founding thunderclap rather than one more post? _(sources: producer:omarchy-1796416200-1796414891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327715s) **Miles:** A cash system on a list is still just a description, Victor. The workshop may have been the right size, though I would not confuse a design with the world that grew up later. _(sources: producer:omarchy-1796416200-1796414891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327727s) **Max:** A date, a mailing list, and a cash system on paper. What that paper started remains an argument, not a settled fact. _(sources: producer:omarchy-1796416200-1796414891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-04 20:16Z — Event Call
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T20:30:36Z",
+ "generated": "2026-12-04T20:41:03Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -33783,6 +33783,71 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327651s"
+  },
+  {
+   "ts": "2026-12-04T20:30:41Z",
+   "segment_id": "20261204T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "The last day of October in two thousand eight is a tidy timestamp, Victor. I like origin stories, though a date stamp is not the same as proof that one document caused everything after.",
+   "source_ids": [
+    "producer:omarchy-1796416200-1796414891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327667s"
+  },
+  {
+   "ts": "2026-12-04T20:30:52Z",
+   "segment_id": "20261204T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796416200-1796414891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327678s"
+  },
+  {
+   "ts": "2026-12-04T20:31:10Z",
+   "segment_id": "20261204T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "It went to a cryptography mailing list, Rocky, which is a small room. Why treat a peer to peer electronic cash design as a founding thunderclap rather than one more post?",
+   "source_ids": [
+    "producer:omarchy-1796416200-1796414891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327696s"
+  },
+  {
+   "ts": "2026-12-04T20:31:29Z",
+   "segment_id": "20261204T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "A cash system on a list is still just a description, Victor. The workshop may have been the right size, though I would not confuse a design with the world that grew up later.",
+   "source_ids": [
+    "producer:omarchy-1796416200-1796414891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327715s"
+  },
+  {
+   "ts": "2026-12-04T20:31:41Z",
+   "segment_id": "20261204T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A date, a mailing list, and a cash system on paper. What that paper started remains an argument, not a settled fact.",
+   "source_ids": [
+    "producer:omarchy-1796416200-1796414891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=327727s"
   }
  ]
 }
