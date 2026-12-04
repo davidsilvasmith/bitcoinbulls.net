@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T15:40:26Z.
+Last updated 2026-12-04T15:51:02Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 15:48Z — Event Call
+
+- [15:48:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310715s) **Max:** Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from fifty one thousand one hundred seventy one dollars to fifty thousand nine hundred two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796399279, observed:price_move)_
+- [15:48:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310726s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796399279, observed:price_move)_
+- [15:48:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310730s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796399279, observed:price_move)_
+
+## 2026-12-04 15:45Z — Bitcoin Lounge
+
+- [15:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310544s) **Max:** Most tools we rely on can always be manufactured in greater numbers if demand surges. What happens when a monetary network locks its lifetime total in code before the first decade is even over? _(sources: producer:omarchy-1796399100-1796396883, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [15:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310554s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796399100-1796396883, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [15:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310565s) **Miles:** Knowing the final count up front might give savers a calm sense of boundaries, Max. Yet a fixed ceiling could also test how a growing economy adapts when nobody can simply print a cushion. _(sources: producer:omarchy-1796399100-1796396883, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [15:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310577s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796399100-1796396883, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [15:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310590s) **Rocky:** Twenty one forty sounds practically like science fiction, Nova, so maybe people focus more on that cap today than on the final trickle. Still, I wonder what kind of world will actually watch the last block drop. _(sources: producer:omarchy-1796399100-1796396883, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [15:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310603s) **Victor:** Long after our current calendars are museum pieces, Rocky. At least nobody has to guess how many decimal places it takes to outlast a century. _(sources: producer:omarchy-1796399100-1796396883, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-04 15:36Z — Event Call
 

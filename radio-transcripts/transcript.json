@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T15:40:26Z",
+ "generated": "2026-12-04T15:51:02Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -31722,6 +31722,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=309999s"
+  },
+  {
+   "ts": "2026-12-04T15:45:18Z",
+   "segment_id": "20261204T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Most tools we rely on can always be manufactured in greater numbers if demand surges. What happens when a monetary network locks its lifetime total in code before the first decade is even over?",
+   "source_ids": [
+    "producer:omarchy-1796399100-1796396883",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310544s"
+  },
+  {
+   "ts": "2026-12-04T15:45:28Z",
+   "segment_id": "20261204T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796399100-1796396883",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310554s"
+  },
+  {
+   "ts": "2026-12-04T15:45:39Z",
+   "segment_id": "20261204T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Knowing the final count up front might give savers a calm sense of boundaries, Max. Yet a fixed ceiling could also test how a growing economy adapts when nobody can simply print a cushion.",
+   "source_ids": [
+    "producer:omarchy-1796399100-1796396883",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310565s"
+  },
+  {
+   "ts": "2026-12-04T15:45:51Z",
+   "segment_id": "20261204T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796399100-1796396883",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310577s"
+  },
+  {
+   "ts": "2026-12-04T15:46:04Z",
+   "segment_id": "20261204T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Twenty one forty sounds practically like science fiction, Nova, so maybe people focus more on that cap today than on the final trickle. Still, I wonder what kind of world will actually watch the last block drop.",
+   "source_ids": [
+    "producer:omarchy-1796399100-1796396883",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310590s"
+  },
+  {
+   "ts": "2026-12-04T15:46:17Z",
+   "segment_id": "20261204T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Long after our current calendars are museum pieces, Rocky. At least nobody has to guess how many decimal places it takes to outlast a century.",
+   "source_ids": [
+    "producer:omarchy-1796399100-1796396883",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310603s"
+  },
+  {
+   "ts": "2026-12-04T15:48:09Z",
+   "segment_id": "20261204T154759Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from fifty one thousand one hundred seventy one dollars to fifty thousand nine hundred two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796399279",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310715s"
+  },
+  {
+   "ts": "2026-12-04T15:48:20Z",
+   "segment_id": "20261204T154759Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796399279",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310726s"
+  },
+  {
+   "ts": "2026-12-04T15:48:24Z",
+   "segment_id": "20261204T154759Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796399279",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=310730s"
   }
  ]
 }
