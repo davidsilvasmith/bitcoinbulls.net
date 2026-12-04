@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T18:30:57Z",
+ "generated": "2026-12-04T18:40:11Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -32904,6 +32904,58 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320468s"
+  },
+  {
+   "ts": "2026-12-04T18:30:59Z",
+   "segment_id": "20261204T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold on, Victor, hindsight is an easy referee. Perhaps that dinner mattered precisely because somebody had to prove those coins could buy something real instead of staying trapped on a screen.",
+   "source_ids": [
+    "producer:omarchy-1796409000-1796407695",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320485s"
+  },
+  {
+   "ts": "2026-12-04T18:31:11Z",
+   "segment_id": "20261204T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796409000-1796407695",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320497s"
+  },
+  {
+   "ts": "2026-12-04T18:31:22Z",
+   "segment_id": "20261204T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "See, Victor, without that first slice, maybe nobody else would have believed digital tokens could cross into the real world. Though I still hope those were seriously good toppings.",
+   "source_ids": [
+    "producer:omarchy-1796409000-1796407695",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320508s"
+  },
+  {
+   "ts": "2026-12-04T18:31:33Z",
+   "segment_id": "20261204T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Proof of concept tastes better with extra cheese, Rocky. Whether you call it a bargain or a lesson, that order earned its place in history.",
+   "source_ids": [
+    "producer:omarchy-1796409000-1796407695",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320519s"
   }
  ]
 }

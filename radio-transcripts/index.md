@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T18:30:57Z.
+Last updated 2026-12-04T18:40:11Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,10 @@ Last updated 2026-12-04T18:30:57Z.
 - [18:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320441s) **Rocky:** Be honest, if you traded digital coins for dinner back in the early days, would you brag about it or hide the receipt? One famous supper still sparks that exact argument. _(sources: producer:omarchy-1796409000-1796407695, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [18:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320453s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796409000-1796407695, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [18:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320468s) **Victor:** Ten thousand coins for two pies is rough arithmetic to look back on, Rocky. Even if nobody knew the future, someone might argue that holding on could have looked wiser than buying lunch. _(sources: producer:omarchy-1796409000-1796407695, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [18:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320485s) **Miles:** Hold on, Victor, hindsight is an easy referee. Perhaps that dinner mattered precisely because somebody had to prove those coins could buy something real instead of staying trapped on a screen. _(sources: producer:omarchy-1796409000-1796407695, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [18:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320497s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796409000-1796407695, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [18:31:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320508s) **Rocky:** See, Victor, without that first slice, maybe nobody else would have believed digital tokens could cross into the real world. Though I still hope those were seriously good toppings. _(sources: producer:omarchy-1796409000-1796407695, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [18:31:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=320519s) **Max:** Proof of concept tastes better with extra cheese, Rocky. Whether you call it a bargain or a lesson, that order earned its place in history. _(sources: producer:omarchy-1796409000-1796407695, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-04 18:15Z — Beyond the Price
 
