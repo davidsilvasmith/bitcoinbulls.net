@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T19:50:56Z",
+ "generated": "2026-12-04T20:00:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -33516,6 +33516,75 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325235s"
+  },
+  {
+   "ts": "2026-12-04T19:56:07Z",
+   "segment_id": "20261204T195552Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty eight thousand six hundred eighty dollars to forty eight thousand nine hundred twenty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796414152",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325593s"
+  },
+  {
+   "ts": "2026-12-04T19:56:18Z",
+   "segment_id": "20261204T195552Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796414152",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325604s"
+  },
+  {
+   "ts": "2026-12-04T19:56:24Z",
+   "segment_id": "20261204T195552Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796414152",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325610s"
+  },
+  {
+   "ts": "2026-12-04T20:00:07Z",
+   "segment_id": "20261204T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin Bulls Radio. Market Pulse.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796414400"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325833s"
+  },
+  {
+   "ts": "2026-12-04T20:00:22Z",
+   "segment_id": "20261204T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin on our chart is trading at forty eight thousand six hundred ninety dollars. Over the past sixty minutes the range is forty eight thousand four hundred sixty dollars to forty nine thousand six hundred forty nine dollars, and we're down one point six percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796414400"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325848s"
+  },
+  {
+   "ts": "2026-12-04T20:00:39Z",
+   "segment_id": "20261204T200000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Let me add some color. Compared with our last quarter hour, when it was at forty nine thousand one hundred eighteen dollars, it's down zero point eight seven percent. Buy side is forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796414400"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=325865s"
   }
  ]
 }
