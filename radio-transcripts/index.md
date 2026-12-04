@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T16:20:55Z.
+Last updated 2026-12-04T16:31:06Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 16:30Z — Bull vs Bear
+
+- [16:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313251s) **Rocky:** Imagine carrying a gold coin into a fairground where every ride only accepts paper tickets printed at the booth. Why would anyone trade direct possession for a stand in token on a different street? _(sources: producer:omarchy-1796401800-1796400486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313262s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796401800-1796400486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313276s) **Miles:** People might accept that stand in so they can use tools and apps built somewhere else, Rocky. Perhaps convenience pulls folks across the border when native rails do not reach that venue directly. _(sources: producer:omarchy-1796401800-1796400486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-04 16:15Z — Beyond the Price
 

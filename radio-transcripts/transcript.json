@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T16:20:55Z",
+ "generated": "2026-12-04T16:31:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -31989,6 +31989,45 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=312400s"
+  },
+  {
+   "ts": "2026-12-04T16:30:25Z",
+   "segment_id": "20261204T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Imagine carrying a gold coin into a fairground where every ride only accepts paper tickets printed at the booth. Why would anyone trade direct possession for a stand in token on a different street?",
+   "source_ids": [
+    "producer:omarchy-1796401800-1796400486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313251s"
+  },
+  {
+   "ts": "2026-12-04T16:30:36Z",
+   "segment_id": "20261204T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796401800-1796400486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313262s"
+  },
+  {
+   "ts": "2026-12-04T16:30:50Z",
+   "segment_id": "20261204T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "People might accept that stand in so they can use tools and apps built somewhere else, Rocky. Perhaps convenience pulls folks across the border when native rails do not reach that venue directly.",
+   "source_ids": [
+    "producer:omarchy-1796401800-1796400486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313276s"
   }
  ]
 }
