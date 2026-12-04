@@ -8,8 +8,17 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T00:41:01Z.
+Last updated 2026-12-04T00:50:46Z.
 
+
+## 2026-12-04 00:45Z — Bitcoin Lounge
+
+- [00:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256539s) **Miles:** Imagine us on an imaginary rooftop patio at dusk, sketching circles in a notebook. When people hear about a whole coin, why do so many assume they have to buy the entire circle at once? _(sources: producer:omarchy-1796345100-1796342901, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256551s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796345100-1796342901, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256561s) **Rocky:** One hundred millionth makes a whole coin sound like an entire mountain, Miles! Maybe counting in tiny grains instead of whole boulders could make starting small feel less daunting, though I could be reading people wrong. _(sources: producer:omarchy-1796345100-1796342901, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256572s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796345100-1796342901, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256585s) **Victor:** Divisibility is neat arithmetic, Rocky, yet a smaller unit name does not magically change your actual share. Still, maybe counting in tiny pieces helps newcomers avoid an all or nothing mindset. _(sources: producer:omarchy-1796345100-1796342901, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [00:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256598s) **Max:** Good note from our imaginary patio, Victor. Big numbers grab headlines, while small units quietly keep the math flexible. _(sources: producer:omarchy-1796345100-1796342901, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-04 00:39Z — Event Call
 
