@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T19:20:29Z",
+ "generated": "2026-12-04T19:30:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -33324,6 +33324,19 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=323200s"
+  },
+  {
+   "ts": "2026-12-04T19:30:14Z",
+   "segment_id": "20261204T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Suppose you run a business whose paycheck shrinks on a strict calendar no matter how hard you work. Why would anyone design a supply schedule that refuses to bend?",
+   "source_ids": [
+    "producer:omarchy-1796412600-1796411301",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324040s"
   }
  ]
 }
