@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T21:10:28Z",
+ "generated": "2026-12-04T21:21:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -34089,6 +34089,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=329866s"
+  },
+  {
+   "ts": "2026-12-04T21:15:12Z",
+   "segment_id": "20261204T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "If someone hands you a luggage claim tag in another city, are you holding the suitcase or just a promise? That is where my head goes whenever wrapped coins come up.",
+   "source_ids": [
+    "producer:omarchy-1796418900-1796418486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330338s"
+  },
+  {
+   "ts": "2026-12-04T21:15:22Z",
+   "segment_id": "20261204T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796418900-1796418486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330348s"
+  },
+  {
+   "ts": "2026-12-04T21:15:34Z",
+   "segment_id": "20261204T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Representing something is not the same as being it, Rocky. Maybe a claim tag works smoothly on a calm day, though I suspect the fine print matters most when everyone rushes the counter.",
+   "source_ids": [
+    "producer:omarchy-1796418900-1796418486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330360s"
+  },
+  {
+   "ts": "2026-12-04T21:15:46Z",
+   "segment_id": "20261204T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796418900-1796418486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330372s"
+  },
+  {
+   "ts": "2026-12-04T21:15:59Z",
+   "segment_id": "20261204T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That extra layer could be the whole tradeoff, Nova. Perhaps convenience across chains always asks you to trust a second set of rules, even if you prefer simple custody.",
+   "source_ids": [
+    "producer:omarchy-1796418900-1796418486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330385s"
+  },
+  {
+   "ts": "2026-12-04T21:16:09Z",
+   "segment_id": "20261204T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Check the tag before you check the bag. Same name on the label, different vault holding the latch.",
+   "source_ids": [
+    "producer:omarchy-1796418900-1796418486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330395s"
+  },
+  {
+   "ts": "2026-12-04T21:20:11Z",
+   "segment_id": "20261204T211957Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty eight thousand two hundred seventy one dollars to forty eight thousand five hundred thirteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796419197",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330637s"
+  },
+  {
+   "ts": "2026-12-04T21:20:22Z",
+   "segment_id": "20261204T211957Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796419197",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330648s"
+  },
+  {
+   "ts": "2026-12-04T21:20:26Z",
+   "segment_id": "20261204T211957Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796419197",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330652s"
   }
  ]
 }

@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T21:10:28Z.
+Last updated 2026-12-04T21:21:01Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 21:20Z — Event Call
+
+- [21:20:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330637s) **Max:** Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty eight thousand two hundred seventy one dollars to forty eight thousand five hundred thirteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796419197, observed:price_move)_
+- [21:20:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330648s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796419197, observed:price_move)_
+- [21:20:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330652s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796419197, observed:price_move)_
+
+## 2026-12-04 21:15Z — Beyond the Price
+
+- [21:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330338s) **Rocky:** If someone hands you a luggage claim tag in another city, are you holding the suitcase or just a promise? That is where my head goes whenever wrapped coins come up. _(sources: producer:omarchy-1796418900-1796418486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [21:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330348s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796418900-1796418486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [21:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330360s) **Victor:** Representing something is not the same as being it, Rocky. Maybe a claim tag works smoothly on a calm day, though I suspect the fine print matters most when everyone rushes the counter. _(sources: producer:omarchy-1796418900-1796418486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [21:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330372s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796418900-1796418486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [21:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330385s) **Miles:** That extra layer could be the whole tradeoff, Nova. Perhaps convenience across chains always asks you to trust a second set of rules, even if you prefer simple custody. _(sources: producer:omarchy-1796418900-1796418486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [21:16:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=330395s) **Max:** Check the tag before you check the bag. Same name on the label, different vault holding the latch. _(sources: producer:omarchy-1796418900-1796418486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-04 21:07Z — Event Call
 
