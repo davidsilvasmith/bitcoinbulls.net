@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T10:21:05Z",
+ "generated": "2026-12-04T10:30:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -29765,6 +29765,19 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290789s"
+  },
+  {
+   "ts": "2026-12-04T10:30:16Z",
+   "segment_id": "20261204T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Would you ever trade a handful of experimental digital tokens for dinner without knowing what they might mean years later? That old debate starts with one famous supper.",
+   "source_ids": [
+    "producer:omarchy-1796380200-1796378900",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=291642s"
   }
  ]
 }
