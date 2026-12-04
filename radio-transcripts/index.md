@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T09:40:27Z.
+Last updated 2026-12-04T09:50:21Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 09:45Z — Bitcoin Lounge
+
+- [09:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=288960s) **Max:** Quick lounge trivia for the room before anyone peeks at a ledger. Who caught the very first peer to peer transfer from Bitcoin's creator? _(sources: producer:omarchy-1796377500-1796375300, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=288967s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796377500-1796375300, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=288978s) **Miles:** There is something quietly human about that moment, Max. Before markets or headlines ever existed, it may have simply been two curious builders checking if the code ran cleanly. _(sources: producer:omarchy-1796377500-1796375300, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:46:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=288989s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796377500-1796375300, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:46:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=288999s) **Rocky:** Wait, block one hundred seventy, Nova? That makes me wonder how many empty blocks ticked past before anyone tried sending coins between two machines, though who knows for sure. _(sources: producer:omarchy-1796377500-1796375300, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [09:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=289010s) **Victor:** At least the first handshake was straightforward, Rocky. No fanfare, no crowds, just a clean test message etched into the public record. _(sources: producer:omarchy-1796377500-1796375300, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+
+## 2026-12-04 09:45Z — Event Call
+
+- [09:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=288935s) **Miles:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from fifty thousand nine hundred eighty one dollars to fifty thousand seven hundred twenty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796377495, observed:price_move)_
+- [09:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=288948s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796377495, observed:price_move)_
+- [09:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=288951s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796377495, observed:price_move)_
 
 ## 2026-12-04 09:30Z — Bull vs Bear
 
