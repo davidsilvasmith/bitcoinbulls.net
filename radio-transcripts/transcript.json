@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T03:20:54Z",
+ "generated": "2026-12-04T03:30:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -27298,6 +27298,68 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=265587s"
+  },
+  {
+   "ts": "2026-12-04T03:24:31Z",
+   "segment_id": "20261204T032425Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from fifty two thousand ninety six dollars to fifty two thousand three hundred sixty two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796354665",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266097s"
+  },
+  {
+   "ts": "2026-12-04T03:24:42Z",
+   "segment_id": "20261204T032425Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796354665",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266108s"
+  },
+  {
+   "ts": "2026-12-04T03:24:46Z",
+   "segment_id": "20261204T032425Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796354665",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266112s"
+  },
+  {
+   "ts": "2026-12-04T03:30:13Z",
+   "segment_id": "20261204T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Most currencies let policymakers print more bills whenever budgets get tight. What changes in an economy when nobody gets a lever to raise the ceiling?",
+   "source_ids": [
+    "producer:omarchy-1796355000-1796353682",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266439s"
+  },
+  {
+   "ts": "2026-12-04T03:30:22Z",
+   "segment_id": "20261204T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796355000-1796353682",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266448s"
   }
  ]
 }
