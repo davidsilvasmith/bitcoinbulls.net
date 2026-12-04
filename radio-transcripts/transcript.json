@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T23:20:33Z",
+ "generated": "2026-12-04T23:30:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -34975,6 +34975,55 @@
     "gdelt:weblegacy-ngram:20261204230100:328"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337624s"
+  },
+  {
+   "ts": "2026-12-04T23:26:56Z",
+   "segment_id": "20261204T232649Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up two point eight percent in the last five minutes, from forty two thousand nine hundred ninety four dollars to forty four thousand two hundred nineteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796426808",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338242s"
+  },
+  {
+   "ts": "2026-12-04T23:27:06Z",
+   "segment_id": "20261204T232649Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796426808",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338252s"
+  },
+  {
+   "ts": "2026-12-04T23:27:11Z",
+   "segment_id": "20261204T232649Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796426808",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338257s"
+  },
+  {
+   "ts": "2026-12-04T23:30:16Z",
+   "segment_id": "20261204T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "If you upgrade the plumbing inside a house without touching the front porch, would anyone notice? Bitcoin seems to evolve much the same way.",
+   "source_ids": [
+    "producer:omarchy-1796427000-1796425695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338442s"
   }
  ]
 }
