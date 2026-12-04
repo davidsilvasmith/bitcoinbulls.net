@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T22:30:10Z.
+Last updated 2026-12-04T22:50:58Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 22:45Z — Bitcoin Lounge
+
+- [22:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335737s) **Miles:** Nova, when a brand new digital ledger starts running, how do you even test whether value can travel from one machine to another? _(sources: producer:omarchy-1796424300-1796422091, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335746s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796424300-1796422091, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335754s) **Miles:** And can anyone still verify that handshake today, Nova, or did it vanish into old computer logs? _(sources: producer:omarchy-1796424300-1796422091, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335761s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796424300-1796422091, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335772s) **Victor:** Leaving a public receipt like that might explain why engineers took it seriously, Miles. A second pair of eyes could prove the code worked outside one laptop. _(sources: producer:omarchy-1796424300-1796422091, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335782s) **Rocky:** Two keyboards, one tiny test, Victor, and the whole experiment actually shook hands. _(sources: producer:omarchy-1796424300-1796422091, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-04 22:26Z — Event Call
 

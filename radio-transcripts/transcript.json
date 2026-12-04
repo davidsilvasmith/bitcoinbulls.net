@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T22:30:10Z",
+ "generated": "2026-12-04T22:50:58Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -34636,6 +34636,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=334659s"
+  },
+  {
+   "ts": "2026-12-04T22:45:11Z",
+   "segment_id": "20261204T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Nova, when a brand new digital ledger starts running, how do you even test whether value can travel from one machine to another?",
+   "source_ids": [
+    "producer:omarchy-1796424300-1796422091",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335737s"
+  },
+  {
+   "ts": "2026-12-04T22:45:20Z",
+   "segment_id": "20261204T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796424300-1796422091",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335746s"
+  },
+  {
+   "ts": "2026-12-04T22:45:28Z",
+   "segment_id": "20261204T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And can anyone still verify that handshake today, Nova, or did it vanish into old computer logs?",
+   "source_ids": [
+    "producer:omarchy-1796424300-1796422091",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335754s"
+  },
+  {
+   "ts": "2026-12-04T22:45:35Z",
+   "segment_id": "20261204T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796424300-1796422091",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335761s"
+  },
+  {
+   "ts": "2026-12-04T22:45:46Z",
+   "segment_id": "20261204T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Leaving a public receipt like that might explain why engineers took it seriously, Miles. A second pair of eyes could prove the code worked outside one laptop.",
+   "source_ids": [
+    "producer:omarchy-1796424300-1796422091",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335772s"
+  },
+  {
+   "ts": "2026-12-04T22:45:56Z",
+   "segment_id": "20261204T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Two keyboards, one tiny test, Victor, and the whole experiment actually shook hands.",
+   "source_ids": [
+    "producer:omarchy-1796424300-1796422091",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=335782s"
   }
  ]
 }
