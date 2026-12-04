@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T07:20:45Z",
+ "generated": "2026-12-04T07:30:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28799,6 +28799,81 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=279995s"
+  },
+  {
+   "ts": "2026-12-04T07:26:49Z",
+   "segment_id": "20261204T072641Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from fifty one thousand thirteen dollars to fifty one thousand two hundred eighty two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796369200",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280635s"
+  },
+  {
+   "ts": "2026-12-04T07:27:01Z",
+   "segment_id": "20261204T072641Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796369200",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280647s"
+  },
+  {
+   "ts": "2026-12-04T07:27:05Z",
+   "segment_id": "20261204T072641Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796369200",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280651s"
+  },
+  {
+   "ts": "2026-12-04T07:30:12Z",
+   "segment_id": "20261204T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Most tickets, miles, or loyalty points seem to multiply whenever someone needs a fresh batch. What happens when a digital currency puts a hard wall at the top of its issuance?",
+   "source_ids": [
+    "producer:omarchy-1796369400-1796368091",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280838s"
+  },
+  {
+   "ts": "2026-12-04T07:30:22Z",
+   "segment_id": "20261204T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796369400-1796368091",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280848s"
+  },
+  {
+   "ts": "2026-12-04T07:30:36Z",
+   "segment_id": "20261204T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That cap gives skeptics and fans alike a rare fixed yardstick, Rocky. Still, a rigid ceiling might raise tough questions later if fewer new coins leave network security leaning heavily on user fees.",
+   "source_ids": [
+    "producer:omarchy-1796369400-1796368091",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280862s"
   }
  ]
 }

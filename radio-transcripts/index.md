@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T07:20:45Z.
+Last updated 2026-12-04T07:30:49Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 07:30Z — Bull vs Bear
+
+- [07:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280838s) **Rocky:** Most tickets, miles, or loyalty points seem to multiply whenever someone needs a fresh batch. What happens when a digital currency puts a hard wall at the top of its issuance? _(sources: producer:omarchy-1796369400-1796368091, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280848s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796369400-1796368091, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280862s) **Victor:** That cap gives skeptics and fans alike a rare fixed yardstick, Rocky. Still, a rigid ceiling might raise tough questions later if fewer new coins leave network security leaning heavily on user fees. _(sources: producer:omarchy-1796369400-1796368091, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+
+## 2026-12-04 07:26Z — Event Call
+
+- [07:26:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280635s) **Miles:** Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from fifty one thousand thirteen dollars to fifty one thousand two hundred eighty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796369200, observed:price_move)_
+- [07:27:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280647s) **Rocky:** Buys are forty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796369200, observed:price_move)_
+- [07:27:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280651s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796369200, observed:price_move)_
 
 ## 2026-12-04 07:15Z — Beyond the Price
 
