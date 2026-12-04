@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T09:01:00Z",
+ "generated": "2026-12-04T09:10:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -29285,6 +29285,28 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796374800"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=286276s"
+  },
+  {
+   "ts": "2026-12-04T09:01:07Z",
+   "segment_id": "20261204T090000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is forty nine thousand forty seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796374800"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=286293s"
+  },
+  {
+   "ts": "2026-12-04T09:01:17Z",
+   "segment_id": "20261204T090000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "We'll be back at the next quarter hour.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796374800"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=286303s"
   }
  ]
 }
