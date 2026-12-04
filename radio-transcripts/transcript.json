@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T09:20:35Z",
+ "generated": "2026-12-04T09:30:24Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -29332,6 +29332,18 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=287140s"
+  },
+  {
+   "ts": "2026-12-04T09:30:17Z",
+   "segment_id": "20261204T092959Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from fifty one thousand one hundred two dollars to fifty thousand eight hundred thirty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796376599",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=288043s"
   }
  ]
 }
