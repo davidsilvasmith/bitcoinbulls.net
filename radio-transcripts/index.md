@@ -8,13 +8,31 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T08:10:41Z.
+Last updated 2026-12-04T08:41:03Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 08:36Z — Event Call
+
+- [08:36:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=284801s) **Miles:** Alert from the desk. The price has jumped, up two point two percent in the last five minutes, from fifty thousand one hundred fifteen dollars to fifty one thousand two hundred five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796373362, observed:price_move)_
+- [08:36:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=284812s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796373362, observed:price_move)_
+- [08:36:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=284816s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796373362, observed:price_move)_
+
+## 2026-12-04 08:30Z — Bull vs Bear
+
+- [08:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=284439s) **Victor:** Most financial rulebooks fill filing cabinets before anyone trusts them. Why did a short sketch posted to strangers spark years of debate? _(sources: producer:omarchy-1796373000-1796371684, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
+## 2026-12-04 08:26Z — Event Call
+
+- [08:26:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=284237s) **Miles:** Alert from the desk. The price has dropped, down zero point six three percent in the last five minutes, from fifty thousand four hundred forty six dollars to fifty thousand one hundred thirty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796372800, observed:price_move)_
+
+## 2026-12-04 08:15Z — Beyond the Price
+
+- [08:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=283554s) **Max:** Picture renovating a busy train station without ever pausing a single train. How did Bitcoin pull off major rule changes while the network kept running? _(sources: producer:omarchy-1796372100-1796371684, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-04 08:04Z — Event Call
 
