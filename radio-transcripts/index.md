@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T04:30:29Z.
+Last updated 2026-12-04T04:40:49Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,10 @@ Last updated 2026-12-04T04:30:29Z.
 
 - [04:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270039s) **Victor:** Big financial ideas usually arrive wrapped in thick binders and press tours. How much attention can a short technical note sent to a niche online group really earn? _(sources: producer:omarchy-1796358600-1796357291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [04:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270049s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796358600-1796357291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270063s) **Rocky:** Dropping a quiet manifesto on Halloween sounds almost theatrical, Victor. Perhaps putting the design straight in front of engineers invited tougher testing right away. _(sources: producer:omarchy-1796358600-1796357291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270072s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796358600-1796357291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270082s) **Miles:** Maybe that small room of skeptics was the real proving ground, Rocky. Yet a brief paper alone could leave plenty of practical edges for later builders to sort out. _(sources: producer:omarchy-1796358600-1796357291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270091s) **Max:** From an inbox thread to an ongoing debate, Miles. Either way, that autumn post certainly gave cryptographers plenty to read. _(sources: producer:omarchy-1796358600-1796357291, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-04 04:25Z — Event Call
 

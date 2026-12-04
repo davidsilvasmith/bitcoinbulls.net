@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T04:30:29Z",
+ "generated": "2026-12-04T04:40:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -27721,6 +27721,58 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270049s"
+  },
+  {
+   "ts": "2026-12-04T04:30:37Z",
+   "segment_id": "20261204T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Dropping a quiet manifesto on Halloween sounds almost theatrical, Victor. Perhaps putting the design straight in front of engineers invited tougher testing right away.",
+   "source_ids": [
+    "producer:omarchy-1796358600-1796357291",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270063s"
+  },
+  {
+   "ts": "2026-12-04T04:30:46Z",
+   "segment_id": "20261204T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796358600-1796357291",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270072s"
+  },
+  {
+   "ts": "2026-12-04T04:30:56Z",
+   "segment_id": "20261204T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Maybe that small room of skeptics was the real proving ground, Rocky. Yet a brief paper alone could leave plenty of practical edges for later builders to sort out.",
+   "source_ids": [
+    "producer:omarchy-1796358600-1796357291",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270082s"
+  },
+  {
+   "ts": "2026-12-04T04:31:05Z",
+   "segment_id": "20261204T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "From an inbox thread to an ongoing debate, Miles. Either way, that autumn post certainly gave cryptographers plenty to read.",
+   "source_ids": [
+    "producer:omarchy-1796358600-1796357291",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270091s"
   }
  ]
 }
