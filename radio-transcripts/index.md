@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T14:00:19Z.
+Last updated 2026-12-04T14:10:27Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,9 @@ Last updated 2026-12-04T14:00:19Z.
 ## 2026-12-04 14:00Z — Market Pulse
 
 - [14:00:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=304235s) **Max:** Where does the live board stand before we head back to the tracks, Rocky? _(sources: producer:omarchy-1796392800-1796389683, market.change, market.price)_
+- [14:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=304249s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty one thousand eight hundred twenty four dollars. _(sources: producer:omarchy-1796392800-1796389683, market.change, market.price)_
+- [14:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=304260s) **Victor:** And across the displayed window the rate is down zero point one two percent as of this moment. _(sources: producer:omarchy-1796392800-1796389683, market.change, market.price)_
+- [14:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=304268s) **Miles:** Quick snapshot logged, nothing more to unpack right now. Let us let the music roll again. _(sources: producer:omarchy-1796392800-1796389683, market.change, market.price)_
 
 ## 2026-12-04 13:58Z — Event Call
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T14:00:19Z",
+ "generated": "2026-12-04T14:10:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -31126,6 +31126,45 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=304235s"
+  },
+  {
+   "ts": "2026-12-04T14:00:23Z",
+   "segment_id": "20261204T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about fifty one thousand eight hundred twenty four dollars.",
+   "source_ids": [
+    "producer:omarchy-1796392800-1796389683",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=304249s"
+  },
+  {
+   "ts": "2026-12-04T14:00:34Z",
+   "segment_id": "20261204T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "And across the displayed window the rate is down zero point one two percent as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796392800-1796389683",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=304260s"
+  },
+  {
+   "ts": "2026-12-04T14:00:42Z",
+   "segment_id": "20261204T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Quick snapshot logged, nothing more to unpack right now. Let us let the music roll again.",
+   "source_ids": [
+    "producer:omarchy-1796392800-1796389683",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=304268s"
   }
  ]
 }
