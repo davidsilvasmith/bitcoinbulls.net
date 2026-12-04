@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T17:20:19Z",
+ "generated": "2026-12-04T17:30:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -32422,6 +32422,32 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316007s"
+  },
+  {
+   "ts": "2026-12-04T17:30:19Z",
+   "segment_id": "20261204T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Why do veteran holders get so protective whenever someone leaves coins sitting on a third party platform? Usually, a cautious habit like that grows straight out of a painful early chapter.",
+   "source_ids": [
+    "producer:omarchy-1796405400-1796404099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316845s"
+  },
+  {
+   "ts": "2026-12-04T17:30:30Z",
+   "segment_id": "20261204T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796405400-1796404099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316856s"
   }
  ]
 }
