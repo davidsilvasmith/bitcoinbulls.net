@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T23:40:28Z",
+ "generated": "2026-12-04T23:50:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -35102,6 +35102,97 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=338512s"
+  },
+  {
+   "ts": "2026-12-04T23:45:14Z",
+   "segment_id": "20261204T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "When a town shares a mountain spring, folks often argue over how fast to draw the water. What happens if a rulebook fixes that pace ahead of time?",
+   "source_ids": [
+    "producer:omarchy-1796427900-1796425695",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=339340s"
+  },
+  {
+   "ts": "2026-12-04T23:45:25Z",
+   "segment_id": "20261204T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796427900-1796425695",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=339351s"
+  },
+  {
+   "ts": "2026-12-04T23:45:36Z",
+   "segment_id": "20261204T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That is a serious slowdown built right into the clockwork, Nova. Where did the block reward begin, and where did the latest cut land?",
+   "source_ids": [
+    "producer:omarchy-1796427900-1796425695",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=339362s"
+  },
+  {
+   "ts": "2026-12-04T23:45:45Z",
+   "segment_id": "20261204T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796427900-1796425695",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=339371s"
+  },
+  {
+   "ts": "2026-12-04T23:45:54Z",
+   "segment_id": "20261204T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "That steep taper is arithmetic you can mark on a calendar, Rocky. It might keep new supply predictable, even if it tests miner margins.",
+   "source_ids": [
+    "producer:omarchy-1796427900-1796425695",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=339380s"
+  },
+  {
+   "ts": "2026-12-04T23:46:06Z",
+   "segment_id": "20261204T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Maybe that restraint is the whole point, Victor. Nobody gets to vote for extra coins when times feel tight, which could enforce patience.",
+   "source_ids": [
+    "producer:omarchy-1796427900-1796425695",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=339392s"
+  },
+  {
+   "ts": "2026-12-04T23:46:15Z",
+   "segment_id": "20261204T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A schedule that never negotiates, Miles. Simple on paper, demanding in practice, and always worth watching.",
+   "source_ids": [
+    "producer:omarchy-1796427900-1796425695",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=339401s"
   }
  ]
 }
