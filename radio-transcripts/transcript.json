@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T10:10:22Z",
+ "generated": "2026-12-04T10:21:05Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -29651,6 +29651,120 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796378399"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=289897s"
+  },
+  {
+   "ts": "2026-12-04T10:13:19Z",
+   "segment_id": "20261204T101314Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at fifty thousand three hundred twenty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796379194",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290625s"
+  },
+  {
+   "ts": "2026-12-04T10:13:25Z",
+   "segment_id": "20261204T101314Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796379194",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290631s"
+  },
+  {
+   "ts": "2026-12-04T10:13:29Z",
+   "segment_id": "20261204T101314Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796379194",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290635s"
+  },
+  {
+   "ts": "2026-12-04T10:15:11Z",
+   "segment_id": "20261204T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Ever feel like you are standing outside a packed venue holding a ticket that might not get scanned right away? What actually happens to a bitcoin transfer before it gets settled?",
+   "source_ids": [
+    "producer:omarchy-1796379300-1796378900",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290737s"
+  },
+  {
+   "ts": "2026-12-04T10:15:22Z",
+   "segment_id": "20261204T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796379300-1796378900",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290748s"
+  },
+  {
+   "ts": "2026-12-04T10:15:33Z",
+   "segment_id": "20261204T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "So everyone sits in the same lobby together, Nova? When space inside the next block gets tight, how do miners pick who walks through the door first?",
+   "source_ids": [
+    "producer:omarchy-1796379300-1796378900",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290759s"
+  },
+  {
+   "ts": "2026-12-04T10:15:42Z",
+   "segment_id": "20261204T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796379300-1796378900",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290768s"
+  },
+  {
+   "ts": "2026-12-04T10:15:52Z",
+   "segment_id": "20261204T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Notice it is priced by footprint, not by how big your errand feels to you, Victor. A modest transfer might wait behind an urgent one if someone bids more for the same seat.",
+   "source_ids": [
+    "producer:omarchy-1796379300-1796378900",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290778s"
+  },
+  {
+   "ts": "2026-12-04T10:16:03Z",
+   "segment_id": "20261204T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Sometimes patience looks like the cheaper ticket, and sometimes speed is what people seem willing to pay for. Clean auction either way.",
+   "source_ids": [
+    "producer:omarchy-1796379300-1796378900",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=290789s"
   }
  ]
 }
