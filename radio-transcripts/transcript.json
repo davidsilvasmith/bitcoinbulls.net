@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T02:20:42Z",
+ "generated": "2026-12-04T02:31:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -26901,6 +26901,71 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261968s"
+  },
+  {
+   "ts": "2026-12-04T02:30:12Z",
+   "segment_id": "20261204T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Imagine trading an untried digital token for dinner when almost nobody accepts it yet. Would you call that bold pioneering or an impulse craving?",
+   "source_ids": [
+    "producer:omarchy-1796351400-1796350091",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262838s"
+  },
+  {
+   "ts": "2026-12-04T02:30:22Z",
+   "segment_id": "20261204T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796351400-1796350091",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262848s"
+  },
+  {
+   "ts": "2026-12-04T02:30:33Z",
+   "segment_id": "20261204T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Ten thousand units for two pies seems wildly lopsided in hindsight, Rocky. Yet perhaps early experiments always look absurd before anyone knows what a unit might eventually mean.",
+   "source_ids": [
+    "producer:omarchy-1796351400-1796350091",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262859s"
+  },
+  {
+   "ts": "2026-12-04T02:30:46Z",
+   "segment_id": "20261204T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796351400-1796350091",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262872s"
+  },
+  {
+   "ts": "2026-12-04T02:30:55Z",
+   "segment_id": "20261204T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Maybe a shared meal turned abstract code into something concrete, Victor. Without someone willing to test a real swap, an idea might stay trapped on chalkboards forever.",
+   "source_ids": [
+    "producer:omarchy-1796351400-1796350091",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262881s"
   }
  ]
 }

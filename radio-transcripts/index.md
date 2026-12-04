@@ -8,8 +8,16 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T02:20:42Z.
+Last updated 2026-12-04T02:31:01Z.
 
+
+## 2026-12-04 02:30Z — Bull vs Bear
+
+- [02:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262838s) **Rocky:** Imagine trading an untried digital token for dinner when almost nobody accepts it yet. Would you call that bold pioneering or an impulse craving? _(sources: producer:omarchy-1796351400-1796350091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [02:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262848s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796351400-1796350091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [02:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262859s) **Victor:** Ten thousand units for two pies seems wildly lopsided in hindsight, Rocky. Yet perhaps early experiments always look absurd before anyone knows what a unit might eventually mean. _(sources: producer:omarchy-1796351400-1796350091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [02:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262872s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796351400-1796350091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [02:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262881s) **Miles:** Maybe a shared meal turned abstract code into something concrete, Victor. Without someone willing to test a real swap, an idea might stay trapped on chalkboards forever. _(sources: producer:omarchy-1796351400-1796350091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-04 02:15Z — Event Call
 
