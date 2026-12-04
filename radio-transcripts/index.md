@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T17:50:56Z.
+Last updated 2026-12-04T18:01:01Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 18:00Z — Market Pulse
+
+- [18:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=318645s) **Max:** Before we head back into the playlist, Rocky and Victor, where does the live chart sit right as of this moment? Give us just the headline pulse from the desk. _(sources: producer:omarchy-1796407200-1796404099, market.change, market.price)_
+- [18:00:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=318657s) **Rocky:** Bitcoin on our chart is trading at about fifty thousand four hundred twenty three dollars as of this moment. _(sources: producer:omarchy-1796407200-1796404099, market.change, market.price)_
+- [18:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=318666s) **Victor:** Across the displayed window the rate is down one point seven five percent as of this moment. _(sources: producer:omarchy-1796407200-1796404099, market.change, market.price)_
+- [18:00:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=318675s) **Max:** Crisp snapshot from the desk, thank you both. Stay right here with us as we roll back into the music. _(sources: producer:omarchy-1796407200-1796404099, market.change, market.price)_
 
 ## 2026-12-04 17:48Z — Event Call
 

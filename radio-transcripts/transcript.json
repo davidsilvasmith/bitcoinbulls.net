@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T17:50:56Z",
+ "generated": "2026-12-04T18:01:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -32650,6 +32650,58 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317940s"
+  },
+  {
+   "ts": "2026-12-04T18:00:19Z",
+   "segment_id": "20261204T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before we head back into the playlist, Rocky and Victor, where does the live chart sit right as of this moment? Give us just the headline pulse from the desk.",
+   "source_ids": [
+    "producer:omarchy-1796407200-1796404099",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=318645s"
+  },
+  {
+   "ts": "2026-12-04T18:00:31Z",
+   "segment_id": "20261204T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Bitcoin on our chart is trading at about fifty thousand four hundred twenty three dollars as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796407200-1796404099",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=318657s"
+  },
+  {
+   "ts": "2026-12-04T18:00:40Z",
+   "segment_id": "20261204T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is down one point seven five percent as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796407200-1796404099",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=318666s"
+  },
+  {
+   "ts": "2026-12-04T18:00:49Z",
+   "segment_id": "20261204T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Crisp snapshot from the desk, thank you both. Stay right here with us as we roll back into the music.",
+   "source_ids": [
+    "producer:omarchy-1796407200-1796404099",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=318675s"
   }
  ]
 }
