@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T06:30:57Z",
+ "generated": "2026-12-04T06:41:02Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28496,6 +28496,104 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277277s"
+  },
+  {
+   "ts": "2026-12-04T06:31:04Z",
+   "segment_id": "20261204T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "And that may be why the story endures, Victor. Before anyone could debate long term worth, somebody seemingly had to prove a digital ledger could actually buy lunch.",
+   "source_ids": [
+    "producer:omarchy-1796365800-1796364491",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277290s"
+  },
+  {
+   "ts": "2026-12-04T06:31:15Z",
+   "segment_id": "20261204T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A legendary dinner tab, Miles, though without that first delivery the whole idea might have stayed purely on paper.",
+   "source_ids": [
+    "producer:omarchy-1796365800-1796364491",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277301s"
+  },
+  {
+   "ts": "2026-12-04T06:34:34Z",
+   "segment_id": "20261204T063424Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from fifty one thousand eight hundred twenty six dollars to fifty two thousand one hundred dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796366064",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277500s"
+  },
+  {
+   "ts": "2026-12-04T06:34:47Z",
+   "segment_id": "20261204T063424Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796366064",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277513s"
+  },
+  {
+   "ts": "2026-12-04T06:34:50Z",
+   "segment_id": "20261204T063424Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796366064",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277516s"
+  },
+  {
+   "ts": "2026-12-04T06:39:36Z",
+   "segment_id": "20261204T063924Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point seven six percent in the last five minutes, from fifty two thousand seventy four dollars to fifty two thousand four hundred sixty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796366364",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277802s"
+  },
+  {
+   "ts": "2026-12-04T06:39:48Z",
+   "segment_id": "20261204T063924Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796366364",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277814s"
+  },
+  {
+   "ts": "2026-12-04T06:39:54Z",
+   "segment_id": "20261204T063924Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796366364",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277820s"
   }
  ]
 }

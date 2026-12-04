@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T06:30:57Z.
+Last updated 2026-12-04T06:41:02Z.
 
 ## Sources and Credits
 
@@ -16,12 +16,26 @@ Last updated 2026-12-04T06:30:57Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-04 06:39Z — Event Call
+
+- [06:39:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277802s) **Miles:** Alert from the desk. The price has jumped, up zero point seven six percent in the last five minutes, from fifty two thousand seventy four dollars to fifty two thousand four hundred sixty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796366364, observed:price_move)_
+- [06:39:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277814s) **Rocky:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796366364, observed:price_move)_
+- [06:39:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277820s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796366364, observed:price_move)_
+
+## 2026-12-04 06:34Z — Event Call
+
+- [06:34:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277500s) **Miles:** Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from fifty one thousand eight hundred twenty six dollars to fifty two thousand one hundred dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796366064, observed:price_move)_
+- [06:34:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277513s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796366064, observed:price_move)_
+- [06:34:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277516s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796366064, observed:price_move)_
+
 ## 2026-12-04 06:30Z — Bull vs Bear
 
 - [06:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277241s) **Rocky:** People argue all day about what makes digital money real, yet sometimes all it takes is a dinner delivery. What actually happened during that famous early pizza order? _(sources: producer:omarchy-1796365800-1796364491, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [06:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277252s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796365800-1796364491, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [06:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277265s) **Victor:** Ten thousand coins for two pies sounds wild in hindsight, Rocky. Back then, though, someone might have treated those coins like experimental play money rather than a fortune. _(sources: producer:omarchy-1796365800-1796364491, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [06:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277277s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796365800-1796364491, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [06:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277290s) **Miles:** And that may be why the story endures, Victor. Before anyone could debate long term worth, somebody seemingly had to prove a digital ledger could actually buy lunch. _(sources: producer:omarchy-1796365800-1796364491, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [06:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=277301s) **Max:** A legendary dinner tab, Miles, though without that first delivery the whole idea might have stayed purely on paper. _(sources: producer:omarchy-1796365800-1796364491, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-04 06:15Z — Event Call
 
