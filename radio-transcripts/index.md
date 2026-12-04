@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T17:40:54Z.
+Last updated 2026-12-04T17:50:56Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 17:48Z — Event Call
+
+- [17:48:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317931s) **Max:** The price just touched the bottom of the chart window at fifty thousand two hundred seventy two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796406500, observed:window_low)_
+- [17:48:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317936s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796406500, observed:window_low)_
+- [17:48:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317940s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796406500, observed:window_low)_
+
+## 2026-12-04 17:45Z — Bitcoin Lounge
+
+- [17:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317740s) **Victor:** If you were launching a brand new monetary network from scratch, why on earth would you tuck a morning newspaper clipping inside the very first entry? Was it pure commentary, or a clever calendar stamp? _(sources: producer:omarchy-1796406300-1796404099, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317752s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796406300-1796404099, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317765s) **Miles:** A winter launch in two thousand nine carries a lot of atmosphere on its own, Victor. Slipping a dated message into that opening block might have been a quiet way to anchor the moment in real world history. _(sources: producer:omarchy-1796406300-1796404099, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317778s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796406300-1796404099, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317792s) **Rocky:** Whoa, quoting a bank bailout headline right at the starting line is bold, Miles! Maybe the creator wanted a sharp contrast with traditional finance, or perhaps it simply proved the block could not have been minted months earlier. _(sources: producer:omarchy-1796406300-1796404099, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [17:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317804s) **Max:** A bit of protest and a bit of proof, Rocky. Either way, that single newspaper line turned into the most famous footnote in the ledger. _(sources: producer:omarchy-1796406300-1796404099, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-04 17:38Z — Event Call
 

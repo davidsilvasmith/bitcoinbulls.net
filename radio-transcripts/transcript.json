@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T17:40:54Z",
+ "generated": "2026-12-04T17:50:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -32536,6 +32536,120 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317359s"
+  },
+  {
+   "ts": "2026-12-04T17:45:14Z",
+   "segment_id": "20261204T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "If you were launching a brand new monetary network from scratch, why on earth would you tuck a morning newspaper clipping inside the very first entry? Was it pure commentary, or a clever calendar stamp?",
+   "source_ids": [
+    "producer:omarchy-1796406300-1796404099",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317740s"
+  },
+  {
+   "ts": "2026-12-04T17:45:26Z",
+   "segment_id": "20261204T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796406300-1796404099",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317752s"
+  },
+  {
+   "ts": "2026-12-04T17:45:39Z",
+   "segment_id": "20261204T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A winter launch in two thousand nine carries a lot of atmosphere on its own, Victor. Slipping a dated message into that opening block might have been a quiet way to anchor the moment in real world history.",
+   "source_ids": [
+    "producer:omarchy-1796406300-1796404099",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317765s"
+  },
+  {
+   "ts": "2026-12-04T17:45:52Z",
+   "segment_id": "20261204T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796406300-1796404099",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317778s"
+  },
+  {
+   "ts": "2026-12-04T17:46:06Z",
+   "segment_id": "20261204T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Whoa, quoting a bank bailout headline right at the starting line is bold, Miles! Maybe the creator wanted a sharp contrast with traditional finance, or perhaps it simply proved the block could not have been minted months earlier.",
+   "source_ids": [
+    "producer:omarchy-1796406300-1796404099",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317792s"
+  },
+  {
+   "ts": "2026-12-04T17:46:18Z",
+   "segment_id": "20261204T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A bit of protest and a bit of proof, Rocky. Either way, that single newspaper line turned into the most famous footnote in the ledger.",
+   "source_ids": [
+    "producer:omarchy-1796406300-1796404099",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317804s"
+  },
+  {
+   "ts": "2026-12-04T17:48:25Z",
+   "segment_id": "20261204T174821Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty thousand two hundred seventy two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796406500",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317931s"
+  },
+  {
+   "ts": "2026-12-04T17:48:30Z",
+   "segment_id": "20261204T174821Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796406500",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317936s"
+  },
+  {
+   "ts": "2026-12-04T17:48:34Z",
+   "segment_id": "20261204T174821Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796406500",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317940s"
   }
  ]
 }
