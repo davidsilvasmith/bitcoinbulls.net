@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T13:30:25Z",
+ "generated": "2026-12-04T13:40:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -30875,6 +30875,117 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302187s"
+  },
+  {
+   "ts": "2026-12-04T13:30:27Z",
+   "segment_id": "20261204T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Imagine trying to remodel a busy train station without stopping a single train. How does a decentralized network ever change how coins get spent?",
+   "source_ids": [
+    "producer:omarchy-1796391000-1796389683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302453s"
+  },
+  {
+   "ts": "2026-12-04T13:30:37Z",
+   "segment_id": "20261204T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796391000-1796389683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302463s"
+  },
+  {
+   "ts": "2026-12-04T13:30:49Z",
+   "segment_id": "20261204T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, that sounds less like a sudden overhaul and more like swapping tracks overnight, Nova. Could that slow pace be why everyday users barely noticed the shift?",
+   "source_ids": [
+    "producer:omarchy-1796391000-1796389683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302475s"
+  },
+  {
+   "ts": "2026-12-04T13:31:00Z",
+   "segment_id": "20261204T133049Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up one percent in the last five minutes, from fifty one thousand eight hundred dollars to fifty two thousand three hundred forty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796391048",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302486s"
+  },
+  {
+   "ts": "2026-12-04T13:31:10Z",
+   "segment_id": "20261204T133049Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796391048",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302496s"
+  },
+  {
+   "ts": "2026-12-04T13:31:15Z",
+   "segment_id": "20261204T133049Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796391048",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302501s"
+  },
+  {
+   "ts": "2026-12-04T13:36:12Z",
+   "segment_id": "20261204T133602Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point six one percent in the last five minutes, from fifty two thousand four hundred five dollars to fifty two thousand eighty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796391361",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302798s"
+  },
+  {
+   "ts": "2026-12-04T13:36:21Z",
+   "segment_id": "20261204T133602Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796391361",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302807s"
+  },
+  {
+   "ts": "2026-12-04T13:36:25Z",
+   "segment_id": "20261204T133602Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796391361",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=302811s"
   }
  ]
 }
