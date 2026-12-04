@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T12:40:38Z",
+ "generated": "2026-12-04T12:50:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -30579,6 +30579,109 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298912s"
+  },
+  {
+   "ts": "2026-12-04T12:45:20Z",
+   "segment_id": "20261204T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Imagine a purely fictional conversation inside an imaginary bowling alley on a rainy evening. Why does Rocky look puzzled staring at a scoreboard priced in tiny fractions?",
+   "source_ids": [
+    "producer:omarchy-1796388300-1796386088",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299746s"
+  },
+  {
+   "ts": "2026-12-04T12:45:35Z",
+   "segment_id": "20261204T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Miles, if someone sees a price tag for one whole coin, they might think they missed the boat. Can you even split a single bitcoin into smaller pieces?",
+   "source_ids": [
+    "producer:omarchy-1796388300-1796386088",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299761s"
+  },
+  {
+   "ts": "2026-12-04T12:45:45Z",
+   "segment_id": "20261204T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796388300-1796386088",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299771s"
+  },
+  {
+   "ts": "2026-12-04T12:45:57Z",
+   "segment_id": "20261204T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In this little scene, counting in satoshis may feel friendlier than reading a row of leading zeros. Still, decimal habits could take time for folks used to dollars and cents.",
+   "source_ids": [
+    "producer:omarchy-1796388300-1796386088",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299783s"
+  },
+  {
+   "ts": "2026-12-04T12:46:09Z",
+   "segment_id": "20261204T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Splitting a single coin that finely is wild to picture. Wait, where did the name satoshi even come from?",
+   "source_ids": [
+    "producer:omarchy-1796388300-1796386088",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299795s"
+  },
+  {
+   "ts": "2026-12-04T12:46:15Z",
+   "segment_id": "20261204T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796388300-1796386088",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299801s"
+  },
+  {
+   "ts": "2026-12-04T12:46:23Z",
+   "segment_id": "20261204T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That settles our make believe bowling alley debate for the night. Whole coins sound grand, though tiny pieces may do the heavy lifting.",
+   "source_ids": [
+    "producer:omarchy-1796388300-1796386088",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299809s"
+  },
+  {
+   "ts": "2026-12-04T12:50:46Z",
+   "segment_id": "20261204T125036Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty two thousand three hundred nineteen dollars to fifty two thousand fifty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796388635",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=300072s"
   }
  ]
 }

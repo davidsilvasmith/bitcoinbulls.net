@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T12:40:38Z.
+Last updated 2026-12-04T12:50:54Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 12:50Z — Event Call
+
+- [12:50:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=300072s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty two thousand three hundred nineteen dollars to fifty two thousand fifty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796388635, observed:price_move)_
+
+## 2026-12-04 12:45Z — Bitcoin Lounge
+
+- [12:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299746s) **Miles:** Imagine a purely fictional conversation inside an imaginary bowling alley on a rainy evening. Why does Rocky look puzzled staring at a scoreboard priced in tiny fractions? _(sources: producer:omarchy-1796388300-1796386088, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299761s) **Rocky:** Miles, if someone sees a price tag for one whole coin, they might think they missed the boat. Can you even split a single bitcoin into smaller pieces? _(sources: producer:omarchy-1796388300-1796386088, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299771s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796388300-1796386088, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:45:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299783s) **Victor:** In this little scene, counting in satoshis may feel friendlier than reading a row of leading zeros. Still, decimal habits could take time for folks used to dollars and cents. _(sources: producer:omarchy-1796388300-1796386088, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299795s) **Rocky:** Splitting a single coin that finely is wild to picture. Wait, where did the name satoshi even come from? _(sources: producer:omarchy-1796388300-1796386088, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:46:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299801s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796388300-1796386088, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [12:46:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=299809s) **Max:** That settles our make believe bowling alley debate for the night. Whole coins sound grand, though tiny pieces may do the heavy lifting. _(sources: producer:omarchy-1796388300-1796386088, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-04 12:30Z — Bull vs Bear
 
