@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T22:10:42Z",
+ "generated": "2026-12-04T22:21:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -34486,6 +34486,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333535s"
+  },
+  {
+   "ts": "2026-12-04T22:13:39Z",
+   "segment_id": "20261204T221330Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point six eight percent in the last five minutes, from forty eight thousand six hundred twenty four dollars to forty eight thousand two hundred ninety two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796422410",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333845s"
+  },
+  {
+   "ts": "2026-12-04T22:13:49Z",
+   "segment_id": "20261204T221330Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796422410",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333855s"
+  },
+  {
+   "ts": "2026-12-04T22:13:54Z",
+   "segment_id": "20261204T221330Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796422410",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333860s"
+  },
+  {
+   "ts": "2026-12-04T22:15:14Z",
+   "segment_id": "20261204T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "If you hand your coat to a busy valet and lose the stub, whose problem is it when the closet locks? That custody riddle still hangs over digital money.",
+   "source_ids": [
+    "producer:omarchy-1796422500-1796422091",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333940s"
+  },
+  {
+   "ts": "2026-12-04T22:15:25Z",
+   "segment_id": "20261204T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796422500-1796422091",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333951s"
+  },
+  {
+   "ts": "2026-12-04T22:15:36Z",
+   "segment_id": "20261204T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Back then it felt easy to let someone else guard the vault, Victor. Maybe convenience always tempts folks until a single point of failure snaps.",
+   "source_ids": [
+    "producer:omarchy-1796422500-1796422091",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333962s"
+  },
+  {
+   "ts": "2026-12-04T22:15:44Z",
+   "segment_id": "20261204T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796422500-1796422091",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333970s"
+  },
+  {
+   "ts": "2026-12-04T22:15:53Z",
+   "segment_id": "20261204T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Holding your own keys shifts the risk rather than erasing it, Rocky. Still, direct custody might feel clearer than trusting a middleman you cannot audit.",
+   "source_ids": [
+    "producer:omarchy-1796422500-1796422091",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333979s"
+  },
+  {
+   "ts": "2026-12-04T22:16:02Z",
+   "segment_id": "20261204T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Shortcut at the door or padlock at home, Miles. Every keeper chooses which headache they would rather manage.",
+   "source_ids": [
+    "producer:omarchy-1796422500-1796422091",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333988s"
   }
  ]
 }

@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T22:10:42Z.
+Last updated 2026-12-04T22:21:09Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 22:15Z — Beyond the Price
+
+- [22:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333940s) **Victor:** If you hand your coat to a busy valet and lose the stub, whose problem is it when the closet locks? That custody riddle still hangs over digital money. _(sources: producer:omarchy-1796422500-1796422091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [22:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333951s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796422500-1796422091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [22:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333962s) **Rocky:** Back then it felt easy to let someone else guard the vault, Victor. Maybe convenience always tempts folks until a single point of failure snaps. _(sources: producer:omarchy-1796422500-1796422091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [22:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333970s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796422500-1796422091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [22:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333979s) **Miles:** Holding your own keys shifts the risk rather than erasing it, Rocky. Still, direct custody might feel clearer than trusting a middleman you cannot audit. _(sources: producer:omarchy-1796422500-1796422091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [22:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333988s) **Max:** Shortcut at the door or padlock at home, Miles. Every keeper chooses which headache they would rather manage. _(sources: producer:omarchy-1796422500-1796422091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+
+## 2026-12-04 22:13Z — Event Call
+
+- [22:13:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333845s) **Max:** Alert from the desk. The price has dropped, down zero point six eight percent in the last five minutes, from forty eight thousand six hundred twenty four dollars to forty eight thousand two hundred ninety two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796422410, observed:price_move)_
+- [22:13:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333855s) **Victor:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796422410, observed:price_move)_
+- [22:13:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=333860s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796422410, observed:price_move)_
 
 ## 2026-12-04 22:08Z — Event Call
 
