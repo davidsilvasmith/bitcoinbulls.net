@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T11:51:09Z.
+Last updated 2026-12-04T12:00:54Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 12:00Z — Market Pulse
+
+- [12:00:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297039s) **Max:** Want a quick read on where our live chart stands as of this moment? _(sources: producer:omarchy-1796385600-1796382482, market.change, market.price)_
+- [12:00:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297047s) **Rocky:** As of this moment, Bitcoin on our chart is trading at about fifty one thousand one hundred twenty one dollars. _(sources: producer:omarchy-1796385600-1796382482, market.change, market.price)_
+- [12:00:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297055s) **Victor:** Across the displayed window the rate is up zero point four two percent as of this moment. _(sources: producer:omarchy-1796385600-1796382482, market.change, market.price)_
+- [12:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=297063s) **Miles:** Just the headline numbers for now. Back to the music before we check in again. _(sources: producer:omarchy-1796385600-1796382482, market.change, market.price)_
 
 ## 2026-12-04 11:50Z — Event Call
 
