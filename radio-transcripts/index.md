@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T16:40:44Z.
+Last updated 2026-12-04T16:50:25Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 16:45Z — Bitcoin Lounge
+
+- [16:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=314143s) **Miles:** What follows is pure fiction, so imagine the five of us sitting in an imaginary quiet diner booth holding a thin stack of printed pages. How could a short technical note spark an entire monetary network? _(sources: producer:omarchy-1796402700-1796400486, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=314156s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796402700-1796400486, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=314167s) **Rocky:** Putting it out right in late October seems almost theatrical, Nova, though it might just be a coincidence of timing. Still, I wonder what early readers in our little story thought when they opened that file. _(sources: producer:omarchy-1796402700-1796400486, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=314178s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796402700-1796400486, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=314192s) **Victor:** A mailing list is a modest doorway, Rocky. Keeping the blueprint compact might have forced every sentence to carry real weight, though brevity alone probably left plenty of hard engineering details for later. _(sources: producer:omarchy-1796402700-1796400486, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:46:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=314205s) **Max:** Compact paper or not, Victor, our diner napkins are still blank by comparison. Quite a spark for one quiet note to a small circle of readers. _(sources: producer:omarchy-1796402700-1796400486, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
+## 2026-12-04 16:42Z — Event Call
+
+- [16:42:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313990s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from fifty thousand eight hundred twenty seven dollars to fifty thousand five hundred sixty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796402556, observed:price_move)_
+- [16:42:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=314001s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796402556, observed:price_move)_
+- [16:42:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=314005s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796402556, observed:price_move)_
 
 ## 2026-12-04 16:31Z — Event Call
 
