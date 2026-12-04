@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T05:10:50Z.
+Last updated 2026-12-04T05:20:18Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 05:15Z — Beyond the Price
+
+- [05:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=272739s) **Miles:** Imagine arriving at a busy train platform where seats are limited and passengers start bidding for the next departure. How does a bitcoin payment actually earn its place? _(sources: producer:omarchy-1796361300-1796360896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=272751s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796361300-1796360896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=272761s) **Rocky:** So that pool sounds like a lively waiting room rather than a strict first come line, Miles. Maybe people who are in a hurry try to signal urgency to get picked sooner. _(sources: producer:omarchy-1796361300-1796360896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=272770s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796361300-1796360896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=272782s) **Victor:** Notice it is fee per unit of space, Rocky, not just the total amount sent. A bulky transaction might need a bigger bid than a compact one, though patience could cost less. _(sources: producer:omarchy-1796361300-1796360896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:16:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=272795s) **Max:** Good point, Victor. Pay for the express boarding pass when you rush, or enjoy a quiet bench in the waiting room when time is on your side. _(sources: producer:omarchy-1796361300-1796360896, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-04 05:10Z — Event Call
 
