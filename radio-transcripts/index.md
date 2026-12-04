@@ -8,12 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T01:30:23Z.
+Last updated 2026-12-04T01:40:13Z.
 
+
+## 2026-12-04 01:37Z — Event Call
+
+- [01:37:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259667s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty two thousand eight hundred twenty nine dollars to fifty two thousand five hundred sixty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796348232, observed:price_move)_
+- [01:37:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259678s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796348232, observed:price_move)_
+- [01:37:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259682s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796348232, observed:price_move)_
+
+## 2026-12-04 01:32Z — Event Call
+
+- [01:32:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259363s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from fifty two thousand nine hundred eighty dollars to fifty two thousand seven hundred ten dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796347929, observed:price_move)_
+- [01:32:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259372s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796347929, observed:price_move)_
+- [01:32:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259377s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796347929, observed:price_move)_
 
 ## 2026-12-04 01:30Z — Bull vs Bear
 
 - [01:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259245s) **Miles:** Builders sometimes tuck a time capsule or a scribbled note behind fresh plaster before sealing a wall. Why would software code start off with a newspaper clipping? _(sources: producer:omarchy-1796347800-1796346499, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259255s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796347800-1796346499, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259268s) **Victor:** A front page date gives anyone checking later a firm starting line, Miles. Perhaps it suggests the block could not have been baked quietly months earlier, though a single line leaves plenty open to reading. _(sources: producer:omarchy-1796347800-1796346499, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259280s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796347800-1796346499, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259291s) **Rocky:** Picking that specific headline feels way spicier than just checking a calendar, Victor! Maybe the creator wanted a quiet wink at old finance alongside a timestamp, though nobody can really prove the full motive. _(sources: producer:omarchy-1796347800-1796346499, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [01:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259302s) **Max:** Timestamp and editorial punch in one line, Rocky. Not a bad way to sign page one of a ledger. _(sources: producer:omarchy-1796347800-1796346499, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-04 01:15Z — Event Call
 
