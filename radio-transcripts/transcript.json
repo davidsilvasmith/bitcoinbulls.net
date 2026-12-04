@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T00:10:49Z",
+ "generated": "2026-12-04T00:20:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -26041,6 +26041,120 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796342399"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=253908s"
+  },
+  {
+   "ts": "2026-12-04T00:13:31Z",
+   "segment_id": "20261204T001327Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty two thousand five hundred ninety six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796343206",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254637s"
+  },
+  {
+   "ts": "2026-12-04T00:13:36Z",
+   "segment_id": "20261204T001327Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796343206",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254642s"
+  },
+  {
+   "ts": "2026-12-04T00:13:40Z",
+   "segment_id": "20261204T001327Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796343206",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254646s"
+  },
+  {
+   "ts": "2026-12-04T00:15:13Z",
+   "segment_id": "20261204T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Imagine a crowded boarding gate where dozens of travelers want the last few seats, yet no gate agent decides the order. How does a shared ledger pick who gets confirmed first?",
+   "source_ids": [
+    "producer:omarchy-1796343300-1796342901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254739s"
+  },
+  {
+   "ts": "2026-12-04T00:15:25Z",
+   "segment_id": "20261204T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796343300-1796342901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254751s"
+  },
+  {
+   "ts": "2026-12-04T00:15:36Z",
+   "segment_id": "20261204T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "So the waiting room works less like a quiet lobby and more like a lively scramble, Victor! Maybe senders signal how urgent their trip feels by what they attach, though I am never sure how steady that rush stays.",
+   "source_ids": [
+    "producer:omarchy-1796343300-1796342901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254762s"
+  },
+  {
+   "ts": "2026-12-04T00:15:47Z",
+   "segment_id": "20261204T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796343300-1796342901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254773s"
+  },
+  {
+   "ts": "2026-12-04T00:16:01Z",
+   "segment_id": "20261204T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Notice that detail about space, Rocky, not just the size of the transfer. A compact note might clear ahead of a bulky one with the same bid, which perhaps explains why quiet hours feel so different from busy rushes.",
+   "source_ids": [
+    "producer:omarchy-1796343300-1796342901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254787s"
+  },
+  {
+   "ts": "2026-12-04T00:16:15Z",
+   "segment_id": "20261204T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Well put, Miles. When the seats are scarce, every extra byte asks for a ticket, and the room sets its own pace.",
+   "source_ids": [
+    "producer:omarchy-1796343300-1796342901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254801s"
   }
  ]
 }

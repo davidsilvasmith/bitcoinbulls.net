@@ -8,8 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T00:10:49Z.
+Last updated 2026-12-04T00:20:13Z.
 
+
+## 2026-12-04 00:15Z — Beyond the Price
+
+- [00:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254739s) **Victor:** Imagine a crowded boarding gate where dozens of travelers want the last few seats, yet no gate agent decides the order. How does a shared ledger pick who gets confirmed first? _(sources: producer:omarchy-1796343300-1796342901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254751s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796343300-1796342901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254762s) **Rocky:** So the waiting room works less like a quiet lobby and more like a lively scramble, Victor! Maybe senders signal how urgent their trip feels by what they attach, though I am never sure how steady that rush stays. _(sources: producer:omarchy-1796343300-1796342901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254773s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796343300-1796342901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:16:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254787s) **Miles:** Notice that detail about space, Rocky, not just the size of the transfer. A compact note might clear ahead of a bulky one with the same bid, which perhaps explains why quiet hours feel so different from busy rushes. _(sources: producer:omarchy-1796343300-1796342901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:16:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254801s) **Max:** Well put, Miles. When the seats are scarce, every extra byte asks for a ticket, and the room sets its own pace. _(sources: producer:omarchy-1796343300-1796342901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+
+## 2026-12-04 00:13Z — Event Call
+
+- [00:13:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254637s) **Max:** The price just touched the bottom of the chart window at fifty two thousand five hundred ninety six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796343206, observed:window_low)_
+- [00:13:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254642s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796343206, observed:window_low)_
+- [00:13:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=254646s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796343206, observed:window_low)_
 
 ## 2026-12-04 00:00Z — Market Pulse
 
