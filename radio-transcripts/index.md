@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T11:30:16Z.
+Last updated 2026-12-04T11:40:18Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 11:30Z — Bull vs Bear
+
+- [11:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295245s) **Victor:** Most central banks can print extra notes when budgets tighten, so why would anyone wire a hard roof straight into software? _(sources: producer:omarchy-1796383800-1796382482, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295255s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796383800-1796382482, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295266s) **Rocky:** That fixed ceiling feels like a concert hall with numbered seats that never expands, Victor. Maybe that predictability is part of the whole draw. _(sources: producer:omarchy-1796383800-1796382482, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295276s) **Miles:** Still, a ceiling raises a long view question, Rocky. How far down the road does that issuance schedule actually stretch? _(sources: producer:omarchy-1796383800-1796382482, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295285s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796383800-1796382482, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [11:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295296s) **Max:** Over a century gives the ecosystem room to adjust, though nobody can say for sure how mining incentives might balance once new issuance ends. _(sources: producer:omarchy-1796383800-1796382482, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-04 11:26Z — Event Call
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T11:30:16Z",
+ "generated": "2026-12-04T11:40:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -30097,6 +30097,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295061s"
+  },
+  {
+   "ts": "2026-12-04T11:30:19Z",
+   "segment_id": "20261204T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Most central banks can print extra notes when budgets tighten, so why would anyone wire a hard roof straight into software?",
+   "source_ids": [
+    "producer:omarchy-1796383800-1796382482",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295245s"
+  },
+  {
+   "ts": "2026-12-04T11:30:29Z",
+   "segment_id": "20261204T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796383800-1796382482",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295255s"
+  },
+  {
+   "ts": "2026-12-04T11:30:40Z",
+   "segment_id": "20261204T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That fixed ceiling feels like a concert hall with numbered seats that never expands, Victor. Maybe that predictability is part of the whole draw.",
+   "source_ids": [
+    "producer:omarchy-1796383800-1796382482",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295266s"
+  },
+  {
+   "ts": "2026-12-04T11:30:50Z",
+   "segment_id": "20261204T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Still, a ceiling raises a long view question, Rocky. How far down the road does that issuance schedule actually stretch?",
+   "source_ids": [
+    "producer:omarchy-1796383800-1796382482",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295276s"
+  },
+  {
+   "ts": "2026-12-04T11:30:59Z",
+   "segment_id": "20261204T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796383800-1796382482",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295285s"
+  },
+  {
+   "ts": "2026-12-04T11:31:10Z",
+   "segment_id": "20261204T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Over a century gives the ecosystem room to adjust, though nobody can say for sure how mining incentives might balance once new issuance ends.",
+   "source_ids": [
+    "producer:omarchy-1796383800-1796382482",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=295296s"
   }
  ]
 }
