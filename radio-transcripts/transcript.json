@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T13:10:37Z",
+ "generated": "2026-12-04T13:20:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -30761,6 +30761,84 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796389200"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=300693s"
+  },
+  {
+   "ts": "2026-12-04T13:15:15Z",
+   "segment_id": "20261204T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "According to Bitcoin Optech, the release headline is: Bitcoin Optech Newsletter number four hundred thirty four.",
+   "source_ids": [
+    "producer:omarchy-1796390100-1796389683",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20261204130100:171"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=301541s"
+  },
+  {
+   "ts": "2026-12-04T13:15:26Z",
+   "segment_id": "20261204T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Four hundred thirty four issues is quite a streak, Nova. When we only have that headline right now, why might listeners even care?",
+   "source_ids": [
+    "producer:omarchy-1796390100-1796389683",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20261204130100:171"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=301552s"
+  },
+  {
+   "ts": "2026-12-04T13:15:40Z",
+   "segment_id": "20261204T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Fair question, Rocky, since a title alone tells us nothing about the contents. Still, steady engineering dispatches may signal ongoing maintenance behind the scenes.",
+   "source_ids": [
+    "producer:omarchy-1796390100-1796389683",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20261204130100:171"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=301566s"
+  },
+  {
+   "ts": "2026-12-04T13:15:54Z",
+   "segment_id": "20261204T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Right, we cannot guess what is inside this specific issue without reading more. Generally though, developers use those notes to track protocol work that could matter long term.",
+   "source_ids": [
+    "producer:omarchy-1796390100-1796389683",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20261204130100:171"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=301580s"
+  },
+  {
+   "ts": "2026-12-04T13:16:07Z",
+   "segment_id": "20261204T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Perhaps investors who look past daily swings might appreciate that patient pace. Even a bare headline reminds us that software work keeps ticking along quietly.",
+   "source_ids": [
+    "producer:omarchy-1796390100-1796389683",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20261204130100:171"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=301593s"
+  },
+  {
+   "ts": "2026-12-04T13:16:17Z",
+   "segment_id": "20261204T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Until fuller details arrive, we will leave the speculation there. Sometimes just noticing the steady drumbeat of technical updates may be the real takeaway.",
+   "source_ids": [
+    "producer:omarchy-1796390100-1796389683",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20261204130100:171"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=301603s"
   }
  ]
 }
