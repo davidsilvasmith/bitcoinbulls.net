@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T04:40:49Z",
+ "generated": "2026-12-04T04:50:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -27773,6 +27773,84 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270091s"
+  },
+  {
+   "ts": "2026-12-04T04:45:10Z",
+   "segment_id": "20261204T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Imagine a purely fictional chat inside an imaginary bus shelter during a rainstorm. A passerby wonders whether owning bitcoin means buying one whole coin at a time.",
+   "source_ids": [
+    "producer:omarchy-1796359500-1796357291",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270936s"
+  },
+  {
+   "ts": "2026-12-04T04:45:20Z",
+   "segment_id": "20261204T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796359500-1796357291",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270946s"
+  },
+  {
+   "ts": "2026-12-04T04:45:31Z",
+   "segment_id": "20261204T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Splitting one coin into so many pieces probably keeps sticker shock from shutting smaller savers out, Rocky. Still, counting in long strings of zeros might confuse newcomers.",
+   "source_ids": [
+    "producer:omarchy-1796359500-1796357291",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270957s"
+  },
+  {
+   "ts": "2026-12-04T04:45:41Z",
+   "segment_id": "20261204T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796359500-1796357291",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270967s"
+  },
+  {
+   "ts": "2026-12-04T04:45:50Z",
+   "segment_id": "20261204T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Naming the smallest slice after an unseen founder seems fitting in our little story, Victor. Perhaps thinking in satoshis makes a big number feel a bit more approachable.",
+   "source_ids": [
+    "producer:omarchy-1796359500-1796357291",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270976s"
+  },
+  {
+   "ts": "2026-12-04T04:46:01Z",
+   "segment_id": "20261204T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Here comes the imaginary bus, folks. Big coin or tiny slice, at least nobody stayed stuck in the rain over the math.",
+   "source_ids": [
+    "producer:omarchy-1796359500-1796357291",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270987s"
   }
  ]
 }

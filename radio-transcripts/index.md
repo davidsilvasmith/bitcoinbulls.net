@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T04:40:49Z.
+Last updated 2026-12-04T04:50:32Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 04:45Z — Bitcoin Lounge
+
+- [04:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270936s) **Rocky:** Imagine a purely fictional chat inside an imaginary bus shelter during a rainstorm. A passerby wonders whether owning bitcoin means buying one whole coin at a time. _(sources: producer:omarchy-1796359500-1796357291, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270946s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796359500-1796357291, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270957s) **Victor:** Splitting one coin into so many pieces probably keeps sticker shock from shutting smaller savers out, Rocky. Still, counting in long strings of zeros might confuse newcomers. _(sources: producer:omarchy-1796359500-1796357291, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270967s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796359500-1796357291, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270976s) **Miles:** Naming the smallest slice after an unseen founder seems fitting in our little story, Victor. Perhaps thinking in satoshis makes a big number feel a bit more approachable. _(sources: producer:omarchy-1796359500-1796357291, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [04:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=270987s) **Max:** Here comes the imaginary bus, folks. Big coin or tiny slice, at least nobody stayed stuck in the rain over the math. _(sources: producer:omarchy-1796359500-1796357291, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-04 04:30Z — Bull vs Bear
 
