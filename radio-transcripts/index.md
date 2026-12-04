@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T19:30:27Z.
+Last updated 2026-12-04T19:40:38Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,11 @@ Last updated 2026-12-04T19:30:27Z.
 ## 2026-12-04 19:30Z — Bull vs Bear
 
 - [19:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324040s) **Victor:** Suppose you run a business whose paycheck shrinks on a strict calendar no matter how hard you work. Why would anyone design a supply schedule that refuses to bend? _(sources: producer:omarchy-1796412600-1796411301, evergreen.halving.1, evergreen.halving.2)_
+- [19:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324056s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796412600-1796411301, evergreen.halving.1, evergreen.halving.2)_
+- [19:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324068s) **Rocky:** That sounds harsh at first, Victor, yet maybe predictability is the whole point. Perhaps people trust a rule written upfront more than a surprise change behind closed doors. _(sources: producer:omarchy-1796412600-1796411301, evergreen.halving.1, evergreen.halving.2)_
+- [19:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324077s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796412600-1796411301, evergreen.halving.1, evergreen.halving.2)_
+- [19:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324091s) **Miles:** Still, Victor raises a fair tension about those tighter cuts. As each step gets smaller, miners might feel squeezed during lean stretches even if savers welcome a slower trickle. _(sources: producer:omarchy-1796412600-1796411301, evergreen.halving.1, evergreen.halving.2)_
+- [19:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=324102s) **Max:** Same clock for everyone, whether it feels comforting or unforgiving. In this system, the calendar never negotiates. _(sources: producer:omarchy-1796412600-1796411301, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-04 19:15Z — Beyond the Price
 
