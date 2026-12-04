@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T00:01:01Z.
+Last updated 2026-12-04T00:10:49Z.
 
 
 ## 2026-12-04 00:00Z — Market Pulse
@@ -16,6 +16,8 @@ Last updated 2026-12-04T00:01:01Z.
 - [00:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=253845s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796342399)_
 - [00:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=253865s) **Max:** Bitcoin on our chart is trading at fifty two thousand seven hundred seventy eight dollars. Over the past sixty minutes the range is fifty two thousand six hundred forty six dollars to fifty three thousand seven hundred forty dollars, and we're down one point five percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796342399)_
 - [00:00:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=253879s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at fifty two thousand nine hundred thirty five dollars, it's down zero point three percent. Buy side is forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796342399)_
+- [00:01:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=253899s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is forty nine thousand forty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796342399)_
+- [00:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=253908s) **Max:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796342399)_
 
 ## 2026-12-03 23:45Z — Bitcoin Lounge
 
