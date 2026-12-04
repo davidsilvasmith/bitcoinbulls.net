@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T17:30:41Z",
+ "generated": "2026-12-04T17:40:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -32448,6 +32448,94 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316856s"
+  },
+  {
+   "ts": "2026-12-04T17:30:45Z",
+   "segment_id": "20261204T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "February of two thousand fourteen feels like ancient history in internet years, Nova, yet the shockwaves probably never really faded. When a giant venue stumbles overnight, folks may quickly rethink easy shortcuts.",
+   "source_ids": [
+    "producer:omarchy-1796405400-1796404099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316871s"
+  },
+  {
+   "ts": "2026-12-04T17:30:58Z",
+   "segment_id": "20261204T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796405400-1796404099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316884s"
+  },
+  {
+   "ts": "2026-12-04T17:31:13Z",
+   "segment_id": "20261204T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Rightly so, Rocky, though guarding your own keys is no picnic either. Handing custody to an exchange seems convenient until it fails, whereas self custody might trade counterparty risk for personal responsibility.",
+   "source_ids": [
+    "producer:omarchy-1796405400-1796404099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316899s"
+  },
+  {
+   "ts": "2026-12-04T17:31:26Z",
+   "segment_id": "20261204T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Well put, Victor. Convenience always invites a second look once you remember who actually holds the keys to the vault.",
+   "source_ids": [
+    "producer:omarchy-1796405400-1796404099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316912s"
+  },
+  {
+   "ts": "2026-12-04T17:38:42Z",
+   "segment_id": "20261204T173836Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty thousand three hundred forty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796405915",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317348s"
+  },
+  {
+   "ts": "2026-12-04T17:38:48Z",
+   "segment_id": "20261204T173836Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796405915",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317354s"
+  },
+  {
+   "ts": "2026-12-04T17:38:53Z",
+   "segment_id": "20261204T173836Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796405915",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317359s"
   }
  ]
 }

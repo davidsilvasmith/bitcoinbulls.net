@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T17:30:41Z.
+Last updated 2026-12-04T17:40:54Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,20 @@ Last updated 2026-12-04T17:30:41Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-04 17:38Z — Event Call
+
+- [17:38:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317348s) **Max:** The price just touched the bottom of the chart window at fifty thousand three hundred forty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796405915, observed:window_low)_
+- [17:38:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317354s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796405915, observed:window_low)_
+- [17:38:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=317359s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796405915, observed:window_low)_
+
 ## 2026-12-04 17:30Z — Bull vs Bear
 
 - [17:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316845s) **Miles:** Why do veteran holders get so protective whenever someone leaves coins sitting on a third party platform? Usually, a cautious habit like that grows straight out of a painful early chapter. _(sources: producer:omarchy-1796405400-1796404099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 - [17:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316856s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796405400-1796404099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316871s) **Rocky:** February of two thousand fourteen feels like ancient history in internet years, Nova, yet the shockwaves probably never really faded. When a giant venue stumbles overnight, folks may quickly rethink easy shortcuts. _(sources: producer:omarchy-1796405400-1796404099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316884s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796405400-1796404099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:31:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316899s) **Victor:** Rightly so, Rocky, though guarding your own keys is no picnic either. Handing custody to an exchange seems convenient until it fails, whereas self custody might trade counterparty risk for personal responsibility. _(sources: producer:omarchy-1796405400-1796404099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316912s) **Max:** Well put, Victor. Convenience always invites a second look once you remember who actually holds the keys to the vault. _(sources: producer:omarchy-1796405400-1796404099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-04 17:15Z — Beyond the Price
 
