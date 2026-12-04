@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T03:30:32Z.
+Last updated 2026-12-04T03:40:58Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,10 @@ Last updated 2026-12-04T03:30:32Z.
 
 - [03:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266439s) **Victor:** Most currencies let policymakers print more bills whenever budgets get tight. What changes in an economy when nobody gets a lever to raise the ceiling? _(sources: producer:omarchy-1796355000-1796353682, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [03:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266448s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796355000-1796353682, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [03:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266459s) **Rocky:** Having a hard roof might stop surprise dilution before it starts, Victor. Perhaps people treat something differently when they suspect the mint will never add extras. _(sources: producer:omarchy-1796355000-1796353682, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [03:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266468s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796355000-1796353682, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [03:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266478s) **Miles:** That date sits generations down the road, Rocky. Maybe stretching issuance over such a long horizon leaves open questions about how miners adapt near the end. _(sources: producer:omarchy-1796355000-1796353682, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [03:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266489s) **Victor:** A long runway for the arithmetic to play out, Miles. At least nobody has to argue about an emergency printing press along the way. _(sources: producer:omarchy-1796355000-1796353682, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-04 03:24Z — Event Call
 
