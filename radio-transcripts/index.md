@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T12:30:36Z.
+Last updated 2026-12-04T12:40:38Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,11 @@ Last updated 2026-12-04T12:30:36Z.
 
 - [12:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298842s) **Rocky:** If you wanted to rethink how money moves, would you rent a billboard or drop a quiet note to a few specialists? Which bet actually travels farther? _(sources: producer:omarchy-1796387400-1796386088, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [12:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298852s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796387400-1796386088, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298870s) **Victor:** Dropping a brief paper in late October looks modest, Rocky. Maybe a quiet technical crowd asks sharper questions than a stadium full of hype, though plenty of papers vanish unread. _(sources: producer:omarchy-1796387400-1796386088, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298882s) **Miles:** There is something unhurried about starting small, Victor. Nova, where did that paper first land, and what kind of system did it actually sketch out? _(sources: producer:omarchy-1796387400-1796386088, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:31:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298892s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796387400-1796386088, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:31:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298903s) **Rocky:** It is neat that it went straight to folks who enjoy testing math for fun. Still, I am not sure a short blueprint alone could prove it would hold up under real traffic. _(sources: producer:omarchy-1796387400-1796386088, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298912s) **Max:** A tiny launchpad with a big claim makes for a classic debate. Sometimes a quiet room is where the loudest ideas begin. _(sources: producer:omarchy-1796387400-1796386088, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-04 12:29Z — Event Call
 

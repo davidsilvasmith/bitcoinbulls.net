@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T12:30:36Z",
+ "generated": "2026-12-04T12:40:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -30514,6 +30514,71 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298852s"
+  },
+  {
+   "ts": "2026-12-04T12:30:44Z",
+   "segment_id": "20261204T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Dropping a brief paper in late October looks modest, Rocky. Maybe a quiet technical crowd asks sharper questions than a stadium full of hype, though plenty of papers vanish unread.",
+   "source_ids": [
+    "producer:omarchy-1796387400-1796386088",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298870s"
+  },
+  {
+   "ts": "2026-12-04T12:30:56Z",
+   "segment_id": "20261204T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "There is something unhurried about starting small, Victor. Nova, where did that paper first land, and what kind of system did it actually sketch out?",
+   "source_ids": [
+    "producer:omarchy-1796387400-1796386088",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298882s"
+  },
+  {
+   "ts": "2026-12-04T12:31:06Z",
+   "segment_id": "20261204T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796387400-1796386088",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298892s"
+  },
+  {
+   "ts": "2026-12-04T12:31:17Z",
+   "segment_id": "20261204T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "It is neat that it went straight to folks who enjoy testing math for fun. Still, I am not sure a short blueprint alone could prove it would hold up under real traffic.",
+   "source_ids": [
+    "producer:omarchy-1796387400-1796386088",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298903s"
+  },
+  {
+   "ts": "2026-12-04T12:31:26Z",
+   "segment_id": "20261204T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A tiny launchpad with a big claim makes for a classic debate. Sometimes a quiet room is where the loudest ideas begin.",
+   "source_ids": [
+    "producer:omarchy-1796387400-1796386088",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=298912s"
   }
  ]
 }
