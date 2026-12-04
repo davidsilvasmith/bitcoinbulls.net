@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T05:50:38Z",
+ "generated": "2026-12-04T06:00:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28281,6 +28281,45 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274597s"
+  },
+  {
+   "ts": "2026-12-04T06:00:14Z",
+   "segment_id": "20261204T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "How is the live board looking before we close out this hour? Rocky, give us the spot check, and Victor, take the window move.",
+   "source_ids": [
+    "producer:omarchy-1796364000-1796360896",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=275440s"
+  },
+  {
+   "ts": "2026-12-04T06:00:21Z",
+   "segment_id": "20261204T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about fifty one thousand five hundred nineteen dollars.",
+   "source_ids": [
+    "producer:omarchy-1796364000-1796360896",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=275447s"
+  },
+  {
+   "ts": "2026-12-04T06:00:31Z",
+   "segment_id": "20261204T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "As of this moment, across the displayed window the rate is down zero point five six percent.",
+   "source_ids": [
+    "producer:omarchy-1796364000-1796360896",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=275457s"
   }
  ]
 }
