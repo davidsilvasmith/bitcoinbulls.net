@@ -8,8 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T02:31:01Z.
+Last updated 2026-12-04T02:40:59Z.
 
+
+## 2026-12-04 02:40Z — Event Call
+
+- [02:40:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263428s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from fifty two thousand one hundred eight dollars to fifty one thousand eight hundred forty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796351994, observed:price_move)_
+- [02:40:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263439s) **Victor:** Buys are forty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796351994, observed:price_move)_
+- [02:40:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263442s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796351994, observed:price_move)_
+
+## 2026-12-04 02:34Z — Event Call
+
+- [02:34:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263123s) **Max:** The price just touched the bottom of the chart window at fifty one thousand nine hundred ninety five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796351692, observed:window_low)_
+- [02:35:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263129s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796351692, observed:window_low)_
+- [02:35:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=263133s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796351692, observed:window_low)_
 
 ## 2026-12-04 02:30Z — Bull vs Bear
 
@@ -18,6 +30,7 @@ Last updated 2026-12-04T02:31:01Z.
 - [02:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262859s) **Victor:** Ten thousand units for two pies seems wildly lopsided in hindsight, Rocky. Yet perhaps early experiments always look absurd before anyone knows what a unit might eventually mean. _(sources: producer:omarchy-1796351400-1796350091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [02:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262872s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796351400-1796350091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [02:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262881s) **Miles:** Maybe a shared meal turned abstract code into something concrete, Victor. Without someone willing to test a real swap, an idea might stay trapped on chalkboards forever. _(sources: producer:omarchy-1796351400-1796350091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [02:31:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=262892s) **Max:** Hard to argue with dinner proving a concept, Miles. Even a simple slice can mark a turning point in a story. _(sources: producer:omarchy-1796351400-1796350091, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-04 02:15Z — Event Call
 
