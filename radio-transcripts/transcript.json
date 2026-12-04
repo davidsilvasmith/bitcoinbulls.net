@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T00:50:46Z",
+ "generated": "2026-12-04T01:00:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -26419,6 +26419,58 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=256598s"
+  },
+  {
+   "ts": "2026-12-04T01:00:08Z",
+   "segment_id": "20261204T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before the next hour rolls in, where does our chart sit right at this instant? Give us the live readout, Rocky.",
+   "source_ids": [
+    "producer:omarchy-1796346000-1796342901",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=257434s"
+  },
+  {
+   "ts": "2026-12-04T01:00:17Z",
+   "segment_id": "20261204T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about fifty two thousand seven hundred seventy seven dollars.",
+   "source_ids": [
+    "producer:omarchy-1796346000-1796342901",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=257443s"
+  },
+  {
+   "ts": "2026-12-04T01:00:26Z",
+   "segment_id": "20261204T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is down one point one six percent as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796346000-1796342901",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=257452s"
+  },
+  {
+   "ts": "2026-12-04T01:00:33Z",
+   "segment_id": "20261204T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Clean read from both of you, no guesswork needed. We will check back on the board on the next turn of the clock.",
+   "source_ids": [
+    "producer:omarchy-1796346000-1796342901",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=257459s"
   }
  ]
 }
