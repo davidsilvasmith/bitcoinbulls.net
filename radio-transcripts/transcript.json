@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T04:11:00Z",
+ "generated": "2026-12-04T04:20:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -27584,6 +27584,81 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=268789s"
+  },
+  {
+   "ts": "2026-12-04T04:15:12Z",
+   "segment_id": "20261204T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose your town agreed that a boulder parked by the harbor belonged to your neighbor, even though nobody could lift it. Could something you never put in a pocket still work as money?",
+   "source_ids": [
+    "producer:omarchy-1796357700-1796357291",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269138s"
+  },
+  {
+   "ts": "2026-12-04T04:15:23Z",
+   "segment_id": "20261204T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796357700-1796357291",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269149s"
+  },
+  {
+   "ts": "2026-12-04T04:15:30Z",
+   "segment_id": "20261204T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A wallet the size of a porch sounds hilarious to haul around, Miles. Maybe people did not need to move the rock as long as everyone remembered who owned it.",
+   "source_ids": [
+    "producer:omarchy-1796357700-1796357291",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269156s"
+  },
+  {
+   "ts": "2026-12-04T04:15:38Z",
+   "segment_id": "20261204T041530Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty one thousand seven hundred eleven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796357729",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269164s"
+  },
+  {
+   "ts": "2026-12-04T04:15:43Z",
+   "segment_id": "20261204T041530Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796357729",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269169s"
+  },
+  {
+   "ts": "2026-12-04T04:15:46Z",
+   "segment_id": "20261204T041530Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796357729",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269172s"
   }
  ]
 }

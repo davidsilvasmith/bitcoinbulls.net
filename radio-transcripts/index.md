@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T04:11:00Z.
+Last updated 2026-12-04T04:20:16Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 04:15Z — Event Call
+
+- [04:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269164s) **Max:** The price just touched the bottom of the chart window at fifty one thousand seven hundred eleven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796357729, observed:window_low)_
+- [04:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269169s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796357729, observed:window_low)_
+- [04:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269172s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796357729, observed:window_low)_
+
+## 2026-12-04 04:15Z — Beyond the Price
+
+- [04:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269138s) **Miles:** Suppose your town agreed that a boulder parked by the harbor belonged to your neighbor, even though nobody could lift it. Could something you never put in a pocket still work as money? _(sources: producer:omarchy-1796357700-1796357291, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [04:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269149s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796357700-1796357291, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [04:15:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=269156s) **Rocky:** A wallet the size of a porch sounds hilarious to haul around, Miles. Maybe people did not need to move the rock as long as everyone remembered who owned it. _(sources: producer:omarchy-1796357700-1796357291, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-04 04:09Z — Event Call
 
