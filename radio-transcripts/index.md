@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T07:40:14Z.
+Last updated 2026-12-04T07:50:29Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 07:45Z — Bitcoin Lounge
+
+- [07:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281738s) **Miles:** Think of a relay race where new runners keep joining the track with faster shoes every month. How does Bitcoin avoid finishing the whole lap in half the time? _(sources: producer:omarchy-1796370300-1796368091, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [07:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281748s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796370300-1796368091, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [07:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281757s) **Rocky:** So it works a bit like an automatic treadmill, Miles, tilting steeper whenever the crowd speeds up? That could stop a surge of machines from rushing through the schedule. _(sources: producer:omarchy-1796370300-1796368091, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [07:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281766s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796370300-1796368091, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [07:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281778s) **Victor:** Notice that word average, Rocky. Between those two week checkpoints, luck or sudden mining shifts might still make individual blocks arrive early or drag noticeably late. _(sources: producer:omarchy-1796370300-1796368091, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [07:46:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281789s) **Max:** Steady over the long stretch, Victor, even if individual footsteps along the way never land on an exact stopwatch. _(sources: producer:omarchy-1796370300-1796368091, evergreen.difficulty.1, evergreen.difficulty.2)_
+
+## 2026-12-04 07:44Z — Event Call
+
+- [07:44:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281674s) **Miles:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from fifty one thousand three hundred four dollars to fifty one thousand forty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796370237, observed:price_move)_
+- [07:44:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281685s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796370237, observed:price_move)_
+- [07:44:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281690s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796370237, observed:price_move)_
 
 ## 2026-12-04 07:36Z — Event Call
 
