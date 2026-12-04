@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T07:30:49Z",
+ "generated": "2026-12-04T07:40:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28874,6 +28874,81 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280862s"
+  },
+  {
+   "ts": "2026-12-04T07:30:49Z",
+   "segment_id": "20261204T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796369400-1796368091",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280875s"
+  },
+  {
+   "ts": "2026-12-04T07:31:03Z",
+   "segment_id": "20261204T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Looking that far ahead feels almost architectural, Victor. A schedule stretching across generations may help people treat scarcity as a rule rather than a promise waiting to be revised.",
+   "source_ids": [
+    "producer:omarchy-1796369400-1796368091",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280889s"
+  },
+  {
+   "ts": "2026-12-04T07:31:14Z",
+   "segment_id": "20261204T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "An unusually patient clock, Miles, stretching the design well beyond any single market cycle or news headline.",
+   "source_ids": [
+    "producer:omarchy-1796369400-1796368091",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280900s"
+  },
+  {
+   "ts": "2026-12-04T07:36:14Z",
+   "segment_id": "20261204T073603Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from fifty one thousand five hundred fifty four dollars to fifty one thousand two hundred ninety one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796369762",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281200s"
+  },
+  {
+   "ts": "2026-12-04T07:36:27Z",
+   "segment_id": "20261204T073603Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796369762",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281213s"
+  },
+  {
+   "ts": "2026-12-04T07:36:31Z",
+   "segment_id": "20261204T073603Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796369762",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281217s"
   }
  ]
 }

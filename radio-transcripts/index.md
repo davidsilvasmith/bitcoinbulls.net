@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T07:30:49Z.
+Last updated 2026-12-04T07:40:14Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,20 @@ Last updated 2026-12-04T07:30:49Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-04 07:36Z — Event Call
+
+- [07:36:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281200s) **Miles:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from fifty one thousand five hundred fifty four dollars to fifty one thousand two hundred ninety one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796369762, observed:price_move)_
+- [07:36:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281213s) **Victor:** Buys are forty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796369762, observed:price_move)_
+- [07:36:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=281217s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796369762, observed:price_move)_
+
 ## 2026-12-04 07:30Z — Bull vs Bear
 
 - [07:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280838s) **Rocky:** Most tickets, miles, or loyalty points seem to multiply whenever someone needs a fresh batch. What happens when a digital currency puts a hard wall at the top of its issuance? _(sources: producer:omarchy-1796369400-1796368091, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [07:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280848s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796369400-1796368091, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [07:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280862s) **Victor:** That cap gives skeptics and fans alike a rare fixed yardstick, Rocky. Still, a rigid ceiling might raise tough questions later if fewer new coins leave network security leaning heavily on user fees. _(sources: producer:omarchy-1796369400-1796368091, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280875s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796369400-1796368091, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280889s) **Miles:** Looking that far ahead feels almost architectural, Victor. A schedule stretching across generations may help people treat scarcity as a rule rather than a promise waiting to be revised. _(sources: producer:omarchy-1796369400-1796368091, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [07:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=280900s) **Max:** An unusually patient clock, Miles, stretching the design well beyond any single market cycle or news headline. _(sources: producer:omarchy-1796369400-1796368091, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-04 07:26Z — Event Call
 
