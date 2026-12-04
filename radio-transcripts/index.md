@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T13:40:55Z.
+Last updated 2026-12-04T13:50:37Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 13:45Z — Bitcoin Lounge
+
+- [13:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=303339s) **Miles:** Builders sometimes tuck a folded newspaper inside a cornerstone for future generations to find. Did Bitcoin begin with its own kind of time capsule? _(sources: producer:omarchy-1796391900-1796389683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [13:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=303348s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796391900-1796389683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [13:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=303358s) **Rocky:** Hold on, Nova, what could possibly be tucked inside a digital block of numbers? Did someone leave a personal greeting card in there? _(sources: producer:omarchy-1796391900-1796389683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [13:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=303366s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796391900-1796389683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [13:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=303378s) **Victor:** A front page banking headline in plain text is an unusual cornerstone, Miles. Some may read it as pointed satire, while others might simply see proof the block could not have existed earlier. _(sources: producer:omarchy-1796391900-1796389683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [13:46:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=303394s) **Miles:** Both motives could sit side by side, Victor. Placing a fleeting morning paper into permanent code seems like a gentle nudge to remember why the project began. _(sources: producer:omarchy-1796391900-1796389683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [13:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=303404s) **Max:** Not a bad trivia nugget for the lounge. A single headline from a winter paper still sparks debate years later. _(sources: producer:omarchy-1796391900-1796389683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-04 13:36Z — Event Call
 
