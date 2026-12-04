@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T11:10:12Z.
+Last updated 2026-12-04T11:20:12Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 11:15Z — Beyond the Price
+
+- [11:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=294338s) **Miles:** If you hand your jacket to a coat check and walk into another room holding a numbered stub, what are you actually trusting? _(sources: producer:omarchy-1796382900-1796382482, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=294348s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796382900-1796382482, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=294359s) **Rocky:** Ha, so it is like carrying a passport stamp for an asset that stayed behind on its home turf. Sounds handy when you want to travel light. _(sources: producer:omarchy-1796382900-1796382482, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=294370s) **Victor:** Handy until the coat room closes, Rocky. Who is actually minding the vault when that stub changes hands? _(sources: producer:omarchy-1796382900-1796382482, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=294380s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796382900-1796382482, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [11:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=294390s) **Max:** That extra bridge might open new doors across chains, yet it could also add extra steps that could fail if the custodian or code stumbles. _(sources: producer:omarchy-1796382900-1796382482, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-04 11:00Z — Market Pulse
 
