@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T16:31:06Z",
+ "generated": "2026-12-04T16:40:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -32028,6 +32028,81 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313276s"
+  },
+  {
+   "ts": "2026-12-04T16:31:07Z",
+   "segment_id": "20261204T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796401800-1796400486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313293s"
+  },
+  {
+   "ts": "2026-12-04T16:31:21Z",
+   "segment_id": "20261204T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "There is the catch, Miles. Adding an issuer and smart contracts seems to stack extra trust assumptions on top of the base ledger, and more moving parts could mean more ways a bridge eventually creaks.",
+   "source_ids": [
+    "producer:omarchy-1796401800-1796400486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313307s"
+  },
+  {
+   "ts": "2026-12-04T16:31:32Z",
+   "segment_id": "20261204T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Two sides of the same trade, Victor and Miles. Portability opens new doors, while extra promises always ask for closer reading.",
+   "source_ids": [
+    "producer:omarchy-1796401800-1796400486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313318s"
+  },
+  {
+   "ts": "2026-12-04T16:31:39Z",
+   "segment_id": "20261204T163132Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at fifty thousand eight hundred ninety dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796401891",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313325s"
+  },
+  {
+   "ts": "2026-12-04T16:31:44Z",
+   "segment_id": "20261204T163132Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796401891",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313330s"
+  },
+  {
+   "ts": "2026-12-04T16:31:48Z",
+   "segment_id": "20261204T163132Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796401891",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313334s"
   }
  ]
 }

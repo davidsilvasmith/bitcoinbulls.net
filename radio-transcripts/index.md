@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T16:31:06Z.
+Last updated 2026-12-04T16:40:44Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,20 @@ Last updated 2026-12-04T16:31:06Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-04 16:31Z — Event Call
+
+- [16:31:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313325s) **Max:** The price just touched the bottom of the chart window at fifty thousand eight hundred ninety dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796401891, observed:window_low)_
+- [16:31:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313330s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796401891, observed:window_low)_
+- [16:31:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313334s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796401891, observed:window_low)_
+
 ## 2026-12-04 16:30Z — Bull vs Bear
 
 - [16:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313251s) **Rocky:** Imagine carrying a gold coin into a fairground where every ride only accepts paper tickets printed at the booth. Why would anyone trade direct possession for a stand in token on a different street? _(sources: producer:omarchy-1796401800-1796400486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 - [16:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313262s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796401800-1796400486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 - [16:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313276s) **Miles:** People might accept that stand in so they can use tools and apps built somewhere else, Rocky. Perhaps convenience pulls folks across the border when native rails do not reach that venue directly. _(sources: producer:omarchy-1796401800-1796400486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313293s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796401800-1796400486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:31:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313307s) **Victor:** There is the catch, Miles. Adding an issuer and smart contracts seems to stack extra trust assumptions on top of the base ledger, and more moving parts could mean more ways a bridge eventually creaks. _(sources: producer:omarchy-1796401800-1796400486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [16:31:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=313318s) **Max:** Two sides of the same trade, Victor and Miles. Portability opens new doors, while extra promises always ask for closer reading. _(sources: producer:omarchy-1796401800-1796400486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-04 16:15Z — Beyond the Price
 
