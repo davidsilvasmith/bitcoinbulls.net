@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T03:40:58Z",
+ "generated": "2026-12-04T03:51:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -27412,6 +27412,84 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=266489s"
+  },
+  {
+   "ts": "2026-12-04T03:45:13Z",
+   "segment_id": "20261204T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Imagine a race where extra runners can jump onto the track at any hour, yet the finish bell still has to ring on schedule. How does a decentralized network keep steady time?",
+   "source_ids": [
+    "producer:omarchy-1796355900-1796353682",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267339s"
+  },
+  {
+   "ts": "2026-12-04T03:45:22Z",
+   "segment_id": "20261204T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796355900-1796353682",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267348s"
+  },
+  {
+   "ts": "2026-12-04T03:45:33Z",
+   "segment_id": "20261204T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "So the puzzle itself gets harder or easier depending on how much computing muscle shows up, Rocky. That seems like a clever automatic brake against sudden rushes.",
+   "source_ids": [
+    "producer:omarchy-1796355900-1796353682",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267359s"
+  },
+  {
+   "ts": "2026-12-04T03:45:43Z",
+   "segment_id": "20261204T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796355900-1796353682",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267369s"
+  },
+  {
+   "ts": "2026-12-04T03:45:52Z",
+   "segment_id": "20261204T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Like a conductor gently nudging the orchestra back to tempo, Nova. Between those checkpoints, though, luck and changing hardware could still make the beat wobble a bit.",
+   "source_ids": [
+    "producer:omarchy-1796355900-1796353682",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267378s"
+  },
+  {
+   "ts": "2026-12-04T03:46:03Z",
+   "segment_id": "20261204T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Not quite a Swiss watch, Miles, just a self tuning metronome. Steady enough to keep the rhythm without a central timekeeper.",
+   "source_ids": [
+    "producer:omarchy-1796355900-1796353682",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267389s"
   }
  ]
 }

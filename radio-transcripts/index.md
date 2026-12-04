@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T03:40:58Z.
+Last updated 2026-12-04T03:51:04Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 03:45Z — Bitcoin Lounge
+
+- [03:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267339s) **Rocky:** Imagine a race where extra runners can jump onto the track at any hour, yet the finish bell still has to ring on schedule. How does a decentralized network keep steady time? _(sources: producer:omarchy-1796355900-1796353682, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267348s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796355900-1796353682, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267359s) **Victor:** So the puzzle itself gets harder or easier depending on how much computing muscle shows up, Rocky. That seems like a clever automatic brake against sudden rushes. _(sources: producer:omarchy-1796355900-1796353682, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267369s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796355900-1796353682, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267378s) **Miles:** Like a conductor gently nudging the orchestra back to tempo, Nova. Between those checkpoints, though, luck and changing hardware could still make the beat wobble a bit. _(sources: producer:omarchy-1796355900-1796353682, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [03:46:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=267389s) **Max:** Not quite a Swiss watch, Miles, just a self tuning metronome. Steady enough to keep the rhythm without a central timekeeper. _(sources: producer:omarchy-1796355900-1796353682, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-04 03:30Z — Bull vs Bear
 
