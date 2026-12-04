@@ -8,8 +8,12 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T01:50:21Z.
+Last updated 2026-12-04T02:00:13Z.
 
+
+## 2026-12-04 02:00Z — Market Pulse
+
+- [02:00:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261031s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796349599)_
 
 ## 2026-12-04 01:45Z — Bitcoin Lounge
 
