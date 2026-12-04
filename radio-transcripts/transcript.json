@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T05:40:51Z",
+ "generated": "2026-12-04T05:50:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28203,6 +28203,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274037s"
+  },
+  {
+   "ts": "2026-12-04T05:45:13Z",
+   "segment_id": "20261204T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Launching a payment network alone is a bit like owning the only telephone in town. Who answered the line when Bitcoin sent its very first coin transfer between two people?",
+   "source_ids": [
+    "producer:omarchy-1796363100-1796360896",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274539s"
+  },
+  {
+   "ts": "2026-12-04T05:45:26Z",
+   "segment_id": "20261204T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796363100-1796360896",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274552s"
+  },
+  {
+   "ts": "2026-12-04T05:45:37Z",
+   "segment_id": "20261204T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Imagine opening your inbox and catching ten coins from a mystery founder, Victor. Maybe sending them to a respected cryptographer helped test whether real users could run the software.",
+   "source_ids": [
+    "producer:omarchy-1796363100-1796360896",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274563s"
+  },
+  {
+   "ts": "2026-12-04T05:45:47Z",
+   "segment_id": "20261204T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796363100-1796360896",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274573s"
+  },
+  {
+   "ts": "2026-12-04T05:45:59Z",
+   "segment_id": "20261204T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "So early in the ledger, Rocky, the whole experiment was probably still quiet and fragile. Yet that single test transfer seems to mark the moment value moved from one person to another.",
+   "source_ids": [
+    "producer:omarchy-1796363100-1796360896",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274585s"
+  },
+  {
+   "ts": "2026-12-04T05:46:11Z",
+   "segment_id": "20261204T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A quiet milestone, Miles, and a classic trivia answer for anyone tracing how the network took its first steps.",
+   "source_ids": [
+    "producer:omarchy-1796363100-1796360896",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274597s"
   }
  ]
 }

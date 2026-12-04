@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T05:40:51Z.
+Last updated 2026-12-04T05:50:38Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 05:45Z — Bitcoin Lounge
+
+- [05:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274539s) **Victor:** Launching a payment network alone is a bit like owning the only telephone in town. Who answered the line when Bitcoin sent its very first coin transfer between two people? _(sources: producer:omarchy-1796363100-1796360896, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [05:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274552s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796363100-1796360896, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [05:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274563s) **Rocky:** Imagine opening your inbox and catching ten coins from a mystery founder, Victor. Maybe sending them to a respected cryptographer helped test whether real users could run the software. _(sources: producer:omarchy-1796363100-1796360896, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [05:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274573s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796363100-1796360896, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [05:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274585s) **Miles:** So early in the ledger, Rocky, the whole experiment was probably still quiet and fragile. Yet that single test transfer seems to mark the moment value moved from one person to another. _(sources: producer:omarchy-1796363100-1796360896, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [05:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=274597s) **Max:** A quiet milestone, Miles, and a classic trivia answer for anyone tracing how the network took its first steps. _(sources: producer:omarchy-1796363100-1796360896, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-04 05:36Z — Event Call
 
