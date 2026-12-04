@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T18:10:33Z",
+ "generated": "2026-12-04T18:20:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -32738,6 +32738,133 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=318851s"
+  },
+  {
+   "ts": "2026-12-04T18:13:12Z",
+   "segment_id": "20261204T181301Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from forty nine thousand nine hundred forty four dollars to forty nine thousand six hundred eighty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796407981",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319418s"
+  },
+  {
+   "ts": "2026-12-04T18:13:23Z",
+   "segment_id": "20261204T181301Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796407981",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319429s"
+  },
+  {
+   "ts": "2026-12-04T18:13:28Z",
+   "segment_id": "20261204T181301Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796407981",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319434s"
+  },
+  {
+   "ts": "2026-12-04T18:15:14Z",
+   "segment_id": "20261204T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Have you ever noticed how the biggest shifts in software rarely arrive with fireworks? On Bitcoin, two major spending updates slipped into service with barely any drama at all.",
+   "source_ids": [
+    "producer:omarchy-1796408100-1796407695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319540s"
+  },
+  {
+   "ts": "2026-12-04T18:15:25Z",
+   "segment_id": "20261204T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796408100-1796407695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319551s"
+  },
+  {
+   "ts": "2026-12-04T18:15:37Z",
+   "segment_id": "20261204T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, Segregated Witness sounds like courtroom jargon, Nova! Maybe the real surprise is that a change with such a clunky name could somehow make transactions tidier without forcing everyone to toss old tools.",
+   "source_ids": [
+    "producer:omarchy-1796408100-1796407695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319563s"
+  },
+  {
+   "ts": "2026-12-04T18:15:51Z",
+   "segment_id": "20261204T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Tidy is one word for it, Rocky, though protocol changes usually move slowly for a reason. Perhaps careful testing mattered more than speed when a single bug might upset the whole ledger.",
+   "source_ids": [
+    "producer:omarchy-1796408100-1796407695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319577s"
+  },
+  {
+   "ts": "2026-12-04T18:16:03Z",
+   "segment_id": "20261204T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796408100-1796407695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319589s"
+  },
+  {
+   "ts": "2026-12-04T18:16:15Z",
+   "segment_id": "20261204T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Four years apart feels unhurried, Victor. Perhaps that slow rhythm suggests the network prefers quiet adjustments to spending rules rather than flashy overnight overhauls.",
+   "source_ids": [
+    "producer:omarchy-1796408100-1796407695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319601s"
+  },
+  {
+   "ts": "2026-12-04T18:16:26Z",
+   "segment_id": "20261204T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Slow and steady rarely makes loud headlines, Nova, yet it keeps the gears turning. That is quite a payoff for patience.",
+   "source_ids": [
+    "producer:omarchy-1796408100-1796407695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319612s"
   }
  ]
 }

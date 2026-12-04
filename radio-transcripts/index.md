@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T18:10:33Z.
+Last updated 2026-12-04T18:20:18Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 18:15Z — Beyond the Price
+
+- [18:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319540s) **Miles:** Have you ever noticed how the biggest shifts in software rarely arrive with fireworks? On Bitcoin, two major spending updates slipped into service with barely any drama at all. _(sources: producer:omarchy-1796408100-1796407695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [18:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319551s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796408100-1796407695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [18:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319563s) **Rocky:** Wait, Segregated Witness sounds like courtroom jargon, Nova! Maybe the real surprise is that a change with such a clunky name could somehow make transactions tidier without forcing everyone to toss old tools. _(sources: producer:omarchy-1796408100-1796407695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [18:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319577s) **Victor:** Tidy is one word for it, Rocky, though protocol changes usually move slowly for a reason. Perhaps careful testing mattered more than speed when a single bug might upset the whole ledger. _(sources: producer:omarchy-1796408100-1796407695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [18:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319589s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796408100-1796407695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [18:16:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319601s) **Nova:** Four years apart feels unhurried, Victor. Perhaps that slow rhythm suggests the network prefers quiet adjustments to spending rules rather than flashy overnight overhauls. _(sources: producer:omarchy-1796408100-1796407695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [18:16:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319612s) **Max:** Slow and steady rarely makes loud headlines, Nova, yet it keeps the gears turning. That is quite a payoff for patience. _(sources: producer:omarchy-1796408100-1796407695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+
+## 2026-12-04 18:13Z — Event Call
+
+- [18:13:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319418s) **Max:** Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from forty nine thousand nine hundred forty four dollars to forty nine thousand six hundred eighty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796407981, observed:price_move)_
+- [18:13:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319429s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796407981, observed:price_move)_
+- [18:13:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=319434s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796407981, observed:price_move)_
 
 ## 2026-12-04 18:03Z — Event Call
 
