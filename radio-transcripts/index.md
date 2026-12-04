@@ -8,8 +8,12 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T01:20:26Z.
+Last updated 2026-12-04T01:30:23Z.
 
+
+## 2026-12-04 01:30Z — Bull vs Bear
+
+- [01:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259245s) **Miles:** Builders sometimes tuck a time capsule or a scribbled note behind fresh plaster before sealing a wall. Why would software code start off with a newspaper clipping? _(sources: producer:omarchy-1796347800-1796346499, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-04 01:15Z — Event Call
 

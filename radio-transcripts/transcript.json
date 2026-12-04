@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T01:20:26Z",
+ "generated": "2026-12-04T01:30:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -26533,6 +26533,19 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=258373s"
+  },
+  {
+   "ts": "2026-12-04T01:30:19Z",
+   "segment_id": "20261204T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Builders sometimes tuck a time capsule or a scribbled note behind fresh plaster before sealing a wall. Why would software code start off with a newspaper clipping?",
+   "source_ids": [
+    "producer:omarchy-1796347800-1796346499",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=259245s"
   }
  ]
 }
