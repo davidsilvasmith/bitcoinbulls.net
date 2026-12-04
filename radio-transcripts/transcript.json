@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T06:00:41Z",
+ "generated": "2026-12-04T06:10:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -28320,6 +28320,55 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=275457s"
+  },
+  {
+   "ts": "2026-12-04T06:00:41Z",
+   "segment_id": "20261204T060000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Clean and quick from the desk, gentlemen. We will check the board again on the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796364000-1796360896",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=275467s"
+  },
+  {
+   "ts": "2026-12-04T06:03:45Z",
+   "segment_id": "20261204T060336Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty one thousand three hundred thirty six dollars to fifty one thousand five hundred ninety four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796364216",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=275651s"
+  },
+  {
+   "ts": "2026-12-04T06:03:58Z",
+   "segment_id": "20261204T060336Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796364216",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=275664s"
+  },
+  {
+   "ts": "2026-12-04T06:04:01Z",
+   "segment_id": "20261204T060336Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796364216",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=275667s"
   }
  ]
 }
