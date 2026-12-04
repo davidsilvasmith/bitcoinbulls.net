@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T17:11:09Z",
+ "generated": "2026-12-04T17:20:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -32308,6 +32308,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315246s"
+  },
+  {
+   "ts": "2026-12-04T17:13:11Z",
+   "segment_id": "20261204T171301Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty thousand four hundred forty six dollars to fifty thousand seven hundred dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796404381",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315817s"
+  },
+  {
+   "ts": "2026-12-04T17:13:20Z",
+   "segment_id": "20261204T171301Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796404381",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315826s"
+  },
+  {
+   "ts": "2026-12-04T17:13:25Z",
+   "segment_id": "20261204T171301Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796404381",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315831s"
+  },
+  {
+   "ts": "2026-12-04T17:15:16Z",
+   "segment_id": "20261204T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, folks, why do so many newcomers look at a single coin price tag and walk away thinking they missed the boat? Could the whole trick simply be that nobody asks you to order the entire pie at once?",
+   "source_ids": [
+    "producer:omarchy-1796404500-1796404099",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315942s"
+  },
+  {
+   "ts": "2026-12-04T17:15:27Z",
+   "segment_id": "20261204T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796404500-1796404099",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315953s"
+  },
+  {
+   "ts": "2026-12-04T17:15:41Z",
+   "segment_id": "20261204T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That tiny fraction changes the arithmetic, Rocky. People might pause at a big headline unit, yet dividing something into a hundred million pieces could make small everyday transfers feel far more practical.",
+   "source_ids": [
+    "producer:omarchy-1796404500-1796404099",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315967s"
+  },
+  {
+   "ts": "2026-12-04T17:15:54Z",
+   "segment_id": "20261204T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796404500-1796404099",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315980s"
+  },
+  {
+   "ts": "2026-12-04T17:16:08Z",
+   "segment_id": "20261204T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "There is something charming about naming the smallest speck after a mystery founder, Nova. Perhaps thinking in satoshis helps calm the intimidation, even if most people still talk in whole coins out of habit.",
+   "source_ids": [
+    "producer:omarchy-1796404500-1796404099",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315994s"
+  },
+  {
+   "ts": "2026-12-04T17:16:21Z",
+   "segment_id": "20261204T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Good perspective, Miles and Victor. Smaller units might not shrink the learning curve overnight, yet they certainly leave room at the counter for modest steps.",
+   "source_ids": [
+    "producer:omarchy-1796404500-1796404099",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316007s"
   }
  ]
 }

@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T17:11:09Z.
+Last updated 2026-12-04T17:20:19Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 17:15Z — Beyond the Price
+
+- [17:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315942s) **Rocky:** Wait, folks, why do so many newcomers look at a single coin price tag and walk away thinking they missed the boat? Could the whole trick simply be that nobody asks you to order the entire pie at once? _(sources: producer:omarchy-1796404500-1796404099, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [17:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315953s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796404500-1796404099, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [17:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315967s) **Victor:** That tiny fraction changes the arithmetic, Rocky. People might pause at a big headline unit, yet dividing something into a hundred million pieces could make small everyday transfers feel far more practical. _(sources: producer:omarchy-1796404500-1796404099, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [17:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315980s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796404500-1796404099, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [17:16:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315994s) **Miles:** There is something charming about naming the smallest speck after a mystery founder, Nova. Perhaps thinking in satoshis helps calm the intimidation, even if most people still talk in whole coins out of habit. _(sources: producer:omarchy-1796404500-1796404099, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [17:16:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=316007s) **Max:** Good perspective, Miles and Victor. Smaller units might not shrink the learning curve overnight, yet they certainly leave room at the counter for modest steps. _(sources: producer:omarchy-1796404500-1796404099, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+
+## 2026-12-04 17:13Z — Event Call
+
+- [17:13:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315817s) **Max:** Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from fifty thousand four hundred forty six dollars to fifty thousand seven hundred dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796404381, observed:price_move)_
+- [17:13:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315826s) **Rocky:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796404381, observed:price_move)_
+- [17:13:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=315831s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796404381, observed:price_move)_
 
 ## 2026-12-04 17:03Z — Event Call
 
