@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T23:10:09Z",
+ "generated": "2026-12-04T23:20:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -34841,6 +34841,140 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337132s"
+  },
+  {
+   "ts": "2026-12-04T23:13:39Z",
+   "segment_id": "20261204T231331Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up three point eight percent in the last five minutes, from forty thousand seven hundred seventy dollars to forty two thousand three hundred one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796426010",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337445s"
+  },
+  {
+   "ts": "2026-12-04T23:13:48Z",
+   "segment_id": "20261204T231331Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796426010",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337454s"
+  },
+  {
+   "ts": "2026-12-04T23:13:52Z",
+   "segment_id": "20261204T231331Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796426010",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337458s"
+  },
+  {
+   "ts": "2026-12-04T23:15:17Z",
+   "segment_id": "20261204T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "What should listeners make of a brief regulatory headline when extra context is thin? Let us look closely at what is actually confirmed.",
+   "source_ids": [
+    "producer:omarchy-1796426100-1796425695",
+    "news.0.detail",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261204230100:328"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337543s"
+  },
+  {
+   "ts": "2026-12-04T23:15:31Z",
+   "segment_id": "20261204T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "According to the Federal Reserve Board, the release headline is: Federal Reserve Board announces approval of application by First Bancorp.",
+   "source_ids": [
+    "producer:omarchy-1796426100-1796425695",
+    "news.0.detail",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261204230100:328"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337557s"
+  },
+  {
+   "ts": "2026-12-04T23:15:47Z",
+   "segment_id": "20261204T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That gives us the agency and the applicant, Nova. Does the supplied summary offer any extra detail about what was approved?",
+   "source_ids": [
+    "producer:omarchy-1796426100-1796425695",
+    "news.0.detail",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261204230100:328"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337573s"
+  },
+  {
+   "ts": "2026-12-04T23:15:59Z",
+   "segment_id": "20261204T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Federal Reserve Board announces approval of application by First Bancorp",
+   "source_ids": [
+    "producer:omarchy-1796426100-1796425695",
+    "news.0.detail",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261204230100:328"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337585s"
+  },
+  {
+   "ts": "2026-12-04T23:16:13Z",
+   "segment_id": "20261204T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Without more context in the summary, Victor, the scope stays unclear. It could be routine oversight rather than a sweeping change.",
+   "source_ids": [
+    "producer:omarchy-1796426100-1796425695",
+    "news.0.detail",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261204230100:328"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337599s"
+  },
+  {
+   "ts": "2026-12-04T23:16:26Z",
+   "segment_id": "20261204T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Maybe so, Miles, and I would not want to overread it. Still, investors sometimes watch Federal Reserve Board actions for clues on banking access.",
+   "source_ids": [
+    "producer:omarchy-1796426100-1796425695",
+    "news.0.detail",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261204230100:328"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337612s"
+  },
+  {
+   "ts": "2026-12-04T23:16:38Z",
+   "segment_id": "20261204T231500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Good reminder to stay measured, Rocky. Separating a confirmed notice from broader guesswork may keep expectations realistic.",
+   "source_ids": [
+    "producer:omarchy-1796426100-1796425695",
+    "news.0.detail",
+    "news.0.headline",
+    "gdelt:weblegacy-ngram:20261204230100:328"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337624s"
   }
  ]
 }

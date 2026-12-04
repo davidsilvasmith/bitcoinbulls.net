@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T23:10:09Z.
+Last updated 2026-12-04T23:20:33Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-04 23:15Z — Beyond the Price
+
+- [23:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337543s) **Max:** What should listeners make of a brief regulatory headline when extra context is thin? Let us look closely at what is actually confirmed. _(sources: producer:omarchy-1796426100-1796425695, news.0.detail, news.0.headline, gdelt:weblegacy-ngram:20261204230100:328)_
+- [23:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337557s) **Nova:** According to the Federal Reserve Board, the release headline is: Federal Reserve Board announces approval of application by First Bancorp. _(sources: producer:omarchy-1796426100-1796425695, news.0.detail, news.0.headline, gdelt:weblegacy-ngram:20261204230100:328)_
+- [23:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337573s) **Victor:** That gives us the agency and the applicant, Nova. Does the supplied summary offer any extra detail about what was approved? _(sources: producer:omarchy-1796426100-1796425695, news.0.detail, news.0.headline, gdelt:weblegacy-ngram:20261204230100:328)_
+- [23:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337585s) **Nova:** Federal Reserve Board announces approval of application by First Bancorp _(sources: producer:omarchy-1796426100-1796425695, news.0.detail, news.0.headline, gdelt:weblegacy-ngram:20261204230100:328)_
+- [23:16:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337599s) **Miles:** Without more context in the summary, Victor, the scope stays unclear. It could be routine oversight rather than a sweeping change. _(sources: producer:omarchy-1796426100-1796425695, news.0.detail, news.0.headline, gdelt:weblegacy-ngram:20261204230100:328)_
+- [23:16:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337612s) **Rocky:** Maybe so, Miles, and I would not want to overread it. Still, investors sometimes watch Federal Reserve Board actions for clues on banking access. _(sources: producer:omarchy-1796426100-1796425695, news.0.detail, news.0.headline, gdelt:weblegacy-ngram:20261204230100:328)_
+- [23:16:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337624s) **Max:** Good reminder to stay measured, Rocky. Separating a confirmed notice from broader guesswork may keep expectations realistic. _(sources: producer:omarchy-1796426100-1796425695, news.0.detail, news.0.headline, gdelt:weblegacy-ngram:20261204230100:328)_
+
+## 2026-12-04 23:13Z — Event Call
+
+- [23:13:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337445s) **Max:** Alert from the desk. The price has jumped, up three point eight percent in the last five minutes, from forty thousand seven hundred seventy dollars to forty two thousand three hundred one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796426010, observed:price_move)_
+- [23:13:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337454s) **Rocky:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796426010, observed:price_move)_
+- [23:13:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=337458s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796426010, observed:price_move)_
 
 ## 2026-12-04 23:08Z — Event Call
 
