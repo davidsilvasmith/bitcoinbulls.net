@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T02:10:57Z",
+ "generated": "2026-12-04T02:20:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -26852,6 +26852,55 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796349599"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261090s"
+  },
+  {
+   "ts": "2026-12-04T02:15:10Z",
+   "segment_id": "20261204T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Think about handing your house spare key to one busy building manager for safekeeping. What happens to everyone on the block if that office suddenly locks its doors?",
+   "source_ids": [
+    "producer:omarchy-1796350500-1796350091",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261936s"
+  },
+  {
+   "ts": "2026-12-04T02:15:27Z",
+   "segment_id": "20261204T021518Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty two thousand five hundred fifty dollars to fifty two thousand two hundred fifty seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796350516",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261953s"
+  },
+  {
+   "ts": "2026-12-04T02:15:38Z",
+   "segment_id": "20261204T021518Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796350516",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261964s"
+  },
+  {
+   "ts": "2026-12-04T02:15:42Z",
+   "segment_id": "20261204T021518Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796350516",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261968s"
   }
  ]
 }

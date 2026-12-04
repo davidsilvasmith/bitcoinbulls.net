@@ -8,8 +8,18 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T02:10:57Z.
+Last updated 2026-12-04T02:20:42Z.
 
+
+## 2026-12-04 02:15Z — Event Call
+
+- [02:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261953s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from fifty two thousand five hundred fifty dollars to fifty two thousand two hundred fifty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796350516, observed:price_move)_
+- [02:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261964s) **Victor:** Buys are forty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796350516, observed:price_move)_
+- [02:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261968s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796350516, observed:price_move)_
+
+## 2026-12-04 02:15Z — Beyond the Price
+
+- [02:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=261936s) **Miles:** Think about handing your house spare key to one busy building manager for safekeeping. What happens to everyone on the block if that office suddenly locks its doors? _(sources: producer:omarchy-1796350500-1796350091, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-04 02:00Z — Market Pulse
 
