@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-04T16:00:26Z.
+Last updated 2026-12-04T16:10:53Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,17 @@ Last updated 2026-12-04T16:00:26Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-04 16:00Z — Event Call
+
+- [16:00:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311469s) **Max:** Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from fifty one thousand three hundred sixty nine dollars to fifty one thousand seventy one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796400029, observed:price_move)_
+- [16:00:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311479s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796400029, observed:price_move)_
+- [16:00:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311484s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796400029, observed:price_move)_
+
 ## 2026-12-04 16:00Z — Market Pulse
 
 - [16:00:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311435s) **Max:** Before the next record spins up, what is the live ticker showing right now, Nova? _(sources: producer:omarchy-1796400000-1796396883, market.change, market.price)_
 - [16:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311444s) **Nova:** Right as of this moment, Bitcoin on our chart is trading at about fifty one thousand three hundred fourteen dollars. _(sources: producer:omarchy-1796400000-1796396883, market.change, market.price)_
+- [16:00:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311456s) **Victor:** Across the displayed window the rate is down one point zero three percent right as of this moment. _(sources: producer:omarchy-1796400000-1796396883, market.change, market.price)_
 
 ## 2026-12-04 15:48Z — Event Call
 

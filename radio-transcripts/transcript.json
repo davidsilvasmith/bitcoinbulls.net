@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-04T16:00:26Z",
+ "generated": "2026-12-04T16:10:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -31862,6 +31862,55 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311444s"
+  },
+  {
+   "ts": "2026-12-04T16:00:30Z",
+   "segment_id": "20261204T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is down one point zero three percent right as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796400000-1796396883",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311456s"
+  },
+  {
+   "ts": "2026-12-04T16:00:43Z",
+   "segment_id": "20261204T160030Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from fifty one thousand three hundred sixty nine dollars to fifty one thousand seventy one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796400029",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311469s"
+  },
+  {
+   "ts": "2026-12-04T16:00:53Z",
+   "segment_id": "20261204T160030Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796400029",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311479s"
+  },
+  {
+   "ts": "2026-12-04T16:00:58Z",
+   "segment_id": "20261204T160030Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796400029",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=311484s"
   }
  ]
 }
