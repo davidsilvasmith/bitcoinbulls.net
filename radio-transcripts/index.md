@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T19:10:50Z.
+Last updated 2026-12-05T19:20:24Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 19:19Z — Event Call
+
+- [19:19:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409811s) **Max:** The price just touched the bottom of the chart window at forty three thousand one hundred thirty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796498380, observed:window_low)_
+- [19:19:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409816s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796498380, observed:window_low)_
+- [19:19:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409819s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796498380, observed:window_low)_
+
+## 2026-12-05 19:15Z — Beyond the Price
+
+- [19:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409538s) **Max:** If a clerk moves the wax seal off the front of a letter, is that a seal moved off the address, or a key that later walks in plain clothes? Nova, when did the first of those quiet upgrades land? _(sources: producer:omarchy-1796498100-1796497682, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [19:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409548s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796498100-1796497682, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [19:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409558s) **Rocky:** A seal moved off the address. I like a letter that still looks like a letter. I cannot tell if moving the seal is the whole story, or only a later habit of quieter keys. _(sources: producer:omarchy-1796498100-1796497682, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [19:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409568s) **Victor:** A quieter key is not an activation date, Rocky. Nova, when did the second upgrade land? _(sources: producer:omarchy-1796498100-1796497682, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [19:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409575s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796498100-1796497682, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [19:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409584s) **Miles:** The seal moved off the address might only be a clerk shifting wax. The key in plain clothes might be a later picture hung around a quieter lock. _(sources: producer:omarchy-1796498100-1796497682, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [19:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409593s) **Victor:** Miles, a picture of a lock is not an upgrade date. I would treat it as two dated activations, not a costume change. _(sources: producer:omarchy-1796498100-1796497682, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [19:16:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409604s) **Max:** Rocky takes the seal moved off the address, Victor keeps the two dates. Nova named both months. We leave it as the seal moved off the address versus the key in plain clothes. _(sources: producer:omarchy-1796498100-1796497682, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-05 19:02Z — Event Call
 
