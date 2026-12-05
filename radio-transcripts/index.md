@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T21:40:29Z.
+Last updated 2026-12-05T21:51:10Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 21:45Z — Bitcoin Lounge
+
+- [21:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=418535s) **Max:** If the work gets harder or easier on a schedule, is that a metronome that retunes, or a clock that tries to stay even? Nova, how often does mining difficulty adjust? _(sources: producer:omarchy-1796507100-1796504895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [21:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=418544s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796507100-1796504895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [21:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=418553s) **Rocky:** A metronome that retunes. I like a beat that can retune itself. I cannot tell if the retune is the heartbeat, or only a later story about an even clock. _(sources: producer:omarchy-1796507100-1796504895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [21:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=418563s) **Victor:** A story is not an adjustment interval, Rocky. Nova, what does the adjustment aim to keep near? _(sources: producer:omarchy-1796507100-1796504895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [21:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=418569s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796507100-1796504895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [21:45:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=418579s) **Miles:** The metronome that retunes might only be the scheduled step. The clock that tries to stay even might be one reading of that aim, though that reading is uncertain. _(sources: producer:omarchy-1796507100-1796504895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [21:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=418590s) **Victor:** Miles, a reading is not an average. I would treat it as an adjustment toward ten minutes, not a clock with feelings. _(sources: producer:omarchy-1796507100-1796504895, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [21:46:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=418600s) **Max:** Rocky hears a metronome that retunes, Victor a clock that tries to stay even. Nova named two thousand sixteen blocks and ten minutes. We leave that split on the table. _(sources: producer:omarchy-1796507100-1796504895, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-05 21:32Z — Event Call
 
