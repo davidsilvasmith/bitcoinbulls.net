@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T00:10:38Z.
+Last updated 2026-12-05T00:21:04Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 00:15Z — Beyond the Price
+
+- [00:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341145s) **Miles:** Suppose a town discovered a silver vein and could read the exact final ounce on day one. Would knowing the finish line change how people treat it? _(sources: producer:omarchy-1796429700-1796429301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [00:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341155s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796429700-1796429301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [00:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341165s) **Victor:** That ceiling is written straight into the rules, Nova. Roughly when does the mining schedule actually reach the bottom of the barrel? _(sources: producer:omarchy-1796429700-1796429301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [00:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341172s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796429700-1796429301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [00:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341181s) **Rocky:** Waiting more than a century for the final dust sounds wild, Victor. A hard cap might reassure savers, though nobody knows how demand behaves that far out. _(sources: producer:omarchy-1796429700-1796429301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [00:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341190s) **Max:** Fair point, Rocky. Fixed rules may remove guesswork on supply, while leaving the harder question of value entirely to future crowds. _(sources: producer:omarchy-1796429700-1796429301, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+
+## 2026-12-05 00:14Z — Event Call
+
+- [00:14:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341119s) **Max:** Alert from the desk. The price has jumped, up two point two percent in the last five minutes, from forty three thousand three hundred fourteen dollars to forty four thousand two hundred sixty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796429685, observed:price_move)_
+- [00:15:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341128s) **Rocky:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796429685, observed:price_move)_
+- [00:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341134s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796429685, observed:price_move)_
 
 ## 2026-12-05 00:09Z — Event Call
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T00:10:38Z",
+ "generated": "2026-12-05T00:21:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -35320,6 +35320,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=340840s"
+  },
+  {
+   "ts": "2026-12-05T00:14:53Z",
+   "segment_id": "20261205T001445Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up two point two percent in the last five minutes, from forty three thousand three hundred fourteen dollars to forty four thousand two hundred sixty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796429685",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341119s"
+  },
+  {
+   "ts": "2026-12-05T00:15:02Z",
+   "segment_id": "20261205T001445Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796429685",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341128s"
+  },
+  {
+   "ts": "2026-12-05T00:15:08Z",
+   "segment_id": "20261205T001445Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796429685",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341134s"
+  },
+  {
+   "ts": "2026-12-05T00:15:19Z",
+   "segment_id": "20261205T001511Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose a town discovered a silver vein and could read the exact final ounce on day one. Would knowing the finish line change how people treat it?",
+   "source_ids": [
+    "producer:omarchy-1796429700-1796429301",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341145s"
+  },
+  {
+   "ts": "2026-12-05T00:15:29Z",
+   "segment_id": "20261205T001511Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796429700-1796429301",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341155s"
+  },
+  {
+   "ts": "2026-12-05T00:15:39Z",
+   "segment_id": "20261205T001511Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That ceiling is written straight into the rules, Nova. Roughly when does the mining schedule actually reach the bottom of the barrel?",
+   "source_ids": [
+    "producer:omarchy-1796429700-1796429301",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341165s"
+  },
+  {
+   "ts": "2026-12-05T00:15:46Z",
+   "segment_id": "20261205T001511Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796429700-1796429301",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341172s"
+  },
+  {
+   "ts": "2026-12-05T00:15:55Z",
+   "segment_id": "20261205T001511Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Waiting more than a century for the final dust sounds wild, Victor. A hard cap might reassure savers, though nobody knows how demand behaves that far out.",
+   "source_ids": [
+    "producer:omarchy-1796429700-1796429301",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341181s"
+  },
+  {
+   "ts": "2026-12-05T00:16:04Z",
+   "segment_id": "20261205T001511Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Fair point, Rocky. Fixed rules may remove guesswork on supply, while leaving the harder question of value entirely to future crowds.",
+   "source_ids": [
+    "producer:omarchy-1796429700-1796429301",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341190s"
   }
  ]
 }
