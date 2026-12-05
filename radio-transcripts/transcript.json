@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T00:50:13Z",
+ "generated": "2026-12-05T01:00:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -35561,6 +35561,28 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=343014s"
+  },
+  {
+   "ts": "2026-12-05T01:00:08Z",
+   "segment_id": "20261205T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin Bulls Radio. Market Pulse.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796432399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=343834s"
+  },
+  {
+   "ts": "2026-12-05T01:00:24Z",
+   "segment_id": "20261205T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin on our chart is trading at forty two thousand seven hundred ninety five dollars. Over the past sixty minutes the range is forty one thousand one hundred thirty six dollars to forty five thousand one hundred twenty five dollars, and we're down four point five percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796432399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=343850s"
   }
  ]
 }
