@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T03:30:30Z",
+ "generated": "2026-12-05T03:40:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -36691,6 +36691,120 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352844s"
+  },
+  {
+   "ts": "2026-12-05T03:30:34Z",
+   "segment_id": "20261205T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796441400-1796440099",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352860s"
+  },
+  {
+   "ts": "2026-12-05T03:30:46Z",
+   "segment_id": "20261205T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A creator sending coins to a cryptographer, Nova. That sounds less like a ceremony and more like a careful first hello.",
+   "source_ids": [
+    "producer:omarchy-1796441400-1796440099",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352872s"
+  },
+  {
+   "ts": "2026-12-05T03:30:58Z",
+   "segment_id": "20261205T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hello is a feeling, Rocky. The ledger is a location. Nova, where is that transfer recorded?",
+   "source_ids": [
+    "producer:omarchy-1796441400-1796440099",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352884s"
+  },
+  {
+   "ts": "2026-12-05T03:31:07Z",
+   "segment_id": "20261205T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796441400-1796440099",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352893s"
+  },
+  {
+   "ts": "2026-12-05T03:31:20Z",
+   "segment_id": "20261205T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A named recipient and a numbered block might be why this handoff is told as a beginning, Nova. I cannot say anyone meant it as a ceremony. It may simply have been a working transfer that survived.",
+   "source_ids": [
+    "producer:omarchy-1796441400-1796440099",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352906s"
+  },
+  {
+   "ts": "2026-12-05T03:31:32Z",
+   "segment_id": "20261205T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Then the first chapter may just be two names meeting on a page the network still keeps, Max. Quiet, and strangely durable.",
+   "source_ids": [
+    "producer:omarchy-1796441400-1796440099",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352918s"
+  },
+  {
+   "ts": "2026-12-05T03:33:14Z",
+   "segment_id": "20261205T033303Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty four thousand four hundred seventy dollars to forty four thousand two hundred forty three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796441582",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353020s"
+  },
+  {
+   "ts": "2026-12-05T03:33:24Z",
+   "segment_id": "20261205T033303Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796441582",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353030s"
+  },
+  {
+   "ts": "2026-12-05T03:33:28Z",
+   "segment_id": "20261205T033303Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796441582",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353034s"
   }
  ]
 }

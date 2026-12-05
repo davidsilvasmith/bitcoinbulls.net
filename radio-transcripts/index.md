@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T03:30:30Z.
+Last updated 2026-12-05T03:40:35Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,21 @@ Last updated 2026-12-05T03:30:30Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 03:33Z — Event Call
+
+- [03:33:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353020s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty four thousand four hundred seventy dollars to forty four thousand two hundred forty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796441582, observed:price_move)_
+- [03:33:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353030s) **Victor:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796441582, observed:price_move)_
+- [03:33:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353034s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796441582, observed:price_move)_
+
 ## 2026-12-05 03:30Z — Bull vs Bear
 
 - [03:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352844s) **Miles:** Nova, who was the first person to receive bitcoin from its creator? I keep picturing a quiet transfer that somehow became a first chapter. _(sources: producer:omarchy-1796441400-1796440099, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [03:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352860s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796441400-1796440099, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [03:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352872s) **Rocky:** A creator sending coins to a cryptographer, Nova. That sounds less like a ceremony and more like a careful first hello. _(sources: producer:omarchy-1796441400-1796440099, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [03:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352884s) **Victor:** Hello is a feeling, Rocky. The ledger is a location. Nova, where is that transfer recorded? _(sources: producer:omarchy-1796441400-1796440099, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [03:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352893s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796441400-1796440099, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [03:31:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352906s) **Max:** A named recipient and a numbered block might be why this handoff is told as a beginning, Nova. I cannot say anyone meant it as a ceremony. It may simply have been a working transfer that survived. _(sources: producer:omarchy-1796441400-1796440099, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [03:31:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352918s) **Miles:** Then the first chapter may just be two names meeting on a page the network still keeps, Max. Quiet, and strangely durable. _(sources: producer:omarchy-1796441400-1796440099, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-05 03:18Z — Event Call
 
