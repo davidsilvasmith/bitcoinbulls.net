@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T11:50:34Z",
+ "generated": "2026-12-05T12:00:17Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -40293,6 +40293,55 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=382610s"
+  },
+  {
+   "ts": "2026-12-05T11:58:50Z",
+   "segment_id": "20261205T115844Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "On chain fees have jumped to about eleven satoshis per virtual byte, well above the five we've been seeing since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796471924",
+    "observed:fee_spike"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383356s"
+  },
+  {
+   "ts": "2026-12-05T11:58:56Z",
+   "segment_id": "20261205T115844Z-event_call",
+   "segment": "event_call",
+   "host": "nova",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796471924",
+    "observed:fee_spike"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383362s"
+  },
+  {
+   "ts": "2026-12-05T11:59:00Z",
+   "segment_id": "20261205T115844Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796471924",
+    "observed:fee_spike"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383366s"
+  },
+  {
+   "ts": "2026-12-05T12:00:07Z",
+   "segment_id": "20261205T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "What does the tape say as of this moment?",
+   "source_ids": [
+    "producer:omarchy-1796472000-1796468883",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383433s"
   }
  ]
 }

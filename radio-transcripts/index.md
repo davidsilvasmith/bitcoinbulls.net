@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T11:50:34Z.
+Last updated 2026-12-05T12:00:17Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 12:00Z — Market Pulse
+
+- [12:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383433s) **Max:** What does the tape say as of this moment? _(sources: producer:omarchy-1796472000-1796468883, market.change, market.price)_
+
+## 2026-12-05 11:58Z — Event Call
+
+- [11:58:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383356s) **Max:** On chain fees have jumped to about eleven satoshis per virtual byte, well above the five we've been seeing since we came on air. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796471924, observed:fee_spike)_
+- [11:58:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383362s) **Nova:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796471924, observed:fee_spike)_
+- [11:59:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383366s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796471924, observed:fee_spike)_
 
 ## 2026-12-05 11:45Z — Bitcoin Lounge
 
