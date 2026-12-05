@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T10:00:49Z.
+Last updated 2026-12-05T10:10:38Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,19 @@ Last updated 2026-12-05T10:00:49Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 10:03Z — Event Call
+
+- [10:03:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376458s) **Miles:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty four thousand three hundred sixty six dollars to forty four thousand five hundred ninety dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796465019, observed:price_move)_
+- [10:04:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376471s) **Rocky:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796465019, observed:price_move)_
+- [10:04:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376475s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796465019, observed:price_move)_
+
 ## 2026-12-05 10:00Z — Market Pulse
 
 - [10:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376232s) **Miles:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796464799)_
 - [10:00:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376250s) **Miles:** Bitcoin on our chart is trading at forty four thousand two hundred ninety six dollars. Over the past sixty minutes the range is forty four thousand two hundred eleven dollars to forty five thousand fifty six dollars, and we're down one point six percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796464799)_
+- [10:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376274s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at forty four thousand five hundred eighteen dollars, it's down zero point five percent. Buy side is forty three percent of recent swap volume, compared with about fifty percent on average since we came on air. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796464799)_
+- [10:01:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376290s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796464799)_
+- [10:01:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376299s) **Miles:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796464799)_
 
 ## 2026-12-05 09:58Z — Event Call
 
