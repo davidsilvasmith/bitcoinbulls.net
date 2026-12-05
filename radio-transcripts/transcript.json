@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T13:40:23Z",
+ "generated": "2026-12-05T13:50:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -41208,6 +41208,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389092s"
+  },
+  {
+   "ts": "2026-12-05T13:45:15Z",
+   "segment_id": "20261205T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If a ship retunes its throttle to keep the same crossing, is that the engine chasing a duration, or the sea setting the clock? Nova, how often does mining difficulty adjust?",
+   "source_ids": [
+    "producer:omarchy-1796478300-1796476086",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389741s"
+  },
+  {
+   "ts": "2026-12-05T13:45:26Z",
+   "segment_id": "20261205T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796478300-1796476086",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389752s"
+  },
+  {
+   "ts": "2026-12-05T13:45:36Z",
+   "segment_id": "20261205T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A throttle that retunes itself. I like a crossing that keeps its hour. I cannot tell if the evenness is the engine, or the schedule it chases.",
+   "source_ids": [
+    "producer:omarchy-1796478300-1796476086",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389762s"
+  },
+  {
+   "ts": "2026-12-05T13:45:47Z",
+   "segment_id": "20261205T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "An hour is not a block interval, Rocky. Nova, what is that adjustment aiming to keep?",
+   "source_ids": [
+    "producer:omarchy-1796478300-1796476086",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389773s"
+  },
+  {
+   "ts": "2026-12-05T13:45:54Z",
+   "segment_id": "20261205T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796478300-1796476086",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389780s"
+  },
+  {
+   "ts": "2026-12-05T13:46:05Z",
+   "segment_id": "20261205T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The throttle might only be chasing an average. A single crossing can still run long or short. I would not hang a clock on every wave.",
+   "source_ids": [
+    "producer:omarchy-1796478300-1796476086",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389791s"
+  },
+  {
+   "ts": "2026-12-05T13:46:17Z",
+   "segment_id": "20261205T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I would treat the retune as a periodic count of blocks. An average is not a promise of each gap. Ten minutes is a target, not a drum.",
+   "source_ids": [
+    "producer:omarchy-1796478300-1796476086",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389803s"
+  },
+  {
+   "ts": "2026-12-05T13:46:30Z",
+   "segment_id": "20261205T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Call it a throttle if you are Rocky. Call it a periodic count if you are Victor. Nova named the interval, and the fight is the engine versus the even crossing.",
+   "source_ids": [
+    "producer:omarchy-1796478300-1796476086",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389816s"
   }
  ]
 }
