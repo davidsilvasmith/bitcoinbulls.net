@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T05:31:00Z.
+Last updated 2026-12-05T05:40:23Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,9 @@ Last updated 2026-12-05T05:31:00Z.
 - [05:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360049s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796448600-1796447289, evergreen.difficulty.1, evergreen.difficulty.2)_
 - [05:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360060s) **Rocky:** So the hill gets steeper when the pack gets faster, Max. I might be stretching it, but it sounds like a governor on an engine, not a cheer for speed. _(sources: producer:omarchy-1796448600-1796447289, evergreen.difficulty.1, evergreen.difficulty.2)_
 - [05:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360074s) **Victor:** A governor only matters if it has a target, Rocky. Nova, what average is that adjustment even trying to hold? _(sources: producer:omarchy-1796448600-1796447289, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [05:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360087s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796448600-1796447289, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [05:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360102s) **Miles:** Near ten minutes sounds like a target the network chases, not a drum a person can set a watch by. Every pulse may still wander a little around that average. _(sources: producer:omarchy-1796448600-1796447289, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [05:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360112s) **Max:** A stubborn pulse, then. We will leave the stethoscope on the table. _(sources: producer:omarchy-1796448600-1796447289, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-05 05:21Z — Event Call
 

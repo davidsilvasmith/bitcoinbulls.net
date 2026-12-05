@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T05:31:00Z",
+ "generated": "2026-12-05T05:40:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -37671,6 +37671,45 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360074s"
+  },
+  {
+   "ts": "2026-12-05T05:31:01Z",
+   "segment_id": "20261205T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796448600-1796447289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360087s"
+  },
+  {
+   "ts": "2026-12-05T05:31:16Z",
+   "segment_id": "20261205T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Near ten minutes sounds like a target the network chases, not a drum a person can set a watch by. Every pulse may still wander a little around that average.",
+   "source_ids": [
+    "producer:omarchy-1796448600-1796447289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360102s"
+  },
+  {
+   "ts": "2026-12-05T05:31:26Z",
+   "segment_id": "20261205T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A stubborn pulse, then. We will leave the stethoscope on the table.",
+   "source_ids": [
+    "producer:omarchy-1796448600-1796447289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360112s"
   }
  ]
 }
