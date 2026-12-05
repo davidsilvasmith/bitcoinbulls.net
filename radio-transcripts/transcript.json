@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T20:20:50Z",
+ "generated": "2026-12-05T20:40:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -44341,6 +44341,146 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=413202s"
+  },
+  {
+   "ts": "2026-12-05T20:30:16Z",
+   "segment_id": "20261205T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a paper lands on a cryptography mailing list, is that a late October mailing, or a later founding banner? Nova, who published it, and when?",
+   "source_ids": [
+    "producer:omarchy-1796502600-1796501287",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414042s"
+  },
+  {
+   "ts": "2026-12-05T20:30:25Z",
+   "segment_id": "20261205T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796502600-1796501287",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414051s"
+  },
+  {
+   "ts": "2026-12-05T20:30:36Z",
+   "segment_id": "20261205T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A late October mailing, and then a beginning. I like a paper that actually gets sent. I cannot tell if the sending is the founding, or only a later banner.",
+   "source_ids": [
+    "producer:omarchy-1796502600-1796501287",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414062s"
+  },
+  {
+   "ts": "2026-12-05T20:30:48Z",
+   "segment_id": "20261205T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A banner is not a publication date, Rocky. Nova, where was it shared, and what does it describe?",
+   "source_ids": [
+    "producer:omarchy-1796502600-1796501287",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414074s"
+  },
+  {
+   "ts": "2026-12-05T20:30:57Z",
+   "segment_id": "20261205T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796502600-1796501287",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414083s"
+  },
+  {
+   "ts": "2026-12-05T20:31:08Z",
+   "segment_id": "20261205T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The late October mailing might only be a dated share. The later founding banner might be a meaning added after, though that is uncertain.",
+   "source_ids": [
+    "producer:omarchy-1796502600-1796501287",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414094s"
+  },
+  {
+   "ts": "2026-12-05T20:31:18Z",
+   "segment_id": "20261205T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Miles, a later meaning is not a mailing list. I would treat it as a dated paper on electronic cash, not a founding banner.",
+   "source_ids": [
+    "producer:omarchy-1796502600-1796501287",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414104s"
+  },
+  {
+   "ts": "2026-12-05T20:31:30Z",
+   "segment_id": "20261205T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky takes the late October mailing, Victor the dated paper. Nova named Satoshi Nakamoto, the last day of October, and the mailing list. We leave it as the mailing versus the later founding banner.",
+   "source_ids": [
+    "producer:omarchy-1796502600-1796501287",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414116s"
+  },
+  {
+   "ts": "2026-12-05T20:32:25Z",
+   "segment_id": "20261205T203216Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from forty three thousand four hundred two dollars to forty three thousand one hundred sixty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796502735",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414171s"
+  },
+  {
+   "ts": "2026-12-05T20:32:35Z",
+   "segment_id": "20261205T203216Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796502735",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414181s"
+  },
+  {
+   "ts": "2026-12-05T20:32:40Z",
+   "segment_id": "20261205T203216Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796502735",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414186s"
   }
  ]
 }

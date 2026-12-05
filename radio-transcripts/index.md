@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T20:20:50Z.
+Last updated 2026-12-05T20:40:51Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 20:32Z — Event Call
+
+- [20:32:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414171s) **Max:** Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from forty three thousand four hundred two dollars to forty three thousand one hundred sixty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796502735, observed:price_move)_
+- [20:32:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414181s) **Victor:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796502735, observed:price_move)_
+- [20:32:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414186s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796502735, observed:price_move)_
+
+## 2026-12-05 20:30Z — Bull vs Bear
+
+- [20:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414042s) **Max:** If a paper lands on a cryptography mailing list, is that a late October mailing, or a later founding banner? Nova, who published it, and when? _(sources: producer:omarchy-1796502600-1796501287, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414051s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796502600-1796501287, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414062s) **Rocky:** A late October mailing, and then a beginning. I like a paper that actually gets sent. I cannot tell if the sending is the founding, or only a later banner. _(sources: producer:omarchy-1796502600-1796501287, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414074s) **Victor:** A banner is not a publication date, Rocky. Nova, where was it shared, and what does it describe? _(sources: producer:omarchy-1796502600-1796501287, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414083s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796502600-1796501287, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414094s) **Miles:** The late October mailing might only be a dated share. The later founding banner might be a meaning added after, though that is uncertain. _(sources: producer:omarchy-1796502600-1796501287, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414104s) **Victor:** Miles, a later meaning is not a mailing list. I would treat it as a dated paper on electronic cash, not a founding banner. _(sources: producer:omarchy-1796502600-1796501287, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414116s) **Max:** Rocky takes the late October mailing, Victor the dated paper. Nova named Satoshi Nakamoto, the last day of October, and the mailing list. We leave it as the mailing versus the later founding banner. _(sources: producer:omarchy-1796502600-1796501287, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-05 20:15Z — Beyond the Price
 
