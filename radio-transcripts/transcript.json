@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T02:51:04Z",
+ "generated": "2026-12-05T03:00:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -36427,6 +36427,58 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=350193s"
+  },
+  {
+   "ts": "2026-12-05T03:00:14Z",
+   "segment_id": "20261205T030000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before the next track rolls, Rocky, where does our chart sit right as of this moment?",
+   "source_ids": [
+    "producer:omarchy-1796439600-1796436486",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351040s"
+  },
+  {
+   "ts": "2026-12-05T03:00:22Z",
+   "segment_id": "20261205T030000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Bitcoin on our chart is trading at about forty three thousand five hundred eighty four dollars as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796439600-1796436486",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351048s"
+  },
+  {
+   "ts": "2026-12-05T03:00:32Z",
+   "segment_id": "20261205T030000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is up zero point five four percent as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796439600-1796436486",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351058s"
+  },
+  {
+   "ts": "2026-12-05T03:00:42Z",
+   "segment_id": "20261205T030000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Short and clear, Rocky and Victor. We will check back in after some music.",
+   "source_ids": [
+    "producer:omarchy-1796439600-1796436486",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351068s"
   }
  ]
 }
