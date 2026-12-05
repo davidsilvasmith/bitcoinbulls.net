@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T07:00:36Z.
+Last updated 2026-12-05T07:20:31Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 07:19Z — Event Call
+
+- [07:19:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366578s) **Miles:** Alert from the desk. The price has jumped, up zero point five five percent in the last five minutes, from forty four thousand seven hundred seventy six dollars to forty five thousand twenty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796455142, observed:price_move)_
+- [07:19:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366591s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796455142, observed:price_move)_
+- [07:19:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366595s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796455142, observed:price_move)_
+
+## 2026-12-05 07:15Z — Beyond the Price
+
+- [07:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366335s) **Max:** If a ticket claims to stand in for a coat left in another building, do you own the coat? Nova, what is a wrapped bitcoin token actually designed to be? _(sources: producer:omarchy-1796454900-1796454495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366343s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796454900-1796454495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366351s) **Rocky:** So it is a stand-in, Max. Sounds handy, though I am not sure a ticket is ever the coat. I would still want to know who printed it. _(sources: producer:omarchy-1796454900-1796454495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366361s) **Victor:** Handy is not the same as identical, Rocky. Nova, if that token only represents bitcoin, what are holders actually relying on? _(sources: producer:omarchy-1796454900-1796454495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366370s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796454900-1796454495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366380s) **Miles:** The promise might be convenience, a stand-in that can travel where the original coin does not. I am not sure that promise is as simple as it sounds. _(sources: producer:omarchy-1796454900-1796454495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366389s) **Victor:** I would read it more narrowly, Miles. You may be holding a claim that depends on an issuer and on contracts, which could be a different trust than the base network. _(sources: producer:omarchy-1796454900-1796454495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [07:16:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366398s) **Max:** So a representation is a promise about a coin, not automatically the coin itself. That tension lives inside the word wrapped. _(sources: producer:omarchy-1796454900-1796454495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-05 07:00Z — Market Pulse
 

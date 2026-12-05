@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T07:00:36Z",
+ "generated": "2026-12-05T07:20:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -38359,6 +38359,146 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796453999"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=365436s"
+  },
+  {
+   "ts": "2026-12-05T07:15:09Z",
+   "segment_id": "20261205T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If a ticket claims to stand in for a coat left in another building, do you own the coat? Nova, what is a wrapped bitcoin token actually designed to be?",
+   "source_ids": [
+    "producer:omarchy-1796454900-1796454495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366335s"
+  },
+  {
+   "ts": "2026-12-05T07:15:17Z",
+   "segment_id": "20261205T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796454900-1796454495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366343s"
+  },
+  {
+   "ts": "2026-12-05T07:15:25Z",
+   "segment_id": "20261205T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "So it is a stand-in, Max. Sounds handy, though I am not sure a ticket is ever the coat. I would still want to know who printed it.",
+   "source_ids": [
+    "producer:omarchy-1796454900-1796454495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366351s"
+  },
+  {
+   "ts": "2026-12-05T07:15:35Z",
+   "segment_id": "20261205T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Handy is not the same as identical, Rocky. Nova, if that token only represents bitcoin, what are holders actually relying on?",
+   "source_ids": [
+    "producer:omarchy-1796454900-1796454495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366361s"
+  },
+  {
+   "ts": "2026-12-05T07:15:44Z",
+   "segment_id": "20261205T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796454900-1796454495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366370s"
+  },
+  {
+   "ts": "2026-12-05T07:15:54Z",
+   "segment_id": "20261205T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "The promise might be convenience, a stand-in that can travel where the original coin does not. I am not sure that promise is as simple as it sounds.",
+   "source_ids": [
+    "producer:omarchy-1796454900-1796454495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366380s"
+  },
+  {
+   "ts": "2026-12-05T07:16:03Z",
+   "segment_id": "20261205T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "I would read it more narrowly, Miles. You may be holding a claim that depends on an issuer and on contracts, which could be a different trust than the base network.",
+   "source_ids": [
+    "producer:omarchy-1796454900-1796454495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366389s"
+  },
+  {
+   "ts": "2026-12-05T07:16:12Z",
+   "segment_id": "20261205T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "So a representation is a promise about a coin, not automatically the coin itself. That tension lives inside the word wrapped.",
+   "source_ids": [
+    "producer:omarchy-1796454900-1796454495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366398s"
+  },
+  {
+   "ts": "2026-12-05T07:19:12Z",
+   "segment_id": "20261205T071902Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five five percent in the last five minutes, from forty four thousand seven hundred seventy six dollars to forty five thousand twenty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796455142",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366578s"
+  },
+  {
+   "ts": "2026-12-05T07:19:25Z",
+   "segment_id": "20261205T071902Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796455142",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366591s"
+  },
+  {
+   "ts": "2026-12-05T07:19:29Z",
+   "segment_id": "20261205T071902Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796455142",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366595s"
   }
  ]
 }
