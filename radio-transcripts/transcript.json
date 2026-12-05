@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T20:40:51Z",
+ "generated": "2026-12-05T20:50:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -44481,6 +44481,94 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414186s"
+  },
+  {
+   "ts": "2026-12-05T20:45:13Z",
+   "segment_id": "20261205T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Imagine this as fiction. Picture a quarry whistle that halves the days take on a calendar, not after a show of hands. Why would new bitcoin get scarcer on a schedule?",
+   "source_ids": [
+    "producer:omarchy-1796503500-1796501287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414939s"
+  },
+  {
+   "ts": "2026-12-05T20:45:24Z",
+   "segment_id": "20261205T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796503500-1796501287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414950s"
+  },
+  {
+   "ts": "2026-12-05T20:45:35Z",
+   "segment_id": "20261205T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A quarry whistle on a calendar. I like a schedule you can hear. I cannot tell if the whistle is the scarcity, or only a later story about a smaller load.",
+   "source_ids": [
+    "producer:omarchy-1796503500-1796501287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414961s"
+  },
+  {
+   "ts": "2026-12-05T20:45:48Z",
+   "segment_id": "20261205T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A whistle is not a reward rule, Rocky. Nova, what did the reward begin at, and what was it cut to?",
+   "source_ids": [
+    "producer:omarchy-1796503500-1796501287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414974s"
+  },
+  {
+   "ts": "2026-12-05T20:45:59Z",
+   "segment_id": "20261205T204548Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty three thousand two hundred eighty five dollars to forty three thousand seventy nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796503547",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414985s"
+  },
+  {
+   "ts": "2026-12-05T20:46:09Z",
+   "segment_id": "20261205T204548Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796503547",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414995s"
+  },
+  {
+   "ts": "2026-12-05T20:46:13Z",
+   "segment_id": "20261205T204548Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796503547",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414999s"
   }
  ]
 }

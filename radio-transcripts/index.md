@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T20:40:51Z.
+Last updated 2026-12-05T20:50:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 20:45Z — Event Call
+
+- [20:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414985s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty three thousand two hundred eighty five dollars to forty three thousand seventy nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796503547, observed:price_move)_
+- [20:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414995s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796503547, observed:price_move)_
+- [20:46:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414999s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796503547, observed:price_move)_
+
+## 2026-12-05 20:45Z — Bitcoin Lounge
+
+- [20:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414939s) **Max:** Imagine this as fiction. Picture a quarry whistle that halves the days take on a calendar, not after a show of hands. Why would new bitcoin get scarcer on a schedule? _(sources: producer:omarchy-1796503500-1796501287, evergreen.halving.1, evergreen.halving.2)_
+- [20:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414950s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796503500-1796501287, evergreen.halving.1, evergreen.halving.2)_
+- [20:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414961s) **Rocky:** A quarry whistle on a calendar. I like a schedule you can hear. I cannot tell if the whistle is the scarcity, or only a later story about a smaller load. _(sources: producer:omarchy-1796503500-1796501287, evergreen.halving.1, evergreen.halving.2)_
+- [20:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=414974s) **Victor:** A whistle is not a reward rule, Rocky. Nova, what did the reward begin at, and what was it cut to? _(sources: producer:omarchy-1796503500-1796501287, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-05 20:32Z — Event Call
 
