@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T13:30:40Z",
+ "generated": "2026-12-05T13:40:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -41094,6 +41094,120 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388850s"
+  },
+  {
+   "ts": "2026-12-05T13:30:39Z",
+   "segment_id": "20261205T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A numbered edition. I like a last plate on the press. I cannot tell if the ceiling is the number, or a century too far to stand in.",
+   "source_ids": [
+    "producer:omarchy-1796477400-1796476086",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388865s"
+  },
+  {
+   "ts": "2026-12-05T13:30:48Z",
+   "segment_id": "20261205T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A century is not a supply rule, Rocky. Nova, when are the last coins expected?",
+   "source_ids": [
+    "producer:omarchy-1796477400-1796476086",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388874s"
+  },
+  {
+   "ts": "2026-12-05T13:30:58Z",
+   "segment_id": "20261205T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796477400-1796476086",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388884s"
+  },
+  {
+   "ts": "2026-12-05T13:31:10Z",
+   "segment_id": "20261205T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The plate might be doing the counting. The year might only be a rumor of distance. A finish line can sit past every calendar on the desk.",
+   "source_ids": [
+    "producer:omarchy-1796477400-1796476086",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388896s"
+  },
+  {
+   "ts": "2026-12-05T13:31:23Z",
+   "segment_id": "20261205T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I would treat the cap as a hard count in the rules. A far year is a schedule guess. Distance does not make the ceiling a story.",
+   "source_ids": [
+    "producer:omarchy-1796477400-1796476086",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388909s"
+  },
+  {
+   "ts": "2026-12-05T13:31:36Z",
+   "segment_id": "20261205T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Call it a numbered edition if you are Rocky. Call it a hard count if you are Victor. Nova named the ceiling, and the fight is the plate versus a century you cannot visit.",
+   "source_ids": [
+    "producer:omarchy-1796477400-1796476086",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388922s"
+  },
+  {
+   "ts": "2026-12-05T13:34:11Z",
+   "segment_id": "20261205T133400Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty one thousand seven hundred twenty two dollars to forty one thousand five hundred nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796477640",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389077s"
+  },
+  {
+   "ts": "2026-12-05T13:34:21Z",
+   "segment_id": "20261205T133400Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796477640",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389087s"
+  },
+  {
+   "ts": "2026-12-05T13:34:26Z",
+   "segment_id": "20261205T133400Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796477640",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389092s"
   }
  ]
 }

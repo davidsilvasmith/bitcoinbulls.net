@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T13:30:40Z.
+Last updated 2026-12-05T13:40:23Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,22 @@ Last updated 2026-12-05T13:30:40Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 13:34Z — Event Call
+
+- [13:34:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389077s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty one thousand seven hundred twenty two dollars to forty one thousand five hundred nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796477640, observed:price_move)_
+- [13:34:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389087s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796477640, observed:price_move)_
+- [13:34:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=389092s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796477640, observed:price_move)_
+
 ## 2026-12-05 13:30Z — Bull vs Bear
 
 - [13:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388841s) **Max:** If a mint stamps a last plate, is that a numbered edition, or a finish line in another century? Nova, what does the protocol limit? _(sources: producer:omarchy-1796477400-1796476086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [13:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388850s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796477400-1796476086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388865s) **Rocky:** A numbered edition. I like a last plate on the press. I cannot tell if the ceiling is the number, or a century too far to stand in. _(sources: producer:omarchy-1796477400-1796476086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388874s) **Victor:** A century is not a supply rule, Rocky. Nova, when are the last coins expected? _(sources: producer:omarchy-1796477400-1796476086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388884s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796477400-1796476086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388896s) **Miles:** The plate might be doing the counting. The year might only be a rumor of distance. A finish line can sit past every calendar on the desk. _(sources: producer:omarchy-1796477400-1796476086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:31:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388909s) **Victor:** I would treat the cap as a hard count in the rules. A far year is a schedule guess. Distance does not make the ceiling a story. _(sources: producer:omarchy-1796477400-1796476086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [13:31:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388922s) **Max:** Call it a numbered edition if you are Rocky. Call it a hard count if you are Victor. Nova named the ceiling, and the fight is the plate versus a century you cannot visit. _(sources: producer:omarchy-1796477400-1796476086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-05 13:15Z — Beyond the Price
 
