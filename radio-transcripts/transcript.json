@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T14:40:13Z",
+ "generated": "2026-12-05T14:50:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -41719,6 +41719,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392756s"
+  },
+  {
+   "ts": "2026-12-05T14:45:09Z",
+   "segment_id": "20261205T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If the smallest unit is a postage stamp, why wait for the whole sheet? Nova, what is a satoshi?",
+   "source_ids": [
+    "producer:omarchy-1796481900-1796479683",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=393335s"
+  },
+  {
+   "ts": "2026-12-05T14:45:18Z",
+   "segment_id": "20261205T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796481900-1796479683",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=393344s"
+  },
+  {
+   "ts": "2026-12-05T14:45:28Z",
+   "segment_id": "20261205T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A stamp, not the sheet. I like counting in tiny squares. I cannot tell if the whole coin is the real thing, or just a bundle of stamps.",
+   "source_ids": [
+    "producer:omarchy-1796481900-1796479683",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=393354s"
+  },
+  {
+   "ts": "2026-12-05T14:45:39Z",
+   "segment_id": "20261205T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A stamp is not a purchase rule, Rocky. Nova, where does the unit get its name?",
+   "source_ids": [
+    "producer:omarchy-1796481900-1796479683",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=393365s"
+  },
+  {
+   "ts": "2026-12-05T14:45:45Z",
+   "segment_id": "20261205T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796481900-1796479683",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=393371s"
+  },
+  {
+   "ts": "2026-12-05T14:45:55Z",
+   "segment_id": "20261205T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The nickname might weigh more than the unit. A famous name on a tiny measure can still make the whole coin sound like the only real piece.",
+   "source_ids": [
+    "producer:omarchy-1796481900-1796479683",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=393381s"
+  },
+  {
+   "ts": "2026-12-05T14:46:11Z",
+   "segment_id": "20261205T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I would treat the unit as arithmetic. One hundred millionth is a slice size, not a rule about buying the whole coin.",
+   "source_ids": [
+    "producer:omarchy-1796481900-1796479683",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=393397s"
+  },
+  {
+   "ts": "2026-12-05T14:46:22Z",
+   "segment_id": "20261205T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky is counting stamps, Victor is doing the division. Nova named the unit. Leave it as the sheet versus the square.",
+   "source_ids": [
+    "producer:omarchy-1796481900-1796479683",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=393408s"
   }
  ]
 }
