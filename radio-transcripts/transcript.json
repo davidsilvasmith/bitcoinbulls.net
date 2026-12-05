@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T16:00:49Z",
+ "generated": "2026-12-05T16:10:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -42364,6 +42364,89 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796486399"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397868s"
+  },
+  {
+   "ts": "2026-12-05T16:00:58Z",
+   "segment_id": "20261205T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796486399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397884s"
+  },
+  {
+   "ts": "2026-12-05T16:01:14Z",
+   "segment_id": "20261205T160058Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty two thousand seventeen dollars to forty two thousand two hundred twenty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796486457",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397900s"
+  },
+  {
+   "ts": "2026-12-05T16:01:23Z",
+   "segment_id": "20261205T160058Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796486457",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397909s"
+  },
+  {
+   "ts": "2026-12-05T16:01:28Z",
+   "segment_id": "20261205T160058Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796486457",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397914s"
+  },
+  {
+   "ts": "2026-12-05T16:06:28Z",
+   "segment_id": "20261205T160619Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty two thousand three hundred one dollars to forty two thousand eighty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796486779",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=398214s"
+  },
+  {
+   "ts": "2026-12-05T16:06:37Z",
+   "segment_id": "20261205T160619Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796486779",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=398223s"
+  },
+  {
+   "ts": "2026-12-05T16:06:42Z",
+   "segment_id": "20261205T160619Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796486779",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=398228s"
   }
  ]
 }

@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T16:00:49Z.
+Last updated 2026-12-05T16:10:44Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,24 @@ Last updated 2026-12-05T16:00:49Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 16:06Z — Event Call
+
+- [16:06:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=398214s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty two thousand three hundred one dollars to forty two thousand eighty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486779, observed:price_move)_
+- [16:06:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=398223s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486779, observed:price_move)_
+- [16:06:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=398228s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486779, observed:price_move)_
+
+## 2026-12-05 16:01Z — Event Call
+
+- [16:01:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397900s) **Max:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty two thousand seventeen dollars to forty two thousand two hundred twenty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486457, observed:price_move)_
+- [16:01:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397909s) **Rocky:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486457, observed:price_move)_
+- [16:01:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397914s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486457, observed:price_move)_
+
 ## 2026-12-05 16:00Z — Market Pulse
 
 - [16:00:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397831s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486399)_
 - [16:00:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397847s) **Max:** Bitcoin on our chart is trading at forty two thousand two hundred twenty three dollars. Over the past sixty minutes the range is forty one thousand nine hundred thirteen dollars to forty two thousand eight hundred thirty three dollars, and we're down zero point five seven percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486399)_
 - [16:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397868s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at forty two thousand six hundred ninety four dollars, it's down one point one percent. Buy side is forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486399)_
+- [16:00:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397884s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796486399)_
 
 ## 2026-12-05 15:45Z — Bitcoin Lounge
 
