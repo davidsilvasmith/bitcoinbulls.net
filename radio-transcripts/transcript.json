@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T17:20:57Z",
+ "generated": "2026-12-05T17:30:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -42959,6 +42959,45 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402424s"
+  },
+  {
+   "ts": "2026-12-05T17:30:15Z",
+   "segment_id": "20261205T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a mint is told it will close, and the last piece is dated in a far year, is that a closed mint, or a distant last pour? Nova, what ceiling does the protocol write?",
+   "source_ids": [
+    "producer:omarchy-1796491800-1796490486",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403241s"
+  },
+  {
+   "ts": "2026-12-05T17:30:26Z",
+   "segment_id": "20261205T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796491800-1796490486",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403252s"
+  },
+  {
+   "ts": "2026-12-05T17:30:37Z",
+   "segment_id": "20261205T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A closed mint. I like a press that is told it will stop. I cannot tell if the ceiling is the story, or only a far year people later treat as a pour.",
+   "source_ids": [
+    "producer:omarchy-1796491800-1796490486",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403263s"
   }
  ]
 }
