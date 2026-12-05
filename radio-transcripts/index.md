@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T01:40:48Z.
+Last updated 2026-12-05T01:50:15Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 01:45Z — Bitcoin Lounge
+
+- [01:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346540s) **Rocky:** Suppose a crowd of travelers arrives at a tiny ferry dock with limited deck space. If everyone wants the next crossing right away, who actually gets aboard first? _(sources: producer:omarchy-1796435100-1796432901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346549s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796435100-1796432901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346561s) **Miles:** A shared waiting room makes sense, Nova, yet nobody likes standing around. What decides which pending transfers move up to the front when space gets tight? _(sources: producer:omarchy-1796435100-1796432901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346571s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796435100-1796432901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346585s) **Victor:** Notice the key detail there, Miles, fee per unit of space rather than total size alone. It seems like an open bid for luggage room, where lighter or higher paying items might clear sooner. _(sources: producer:omarchy-1796435100-1796432901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:46:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346602s) **Max:** That way, Victor, urgency seems to set its own price in the open. When the dock grows crowded, patience might simply mean letting faster bidders go ahead. _(sources: producer:omarchy-1796435100-1796432901, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-05 01:30Z — Bull vs Bear
 

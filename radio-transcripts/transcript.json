@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T01:40:48Z",
+ "generated": "2026-12-05T01:50:15Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -35916,6 +35916,84 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345689s"
+  },
+  {
+   "ts": "2026-12-05T01:45:14Z",
+   "segment_id": "20261205T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Suppose a crowd of travelers arrives at a tiny ferry dock with limited deck space. If everyone wants the next crossing right away, who actually gets aboard first?",
+   "source_ids": [
+    "producer:omarchy-1796435100-1796432901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346540s"
+  },
+  {
+   "ts": "2026-12-05T01:45:23Z",
+   "segment_id": "20261205T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796435100-1796432901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346549s"
+  },
+  {
+   "ts": "2026-12-05T01:45:35Z",
+   "segment_id": "20261205T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A shared waiting room makes sense, Nova, yet nobody likes standing around. What decides which pending transfers move up to the front when space gets tight?",
+   "source_ids": [
+    "producer:omarchy-1796435100-1796432901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346561s"
+  },
+  {
+   "ts": "2026-12-05T01:45:45Z",
+   "segment_id": "20261205T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796435100-1796432901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346571s"
+  },
+  {
+   "ts": "2026-12-05T01:45:59Z",
+   "segment_id": "20261205T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Notice the key detail there, Miles, fee per unit of space rather than total size alone. It seems like an open bid for luggage room, where lighter or higher paying items might clear sooner.",
+   "source_ids": [
+    "producer:omarchy-1796435100-1796432901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346585s"
+  },
+  {
+   "ts": "2026-12-05T01:46:16Z",
+   "segment_id": "20261205T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That way, Victor, urgency seems to set its own price in the open. When the dock grows crowded, patience might simply mean letting faster bidders go ahead.",
+   "source_ids": [
+    "producer:omarchy-1796435100-1796432901",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=346602s"
   }
  ]
 }
