@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T21:10:42Z.
+Last updated 2026-12-05T21:20:39Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 21:15Z — Beyond the Price
+
+- [21:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416741s) **Max:** If a fortune is too heavy to lift, is that a village ledger in the air, or a stone you never pocket? Nova, what were those discs on Yap, and what were they called? _(sources: producer:omarchy-1796505300-1796504895, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [21:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416751s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796505300-1796504895, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [21:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416764s) **Rocky:** A village ledger in the air. I like a fortune you can name without a cart. I cannot tell if the naming is the money, or only a later story about a stone that stays put. _(sources: producer:omarchy-1796505300-1796504895, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [21:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416775s) **Victor:** A ledger in the air is not a disc, Rocky. Nova, how did ownership change when a stone was too heavy to move? _(sources: producer:omarchy-1796505300-1796504895, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [21:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416785s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796505300-1796504895, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [21:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416796s) **Miles:** The village ledger in the air might only be the agreement. The stone you never pocket might be the record that stays behind, though I am not sure. _(sources: producer:omarchy-1796505300-1796504895, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [21:16:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416804s) **Victor:** Miles, a maybe is not a transfer. I would treat it as agreement among islanders, not a pocket. _(sources: producer:omarchy-1796505300-1796504895, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [21:16:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416815s) **Max:** Rocky hears a village ledger in the air, Victor a stone you never pocket. Nova named rai and the agreement. We leave that split on the table. _(sources: producer:omarchy-1796505300-1796504895, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-05 21:03Z — Event Call
 

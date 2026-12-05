@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T21:10:42Z",
+ "generated": "2026-12-05T21:20:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -44657,6 +44657,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416065s"
+  },
+  {
+   "ts": "2026-12-05T21:15:15Z",
+   "segment_id": "20261205T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If a fortune is too heavy to lift, is that a village ledger in the air, or a stone you never pocket? Nova, what were those discs on Yap, and what were they called?",
+   "source_ids": [
+    "producer:omarchy-1796505300-1796504895",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416741s"
+  },
+  {
+   "ts": "2026-12-05T21:15:25Z",
+   "segment_id": "20261205T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796505300-1796504895",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416751s"
+  },
+  {
+   "ts": "2026-12-05T21:15:38Z",
+   "segment_id": "20261205T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A village ledger in the air. I like a fortune you can name without a cart. I cannot tell if the naming is the money, or only a later story about a stone that stays put.",
+   "source_ids": [
+    "producer:omarchy-1796505300-1796504895",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416764s"
+  },
+  {
+   "ts": "2026-12-05T21:15:49Z",
+   "segment_id": "20261205T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A ledger in the air is not a disc, Rocky. Nova, how did ownership change when a stone was too heavy to move?",
+   "source_ids": [
+    "producer:omarchy-1796505300-1796504895",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416775s"
+  },
+  {
+   "ts": "2026-12-05T21:15:59Z",
+   "segment_id": "20261205T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796505300-1796504895",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416785s"
+  },
+  {
+   "ts": "2026-12-05T21:16:10Z",
+   "segment_id": "20261205T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "The village ledger in the air might only be the agreement. The stone you never pocket might be the record that stays behind, though I am not sure.",
+   "source_ids": [
+    "producer:omarchy-1796505300-1796504895",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416796s"
+  },
+  {
+   "ts": "2026-12-05T21:16:18Z",
+   "segment_id": "20261205T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Miles, a maybe is not a transfer. I would treat it as agreement among islanders, not a pocket.",
+   "source_ids": [
+    "producer:omarchy-1796505300-1796504895",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416804s"
+  },
+  {
+   "ts": "2026-12-05T21:16:29Z",
+   "segment_id": "20261205T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Rocky hears a village ledger in the air, Victor a stone you never pocket. Nova named rai and the agreement. We leave that split on the table.",
+   "source_ids": [
+    "producer:omarchy-1796505300-1796504895",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=416815s"
   }
  ]
 }
