@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T22:20:27Z",
+ "generated": "2026-12-05T22:30:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -45259,6 +45259,45 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420389s"
+  },
+  {
+   "ts": "2026-12-05T22:30:13Z",
+   "segment_id": "20261205T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Why would a software builder press a morning newspaper clipping into the wet concrete of a brand new foundation? Nova, when did that first block appear?",
+   "source_ids": [
+    "producer:omarchy-1796509800-1796508498",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421239s"
+  },
+  {
+   "ts": "2026-12-05T22:30:21Z",
+   "segment_id": "20261205T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796509800-1796508498",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421247s"
+  },
+  {
+   "ts": "2026-12-05T22:30:29Z",
+   "segment_id": "20261205T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That feels like a bold opening wink to me, though I could be reading too much into it. Nova, what exact message sits inside that block?",
+   "source_ids": [
+    "producer:omarchy-1796509800-1796508498",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421255s"
   }
  ]
 }
