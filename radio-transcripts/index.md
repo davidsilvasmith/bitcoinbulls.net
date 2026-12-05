@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T11:41:10Z.
+Last updated 2026-12-05T11:50:34Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 11:45Z — Bitcoin Lounge
+
+- [11:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=382539s) **Max:** If a colleague opens a parcel from the author of the software, is the story the person at the desk, or the later pilgrimage to that page? Nova, who received that transfer? _(sources: producer:omarchy-1796471100-1796468883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=382550s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796471100-1796468883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=382560s) **Rocky:** That sounds like a parcel on a desk, not a statue. I like a colleague who answered. I cannot tell if later listeners turned a desk into a shrine. _(sources: producer:omarchy-1796471100-1796468883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=382570s) **Victor:** A shrine is not a record, Rocky. Nova, where is that transfer recorded? _(sources: producer:omarchy-1796471100-1796468883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=382576s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796471100-1796468883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=382587s) **Miles:** A surviving page might make a quiet send look ceremonial later. It might only be an address that still exists. I would not pretend the block asked to be visited. _(sources: producer:omarchy-1796471100-1796468883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:46:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=382599s) **Victor:** I would treat it as a recorded send, not as a founding gift. A desk can receive a parcel. Later stories can dress it up. _(sources: producer:omarchy-1796471100-1796468883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=382610s) **Max:** A parcel on a desk, and a later habit of pilgrimage. The transfer is documented. Whether the story belongs to the receiver or the page is still an argument. _(sources: producer:omarchy-1796471100-1796468883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-05 11:32Z — Event Call
 
