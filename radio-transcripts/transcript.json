@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T07:41:07Z",
+ "generated": "2026-12-05T07:50:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -38597,6 +38597,146 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367685s"
+  },
+  {
+   "ts": "2026-12-05T07:45:12Z",
+   "segment_id": "20261205T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A new network is only a rumor until a named person receives coins. Nova, what transfer from the creator still sits in the record?",
+   "source_ids": [
+    "producer:omarchy-1796456700-1796454495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368138s"
+  },
+  {
+   "ts": "2026-12-05T07:45:23Z",
+   "segment_id": "20261205T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796456700-1796454495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368149s"
+  },
+  {
+   "ts": "2026-12-05T07:45:33Z",
+   "segment_id": "20261205T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Ten bitcoin to a cryptographer. That sounds like sliding a note across a lab table, not cutting a ribbon. I like it, and I still cannot tell how ceremonial it felt.",
+   "source_ids": [
+    "producer:omarchy-1796456700-1796454495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368159s"
+  },
+  {
+   "ts": "2026-12-05T07:45:43Z",
+   "segment_id": "20261205T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Ceremony is often a later invention, Rocky. Nova, where is that transfer written down?",
+   "source_ids": [
+    "producer:omarchy-1796456700-1796454495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368169s"
+  },
+  {
+   "ts": "2026-12-05T07:45:50Z",
+   "segment_id": "20261205T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796456700-1796454495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368176s"
+  },
+  {
+   "ts": "2026-12-05T07:45:59Z",
+   "segment_id": "20261205T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Choosing a known cryptographer might have made the send feel like a conversation between peers. It might simply have been who was online. I would not pretend we know the mood.",
+   "source_ids": [
+    "producer:omarchy-1796456700-1796454495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368185s"
+  },
+  {
+   "ts": "2026-12-05T07:46:11Z",
+   "segment_id": "20261205T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I would treat it as a software test that happened to keep a name and a block number. Later audiences may dress a test in ceremony. That dress is not proof of the original intent.",
+   "source_ids": [
+    "producer:omarchy-1796456700-1796454495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368197s"
+  },
+  {
+   "ts": "2026-12-05T07:46:22Z",
+   "segment_id": "20261205T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A named inbox, a recorded block, and a hello that later ears keep trying to rank. The record is small. The storytelling around it is not.",
+   "source_ids": [
+    "producer:omarchy-1796456700-1796454495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368208s"
+  },
+  {
+   "ts": "2026-12-05T07:49:10Z",
+   "segment_id": "20261205T074903Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at forty four thousand seven hundred six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796456943",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368376s"
+  },
+  {
+   "ts": "2026-12-05T07:49:16Z",
+   "segment_id": "20261205T074903Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796456943",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368382s"
+  },
+  {
+   "ts": "2026-12-05T07:49:20Z",
+   "segment_id": "20261205T074903Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796456943",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368386s"
   }
  ]
 }

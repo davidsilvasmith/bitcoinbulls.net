@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T07:41:07Z.
+Last updated 2026-12-05T07:50:21Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 07:49Z — Event Call
+
+- [07:49:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368376s) **Miles:** The price just touched the bottom of the chart window at forty four thousand seven hundred six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796456943, observed:window_low)_
+- [07:49:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368382s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796456943, observed:window_low)_
+- [07:49:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368386s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796456943, observed:window_low)_
+
+## 2026-12-05 07:45Z — Bitcoin Lounge
+
+- [07:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368138s) **Miles:** A new network is only a rumor until a named person receives coins. Nova, what transfer from the creator still sits in the record? _(sources: producer:omarchy-1796456700-1796454495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368149s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796456700-1796454495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368159s) **Rocky:** Ten bitcoin to a cryptographer. That sounds like sliding a note across a lab table, not cutting a ribbon. I like it, and I still cannot tell how ceremonial it felt. _(sources: producer:omarchy-1796456700-1796454495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368169s) **Victor:** Ceremony is often a later invention, Rocky. Nova, where is that transfer written down? _(sources: producer:omarchy-1796456700-1796454495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368176s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796456700-1796454495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368185s) **Miles:** Choosing a known cryptographer might have made the send feel like a conversation between peers. It might simply have been who was online. I would not pretend we know the mood. _(sources: producer:omarchy-1796456700-1796454495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368197s) **Victor:** I would treat it as a software test that happened to keep a name and a block number. Later audiences may dress a test in ceremony. That dress is not proof of the original intent. _(sources: producer:omarchy-1796456700-1796454495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:46:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368208s) **Max:** A named inbox, a recorded block, and a hello that later ears keep trying to rank. The record is small. The storytelling around it is not. _(sources: producer:omarchy-1796456700-1796454495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-05 07:37Z — Event Call
 
