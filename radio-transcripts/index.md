@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T18:00:38Z.
+Last updated 2026-12-05T18:10:45Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,24 @@ Last updated 2026-12-05T18:00:38Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 18:07Z — Event Call
+
+- [18:07:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405479s) **Max:** Alert from the desk. The price has jumped, up zero point five eight percent in the last five minutes, from forty four thousand two hundred ninety six dollars to forty four thousand five hundred fifty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796494042, observed:price_move)_
+- [18:07:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405489s) **Rocky:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796494042, observed:price_move)_
+- [18:07:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405492s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796494042, observed:price_move)_
+
+## 2026-12-05 18:01Z — Event Call
+
+- [18:01:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405101s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty four thousand five hundred fourteen dollars to forty four thousand two hundred ninety eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796493657, observed:price_move)_
+- [18:01:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405112s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796493657, observed:price_move)_
+- [18:01:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405116s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796493657, observed:price_move)_
+
 ## 2026-12-05 18:00Z — Market Pulse
 
 - [18:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405033s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796493599)_
 - [18:00:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405048s) **Max:** Bitcoin on our chart is trading at forty four thousand three hundred fifty four dollars. Over the past sixty minutes the range is forty four thousand six dollars to forty four thousand nine hundred forty one dollars, and we're little changed across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796493599)_
+- [18:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405068s) **Rocky:** Here's the tape, Compared with our last quarter hour, when it was at forty four thousand six hundred fifty five dollars, it's down zero point six seven percent. Buy side is fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796493599)_
+- [18:00:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405084s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796493599)_
 
 ## 2026-12-05 17:45Z — Bitcoin Lounge
 
