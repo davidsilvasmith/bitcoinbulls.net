@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T01:30:22Z",
+ "generated": "2026-12-05T01:40:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -35851,6 +35851,71 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345638s"
+  },
+  {
+   "ts": "2026-12-05T01:30:25Z",
+   "segment_id": "20261205T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796434200-1796432901",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345651s"
+  },
+  {
+   "ts": "2026-12-05T01:30:34Z",
+   "segment_id": "20261205T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Waiting roughly two weeks between checks sounds patient, Nova. What target is that periodic reset actually trying to hit?",
+   "source_ids": [
+    "producer:omarchy-1796434200-1796432901",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345660s"
+  },
+  {
+   "ts": "2026-12-05T01:30:41Z",
+   "segment_id": "20261205T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796434200-1796432901",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345667s"
+  },
+  {
+   "ts": "2026-12-05T01:30:50Z",
+   "segment_id": "20261205T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "So if extra machines pile in and speed things up, the puzzle probably gets tougher next round, right? Maybe that steady pace keeps the whole network from outrunning itself.",
+   "source_ids": [
+    "producer:omarchy-1796434200-1796432901",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345676s"
+  },
+  {
+   "ts": "2026-12-05T01:31:03Z",
+   "segment_id": "20261205T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "It could work like a gentle governor on an engine, Rocky. Rather than chasing instant speed, the design seems to prize a predictable cadence everyone can follow.",
+   "source_ids": [
+    "producer:omarchy-1796434200-1796432901",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345689s"
   }
  ]
 }

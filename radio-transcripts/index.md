@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T01:30:22Z.
+Last updated 2026-12-05T01:40:48Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,11 @@ Last updated 2026-12-05T01:30:22Z.
 ## 2026-12-05 01:30Z — Bull vs Bear
 
 - [01:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345638s) **Max:** Nova, welcome to the interview chair. When thousands of strangers compete to add pages to a ledger with nobody in charge, how do they avoid finishing too fast or stalling out? _(sources: producer:omarchy-1796434200-1796432901, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345651s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796434200-1796432901, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345660s) **Victor:** Waiting roughly two weeks between checks sounds patient, Nova. What target is that periodic reset actually trying to hit? _(sources: producer:omarchy-1796434200-1796432901, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345667s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796434200-1796432901, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345676s) **Rocky:** So if extra machines pile in and speed things up, the puzzle probably gets tougher next round, right? Maybe that steady pace keeps the whole network from outrunning itself. _(sources: producer:omarchy-1796434200-1796432901, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345689s) **Miles:** It could work like a gentle governor on an engine, Rocky. Rather than chasing instant speed, the design seems to prize a predictable cadence everyone can follow. _(sources: producer:omarchy-1796434200-1796432901, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-05 01:27Z — Event Call
 
