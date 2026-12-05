@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T12:20:47Z.
+Last updated 2026-12-05T12:40:13Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 12:32Z — Event Call
+
+- [12:32:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385377s) **Max:** Alert from the desk. The price has dropped, down zero point six one percent in the last five minutes, from forty two thousand one hundred sixty three dollars to forty one thousand nine hundred seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796473941, observed:price_move)_
+- [12:32:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385388s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796473941, observed:price_move)_
+- [12:32:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385392s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796473941, observed:price_move)_
+
+## 2026-12-05 12:30Z — Bull vs Bear
+
+- [12:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385244s) **Max:** If a working paper lands on a specialist list, is it a memo in an inbox, or a later constitution? Nova, who published that paper, and when? _(sources: producer:omarchy-1796473800-1796472495, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385253s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796473800-1796472495, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385264s) **Rocky:** That sounds like a beginning to me. I like a note that got passed around. I cannot tell if later readers turned a memo into a founding charter. _(sources: producer:omarchy-1796473800-1796472495, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385274s) **Victor:** A later charter is not the original mailing, Rocky. Nova, where was it shared, and what does it describe? _(sources: producer:omarchy-1796473800-1796472495, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385284s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796473800-1796472495, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385297s) **Miles:** Specialists might have read it as homework. Later readers might have read it as law. The mailing itself may never have asked for a constitution. _(sources: producer:omarchy-1796473800-1796472495, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:31:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385309s) **Victor:** I would treat the paper as a technical note on a list. Precision does not make a constitution. Later stories can overgrow a memo. _(sources: producer:omarchy-1796473800-1796472495, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:31:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385319s) **Max:** Call it a memo if you are Victor. Call it a constitution if you are Rocky. Nova named the mailing. The fight is over what the paper became. _(sources: producer:omarchy-1796473800-1796472495, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-05 12:15Z — Beyond the Price
 

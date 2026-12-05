@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T12:20:47Z",
+ "generated": "2026-12-05T12:40:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -40557,6 +40557,146 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384420s"
+  },
+  {
+   "ts": "2026-12-05T12:30:18Z",
+   "segment_id": "20261205T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a working paper lands on a specialist list, is it a memo in an inbox, or a later constitution? Nova, who published that paper, and when?",
+   "source_ids": [
+    "producer:omarchy-1796473800-1796472495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385244s"
+  },
+  {
+   "ts": "2026-12-05T12:30:27Z",
+   "segment_id": "20261205T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796473800-1796472495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385253s"
+  },
+  {
+   "ts": "2026-12-05T12:30:38Z",
+   "segment_id": "20261205T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That sounds like a beginning to me. I like a note that got passed around. I cannot tell if later readers turned a memo into a founding charter.",
+   "source_ids": [
+    "producer:omarchy-1796473800-1796472495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385264s"
+  },
+  {
+   "ts": "2026-12-05T12:30:48Z",
+   "segment_id": "20261205T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A later charter is not the original mailing, Rocky. Nova, where was it shared, and what does it describe?",
+   "source_ids": [
+    "producer:omarchy-1796473800-1796472495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385274s"
+  },
+  {
+   "ts": "2026-12-05T12:30:58Z",
+   "segment_id": "20261205T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796473800-1796472495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385284s"
+  },
+  {
+   "ts": "2026-12-05T12:31:11Z",
+   "segment_id": "20261205T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Specialists might have read it as homework. Later readers might have read it as law. The mailing itself may never have asked for a constitution.",
+   "source_ids": [
+    "producer:omarchy-1796473800-1796472495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385297s"
+  },
+  {
+   "ts": "2026-12-05T12:31:23Z",
+   "segment_id": "20261205T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I would treat the paper as a technical note on a list. Precision does not make a constitution. Later stories can overgrow a memo.",
+   "source_ids": [
+    "producer:omarchy-1796473800-1796472495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385309s"
+  },
+  {
+   "ts": "2026-12-05T12:31:33Z",
+   "segment_id": "20261205T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Call it a memo if you are Victor. Call it a constitution if you are Rocky. Nova named the mailing. The fight is over what the paper became.",
+   "source_ids": [
+    "producer:omarchy-1796473800-1796472495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385319s"
+  },
+  {
+   "ts": "2026-12-05T12:32:31Z",
+   "segment_id": "20261205T123222Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point six one percent in the last five minutes, from forty two thousand one hundred sixty three dollars to forty one thousand nine hundred seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796473941",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385377s"
+  },
+  {
+   "ts": "2026-12-05T12:32:42Z",
+   "segment_id": "20261205T123222Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796473941",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385388s"
+  },
+  {
+   "ts": "2026-12-05T12:32:46Z",
+   "segment_id": "20261205T123222Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796473941",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385392s"
   }
  ]
 }
