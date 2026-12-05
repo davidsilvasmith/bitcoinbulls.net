@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T21:30:59Z",
+ "generated": "2026-12-05T21:40:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -44862,6 +44862,81 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417673s"
+  },
+  {
+   "ts": "2026-12-05T21:31:01Z",
+   "segment_id": "20261205T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The stamped ceiling might only be the protocol limit. The last strike in another century might be a reading of that distant year, though that is uncertain.",
+   "source_ids": [
+    "producer:omarchy-1796506200-1796504895",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417687s"
+  },
+  {
+   "ts": "2026-12-05T21:31:13Z",
+   "segment_id": "20261205T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Miles, a reading is not a year. I would treat it as a supply limit and an expected date, not a last strike.",
+   "source_ids": [
+    "producer:omarchy-1796506200-1796504895",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417699s"
+  },
+  {
+   "ts": "2026-12-05T21:31:28Z",
+   "segment_id": "20261205T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky takes the stamped ceiling, Victor the expected date. Nova named twenty one million coins and twenty one forty. We leave it as the ceiling versus the last strike in another century.",
+   "source_ids": [
+    "producer:omarchy-1796506200-1796504895",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417714s"
+  },
+  {
+   "ts": "2026-12-05T21:32:34Z",
+   "segment_id": "20261205T213224Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from forty three thousand five hundred twenty dollars to forty three thousand seven hundred forty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796506344",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417780s"
+  },
+  {
+   "ts": "2026-12-05T21:32:45Z",
+   "segment_id": "20261205T213224Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796506344",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417791s"
+  },
+  {
+   "ts": "2026-12-05T21:32:48Z",
+   "segment_id": "20261205T213224Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796506344",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417794s"
   }
  ]
 }

@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T21:30:59Z.
+Last updated 2026-12-05T21:40:29Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 21:32Z — Event Call
+
+- [21:32:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417780s) **Max:** Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from forty three thousand five hundred twenty dollars to forty three thousand seven hundred forty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796506344, observed:price_move)_
+- [21:32:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417791s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796506344, observed:price_move)_
+- [21:32:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417794s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796506344, observed:price_move)_
 
 ## 2026-12-05 21:30Z — Bull vs Bear
 
@@ -23,6 +29,9 @@ Last updated 2026-12-05T21:30:59Z.
 - [21:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417655s) **Rocky:** A stamped ceiling. I like a number that does not grow. I cannot tell if the ceiling is the whole story, or only a later tale about a last strike far away. _(sources: producer:omarchy-1796506200-1796504895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [21:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417664s) **Victor:** A tale is not a protocol limit, Rocky. Nova, when are the last coins expected to be mined? _(sources: producer:omarchy-1796506200-1796504895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [21:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417673s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796506200-1796504895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [21:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417687s) **Miles:** The stamped ceiling might only be the protocol limit. The last strike in another century might be a reading of that distant year, though that is uncertain. _(sources: producer:omarchy-1796506200-1796504895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [21:31:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417699s) **Victor:** Miles, a reading is not a year. I would treat it as a supply limit and an expected date, not a last strike. _(sources: producer:omarchy-1796506200-1796504895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [21:31:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=417714s) **Max:** Rocky takes the stamped ceiling, Victor the expected date. Nova named twenty one million coins and twenty one forty. We leave it as the ceiling versus the last strike in another century. _(sources: producer:omarchy-1796506200-1796504895, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-05 21:21Z — Event Call
 
