@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T18:10:45Z",
+ "generated": "2026-12-05T18:20:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -43319,6 +43319,81 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405492s"
+  },
+  {
+   "ts": "2026-12-05T18:15:11Z",
+   "segment_id": "20261205T181501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If a hotel later finds its guest safe empty, is that a vanished hotel safe, or a lockbox you never left at the desk? Nova, what did that exchange file?",
+   "source_ids": [
+    "producer:omarchy-1796494500-1796494082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405937s"
+  },
+  {
+   "ts": "2026-12-05T18:15:19Z",
+   "segment_id": "20261205T181501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796494500-1796494082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405945s"
+  },
+  {
+   "ts": "2026-12-05T18:15:30Z",
+   "segment_id": "20261205T181501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A vanished hotel safe. I like trusting the desk with the box. I cannot tell if the lesson is the empty box, or only a later habit of keeping the lockbox at home.",
+   "source_ids": [
+    "producer:omarchy-1796494500-1796494082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405956s"
+  },
+  {
+   "ts": "2026-12-05T18:16:11Z",
+   "segment_id": "20261205T181602Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point six six percent in the last five minutes, from forty four thousand five hundred dollars to forty four thousand two hundred eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796494561",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=405997s"
+  },
+  {
+   "ts": "2026-12-05T18:16:20Z",
+   "segment_id": "20261205T181602Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796494561",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406006s"
+  },
+  {
+   "ts": "2026-12-05T18:16:25Z",
+   "segment_id": "20261205T181602Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796494561",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406011s"
   }
  ]
 }
