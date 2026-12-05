@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T13:10:45Z.
+Last updated 2026-12-05T13:20:23Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 13:15Z — Beyond the Price
+
+- [13:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387940s) **Max:** If a coat check vanishes overnight, is the lesson the missing stub, or the coat you never handed over? Nova, what happened to that exchange? _(sources: producer:omarchy-1796476500-1796476086, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [13:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387950s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796476500-1796476086, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [13:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387960s) **Rocky:** A coat check that vanished. I like the picture of a coat still on the shoulders. I cannot tell if the lesson is the stub, or the later warning people made of it. _(sources: producer:omarchy-1796476500-1796476086, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [13:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387972s) **Victor:** A later warning is not the filing, Rocky. Nova, what do people often cite that failure as a reason for? _(sources: producer:omarchy-1796476500-1796476086, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [13:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387980s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796476500-1796476086, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [13:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387990s) **Miles:** The coat check might have been a convenience. The coat on your shoulders might be the slower choice. I would not pretend the stub was the coat. _(sources: producer:omarchy-1796476500-1796476086, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [13:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388002s) **Victor:** I would treat the filing as a shuttered window, not a moral. A citation is not proof of a lesson. People may have already wanted their own keys. _(sources: producer:omarchy-1796476500-1796476086, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [13:16:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388014s) **Max:** Call it a vanished check if you are Rocky. Call it a shuttered window if you are Victor. Nova named the filing, and the fight is the stub versus the coat you kept. _(sources: producer:omarchy-1796476500-1796476086, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+
+## 2026-12-05 13:11Z — Event Call
+
+- [13:11:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387732s) **Max:** Alert from the desk. The price has dropped, down zero point nine three percent in the last five minutes, from forty one thousand four hundred fifty two dollars to forty one thousand sixty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796476296, observed:price_move)_
+- [13:11:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387743s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796476296, observed:price_move)_
+- [13:12:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387747s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796476296, observed:price_move)_
 
 ## 2026-12-05 13:03Z — Event Call
 

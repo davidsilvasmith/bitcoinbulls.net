@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T13:10:45Z",
+ "generated": "2026-12-05T13:20:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -40928,6 +40928,146 @@
     "observed:fee_spike"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387271s"
+  },
+  {
+   "ts": "2026-12-05T13:11:46Z",
+   "segment_id": "20261205T131137Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point nine three percent in the last five minutes, from forty one thousand four hundred fifty two dollars to forty one thousand sixty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796476296",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387732s"
+  },
+  {
+   "ts": "2026-12-05T13:11:57Z",
+   "segment_id": "20261205T131137Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796476296",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387743s"
+  },
+  {
+   "ts": "2026-12-05T13:12:01Z",
+   "segment_id": "20261205T131137Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796476296",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387747s"
+  },
+  {
+   "ts": "2026-12-05T13:15:14Z",
+   "segment_id": "20261205T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If a coat check vanishes overnight, is the lesson the missing stub, or the coat you never handed over? Nova, what happened to that exchange?",
+   "source_ids": [
+    "producer:omarchy-1796476500-1796476086",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387940s"
+  },
+  {
+   "ts": "2026-12-05T13:15:24Z",
+   "segment_id": "20261205T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796476500-1796476086",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387950s"
+  },
+  {
+   "ts": "2026-12-05T13:15:34Z",
+   "segment_id": "20261205T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A coat check that vanished. I like the picture of a coat still on the shoulders. I cannot tell if the lesson is the stub, or the later warning people made of it.",
+   "source_ids": [
+    "producer:omarchy-1796476500-1796476086",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387960s"
+  },
+  {
+   "ts": "2026-12-05T13:15:46Z",
+   "segment_id": "20261205T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A later warning is not the filing, Rocky. Nova, what do people often cite that failure as a reason for?",
+   "source_ids": [
+    "producer:omarchy-1796476500-1796476086",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387972s"
+  },
+  {
+   "ts": "2026-12-05T13:15:54Z",
+   "segment_id": "20261205T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796476500-1796476086",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387980s"
+  },
+  {
+   "ts": "2026-12-05T13:16:04Z",
+   "segment_id": "20261205T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "The coat check might have been a convenience. The coat on your shoulders might be the slower choice. I would not pretend the stub was the coat.",
+   "source_ids": [
+    "producer:omarchy-1796476500-1796476086",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=387990s"
+  },
+  {
+   "ts": "2026-12-05T13:16:16Z",
+   "segment_id": "20261205T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "I would treat the filing as a shuttered window, not a moral. A citation is not proof of a lesson. People may have already wanted their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796476500-1796476086",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388002s"
+  },
+  {
+   "ts": "2026-12-05T13:16:28Z",
+   "segment_id": "20261205T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Call it a vanished check if you are Rocky. Call it a shuttered window if you are Victor. Nova named the filing, and the fight is the stub versus the coat you kept.",
+   "source_ids": [
+    "producer:omarchy-1796476500-1796476086",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388014s"
   }
  ]
 }
