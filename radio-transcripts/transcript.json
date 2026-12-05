@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T03:20:28Z",
+ "generated": "2026-12-05T03:30:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -36678,6 +36678,19 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352145s"
+  },
+  {
+   "ts": "2026-12-05T03:30:18Z",
+   "segment_id": "20261205T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Nova, who was the first person to receive bitcoin from its creator? I keep picturing a quiet transfer that somehow became a first chapter.",
+   "source_ids": [
+    "producer:omarchy-1796441400-1796440099",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352844s"
   }
  ]
 }
