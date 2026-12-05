@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T11:10:38Z.
+Last updated 2026-12-05T11:20:14Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 11:15Z — Beyond the Price
+
+- [11:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380738s) **Max:** If a coin is too heavy to lift, is the money the stone on the beach, or the village that still agrees who owns it? Nova, what were rai on Yap? _(sources: producer:omarchy-1796469300-1796468883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380749s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796469300-1796468883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380763s) **Rocky:** A fortune you cannot pocket. I like a stone that stays on the beach. I cannot tell if the disc is the money, or the talk about the disc. _(sources: producer:omarchy-1796469300-1796468883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380776s) **Victor:** Talk is not a title deed, Rocky. Nova, how did ownership change when the stone would not move? _(sources: producer:omarchy-1796469300-1796468883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380786s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796469300-1796468883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:16:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380799s) **Miles:** The agreement might have been the part that could travel. The stone might only have been a landmark. I would not pretend we can weigh which one counted more. _(sources: producer:omarchy-1796469300-1796468883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:16:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380811s) **Victor:** I would treat the stone as a marker, not as a purse. An agreement can move. A disc that heavy cannot. _(sources: producer:omarchy-1796469300-1796468883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [11:16:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380824s) **Max:** A fortune that stays put, and a title that moves by talk. The discs are documented. Whether the stone or the agreement was the money is still an argument. _(sources: producer:omarchy-1796469300-1796468883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+
+## 2026-12-05 11:11Z — Event Call
+
+- [11:11:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380537s) **Max:** Alert from the desk. The price has jumped, up zero point seven six percent in the last five minutes, from forty three thousand six hundred eight dollars to forty three thousand nine hundred thirty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796469096, observed:price_move)_
+- [11:12:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380548s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796469096, observed:price_move)_
+- [11:12:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380554s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796469096, observed:price_move)_
 
 ## 2026-12-05 11:03Z — Event Call
 

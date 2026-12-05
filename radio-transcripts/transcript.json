@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T11:10:38Z",
+ "generated": "2026-12-05T11:20:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -39909,6 +39909,146 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380073s"
+  },
+  {
+   "ts": "2026-12-05T11:11:51Z",
+   "segment_id": "20261205T111136Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point seven six percent in the last five minutes, from forty three thousand six hundred eight dollars to forty three thousand nine hundred thirty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796469096",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380537s"
+  },
+  {
+   "ts": "2026-12-05T11:12:02Z",
+   "segment_id": "20261205T111136Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796469096",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380548s"
+  },
+  {
+   "ts": "2026-12-05T11:12:08Z",
+   "segment_id": "20261205T111136Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796469096",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380554s"
+  },
+  {
+   "ts": "2026-12-05T11:15:12Z",
+   "segment_id": "20261205T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If a coin is too heavy to lift, is the money the stone on the beach, or the village that still agrees who owns it? Nova, what were rai on Yap?",
+   "source_ids": [
+    "producer:omarchy-1796469300-1796468883",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380738s"
+  },
+  {
+   "ts": "2026-12-05T11:15:23Z",
+   "segment_id": "20261205T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796469300-1796468883",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380749s"
+  },
+  {
+   "ts": "2026-12-05T11:15:37Z",
+   "segment_id": "20261205T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A fortune you cannot pocket. I like a stone that stays on the beach. I cannot tell if the disc is the money, or the talk about the disc.",
+   "source_ids": [
+    "producer:omarchy-1796469300-1796468883",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380763s"
+  },
+  {
+   "ts": "2026-12-05T11:15:50Z",
+   "segment_id": "20261205T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Talk is not a title deed, Rocky. Nova, how did ownership change when the stone would not move?",
+   "source_ids": [
+    "producer:omarchy-1796469300-1796468883",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380776s"
+  },
+  {
+   "ts": "2026-12-05T11:16:00Z",
+   "segment_id": "20261205T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796469300-1796468883",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380786s"
+  },
+  {
+   "ts": "2026-12-05T11:16:13Z",
+   "segment_id": "20261205T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "The agreement might have been the part that could travel. The stone might only have been a landmark. I would not pretend we can weigh which one counted more.",
+   "source_ids": [
+    "producer:omarchy-1796469300-1796468883",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380799s"
+  },
+  {
+   "ts": "2026-12-05T11:16:25Z",
+   "segment_id": "20261205T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "I would treat the stone as a marker, not as a purse. An agreement can move. A disc that heavy cannot.",
+   "source_ids": [
+    "producer:omarchy-1796469300-1796468883",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380811s"
+  },
+  {
+   "ts": "2026-12-05T11:16:38Z",
+   "segment_id": "20261205T111500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "A fortune that stays put, and a title that moves by talk. The discs are documented. Whether the stone or the agreement was the money is still an argument.",
+   "source_ids": [
+    "producer:omarchy-1796469300-1796468883",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380824s"
   }
  ]
 }
