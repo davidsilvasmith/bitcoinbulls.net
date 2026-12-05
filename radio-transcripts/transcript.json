@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T12:00:17Z",
+ "generated": "2026-12-05T12:10:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -40342,6 +40342,81 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383433s"
+  },
+  {
+   "ts": "2026-12-05T12:00:19Z",
+   "segment_id": "20261205T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Bitcoin on our chart is trading at about forty three thousand six hundred fifty one dollars as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796472000-1796468883",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383445s"
+  },
+  {
+   "ts": "2026-12-05T12:00:27Z",
+   "segment_id": "20261205T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is down one point seven nine percent as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796472000-1796468883",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383453s"
+  },
+  {
+   "ts": "2026-12-05T12:00:32Z",
+   "segment_id": "20261205T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "That is the live check for this moment.",
+   "source_ids": [
+    "producer:omarchy-1796472000-1796468883",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383458s"
+  },
+  {
+   "ts": "2026-12-05T12:03:50Z",
+   "segment_id": "20261205T120344Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "On chain fees have jumped to about eleven satoshis per virtual byte, well above the five we've been seeing since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796472224",
+    "observed:fee_spike"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383656s"
+  },
+  {
+   "ts": "2026-12-05T12:03:56Z",
+   "segment_id": "20261205T120344Z-event_call",
+   "segment": "event_call",
+   "host": "nova",
+   "text": "Buys are forty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796472224",
+    "observed:fee_spike"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383662s"
+  },
+  {
+   "ts": "2026-12-05T12:03:59Z",
+   "segment_id": "20261205T120344Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796472224",
+    "observed:fee_spike"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383665s"
   }
  ]
 }
