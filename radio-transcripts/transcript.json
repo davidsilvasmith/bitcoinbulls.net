@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T06:30:18Z",
+ "generated": "2026-12-05T06:40:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -38104,6 +38104,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363365s"
+  },
+  {
+   "ts": "2026-12-05T06:30:18Z",
+   "segment_id": "20261205T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "People love treating early software notes like stone tablets, Rocky. Nova, when did Bitcoin's very first block actually appear?",
+   "source_ids": [
+    "producer:omarchy-1796452200-1796450900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363644s"
+  },
+  {
+   "ts": "2026-12-05T06:30:28Z",
+   "segment_id": "20261205T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796452200-1796450900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363654s"
+  },
+  {
+   "ts": "2026-12-05T06:30:36Z",
+   "segment_id": "20261205T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "And it did not arrive silent, Victor. Nova, what line did its creator tuck right inside that opening block?",
+   "source_ids": [
+    "producer:omarchy-1796452200-1796450900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363662s"
+  },
+  {
+   "ts": "2026-12-05T06:30:46Z",
+   "segment_id": "20261205T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796452200-1796450900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363672s"
+  },
+  {
+   "ts": "2026-12-05T06:30:57Z",
+   "segment_id": "20261205T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Come on, Victor, putting a bank bailout headline in the first block feels like planting a flag in the sand. It might read like a quiet protest against rescuing legacy lenders.",
+   "source_ids": [
+    "producer:omarchy-1796452200-1796450900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363683s"
+  },
+  {
+   "ts": "2026-12-05T06:31:14Z",
+   "segment_id": "20261205T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Or it could simply be a dry wink at the morning paper, Rocky. One borrowed headline does not prove a whole economic thesis, and a small network back then proved very little about survival.",
+   "source_ids": [
+    "producer:omarchy-1796452200-1796450900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363700s"
+  },
+  {
+   "ts": "2026-12-05T06:31:32Z",
+   "segment_id": "20261205T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Both readings can sit side by side without cancelling each other out. Whatever the author meant in that moment, the line still invites listeners to wonder what sparked the project.",
+   "source_ids": [
+    "producer:omarchy-1796452200-1796450900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363718s"
+  },
+  {
+   "ts": "2026-12-05T06:31:43Z",
+   "segment_id": "20261205T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A headline turned into a permanent footnote, with the debate still wide open.",
+   "source_ids": [
+    "producer:omarchy-1796452200-1796450900",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363729s"
   }
  ]
 }

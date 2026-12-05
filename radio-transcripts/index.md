@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T06:30:18Z.
+Last updated 2026-12-05T06:40:37Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 06:30Z — Bull vs Bear
+
+- [06:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363644s) **Victor:** People love treating early software notes like stone tablets, Rocky. Nova, when did Bitcoin's very first block actually appear? _(sources: producer:omarchy-1796452200-1796450900, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363654s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796452200-1796450900, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363662s) **Rocky:** And it did not arrive silent, Victor. Nova, what line did its creator tuck right inside that opening block? _(sources: producer:omarchy-1796452200-1796450900, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363672s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796452200-1796450900, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363683s) **Rocky:** Come on, Victor, putting a bank bailout headline in the first block feels like planting a flag in the sand. It might read like a quiet protest against rescuing legacy lenders. _(sources: producer:omarchy-1796452200-1796450900, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363700s) **Victor:** Or it could simply be a dry wink at the morning paper, Rocky. One borrowed headline does not prove a whole economic thesis, and a small network back then proved very little about survival. _(sources: producer:omarchy-1796452200-1796450900, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:31:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363718s) **Miles:** Both readings can sit side by side without cancelling each other out. Whatever the author meant in that moment, the line still invites listeners to wonder what sparked the project. _(sources: producer:omarchy-1796452200-1796450900, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:31:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363729s) **Max:** A headline turned into a permanent footnote, with the debate still wide open. _(sources: producer:omarchy-1796452200-1796450900, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-05 06:25Z — Event Call
 
