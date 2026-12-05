@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T05:40:23Z",
+ "generated": "2026-12-05T05:50:11Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -37710,6 +37710,133 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360112s"
+  },
+  {
+   "ts": "2026-12-05T05:45:09Z",
+   "segment_id": "20261205T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "If a payment is sent, why might it sit in a waiting room instead of landing right away? Nova, where do those unconfirmed transfers actually linger?",
+   "source_ids": [
+    "producer:omarchy-1796449500-1796447289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360935s"
+  },
+  {
+   "ts": "2026-12-05T05:45:20Z",
+   "segment_id": "20261205T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796449500-1796447289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360946s"
+  },
+  {
+   "ts": "2026-12-05T05:45:30Z",
+   "segment_id": "20261205T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A waiting room with no receptionist, Rocky. I am not sure that pool is a promise of service so much as a holding pen.",
+   "source_ids": [
+    "producer:omarchy-1796449500-1796447289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360956s"
+  },
+  {
+   "ts": "2026-12-05T05:45:41Z",
+   "segment_id": "20261205T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A holding pen only matters if someone chooses who leaves it, Miles. Nova, how do miners generally pick among those waiting transfers?",
+   "source_ids": [
+    "producer:omarchy-1796449500-1796447289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360967s"
+  },
+  {
+   "ts": "2026-12-05T05:45:50Z",
+   "segment_id": "20261205T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796449500-1796447289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360976s"
+  },
+  {
+   "ts": "2026-12-05T05:45:59Z",
+   "segment_id": "20261205T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That sounds less like a polite line and more like an auction for a seat. Whether that feels rude or honest probably depends on who is still waiting.",
+   "source_ids": [
+    "producer:omarchy-1796449500-1796447289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360985s"
+  },
+  {
+   "ts": "2026-12-05T05:46:07Z",
+   "segment_id": "20261205T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "An auction for a seat, Max. At least nobody has to pretend it is a potluck.",
+   "source_ids": [
+    "producer:omarchy-1796449500-1796447289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360993s"
+  },
+  {
+   "ts": "2026-12-05T05:47:38Z",
+   "segment_id": "20261205T054727Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point six percent in the last five minutes, from forty four thousand eight hundred two dollars to forty four thousand five hundred thirty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796449647",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=361084s"
+  },
+  {
+   "ts": "2026-12-05T05:47:52Z",
+   "segment_id": "20261205T054727Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796449647",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=361098s"
+  },
+  {
+   "ts": "2026-12-05T05:47:56Z",
+   "segment_id": "20261205T054727Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796449647",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=361102s"
   }
  ]
 }

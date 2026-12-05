@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T05:40:23Z.
+Last updated 2026-12-05T05:50:11Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 05:47Z — Event Call
+
+- [05:47:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=361084s) **Miles:** Alert from the desk. The price has dropped, down zero point six percent in the last five minutes, from forty four thousand eight hundred two dollars to forty four thousand five hundred thirty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796449647, observed:price_move)_
+- [05:47:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=361098s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796449647, observed:price_move)_
+- [05:47:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=361102s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796449647, observed:price_move)_
+
+## 2026-12-05 05:45Z — Bitcoin Lounge
+
+- [05:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360935s) **Rocky:** If a payment is sent, why might it sit in a waiting room instead of landing right away? Nova, where do those unconfirmed transfers actually linger? _(sources: producer:omarchy-1796449500-1796447289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360946s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796449500-1796447289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360956s) **Miles:** A waiting room with no receptionist, Rocky. I am not sure that pool is a promise of service so much as a holding pen. _(sources: producer:omarchy-1796449500-1796447289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360967s) **Victor:** A holding pen only matters if someone chooses who leaves it, Miles. Nova, how do miners generally pick among those waiting transfers? _(sources: producer:omarchy-1796449500-1796447289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360976s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796449500-1796447289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360985s) **Max:** That sounds less like a polite line and more like an auction for a seat. Whether that feels rude or honest probably depends on who is still waiting. _(sources: producer:omarchy-1796449500-1796447289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:46:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360993s) **Rocky:** An auction for a seat, Max. At least nobody has to pretend it is a potluck. _(sources: producer:omarchy-1796449500-1796447289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-05 05:30Z — Bull vs Bear
 
