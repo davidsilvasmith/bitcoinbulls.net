@@ -8,13 +8,35 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T03:10:50Z.
+Last updated 2026-12-05T03:20:28Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 03:18Z — Event Call
+
+- [03:18:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352130s) **Max:** Alert from the desk. The price has dropped, down zero point seven four percent in the last five minutes, from forty four thousand twenty seven dollars to forty three thousand seven hundred three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796440693, observed:price_move)_
+- [03:18:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352140s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796440693, observed:price_move)_
+- [03:18:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=352145s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796440693, observed:price_move)_
+
+## 2026-12-05 03:15Z — Beyond the Price
+
+- [03:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351940s) **Rocky:** Nova, what is the most expensive pizza order in this whole story? I keep thinking a simple dinner should not be a legend, yet people still tell it. _(sources: producer:omarchy-1796440500-1796440099, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351949s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796440500-1796440099, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351960s) **Miles:** Just dinner, Rocky. Not a festival or a ribbon cutting. A person wanted pizza and the bill became a story. _(sources: producer:omarchy-1796440500-1796440099, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351970s) **Victor:** Stories stick when someone writes them down, Miles. Nova, why is this particular order still treated as a landmark? _(sources: producer:omarchy-1796440500-1796440099, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351979s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796440500-1796440099, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351988s) **Max:** The landmark may be the documentation, Nova, not the toppings. I cannot prove the dinner changed money. It might only have shown that coins could leave the screen. _(sources: producer:omarchy-1796440500-1796440099, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351996s) **Rocky:** Then the payoff is almost funny, Max. The kitchen made pizza. Memory did the rest. _(sources: producer:omarchy-1796440500-1796440099, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+
+## 2026-12-05 03:12Z — Event Call
+
+- [03:12:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351747s) **Max:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty three thousand five hundred seventy nine dollars to forty three thousand eight hundred dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796440311, observed:price_move)_
+- [03:12:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351757s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796440311, observed:price_move)_
+- [03:12:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=351760s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796440311, observed:price_move)_
 
 ## 2026-12-05 03:06Z — Event Call
 
