@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T06:10:21Z.
+Last updated 2026-12-05T06:20:48Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 06:17Z — Event Call
+
+- [06:17:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362873s) **Miles:** Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from forty four thousand five hundred ninety nine dollars to forty four thousand eight hundred thirty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796451431, observed:price_move)_
+- [06:17:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362886s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796451431, observed:price_move)_
+- [06:17:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362892s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796451431, observed:price_move)_
+
+## 2026-12-05 06:15Z — Beyond the Price
+
+- [06:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362736s) **Max:** Imagine trying to pay for dinner with something nobody in the room can even lift. Nova, where did people actually treat immovable rock as everyday money? _(sources: producer:omarchy-1796451300-1796450900, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362745s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796451300-1796450900, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362755s) **Rocky:** Stone discs, Max. I complain when my wallet gets too thick with receipts, and here you needed a whole crew just to admire your savings. _(sources: producer:omarchy-1796451300-1796450900, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362770s) **Victor:** Amusing image, Rocky, though economics gets picky about dead weight. Nova, if those stones stayed put, how did anyone actually spend them? _(sources: producer:omarchy-1796451300-1796450900, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362782s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796451300-1796450900, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:16:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362795s) **Miles:** Maybe that points to what money has always been underneath, a shared ledger of who owes whom. When neighbors agree on the claim, perhaps the heavy object barely needs to budge. _(sources: producer:omarchy-1796451300-1796450900, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:16:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362815s) **Victor:** Agreed in a small town, Miles, though social memory might fray once strangers start trading. That could explain why modern systems lean on written rules instead of nods. _(sources: producer:omarchy-1796451300-1796450900, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [06:16:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=362828s) **Max:** Fair point, Victor. Turns out the hardest thing to carry might not be the stone at all, just the bookkeeping. _(sources: producer:omarchy-1796451300-1796450900, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-05 06:06Z — Event Call
 
