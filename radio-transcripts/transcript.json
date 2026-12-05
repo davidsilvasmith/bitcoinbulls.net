@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T08:01:06Z",
+ "generated": "2026-12-05T08:20:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -38789,6 +38789,19 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=369056s"
+  },
+  {
+   "ts": "2026-12-05T08:15:14Z",
+   "segment_id": "20261205T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "When a shop holding coins for customers shuts, what is left on the counter? Nova, what happened to the Mt Gox bitcoin exchange?",
+   "source_ids": [
+    "producer:omarchy-1796458500-1796458088",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=369940s"
   }
  ]
 }
