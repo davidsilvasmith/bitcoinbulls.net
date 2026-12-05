@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T15:11:08Z",
+ "generated": "2026-12-05T15:20:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -41947,6 +41947,146 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=394477s"
+  },
+  {
+   "ts": "2026-12-05T15:12:50Z",
+   "segment_id": "20261205T151241Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty two thousand seven hundred ninety nine dollars to forty two thousand five hundred seventy eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796483560",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=394996s"
+  },
+  {
+   "ts": "2026-12-05T15:13:02Z",
+   "segment_id": "20261205T151241Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796483560",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395008s"
+  },
+  {
+   "ts": "2026-12-05T15:13:06Z",
+   "segment_id": "20261205T151241Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796483560",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395012s"
+  },
+  {
+   "ts": "2026-12-05T15:15:10Z",
+   "segment_id": "20261205T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If a payment sits in a waiting room, is the next seat given in line, or auctioned? Nova, where do unconfirmed bitcoin transactions wait?",
+   "source_ids": [
+    "producer:omarchy-1796483700-1796483298",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395136s"
+  },
+  {
+   "ts": "2026-12-05T15:15:21Z",
+   "segment_id": "20261205T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796483700-1796483298",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395147s"
+  },
+  {
+   "ts": "2026-12-05T15:15:32Z",
+   "segment_id": "20261205T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "An auction for a seat. I like a waiting room that still has a gavel. I cannot tell if the next chair is sold, or only handed out in order.",
+   "source_ids": [
+    "producer:omarchy-1796483700-1796483298",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395158s"
+  },
+  {
+   "ts": "2026-12-05T15:15:42Z",
+   "segment_id": "20261205T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A waiting room is not a gavel, Rocky. Nova, how do miners generally choose?",
+   "source_ids": [
+    "producer:omarchy-1796483700-1796483298",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395168s"
+  },
+  {
+   "ts": "2026-12-05T15:15:50Z",
+   "segment_id": "20261205T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796483700-1796483298",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395176s"
+  },
+  {
+   "ts": "2026-12-05T15:16:02Z",
+   "segment_id": "20261205T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "The waiting room might only be a hall of unfinished trips. The auction might be a picture later hung on a simple preference for a higher fee.",
+   "source_ids": [
+    "producer:omarchy-1796483700-1796483298",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395188s"
+  },
+  {
+   "ts": "2026-12-05T15:16:15Z",
+   "segment_id": "20261205T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "I would treat the pool as a waiting list and the fee as a bid for space. A gavel story is not extra arithmetic.",
+   "source_ids": [
+    "producer:omarchy-1796483700-1796483298",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395201s"
+  },
+  {
+   "ts": "2026-12-05T15:16:27Z",
+   "segment_id": "20261205T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Rocky hears a gavel, Victor a waiting list. Nova named the pool and the fee. Leave it as the waiting room versus the auction.",
+   "source_ids": [
+    "producer:omarchy-1796483700-1796483298",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395213s"
   }
  ]
 }
