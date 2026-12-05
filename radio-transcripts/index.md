@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T18:30:22Z.
+Last updated 2026-12-05T18:40:23Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,22 @@ Last updated 2026-12-05T18:30:22Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 18:38Z — Event Call
+
+- [18:38:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407355s) **Max:** Alert from the desk. The price has dropped, down zero point six four percent in the last five minutes, from forty three thousand six hundred twenty nine dollars to forty three thousand three hundred forty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796495920, observed:price_move)_
+- [18:39:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407366s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796495920, observed:price_move)_
+- [18:39:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407371s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796495920, observed:price_move)_
+
 ## 2026-12-05 18:30Z — Bull vs Bear
 
 - [18:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406837s) **Max:** If a paper is sealed in a jar on day one, is that a time capsule clipping, or a later slogan on the gate? Nova, when was the first block mined? _(sources: producer:omarchy-1796495400-1796494082, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [18:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406847s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796495400-1796494082, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406856s) **Rocky:** A time capsule clipping. I like a jar that keeps the days news. I cannot tell if the headline is the founding, or only a later slogan people hang on the gate. _(sources: producer:omarchy-1796495400-1796494082, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406865s) **Victor:** A slogan on a gate is not a mining date, Rocky. Nova, what does its coinbase message quote? _(sources: producer:omarchy-1796495400-1796494082, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406873s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796495400-1796494082, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406883s) **Miles:** The time capsule clipping might only be a dated paper in the first jar. The later slogan might be a later chant hung around a bailout headline. _(sources: producer:omarchy-1796495400-1796494082, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:31:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406898s) **Victor:** Miles, a later chant is not a quoted headline. I would treat it as a dated clipping, not a gate slogan. _(sources: producer:omarchy-1796495400-1796494082, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=406912s) **Max:** Rocky wants a time capsule clipping, Victor keeps the dated quote. Nova named the month and the headline. Leave it as the time capsule clipping versus the later slogan on the gate. _(sources: producer:omarchy-1796495400-1796494082, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-05 18:16Z — Event Call
 
