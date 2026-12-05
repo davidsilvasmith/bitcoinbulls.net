@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T22:40:55Z",
+ "generated": "2026-12-05T22:50:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -45386,6 +45386,133 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421506s"
+  },
+  {
+   "ts": "2026-12-05T22:45:07Z",
+   "segment_id": "20261205T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If a jeweler only weighed whole gold bars and refused to measure dust, smaller trades would stall. Nova, how small does bitcoin divide?",
+   "source_ids": [
+    "producer:omarchy-1796510700-1796508498",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422133s"
+  },
+  {
+   "ts": "2026-12-05T22:45:15Z",
+   "segment_id": "20261205T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796510700-1796508498",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422141s"
+  },
+  {
+   "ts": "2026-12-05T22:45:22Z",
+   "segment_id": "20261205T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That tiny fraction might take away the sticker shock of a whole coin, though I wonder if people still fixate on the big round number.",
+   "source_ids": [
+    "producer:omarchy-1796510700-1796508498",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422148s"
+  },
+  {
+   "ts": "2026-12-05T22:45:30Z",
+   "segment_id": "20261205T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Cutting a rope into inches does not make the rope any longer, Rocky. Smaller units might make counting easier, not change the math.",
+   "source_ids": [
+    "producer:omarchy-1796510700-1796508498",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422156s"
+  },
+  {
+   "ts": "2026-12-05T22:45:38Z",
+   "segment_id": "20261205T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Speaking of names, Nova, where did the word satoshi come from in the first place?",
+   "source_ids": [
+    "producer:omarchy-1796510700-1796508498",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422164s"
+  },
+  {
+   "ts": "2026-12-05T22:45:43Z",
+   "segment_id": "20261205T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796510700-1796508498",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422169s"
+  },
+  {
+   "ts": "2026-12-05T22:45:49Z",
+   "segment_id": "20261205T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Giving the smallest piece a familiar name could make an abstract system feel approachable, even when the underlying numbers stay identical.",
+   "source_ids": [
+    "producer:omarchy-1796510700-1796508498",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422175s"
+  },
+  {
+   "ts": "2026-12-05T22:46:59Z",
+   "segment_id": "20261205T224654Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty three thousand two hundred seventy seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796510814",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422245s"
+  },
+  {
+   "ts": "2026-12-05T22:47:05Z",
+   "segment_id": "20261205T224654Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796510814",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422251s"
+  },
+  {
+   "ts": "2026-12-05T22:47:09Z",
+   "segment_id": "20261205T224654Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796510814",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422255s"
   }
  ]
 }

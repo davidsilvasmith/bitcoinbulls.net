@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T22:40:55Z.
+Last updated 2026-12-05T22:50:44Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 22:46Z — Event Call
+
+- [22:46:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422245s) **Max:** The price just touched the bottom of the chart window at forty three thousand two hundred seventy seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796510814, observed:window_low)_
+- [22:47:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422251s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796510814, observed:window_low)_
+- [22:47:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422255s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796510814, observed:window_low)_
+
+## 2026-12-05 22:45Z — Bitcoin Lounge
+
+- [22:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422133s) **Max:** If a jeweler only weighed whole gold bars and refused to measure dust, smaller trades would stall. Nova, how small does bitcoin divide? _(sources: producer:omarchy-1796510700-1796508498, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [22:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422141s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796510700-1796508498, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [22:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422148s) **Rocky:** That tiny fraction might take away the sticker shock of a whole coin, though I wonder if people still fixate on the big round number. _(sources: producer:omarchy-1796510700-1796508498, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [22:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422156s) **Victor:** Cutting a rope into inches does not make the rope any longer, Rocky. Smaller units might make counting easier, not change the math. _(sources: producer:omarchy-1796510700-1796508498, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [22:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422164s) **Max:** Speaking of names, Nova, where did the word satoshi come from in the first place? _(sources: producer:omarchy-1796510700-1796508498, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [22:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422169s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796510700-1796508498, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [22:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=422175s) **Miles:** Giving the smallest piece a familiar name could make an abstract system feel approachable, even when the underlying numbers stay identical. _(sources: producer:omarchy-1796510700-1796508498, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-05 22:34Z — Event Call
 
