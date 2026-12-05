@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T07:30:30Z",
+ "generated": "2026-12-05T07:41:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -38525,6 +38525,78 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367246s"
+  },
+  {
+   "ts": "2026-12-05T07:30:37Z",
+   "segment_id": "20261205T073020Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty four thousand eight hundred fifty five dollars to forty five thousand eighty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796455819",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367263s"
+  },
+  {
+   "ts": "2026-12-05T07:30:50Z",
+   "segment_id": "20261205T073020Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796455819",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367276s"
+  },
+  {
+   "ts": "2026-12-05T07:30:54Z",
+   "segment_id": "20261205T073020Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796455819",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367280s"
+  },
+  {
+   "ts": "2026-12-05T07:37:21Z",
+   "segment_id": "20261205T073712Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from forty five thousand one hundred eighty six dollars to forty four thousand nine hundred forty two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796456232",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367667s"
+  },
+  {
+   "ts": "2026-12-05T07:37:34Z",
+   "segment_id": "20261205T073712Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796456232",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367680s"
+  },
+  {
+   "ts": "2026-12-05T07:37:39Z",
+   "segment_id": "20261205T073712Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796456232",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367685s"
   }
  ]
 }
