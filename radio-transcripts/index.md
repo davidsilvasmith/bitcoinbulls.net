@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T22:30:39Z.
+Last updated 2026-12-05T22:40:55Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,21 @@ Last updated 2026-12-05T22:30:39Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 22:34Z — Event Call
+
+- [22:34:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421491s) **Max:** Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from forty three thousand seven hundred fourteen dollars to forty three thousand four hundred eighty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796510055, observed:price_move)_
+- [22:34:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421502s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796510055, observed:price_move)_
+- [22:34:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421506s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796510055, observed:price_move)_
+
 ## 2026-12-05 22:30Z — Bull vs Bear
 
 - [22:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421239s) **Max:** Why would a software builder press a morning newspaper clipping into the wet concrete of a brand new foundation? Nova, when did that first block appear? _(sources: producer:omarchy-1796509800-1796508498, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [22:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421247s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796509800-1796508498, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [22:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421255s) **Rocky:** That feels like a bold opening wink to me, though I could be reading too much into it. Nova, what exact message sits inside that block? _(sources: producer:omarchy-1796509800-1796508498, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [22:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421266s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796509800-1796508498, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [22:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421275s) **Victor:** People love a dramatic manifesto, Rocky, yet a dated headline could also just prove the block was not mined weeks earlier. _(sources: producer:omarchy-1796509800-1796508498, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [22:31:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421286s) **Miles:** Maybe both readings live side by side, Victor. A timestamp and a quiet comment on the times can fit in the very same line, though nobody can prove the exact intent. _(sources: producer:omarchy-1796509800-1796508498, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [22:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421297s) **Rocky:** Fair point, Miles. Either way, it gives a dry ledger a human pulse right at page one. _(sources: producer:omarchy-1796509800-1796508498, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-05 22:15Z — Beyond the Price
 

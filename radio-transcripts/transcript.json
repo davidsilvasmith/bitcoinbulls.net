@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T22:30:39Z",
+ "generated": "2026-12-05T22:40:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -45298,6 +45298,94 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421255s"
+  },
+  {
+   "ts": "2026-12-05T22:30:40Z",
+   "segment_id": "20261205T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796509800-1796508498",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421266s"
+  },
+  {
+   "ts": "2026-12-05T22:30:49Z",
+   "segment_id": "20261205T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "People love a dramatic manifesto, Rocky, yet a dated headline could also just prove the block was not mined weeks earlier.",
+   "source_ids": [
+    "producer:omarchy-1796509800-1796508498",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421275s"
+  },
+  {
+   "ts": "2026-12-05T22:31:00Z",
+   "segment_id": "20261205T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Maybe both readings live side by side, Victor. A timestamp and a quiet comment on the times can fit in the very same line, though nobody can prove the exact intent.",
+   "source_ids": [
+    "producer:omarchy-1796509800-1796508498",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421286s"
+  },
+  {
+   "ts": "2026-12-05T22:31:11Z",
+   "segment_id": "20261205T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fair point, Miles. Either way, it gives a dry ledger a human pulse right at page one.",
+   "source_ids": [
+    "producer:omarchy-1796509800-1796508498",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421297s"
+  },
+  {
+   "ts": "2026-12-05T22:34:25Z",
+   "segment_id": "20261205T223416Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from forty three thousand seven hundred fourteen dollars to forty three thousand four hundred eighty three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796510055",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421491s"
+  },
+  {
+   "ts": "2026-12-05T22:34:36Z",
+   "segment_id": "20261205T223416Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796510055",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421502s"
+  },
+  {
+   "ts": "2026-12-05T22:34:40Z",
+   "segment_id": "20261205T223416Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796510055",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=421506s"
   }
  ]
 }
