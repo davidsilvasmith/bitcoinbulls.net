@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T14:30:53Z.
+Last updated 2026-12-05T14:40:13Z.
 
 ## Sources and Credits
 
@@ -16,12 +16,22 @@ Last updated 2026-12-05T14:30:53Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 14:35Z — Event Call
+
+- [14:35:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392741s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty three thousand four hundred fifty dollars to forty three thousand two hundred twenty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796481299, observed:price_move)_
+- [14:35:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392752s) **Victor:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796481299, observed:price_move)_
+- [14:35:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392756s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796481299, observed:price_move)_
+
 ## 2026-12-05 14:30Z — Bull vs Bear
 
 - [14:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392438s) **Max:** If a newspaper clipping rides in the first envelope, is that cargo, or a later motto on the wall? Nova, when was the first Bitcoin block mined? _(sources: producer:omarchy-1796481000-1796479683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [14:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392446s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796481000-1796479683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [14:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392459s) **Rocky:** Cargo with a headline. I like a motto people later hung on the wall. I cannot tell if the clipping was packed as a message, or only as ink that happened to travel. _(sources: producer:omarchy-1796481000-1796479683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [14:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392471s) **Victor:** A motto is not a coinbase message, Rocky. Nova, what did that message quote? _(sources: producer:omarchy-1796481000-1796479683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [14:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392484s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796481000-1796479683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [14:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392495s) **Miles:** The clipping might only be a caption under a photograph. The motto might be what later readers painted around that caption. _(sources: producer:omarchy-1796481000-1796479683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [14:31:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392506s) **Victor:** I would treat the quote as a newspaper line riding with the first block. A wall motto is later storytelling, not extra ink. _(sources: producer:omarchy-1796481000-1796479683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [14:31:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392516s) **Max:** Rocky wants a motto on the wall, Victor keeps cargo. Nova named the quote. Leave it as the envelope versus the paint. _(sources: producer:omarchy-1796481000-1796479683, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-05 14:15Z — Beyond the Price
 

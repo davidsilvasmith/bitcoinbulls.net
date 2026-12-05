@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T14:30:53Z",
+ "generated": "2026-12-05T14:40:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -41631,6 +41631,94 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392471s"
+  },
+  {
+   "ts": "2026-12-05T14:30:58Z",
+   "segment_id": "20261205T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796481000-1796479683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392484s"
+  },
+  {
+   "ts": "2026-12-05T14:31:09Z",
+   "segment_id": "20261205T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The clipping might only be a caption under a photograph. The motto might be what later readers painted around that caption.",
+   "source_ids": [
+    "producer:omarchy-1796481000-1796479683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392495s"
+  },
+  {
+   "ts": "2026-12-05T14:31:20Z",
+   "segment_id": "20261205T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I would treat the quote as a newspaper line riding with the first block. A wall motto is later storytelling, not extra ink.",
+   "source_ids": [
+    "producer:omarchy-1796481000-1796479683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392506s"
+  },
+  {
+   "ts": "2026-12-05T14:31:30Z",
+   "segment_id": "20261205T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky wants a motto on the wall, Victor keeps cargo. Nova named the quote. Leave it as the envelope versus the paint.",
+   "source_ids": [
+    "producer:omarchy-1796481000-1796479683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392516s"
+  },
+  {
+   "ts": "2026-12-05T14:35:15Z",
+   "segment_id": "20261205T143459Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty three thousand four hundred fifty dollars to forty three thousand two hundred twenty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796481299",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392741s"
+  },
+  {
+   "ts": "2026-12-05T14:35:26Z",
+   "segment_id": "20261205T143459Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796481299",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392752s"
+  },
+  {
+   "ts": "2026-12-05T14:35:30Z",
+   "segment_id": "20261205T143459Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796481299",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392756s"
   }
  ]
 }
