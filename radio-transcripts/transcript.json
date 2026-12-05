@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T07:20:31Z",
+ "generated": "2026-12-05T07:30:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -38499,6 +38499,32 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=366595s"
+  },
+  {
+   "ts": "2026-12-05T07:30:11Z",
+   "segment_id": "20261205T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "People love nicknaming a dinner the most expensive order in history. Nova, what pizza purchase keeps collecting that legend?",
+   "source_ids": [
+    "producer:omarchy-1796455800-1796454495",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367237s"
+  },
+  {
+   "ts": "2026-12-05T07:30:20Z",
+   "segment_id": "20261205T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796455800-1796454495",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=367246s"
   }
  ]
 }
