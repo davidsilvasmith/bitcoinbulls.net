@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T11:20:14Z",
+ "generated": "2026-12-05T11:30:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -40049,6 +40049,32 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=380824s"
+  },
+  {
+   "ts": "2026-12-05T11:30:10Z",
+   "segment_id": "20261205T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If the slices are gone, what remains of the order, the meal or the date on the ticket? Nova, what was paid for those two pizzas?",
+   "source_ids": [
+    "producer:omarchy-1796470200-1796468883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381636s"
+  },
+  {
+   "ts": "2026-12-05T11:30:22Z",
+   "segment_id": "20261205T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796470200-1796468883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381648s"
   }
  ]
 }
