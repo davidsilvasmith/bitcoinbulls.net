@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T09:30:29Z",
+ "generated": "2026-12-05T09:41:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -39170,6 +39170,68 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374446s"
+  },
+  {
+   "ts": "2026-12-05T09:30:36Z",
+   "segment_id": "20261205T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Twenty one million. That is a lid, not a suggestion. I like a lid you can point at, and I cannot tell how a hard stop feels in the hand.",
+   "source_ids": [
+    "producer:omarchy-1796463000-1796461687",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374462s"
+  },
+  {
+   "ts": "2026-12-05T09:30:49Z",
+   "segment_id": "20261205T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A lid is still only a number, Rocky. Nova, when are the last coins expected?",
+   "source_ids": [
+    "producer:omarchy-1796463000-1796461687",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374475s"
+  },
+  {
+   "ts": "2026-12-05T09:31:07Z",
+   "segment_id": "20261205T093049Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty four thousand six hundred forty four dollars to forty four thousand four hundred twelve dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796463048",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374493s"
+  },
+  {
+   "ts": "2026-12-05T09:31:20Z",
+   "segment_id": "20261205T093049Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796463048",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374506s"
+  },
+  {
+   "ts": "2026-12-05T09:31:26Z",
+   "segment_id": "20261205T093049Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796463048",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374512s"
   }
  ]
 }

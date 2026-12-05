@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T09:30:29Z.
+Last updated 2026-12-05T09:41:08Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,18 @@ Last updated 2026-12-05T09:30:29Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 09:31Z — Event Call
+
+- [09:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374493s) **Miles:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty four thousand six hundred forty four dollars to forty four thousand four hundred twelve dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796463048, observed:price_move)_
+- [09:31:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374506s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796463048, observed:price_move)_
+- [09:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374512s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796463048, observed:price_move)_
+
 ## 2026-12-05 09:30Z — Bull vs Bear
 
 - [09:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374438s) **Max:** If a mint printed a last serial number on the wall, would that feel like a rule or a rumor? Nova, what ceiling does the protocol write down? _(sources: producer:omarchy-1796463000-1796461687, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [09:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374446s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796463000-1796461687, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [09:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374462s) **Rocky:** Twenty one million. That is a lid, not a suggestion. I like a lid you can point at, and I cannot tell how a hard stop feels in the hand. _(sources: producer:omarchy-1796463000-1796461687, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [09:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374475s) **Victor:** A lid is still only a number, Rocky. Nova, when are the last coins expected? _(sources: producer:omarchy-1796463000-1796461687, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-05 09:15Z — Beyond the Price
 
