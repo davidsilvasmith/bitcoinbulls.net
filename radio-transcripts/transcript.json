@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T06:40:37Z",
+ "generated": "2026-12-05T06:50:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -38208,6 +38208,146 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=363729s"
+  },
+  {
+   "ts": "2026-12-05T06:45:15Z",
+   "segment_id": "20261205T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Plenty of newcomers glance at a whole bitcoin and walk away thinking it is an all or nothing ticket. Nova, how finely can a single bitcoin actually be split?",
+   "source_ids": [
+    "producer:omarchy-1796453100-1796450900",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364541s"
+  },
+  {
+   "ts": "2026-12-05T06:45:26Z",
+   "segment_id": "20261205T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796453100-1796450900",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364552s"
+  },
+  {
+   "ts": "2026-12-05T06:45:37Z",
+   "segment_id": "20261205T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "One hundred millionth is a lot of zeros after a decimal point, Miles. No wonder people squint when they look at tiny fractions.",
+   "source_ids": [
+    "producer:omarchy-1796453100-1796450900",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364563s"
+  },
+  {
+   "ts": "2026-12-05T06:45:47Z",
+   "segment_id": "20261205T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Decimals definitely scare off half the table, Victor. Nova, where did the name satoshi come from in the first place?",
+   "source_ids": [
+    "producer:omarchy-1796453100-1796450900",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364573s"
+  },
+  {
+   "ts": "2026-12-05T06:45:54Z",
+   "segment_id": "20261205T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796453100-1796450900",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364580s"
+  },
+  {
+   "ts": "2026-12-05T06:46:09Z",
+   "segment_id": "20261205T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Counting in satoshis instead of long decimals might help someone picture smaller slices without feeling priced out at the door. Though whether a unit name changes anyone's habits is still uncertain.",
+   "source_ids": [
+    "producer:omarchy-1796453100-1796450900",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364595s"
+  },
+  {
+   "ts": "2026-12-05T06:46:22Z",
+   "segment_id": "20261205T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "It may just be psychology, Miles, like counting cents instead of awkward decimals. Still, tiny units do not automatically mean people want to spend them.",
+   "source_ids": [
+    "producer:omarchy-1796453100-1796450900",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364608s"
+  },
+  {
+   "ts": "2026-12-05T06:46:31Z",
+   "segment_id": "20261205T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "One whole coin on the marquee, or tiny pieces in the drawer. Depends which lens you hold up.",
+   "source_ids": [
+    "producer:omarchy-1796453100-1796450900",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364617s"
+  },
+  {
+   "ts": "2026-12-05T06:47:40Z",
+   "segment_id": "20261205T064727Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point six six percent in the last five minutes, from forty four thousand five hundred eighty eight dollars to forty four thousand eight hundred eighty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796453247",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364686s"
+  },
+  {
+   "ts": "2026-12-05T06:47:54Z",
+   "segment_id": "20261205T064727Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796453247",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364700s"
+  },
+  {
+   "ts": "2026-12-05T06:47:57Z",
+   "segment_id": "20261205T064727Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796453247",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364703s"
   }
  ]
 }

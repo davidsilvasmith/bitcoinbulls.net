@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T06:40:37Z.
+Last updated 2026-12-05T06:50:18Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 06:47Z — Event Call
+
+- [06:47:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364686s) **Miles:** Alert from the desk. The price has jumped, up zero point six six percent in the last five minutes, from forty four thousand five hundred eighty eight dollars to forty four thousand eight hundred eighty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796453247, observed:price_move)_
+- [06:47:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364700s) **Rocky:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796453247, observed:price_move)_
+- [06:47:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364703s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796453247, observed:price_move)_
+
+## 2026-12-05 06:45Z — Bitcoin Lounge
+
+- [06:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364541s) **Miles:** Plenty of newcomers glance at a whole bitcoin and walk away thinking it is an all or nothing ticket. Nova, how finely can a single bitcoin actually be split? _(sources: producer:omarchy-1796453100-1796450900, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364552s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796453100-1796450900, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364563s) **Victor:** One hundred millionth is a lot of zeros after a decimal point, Miles. No wonder people squint when they look at tiny fractions. _(sources: producer:omarchy-1796453100-1796450900, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364573s) **Rocky:** Decimals definitely scare off half the table, Victor. Nova, where did the name satoshi come from in the first place? _(sources: producer:omarchy-1796453100-1796450900, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364580s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796453100-1796450900, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364595s) **Miles:** Counting in satoshis instead of long decimals might help someone picture smaller slices without feeling priced out at the door. Though whether a unit name changes anyone's habits is still uncertain. _(sources: producer:omarchy-1796453100-1796450900, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:46:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364608s) **Rocky:** It may just be psychology, Miles, like counting cents instead of awkward decimals. Still, tiny units do not automatically mean people want to spend them. _(sources: producer:omarchy-1796453100-1796450900, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:46:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=364617s) **Max:** One whole coin on the marquee, or tiny pieces in the drawer. Depends which lens you hold up. _(sources: producer:omarchy-1796453100-1796450900, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-05 06:30Z — Bull vs Bear
 
