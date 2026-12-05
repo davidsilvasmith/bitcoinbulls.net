@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T02:30:54Z.
+Last updated 2026-12-05T02:40:59Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,8 @@ Last updated 2026-12-05T02:30:54Z.
 - [02:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349249s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796437800-1796436486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 - [02:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349261s) **Victor:** That arithmetic probably throws people off at first, Rocky. Most folks seem used to splitting currency into neat hundredths, not tiny fractions. _(sources: producer:omarchy-1796437800-1796436486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 - [02:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349273s) **Miles:** Fair point, Victor, though smaller pieces might make everyday math easier once people get used to them. Where did the name satoshi come from, Nova? _(sources: producer:omarchy-1796437800-1796436486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349284s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796437800-1796436486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349295s) **Max:** Naming the smallest piece after the founder might keep people focused on small units, Miles. Maybe whole coins only sound intimidating from afar. _(sources: producer:omarchy-1796437800-1796436486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-05 02:27Z — Event Call
 

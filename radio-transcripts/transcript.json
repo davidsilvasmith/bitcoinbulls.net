@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T02:30:54Z",
+ "generated": "2026-12-05T02:40:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -36323,6 +36323,32 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349273s"
+  },
+  {
+   "ts": "2026-12-05T02:30:58Z",
+   "segment_id": "20261205T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796437800-1796436486",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349284s"
+  },
+  {
+   "ts": "2026-12-05T02:31:09Z",
+   "segment_id": "20261205T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Naming the smallest piece after the founder might keep people focused on small units, Miles. Maybe whole coins only sound intimidating from afar.",
+   "source_ids": [
+    "producer:omarchy-1796437800-1796436486",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349295s"
   }
  ]
 }
