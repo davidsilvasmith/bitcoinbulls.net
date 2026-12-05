@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T13:20:23Z",
+ "generated": "2026-12-05T13:30:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -41068,6 +41068,32 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388014s"
+  },
+  {
+   "ts": "2026-12-05T13:30:15Z",
+   "segment_id": "20261205T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a mint stamps a last plate, is that a numbered edition, or a finish line in another century? Nova, what does the protocol limit?",
+   "source_ids": [
+    "producer:omarchy-1796477400-1796476086",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388841s"
+  },
+  {
+   "ts": "2026-12-05T13:30:24Z",
+   "segment_id": "20261205T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796477400-1796476086",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=388850s"
   }
  ]
 }
