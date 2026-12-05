@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T20:11:07Z",
+ "generated": "2026-12-05T20:20:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -44237,6 +44237,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=412376s"
+  },
+  {
+   "ts": "2026-12-05T20:15:10Z",
+   "segment_id": "20261205T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If a payment is standing in a hallway, is that a waiting room, or an auction for a seat? Nova, where do unconfirmed bitcoin transactions sit until they move?",
+   "source_ids": [
+    "producer:omarchy-1796501700-1796501287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=413136s"
+  },
+  {
+   "ts": "2026-12-05T20:15:20Z",
+   "segment_id": "20261205T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796501700-1796501287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=413146s"
+  },
+  {
+   "ts": "2026-12-05T20:15:30Z",
+   "segment_id": "20261205T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A waiting room. I like a hallway with a next door. I cannot tell if sitting still is the whole story, or if the seat is already being bid on.",
+   "source_ids": [
+    "producer:omarchy-1796501700-1796501287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=413156s"
+  },
+  {
+   "ts": "2026-12-05T20:15:40Z",
+   "segment_id": "20261205T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Sitting is not selecting, Rocky. Nova, what do miners generally favor for the space a transaction takes up?",
+   "source_ids": [
+    "producer:omarchy-1796501700-1796501287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=413166s"
+  },
+  {
+   "ts": "2026-12-05T20:15:48Z",
+   "segment_id": "20261205T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796501700-1796501287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=413174s"
+  },
+  {
+   "ts": "2026-12-05T20:15:57Z",
+   "segment_id": "20261205T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "The waiting room might only be a pause in a pool. The auction for a seat might be one reading of that higher fee, though I am not sure.",
+   "source_ids": [
+    "producer:omarchy-1796501700-1796501287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=413183s"
+  },
+  {
+   "ts": "2026-12-05T20:16:06Z",
+   "segment_id": "20261205T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Miles, a reading is not a fee. I would treat it as miners favoring a higher fee for space, not a lobby.",
+   "source_ids": [
+    "producer:omarchy-1796501700-1796501287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=413192s"
+  },
+  {
+   "ts": "2026-12-05T20:16:16Z",
+   "segment_id": "20261205T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Rocky hears a waiting room, Victor an auction for a seat. Nova named the pending pool and the higher fee. We leave that split on the table.",
+   "source_ids": [
+    "producer:omarchy-1796501700-1796501287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=413202s"
   }
  ]
 }
