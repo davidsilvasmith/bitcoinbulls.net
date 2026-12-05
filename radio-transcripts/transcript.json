@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T00:30:50Z",
+ "generated": "2026-12-05T00:50:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -35470,6 +35470,97 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=341902s"
+  },
+  {
+   "ts": "2026-12-05T00:45:13Z",
+   "segment_id": "20261205T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Imagine a bit of fiction for a moment, and picture our crew on a quiet park bench as autumn leaves drift past. What if someone handed you a short paper proposing a brand new kind of cash?",
+   "source_ids": [
+    "producer:omarchy-1796431500-1796429301",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342939s"
+  },
+  {
+   "ts": "2026-12-05T00:45:26Z",
+   "segment_id": "20261205T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Out here in the breeze, Max, a quiet note might sound modest at first. Still, small ideas sometimes travel farther when people test them together.",
+   "source_ids": [
+    "producer:omarchy-1796431500-1796429301",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342952s"
+  },
+  {
+   "ts": "2026-12-05T00:45:36Z",
+   "segment_id": "20261205T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796431500-1796429301",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342962s"
+  },
+  {
+   "ts": "2026-12-05T00:45:49Z",
+   "segment_id": "20261205T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Dropping a blueprint on Halloween feels dramatic in hindsight, Nova. Who actually saw it first, and what did it propose?",
+   "source_ids": [
+    "producer:omarchy-1796431500-1796429301",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342975s"
+  },
+  {
+   "ts": "2026-12-05T00:45:58Z",
+   "segment_id": "20261205T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796431500-1796429301",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342984s"
+  },
+  {
+   "ts": "2026-12-05T00:46:17Z",
+   "segment_id": "20261205T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Back in our imaginary park, Rocky, a niche mailing list seems like an understated launchpad. Perhaps starting among skeptics helped sharpen the design.",
+   "source_ids": [
+    "producer:omarchy-1796431500-1796429301",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=343003s"
+  },
+  {
+   "ts": "2026-12-05T00:46:28Z",
+   "segment_id": "20261205T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Before the leaves even settle, Victor, a quiet post becomes a long conversation. Let us step off the park bench and back to the desk.",
+   "source_ids": [
+    "producer:omarchy-1796431500-1796429301",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=343014s"
   }
  ]
 }

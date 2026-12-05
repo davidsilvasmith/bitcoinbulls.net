@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T00:30:50Z.
+Last updated 2026-12-05T00:50:13Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 00:45Z — Bitcoin Lounge
+
+- [00:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342939s) **Max:** Imagine a bit of fiction for a moment, and picture our crew on a quiet park bench as autumn leaves drift past. What if someone handed you a short paper proposing a brand new kind of cash? _(sources: producer:omarchy-1796431500-1796429301, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342952s) **Miles:** Out here in the breeze, Max, a quiet note might sound modest at first. Still, small ideas sometimes travel farther when people test them together. _(sources: producer:omarchy-1796431500-1796429301, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342962s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796431500-1796429301, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342975s) **Rocky:** Dropping a blueprint on Halloween feels dramatic in hindsight, Nova. Who actually saw it first, and what did it propose? _(sources: producer:omarchy-1796431500-1796429301, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=342984s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796431500-1796429301, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=343003s) **Victor:** Back in our imaginary park, Rocky, a niche mailing list seems like an understated launchpad. Perhaps starting among skeptics helped sharpen the design. _(sources: producer:omarchy-1796431500-1796429301, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:46:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=343014s) **Max:** Before the leaves even settle, Victor, a quiet post becomes a long conversation. Let us step off the park bench and back to the desk. _(sources: producer:omarchy-1796431500-1796429301, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-05 00:27Z — Event Call
 
