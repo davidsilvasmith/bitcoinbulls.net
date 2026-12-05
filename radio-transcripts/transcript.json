@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T02:10:54Z",
+ "generated": "2026-12-05T02:20:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -36085,6 +36085,156 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=347793s"
+  },
+  {
+   "ts": "2026-12-05T02:10:57Z",
+   "segment_id": "20261205T021046Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty three thousand three hundred eighty dollars to forty three thousand eight hundred twenty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796436645",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348083s"
+  },
+  {
+   "ts": "2026-12-05T02:11:06Z",
+   "segment_id": "20261205T021046Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796436645",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348092s"
+  },
+  {
+   "ts": "2026-12-05T02:11:11Z",
+   "segment_id": "20261205T021046Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796436645",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348097s"
+  },
+  {
+   "ts": "2026-12-05T02:15:12Z",
+   "segment_id": "20261205T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "If you were launching a brand new monetary network in secret, why would you tuck a morning newspaper line inside the opening entry?",
+   "source_ids": [
+    "producer:omarchy-1796436900-1796436486",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348338s"
+  },
+  {
+   "ts": "2026-12-05T02:15:20Z",
+   "segment_id": "20261205T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796436900-1796436486",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348346s"
+  },
+  {
+   "ts": "2026-12-05T02:15:27Z",
+   "segment_id": "20261205T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "That winter felt pretty stormy for big banks, Nova. What did the hidden note in that block actually say?",
+   "source_ids": [
+    "producer:omarchy-1796436900-1796436486",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348353s"
+  },
+  {
+   "ts": "2026-12-05T02:15:34Z",
+   "segment_id": "20261205T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796436900-1796436486",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348360s"
+  },
+  {
+   "ts": "2026-12-05T02:15:45Z",
+   "segment_id": "20261205T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Beyond the sharp commentary, Rocky, citing a dated headline might also prove the block was not mined early. Nobody can quote a future paper.",
+   "source_ids": [
+    "producer:omarchy-1796436900-1796436486",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348371s"
+  },
+  {
+   "ts": "2026-12-05T02:15:56Z",
+   "segment_id": "20261205T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "So a single short line could serve as both a protest and a timestamp, Victor. It seems the network opened with a clear point of view.",
+   "source_ids": [
+    "producer:omarchy-1796436900-1796436486",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348382s"
+  },
+  {
+   "ts": "2026-12-05T02:16:08Z",
+   "segment_id": "20261205T021556Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up two point one percent in the last five minutes, from forty three thousand six hundred ninety four dollars to forty four thousand six hundred twenty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796436955",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348394s"
+  },
+  {
+   "ts": "2026-12-05T02:16:18Z",
+   "segment_id": "20261205T021556Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796436955",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348404s"
+  },
+  {
+   "ts": "2026-12-05T02:16:21Z",
+   "segment_id": "20261205T021556Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796436955",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348407s"
   }
  ]
 }

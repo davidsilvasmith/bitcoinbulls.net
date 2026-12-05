@@ -8,13 +8,34 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T02:10:54Z.
+Last updated 2026-12-05T02:20:43Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 02:16Z — Event Call
+
+- [02:16:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348394s) **Max:** Alert from the desk. The price has jumped, up two point one percent in the last five minutes, from forty three thousand six hundred ninety four dollars to forty four thousand six hundred twenty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796436955, observed:price_move)_
+- [02:16:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348404s) **Rocky:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796436955, observed:price_move)_
+- [02:16:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348407s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796436955, observed:price_move)_
+
+## 2026-12-05 02:15Z — Beyond the Price
+
+- [02:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348338s) **Miles:** If you were launching a brand new monetary network in secret, why would you tuck a morning newspaper line inside the opening entry? _(sources: producer:omarchy-1796436900-1796436486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348346s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796436900-1796436486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348353s) **Rocky:** That winter felt pretty stormy for big banks, Nova. What did the hidden note in that block actually say? _(sources: producer:omarchy-1796436900-1796436486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348360s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796436900-1796436486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348371s) **Victor:** Beyond the sharp commentary, Rocky, citing a dated headline might also prove the block was not mined early. Nobody can quote a future paper. _(sources: producer:omarchy-1796436900-1796436486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348382s) **Max:** So a single short line could serve as both a protest and a timestamp, Victor. It seems the network opened with a clear point of view. _(sources: producer:omarchy-1796436900-1796436486, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+
+## 2026-12-05 02:10Z — Event Call
+
+- [02:10:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348083s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty three thousand three hundred eighty dollars to forty three thousand eight hundred twenty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796436645, observed:price_move)_
+- [02:11:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348092s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796436645, observed:price_move)_
+- [02:11:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348097s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796436645, observed:price_move)_
 
 ## 2026-12-05 02:05Z — Event Call
 
