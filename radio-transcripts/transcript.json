@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T17:30:49Z",
+ "generated": "2026-12-05T17:40:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -42998,6 +42998,107 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403263s"
+  },
+  {
+   "ts": "2026-12-05T17:30:50Z",
+   "segment_id": "20261205T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A last pour is not a protocol limit, Rocky. Nova, when are the last coins expected?",
+   "source_ids": [
+    "producer:omarchy-1796491800-1796490486",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403276s"
+  },
+  {
+   "ts": "2026-12-05T17:30:58Z",
+   "segment_id": "20261205T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796491800-1796490486",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403284s"
+  },
+  {
+   "ts": "2026-12-05T17:31:11Z",
+   "segment_id": "20261205T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The closed mint might only be a written stop on the press. The distant last pour might be a later picture hung around a year no one now living will mark.",
+   "source_ids": [
+    "producer:omarchy-1796491800-1796490486",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403297s"
+  },
+  {
+   "ts": "2026-12-05T17:31:23Z",
+   "segment_id": "20261205T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Miles, a picture of a pour is not a supply limit. I would treat it as a protocol ceiling with a far expected date.",
+   "source_ids": [
+    "producer:omarchy-1796491800-1796490486",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403309s"
+  },
+  {
+   "ts": "2026-12-05T17:31:36Z",
+   "segment_id": "20261205T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky wants a closed mint, Victor keeps the written ceiling. Nova named the limit and the year. Leave it as the closed mint versus the distant last pour.",
+   "source_ids": [
+    "producer:omarchy-1796491800-1796490486",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403322s"
+  },
+  {
+   "ts": "2026-12-05T17:38:52Z",
+   "segment_id": "20261205T173841Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five four percent in the last five minutes, from forty four thousand one hundred seventy seven dollars to forty four thousand four hundred sixteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796492320",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403758s"
+  },
+  {
+   "ts": "2026-12-05T17:39:03Z",
+   "segment_id": "20261205T173841Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796492320",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403769s"
+  },
+  {
+   "ts": "2026-12-05T17:39:13Z",
+   "segment_id": "20261205T173841Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796492320",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403779s"
   }
  ]
 }

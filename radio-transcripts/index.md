@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T17:30:49Z.
+Last updated 2026-12-05T17:40:13Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,22 @@ Last updated 2026-12-05T17:30:49Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 17:38Z — Event Call
+
+- [17:38:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403758s) **Max:** Alert from the desk. The price has jumped, up zero point five four percent in the last five minutes, from forty four thousand one hundred seventy seven dollars to forty four thousand four hundred sixteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796492320, observed:price_move)_
+- [17:39:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403769s) **Rocky:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796492320, observed:price_move)_
+- [17:39:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403779s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796492320, observed:price_move)_
+
 ## 2026-12-05 17:30Z — Bull vs Bear
 
 - [17:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403241s) **Max:** If a mint is told it will close, and the last piece is dated in a far year, is that a closed mint, or a distant last pour? Nova, what ceiling does the protocol write? _(sources: producer:omarchy-1796491800-1796490486, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [17:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403252s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796491800-1796490486, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [17:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403263s) **Rocky:** A closed mint. I like a press that is told it will stop. I cannot tell if the ceiling is the story, or only a far year people later treat as a pour. _(sources: producer:omarchy-1796491800-1796490486, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [17:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403276s) **Victor:** A last pour is not a protocol limit, Rocky. Nova, when are the last coins expected? _(sources: producer:omarchy-1796491800-1796490486, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [17:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403284s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796491800-1796490486, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [17:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403297s) **Miles:** The closed mint might only be a written stop on the press. The distant last pour might be a later picture hung around a year no one now living will mark. _(sources: producer:omarchy-1796491800-1796490486, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [17:31:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403309s) **Victor:** Miles, a picture of a pour is not a supply limit. I would treat it as a protocol ceiling with a far expected date. _(sources: producer:omarchy-1796491800-1796490486, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [17:31:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403322s) **Max:** Rocky wants a closed mint, Victor keeps the written ceiling. Nova named the limit and the year. Leave it as the closed mint versus the distant last pour. _(sources: producer:omarchy-1796491800-1796490486, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-05 17:16Z — Event Call
 
