@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T14:00:59Z",
+ "generated": "2026-12-05T14:11:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -41392,6 +41392,53 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796479199"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=390676s"
+  },
+  {
+   "ts": "2026-12-05T14:00:59Z",
+   "segment_id": "20261205T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "More ahead, with music in between.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796479199"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=390685s"
+  },
+  {
+   "ts": "2026-12-05T14:03:54Z",
+   "segment_id": "20261205T140345Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from forty two thousand two hundred eighty dollars to forty two thousand four hundred ninety eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796479424",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=390860s"
+  },
+  {
+   "ts": "2026-12-05T14:04:04Z",
+   "segment_id": "20261205T140345Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796479424",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=390870s"
+  },
+  {
+   "ts": "2026-12-05T14:04:09Z",
+   "segment_id": "20261205T140345Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796479424",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=390875s"
   }
  ]
 }
