@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T10:30:30Z.
+Last updated 2026-12-05T10:41:06Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,17 @@ Last updated 2026-12-05T10:30:30Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 10:31Z — Event Call
+
+- [10:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378097s) **Miles:** Alert from the desk. The price has dropped, down two point eight percent in the last five minutes, from forty four thousand five hundred seven dollars to forty three thousand three hundred forty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796466645, observed:price_move)_
+- [10:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378112s) **Victor:** Buys are forty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796466645, observed:price_move)_
+- [10:31:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378119s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796466645, observed:price_move)_
+
 ## 2026-12-05 10:30Z — Bull vs Bear
 
 - [10:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378045s) **Max:** If a builder sealed a newspaper clipping into a cornerstone, is that a speech from a balcony or only the date on the paper? Nova, when was the first Bitcoin block mined? _(sources: producer:omarchy-1796466600-1796465295, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378060s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796466600-1796465295, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378072s) **Rocky:** January of two thousand nine. That sounds like a time capsule, not a rally on the steps. I like a hidden clipping, and I cannot tell who was meant to hear it. _(sources: producer:omarchy-1796466600-1796465295, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-05 10:15Z — Beyond the Price
 

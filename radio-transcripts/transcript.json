@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T10:30:30Z",
+ "generated": "2026-12-05T10:41:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -39616,6 +39616,68 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378045s"
+  },
+  {
+   "ts": "2026-12-05T10:30:34Z",
+   "segment_id": "20261205T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796466600-1796465295",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378060s"
+  },
+  {
+   "ts": "2026-12-05T10:30:46Z",
+   "segment_id": "20261205T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "January of two thousand nine. That sounds like a time capsule, not a rally on the steps. I like a hidden clipping, and I cannot tell who was meant to hear it.",
+   "source_ids": [
+    "producer:omarchy-1796466600-1796465295",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378072s"
+  },
+  {
+   "ts": "2026-12-05T10:31:11Z",
+   "segment_id": "20261205T103046Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down two point eight percent in the last five minutes, from forty four thousand five hundred seven dollars to forty three thousand three hundred forty seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796466645",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378097s"
+  },
+  {
+   "ts": "2026-12-05T10:31:26Z",
+   "segment_id": "20261205T103046Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796466645",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378112s"
+  },
+  {
+   "ts": "2026-12-05T10:31:33Z",
+   "segment_id": "20261205T103046Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796466645",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378119s"
   }
  ]
 }
