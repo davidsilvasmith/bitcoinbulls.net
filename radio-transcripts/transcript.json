@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T17:40:13Z",
+ "generated": "2026-12-05T17:51:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -43099,6 +43099,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=403779s"
+  },
+  {
+   "ts": "2026-12-05T17:45:12Z",
+   "segment_id": "20261205T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If a mill raises and lowers its stone so the grain keeps a pace, is that a millstone being moved, or a posted beat on the wall? Nova, how does the network keep its heartbeat?",
+   "source_ids": [
+    "producer:omarchy-1796492700-1796490486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404138s"
+  },
+  {
+   "ts": "2026-12-05T17:45:22Z",
+   "segment_id": "20261205T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796492700-1796490486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404148s"
+  },
+  {
+   "ts": "2026-12-05T17:45:35Z",
+   "segment_id": "20261205T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A millstone being moved. I like a mill that retunes itself so the grind stays even. I cannot tell if the even pace is the design, or only a posted beat people later hang on it.",
+   "source_ids": [
+    "producer:omarchy-1796492700-1796490486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404161s"
+  },
+  {
+   "ts": "2026-12-05T17:45:47Z",
+   "segment_id": "20261205T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A posted beat is not an adjustment, Rocky. Nova, what is the adjustment aiming to keep?",
+   "source_ids": [
+    "producer:omarchy-1796492700-1796490486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404173s"
+  },
+  {
+   "ts": "2026-12-05T17:45:55Z",
+   "segment_id": "20261205T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796492700-1796490486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404181s"
+  },
+  {
+   "ts": "2026-12-05T17:46:05Z",
+   "segment_id": "20261205T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The millstone might only be a rule that tightens when work speeds up. The posted beat might be a later picture hung around an even interval.",
+   "source_ids": [
+    "producer:omarchy-1796492700-1796490486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404191s"
+  },
+  {
+   "ts": "2026-12-05T17:46:15Z",
+   "segment_id": "20261205T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Miles, a picture of a beat is not an adjustment. I would treat it as a difficulty change on a block schedule.",
+   "source_ids": [
+    "producer:omarchy-1796492700-1796490486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404201s"
+  },
+  {
+   "ts": "2026-12-05T17:46:26Z",
+   "segment_id": "20261205T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky hears a millstone moving, Victor keeps the adjustment. Nova named the interval and the aim. Leave it as the millstone versus the posted beat.",
+   "source_ids": [
+    "producer:omarchy-1796492700-1796490486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404212s"
   }
  ]
 }

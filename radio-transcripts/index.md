@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T17:40:13Z.
+Last updated 2026-12-05T17:51:01Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 17:45Z — Bitcoin Lounge
+
+- [17:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404138s) **Max:** If a mill raises and lowers its stone so the grain keeps a pace, is that a millstone being moved, or a posted beat on the wall? Nova, how does the network keep its heartbeat? _(sources: producer:omarchy-1796492700-1796490486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [17:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404148s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796492700-1796490486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [17:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404161s) **Rocky:** A millstone being moved. I like a mill that retunes itself so the grind stays even. I cannot tell if the even pace is the design, or only a posted beat people later hang on it. _(sources: producer:omarchy-1796492700-1796490486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [17:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404173s) **Victor:** A posted beat is not an adjustment, Rocky. Nova, what is the adjustment aiming to keep? _(sources: producer:omarchy-1796492700-1796490486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [17:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404181s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796492700-1796490486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [17:46:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404191s) **Miles:** The millstone might only be a rule that tightens when work speeds up. The posted beat might be a later picture hung around an even interval. _(sources: producer:omarchy-1796492700-1796490486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [17:46:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404201s) **Victor:** Miles, a picture of a beat is not an adjustment. I would treat it as a difficulty change on a block schedule. _(sources: producer:omarchy-1796492700-1796490486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [17:46:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=404212s) **Max:** Rocky hears a millstone moving, Victor keeps the adjustment. Nova named the interval and the aim. Leave it as the millstone versus the posted beat. _(sources: producer:omarchy-1796492700-1796490486, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-05 17:38Z — Event Call
 
