@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T10:41:06Z",
+ "generated": "2026-12-05T10:50:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -39678,6 +39678,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378119s"
+  },
+  {
+   "ts": "2026-12-05T10:45:13Z",
+   "segment_id": "20261205T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If a wall is made of bricks, do you need to buy the whole house to hold one brick? Nova, what is a satoshi?",
+   "source_ids": [
+    "producer:omarchy-1796467500-1796465295",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378939s"
+  },
+  {
+   "ts": "2026-12-05T10:45:22Z",
+   "segment_id": "20261205T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796467500-1796465295",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378948s"
+  },
+  {
+   "ts": "2026-12-05T10:45:33Z",
+   "segment_id": "20261205T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "One hundred millionth. That sounds like a brick you can hold, not a mansion you must buy. I like a tiny piece, and I cannot tell why the whole coin gets all the talk.",
+   "source_ids": [
+    "producer:omarchy-1796467500-1796465295",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378959s"
+  },
+  {
+   "ts": "2026-12-05T10:45:44Z",
+   "segment_id": "20261205T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Talk is not a purchase rule, Rocky. Nova, who is the unit named after?",
+   "source_ids": [
+    "producer:omarchy-1796467500-1796465295",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378970s"
+  },
+  {
+   "ts": "2026-12-05T10:45:53Z",
+   "segment_id": "20261205T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796467500-1796465295",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378979s"
+  },
+  {
+   "ts": "2026-12-05T10:46:08Z",
+   "segment_id": "20261205T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A name borrowed from the creator might make a tiny piece feel complete on its own. It might only be a label. I would not pretend a name sets a minimum purchase.",
+   "source_ids": [
+    "producer:omarchy-1796467500-1796465295",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=378994s"
+  },
+  {
+   "ts": "2026-12-05T10:46:22Z",
+   "segment_id": "20261205T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I would treat it as a counting unit, not as a requirement to buy a whole coin. A name is not a minimum ticket.",
+   "source_ids": [
+    "producer:omarchy-1796467500-1796465295",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=379008s"
+  },
+  {
+   "ts": "2026-12-05T10:46:36Z",
+   "segment_id": "20261205T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A named brick, and a later habit of talking as if only the house counts. The unit is documented. Whether the whole coin is required is still an argument.",
+   "source_ids": [
+    "producer:omarchy-1796467500-1796465295",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=379022s"
   }
  ]
 }
