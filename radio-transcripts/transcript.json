@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T10:10:38Z",
+ "generated": "2026-12-05T10:20:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -39463,6 +39463,146 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376475s"
+  },
+  {
+   "ts": "2026-12-05T10:10:52Z",
+   "segment_id": "20261205T101046Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at forty four thousand seven hundred ninety seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796465446",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376878s"
+  },
+  {
+   "ts": "2026-12-05T10:10:58Z",
+   "segment_id": "20261205T101046Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796465446",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376884s"
+  },
+  {
+   "ts": "2026-12-05T10:11:02Z",
+   "segment_id": "20261205T101046Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796465446",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376888s"
+  },
+  {
+   "ts": "2026-12-05T10:15:17Z",
+   "segment_id": "20261205T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "People wait in a lobby for the next empty chair. Does the usher take the first in line, or the ticket that paid more for the width of the seat? Nova, where do unconfirmed bitcoin transactions wait?",
+   "source_ids": [
+    "producer:omarchy-1796465700-1796465295",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377143s"
+  },
+  {
+   "ts": "2026-12-05T10:15:28Z",
+   "segment_id": "20261205T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796465700-1796465295",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377154s"
+  },
+  {
+   "ts": "2026-12-05T10:15:38Z",
+   "segment_id": "20261205T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A lobby, then. I like the picture of people waiting for the next empty chair. I cannot tell if the first in line is the one who sits.",
+   "source_ids": [
+    "producer:omarchy-1796465700-1796465295",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377164s"
+  },
+  {
+   "ts": "2026-12-05T10:15:46Z",
+   "segment_id": "20261205T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "First in line is a feeling, Rocky. Nova, what do miners generally favor?",
+   "source_ids": [
+    "producer:omarchy-1796465700-1796465295",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377172s"
+  },
+  {
+   "ts": "2026-12-05T10:15:52Z",
+   "segment_id": "20261205T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796465700-1796465295",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377178s"
+  },
+  {
+   "ts": "2026-12-05T10:16:03Z",
+   "segment_id": "20261205T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That might be less a courtesy line and more a bid for the width of a chair. It might only be a preference. I would not pretend we can name who sits next.",
+   "source_ids": [
+    "producer:omarchy-1796465700-1796465295",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377189s"
+  },
+  {
+   "ts": "2026-12-05T10:16:13Z",
+   "segment_id": "20261205T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "I would treat it as payment per space, not as a numbered line. A preference is not a promise of the next chair.",
+   "source_ids": [
+    "producer:omarchy-1796465700-1796465295",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377199s"
+  },
+  {
+   "ts": "2026-12-05T10:16:24Z",
+   "segment_id": "20261205T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "A lobby of pending transfers, and a preference for paying more for the space they take. The wait is documented. Who sits next is still an argument.",
+   "source_ids": [
+    "producer:omarchy-1796465700-1796465295",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377210s"
   }
  ]
 }

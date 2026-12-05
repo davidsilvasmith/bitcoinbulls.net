@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T10:10:38Z.
+Last updated 2026-12-05T10:20:44Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 10:15Z — Beyond the Price
+
+- [10:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377143s) **Max:** People wait in a lobby for the next empty chair. Does the usher take the first in line, or the ticket that paid more for the width of the seat? Nova, where do unconfirmed bitcoin transactions wait? _(sources: producer:omarchy-1796465700-1796465295, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377154s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796465700-1796465295, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377164s) **Rocky:** A lobby, then. I like the picture of people waiting for the next empty chair. I cannot tell if the first in line is the one who sits. _(sources: producer:omarchy-1796465700-1796465295, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377172s) **Victor:** First in line is a feeling, Rocky. Nova, what do miners generally favor? _(sources: producer:omarchy-1796465700-1796465295, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377178s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796465700-1796465295, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377189s) **Miles:** That might be less a courtesy line and more a bid for the width of a chair. It might only be a preference. I would not pretend we can name who sits next. _(sources: producer:omarchy-1796465700-1796465295, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:16:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377199s) **Victor:** I would treat it as payment per space, not as a numbered line. A preference is not a promise of the next chair. _(sources: producer:omarchy-1796465700-1796465295, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [10:16:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=377210s) **Max:** A lobby of pending transfers, and a preference for paying more for the space they take. The wait is documented. Who sits next is still an argument. _(sources: producer:omarchy-1796465700-1796465295, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+
+## 2026-12-05 10:10Z — Event Call
+
+- [10:10:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376878s) **Miles:** The price just reached the top of the chart window at forty four thousand seven hundred ninety seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796465446, observed:window_high)_
+- [10:10:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376884s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796465446, observed:window_high)_
+- [10:11:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=376888s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796465446, observed:window_high)_
 
 ## 2026-12-05 10:03Z — Event Call
 
