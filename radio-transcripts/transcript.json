@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T23:21:06Z",
+ "generated": "2026-12-05T23:30:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -45731,6 +45731,58 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424006s"
+  },
+  {
+   "ts": "2026-12-05T23:30:10Z",
+   "segment_id": "20261205T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "When a brand new tool finally buys something warm out of an oven, does that receipt belong in a scrapbook or a museum? Nova, what famous trade started it all?",
+   "source_ids": [
+    "producer:omarchy-1796513400-1796512090",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424836s"
+  },
+  {
+   "ts": "2026-12-05T23:30:19Z",
+   "segment_id": "20261205T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796513400-1796512090",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424845s"
+  },
+  {
+   "ts": "2026-12-05T23:30:28Z",
+   "segment_id": "20261205T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Paying that much for dinner makes my takeout habit look downright modest, though I imagine those slices tasted like progress at the time.",
+   "source_ids": [
+    "producer:omarchy-1796513400-1796512090",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424854s"
+  },
+  {
+   "ts": "2026-12-05T23:30:38Z",
+   "segment_id": "20261205T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "You are judging an early test by modern habits, Rocky. At that moment, spending coins at all might have seemed more useful than saving them for later.",
+   "source_ids": [
+    "producer:omarchy-1796513400-1796512090",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424864s"
   }
  ]
 }
