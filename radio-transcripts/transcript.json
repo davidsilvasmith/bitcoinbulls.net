@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T01:20:25Z",
+ "generated": "2026-12-05T01:30:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -35802,6 +35802,55 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344799s"
+  },
+  {
+   "ts": "2026-12-05T01:27:41Z",
+   "segment_id": "20261205T012733Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point nine one percent in the last five minutes, from forty four thousand five hundred fifty six dollars to forty four thousand one hundred fifty two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796434052",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345487s"
+  },
+  {
+   "ts": "2026-12-05T01:27:52Z",
+   "segment_id": "20261205T012733Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796434052",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345498s"
+  },
+  {
+   "ts": "2026-12-05T01:27:56Z",
+   "segment_id": "20261205T012733Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796434052",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345502s"
+  },
+  {
+   "ts": "2026-12-05T01:30:12Z",
+   "segment_id": "20261205T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Nova, welcome to the interview chair. When thousands of strangers compete to add pages to a ledger with nobody in charge, how do they avoid finishing too fast or stalling out?",
+   "source_ids": [
+    "producer:omarchy-1796434200-1796432901",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345638s"
   }
  ]
 }

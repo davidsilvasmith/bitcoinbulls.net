@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T01:20:25Z.
+Last updated 2026-12-05T01:30:22Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 01:30Z — Bull vs Bear
+
+- [01:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345638s) **Max:** Nova, welcome to the interview chair. When thousands of strangers compete to add pages to a ledger with nobody in charge, how do they avoid finishing too fast or stalling out? _(sources: producer:omarchy-1796434200-1796432901, evergreen.difficulty.1, evergreen.difficulty.2)_
+
+## 2026-12-05 01:27Z — Event Call
+
+- [01:27:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345487s) **Max:** Alert from the desk. The price has dropped, down zero point nine one percent in the last five minutes, from forty four thousand five hundred fifty six dollars to forty four thousand one hundred fifty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796434052, observed:price_move)_
+- [01:27:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345498s) **Victor:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796434052, observed:price_move)_
+- [01:27:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=345502s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796434052, observed:price_move)_
 
 ## 2026-12-05 01:15Z — Beyond the Price
 
