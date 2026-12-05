@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T02:20:43Z",
+ "generated": "2026-12-05T02:30:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -36235,6 +36235,94 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=348407s"
+  },
+  {
+   "ts": "2026-12-05T02:27:41Z",
+   "segment_id": "20261205T022733Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five nine percent in the last five minutes, from forty four thousand two hundred thirty five dollars to forty three thousand nine hundred seventy two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796437652",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349087s"
+  },
+  {
+   "ts": "2026-12-05T02:27:53Z",
+   "segment_id": "20261205T022733Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796437652",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349099s"
+  },
+  {
+   "ts": "2026-12-05T02:27:57Z",
+   "segment_id": "20261205T022733Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796437652",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349103s"
+  },
+  {
+   "ts": "2026-12-05T02:30:12Z",
+   "segment_id": "20261205T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "People hear about a whole bitcoin and act like you have to buy a whole racehorse or stay home. Can you really just buy a tiny slice instead?",
+   "source_ids": [
+    "producer:omarchy-1796437800-1796436486",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349238s"
+  },
+  {
+   "ts": "2026-12-05T02:30:23Z",
+   "segment_id": "20261205T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796437800-1796436486",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349249s"
+  },
+  {
+   "ts": "2026-12-05T02:30:35Z",
+   "segment_id": "20261205T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That arithmetic probably throws people off at first, Rocky. Most folks seem used to splitting currency into neat hundredths, not tiny fractions.",
+   "source_ids": [
+    "producer:omarchy-1796437800-1796436486",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349261s"
+  },
+  {
+   "ts": "2026-12-05T02:30:47Z",
+   "segment_id": "20261205T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Fair point, Victor, though smaller pieces might make everyday math easier once people get used to them. Where did the name satoshi come from, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796437800-1796436486",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349273s"
   }
  ]
 }

@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T02:20:43Z.
+Last updated 2026-12-05T02:30:54Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 02:30Z — Bull vs Bear
+
+- [02:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349238s) **Rocky:** People hear about a whole bitcoin and act like you have to buy a whole racehorse or stay home. Can you really just buy a tiny slice instead? _(sources: producer:omarchy-1796437800-1796436486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349249s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796437800-1796436486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349261s) **Victor:** That arithmetic probably throws people off at first, Rocky. Most folks seem used to splitting currency into neat hundredths, not tiny fractions. _(sources: producer:omarchy-1796437800-1796436486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349273s) **Miles:** Fair point, Victor, though smaller pieces might make everyday math easier once people get used to them. Where did the name satoshi come from, Nova? _(sources: producer:omarchy-1796437800-1796436486, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+
+## 2026-12-05 02:27Z — Event Call
+
+- [02:27:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349087s) **Max:** Alert from the desk. The price has dropped, down zero point five nine percent in the last five minutes, from forty four thousand two hundred thirty five dollars to forty three thousand nine hundred seventy two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796437652, observed:price_move)_
+- [02:27:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349099s) **Victor:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796437652, observed:price_move)_
+- [02:27:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=349103s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796437652, observed:price_move)_
 
 ## 2026-12-05 02:16Z — Event Call
 
