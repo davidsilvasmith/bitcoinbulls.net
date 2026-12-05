@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T19:20:24Z",
+ "generated": "2026-12-05T19:30:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -43869,6 +43869,68 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=409819s"
+  },
+  {
+   "ts": "2026-12-05T19:24:49Z",
+   "segment_id": "20261205T192441Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from forty three thousand three hundred thirty dollars to forty three thousand ninety five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796498680",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410115s"
+  },
+  {
+   "ts": "2026-12-05T19:24:59Z",
+   "segment_id": "20261205T192441Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796498680",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410125s"
+  },
+  {
+   "ts": "2026-12-05T19:25:05Z",
+   "segment_id": "20261205T192441Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796498680",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410131s"
+  },
+  {
+   "ts": "2026-12-05T19:30:11Z",
+   "segment_id": "20261205T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If two boxes arrive and then go cold, is that a doorbell and two boxes, or a later folk tale? Nova, what changed hands that night?",
+   "source_ids": [
+    "producer:omarchy-1796499000-1796497682",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410437s"
+  },
+  {
+   "ts": "2026-12-05T19:30:20Z",
+   "segment_id": "20261205T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796499000-1796497682",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410446s"
   }
  ]
 }
