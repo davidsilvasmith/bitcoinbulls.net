@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T17:10:37Z",
+ "generated": "2026-12-05T17:20:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -42845,6 +42845,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=401827s"
+  },
+  {
+   "ts": "2026-12-05T17:15:12Z",
+   "segment_id": "20261205T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If you hold a rain check for a seat that lives in another hall, is that a rain check, or the reserved seat itself? Nova, what is a wrapped coin actually promising?",
+   "source_ids": [
+    "producer:omarchy-1796490900-1796490486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402338s"
+  },
+  {
+   "ts": "2026-12-05T17:15:21Z",
+   "segment_id": "20261205T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796490900-1796490486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402347s"
+  },
+  {
+   "ts": "2026-12-05T17:15:34Z",
+   "segment_id": "20261205T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A rain check. I like a ticket that lets you sit in another hall. I cannot tell if the promise is the coin, or only a check people later treat as the seat.",
+   "source_ids": [
+    "producer:omarchy-1796490900-1796490486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402360s"
+  },
+  {
+   "ts": "2026-12-05T17:15:45Z",
+   "segment_id": "20261205T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A rain check is not the seat, Rocky. Nova, what do holders actually rely on?",
+   "source_ids": [
+    "producer:omarchy-1796490900-1796490486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402371s"
+  },
+  {
+   "ts": "2026-12-05T17:15:56Z",
+   "segment_id": "20261205T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796490900-1796490486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402382s"
+  },
+  {
+   "ts": "2026-12-05T17:16:09Z",
+   "segment_id": "20261205T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "The rain check might only name a seat in another hall. The reserved seat might be a later hope hung around an issuer design.",
+   "source_ids": [
+    "producer:omarchy-1796490900-1796490486",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402395s"
+  },
+  {
+   "ts": "2026-12-05T17:16:22Z",
+   "segment_id": "20261205T171609Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five five percent in the last five minutes, from forty three thousand eighty seven dollars to forty two thousand eight hundred thirty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796490968",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402408s"
+  },
+  {
+   "ts": "2026-12-05T17:16:32Z",
+   "segment_id": "20261205T171609Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796490968",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402418s"
+  },
+  {
+   "ts": "2026-12-05T17:16:38Z",
+   "segment_id": "20261205T171609Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796490968",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=402424s"
   }
  ]
 }
