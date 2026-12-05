@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T23:30:50Z",
+ "generated": "2026-12-05T23:41:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -45783,6 +45783,45 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424864s"
+  },
+  {
+   "ts": "2026-12-05T23:30:50Z",
+   "segment_id": "20261205T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796513400-1796512090",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424876s"
+  },
+  {
+   "ts": "2026-12-05T23:30:59Z",
+   "segment_id": "20261205T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Turning abstract code into a real meal could be why that receipt turned into folklore, Victor. People tend to remember the day an idea first paid for supper.",
+   "source_ids": [
+    "producer:omarchy-1796513400-1796512090",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424885s"
+  },
+  {
+   "ts": "2026-12-05T23:31:08Z",
+   "segment_id": "20261205T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "From a simple dinner order to a milestone people still talk about. Proof that small everyday trades carry long echoes.",
+   "source_ids": [
+    "producer:omarchy-1796513400-1796512090",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424894s"
   }
  ]
 }

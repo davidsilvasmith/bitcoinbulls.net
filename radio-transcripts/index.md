@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T23:30:50Z.
+Last updated 2026-12-05T23:41:09Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,9 @@ Last updated 2026-12-05T23:30:50Z.
 - [23:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424845s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796513400-1796512090, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [23:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424854s) **Rocky:** Paying that much for dinner makes my takeout habit look downright modest, though I imagine those slices tasted like progress at the time. _(sources: producer:omarchy-1796513400-1796512090, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [23:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424864s) **Victor:** You are judging an early test by modern habits, Rocky. At that moment, spending coins at all might have seemed more useful than saving them for later. _(sources: producer:omarchy-1796513400-1796512090, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [23:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424876s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796513400-1796512090, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [23:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424885s) **Miles:** Turning abstract code into a real meal could be why that receipt turned into folklore, Victor. People tend to remember the day an idea first paid for supper. _(sources: producer:omarchy-1796513400-1796512090, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [23:31:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424894s) **Max:** From a simple dinner order to a milestone people still talk about. Proof that small everyday trades carry long echoes. _(sources: producer:omarchy-1796513400-1796512090, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-05 23:15Z — Beyond the Price
 
