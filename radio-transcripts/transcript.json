@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T09:20:41Z",
+ "generated": "2026-12-05T09:30:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -39144,6 +39144,32 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373614s"
+  },
+  {
+   "ts": "2026-12-05T09:30:12Z",
+   "segment_id": "20261205T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a mint printed a last serial number on the wall, would that feel like a rule or a rumor? Nova, what ceiling does the protocol write down?",
+   "source_ids": [
+    "producer:omarchy-1796463000-1796461687",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374438s"
+  },
+  {
+   "ts": "2026-12-05T09:30:20Z",
+   "segment_id": "20261205T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796463000-1796461687",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374446s"
   }
  ]
 }
