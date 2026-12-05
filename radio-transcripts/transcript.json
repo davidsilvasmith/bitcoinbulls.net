@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T05:20:23Z",
+ "generated": "2026-12-05T05:31:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -37583,6 +37583,94 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359207s"
+  },
+  {
+   "ts": "2026-12-05T05:21:24Z",
+   "segment_id": "20261205T052113Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from forty four thousand six hundred sixty dollars to forty four thousand eight hundred ninety four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796448072",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359510s"
+  },
+  {
+   "ts": "2026-12-05T05:21:38Z",
+   "segment_id": "20261205T052113Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796448072",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359524s"
+  },
+  {
+   "ts": "2026-12-05T05:21:42Z",
+   "segment_id": "20261205T052113Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796448072",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359528s"
+  },
+  {
+   "ts": "2026-12-05T05:30:12Z",
+   "segment_id": "20261205T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Nova, sit with us on the heartbeat question. If more machines join a race, why would the finish line not simply arrive sooner?",
+   "source_ids": [
+    "producer:omarchy-1796448600-1796447289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360038s"
+  },
+  {
+   "ts": "2026-12-05T05:30:23Z",
+   "segment_id": "20261205T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796448600-1796447289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360049s"
+  },
+  {
+   "ts": "2026-12-05T05:30:34Z",
+   "segment_id": "20261205T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "So the hill gets steeper when the pack gets faster, Max. I might be stretching it, but it sounds like a governor on an engine, not a cheer for speed.",
+   "source_ids": [
+    "producer:omarchy-1796448600-1796447289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360060s"
+  },
+  {
+   "ts": "2026-12-05T05:30:48Z",
+   "segment_id": "20261205T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A governor only matters if it has a target, Rocky. Nova, what average is that adjustment even trying to hold?",
+   "source_ids": [
+    "producer:omarchy-1796448600-1796447289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=360074s"
   }
  ]
 }
