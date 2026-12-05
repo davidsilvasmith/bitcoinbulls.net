@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T09:10:54Z.
+Last updated 2026-12-05T09:20:41Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 09:15Z — Beyond the Price
+
+- [09:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373535s) **Max:** When a city rewires the pipes, do people notice, or only the later water pressure? Nova, when did Segregated Witness arrive? _(sources: producer:omarchy-1796462100-1796461687, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373543s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796462100-1796461687, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373553s) **Rocky:** August of two thousand seventeen. That sounds like a plumber finishing at night, not a mayor cutting a ribbon. I like quiet work, and I cannot tell who noticed. _(sources: producer:omarchy-1796462100-1796461687, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373563s) **Victor:** Quiet is not the same as small, Rocky. Nova, when did the later upgrade land? _(sources: producer:omarchy-1796462100-1796461687, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373570s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796462100-1796461687, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373581s) **Miles:** Those two dates might be the moments spending started to feel different. They might only be stamps on a calendar. I would not pretend we can weigh them from here. _(sources: producer:omarchy-1796462100-1796461687, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373600s) **Victor:** I would treat them as protocol dates, not as proof that wallets changed overnight. Later stories may credit the dates with habits. That credit is not the same as a measured cause. _(sources: producer:omarchy-1796462100-1796461687, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:16:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373614s) **Max:** Two quiet dates, and a later habit of talking as if spending itself moved. The record is two activations. The meaning is still an open argument. _(sources: producer:omarchy-1796462100-1796461687, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-05 09:00Z — Market Pulse
 

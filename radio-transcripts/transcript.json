@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T09:10:54Z",
+ "generated": "2026-12-05T09:20:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -39040,6 +39040,110 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796461199"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=372709s"
+  },
+  {
+   "ts": "2026-12-05T09:15:09Z",
+   "segment_id": "20261205T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "When a city rewires the pipes, do people notice, or only the later water pressure? Nova, when did Segregated Witness arrive?",
+   "source_ids": [
+    "producer:omarchy-1796462100-1796461687",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373535s"
+  },
+  {
+   "ts": "2026-12-05T09:15:17Z",
+   "segment_id": "20261205T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796462100-1796461687",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373543s"
+  },
+  {
+   "ts": "2026-12-05T09:15:27Z",
+   "segment_id": "20261205T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "August of two thousand seventeen. That sounds like a plumber finishing at night, not a mayor cutting a ribbon. I like quiet work, and I cannot tell who noticed.",
+   "source_ids": [
+    "producer:omarchy-1796462100-1796461687",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373553s"
+  },
+  {
+   "ts": "2026-12-05T09:15:37Z",
+   "segment_id": "20261205T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Quiet is not the same as small, Rocky. Nova, when did the later upgrade land?",
+   "source_ids": [
+    "producer:omarchy-1796462100-1796461687",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373563s"
+  },
+  {
+   "ts": "2026-12-05T09:15:44Z",
+   "segment_id": "20261205T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796462100-1796461687",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373570s"
+  },
+  {
+   "ts": "2026-12-05T09:15:55Z",
+   "segment_id": "20261205T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Those two dates might be the moments spending started to feel different. They might only be stamps on a calendar. I would not pretend we can weigh them from here.",
+   "source_ids": [
+    "producer:omarchy-1796462100-1796461687",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373581s"
+  },
+  {
+   "ts": "2026-12-05T09:16:14Z",
+   "segment_id": "20261205T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "I would treat them as protocol dates, not as proof that wallets changed overnight. Later stories may credit the dates with habits. That credit is not the same as a measured cause.",
+   "source_ids": [
+    "producer:omarchy-1796462100-1796461687",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373600s"
+  },
+  {
+   "ts": "2026-12-05T09:16:28Z",
+   "segment_id": "20261205T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Two quiet dates, and a later habit of talking as if spending itself moved. The record is two activations. The meaning is still an open argument.",
+   "source_ids": [
+    "producer:omarchy-1796462100-1796461687",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=373614s"
   }
  ]
 }
