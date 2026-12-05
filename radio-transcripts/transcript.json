@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T09:41:08Z",
+ "generated": "2026-12-05T09:50:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -39232,6 +39232,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=374512s"
+  },
+  {
+   "ts": "2026-12-05T09:45:07Z",
+   "segment_id": "20261205T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "How does a network keep a steady heartbeat when the tempo wants to wander? Nova, how often does mining difficulty move?",
+   "source_ids": [
+    "producer:omarchy-1796463900-1796461687",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375333s"
+  },
+  {
+   "ts": "2026-12-05T09:45:17Z",
+   "segment_id": "20261205T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796463900-1796461687",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375343s"
+  },
+  {
+   "ts": "2026-12-05T09:45:30Z",
+   "segment_id": "20261205T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Every two thousand sixteen blocks. That is a scheduled retune, not a conductor waving in panic. I like a metronome that resets, even if I cannot swear it feels smooth.",
+   "source_ids": [
+    "producer:omarchy-1796463900-1796461687",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375356s"
+  },
+  {
+   "ts": "2026-12-05T09:45:40Z",
+   "segment_id": "20261205T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Smooth is a feeling, Rocky. Nova, what is that retune trying to hold?",
+   "source_ids": [
+    "producer:omarchy-1796463900-1796461687",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375366s"
+  },
+  {
+   "ts": "2026-12-05T09:45:46Z",
+   "segment_id": "20261205T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796463900-1796461687",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375372s"
+  },
+  {
+   "ts": "2026-12-05T09:45:57Z",
+   "segment_id": "20261205T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Ten minutes might be a heartbeat the network is chasing, not a promise each block keeps. The retune might only be an aim. I would not pretend every bar lands on the beat.",
+   "source_ids": [
+    "producer:omarchy-1796463900-1796461687",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375383s"
+  },
+  {
+   "ts": "2026-12-05T09:46:10Z",
+   "segment_id": "20261205T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I would treat it as a target average, not as a clock on the wall. A target can miss and still be the aim. Missing a bar is not proof the metronome is broken.",
+   "source_ids": [
+    "producer:omarchy-1796463900-1796461687",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375396s"
+  },
+  {
+   "ts": "2026-12-05T09:46:20Z",
+   "segment_id": "20261205T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A self retuning metronome, and ten minutes treated as an average, not a drum hit. The schedule is posted. The feel of the pulse is still an argument.",
+   "source_ids": [
+    "producer:omarchy-1796463900-1796461687",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375406s"
   }
  ]
 }

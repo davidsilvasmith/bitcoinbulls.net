@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T09:41:08Z.
+Last updated 2026-12-05T09:50:54Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 09:45Z — Bitcoin Lounge
+
+- [09:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375333s) **Max:** How does a network keep a steady heartbeat when the tempo wants to wander? Nova, how often does mining difficulty move? _(sources: producer:omarchy-1796463900-1796461687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375343s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796463900-1796461687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375356s) **Rocky:** Every two thousand sixteen blocks. That is a scheduled retune, not a conductor waving in panic. I like a metronome that resets, even if I cannot swear it feels smooth. _(sources: producer:omarchy-1796463900-1796461687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375366s) **Victor:** Smooth is a feeling, Rocky. Nova, what is that retune trying to hold? _(sources: producer:omarchy-1796463900-1796461687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375372s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796463900-1796461687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375383s) **Miles:** Ten minutes might be a heartbeat the network is chasing, not a promise each block keeps. The retune might only be an aim. I would not pretend every bar lands on the beat. _(sources: producer:omarchy-1796463900-1796461687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:46:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375396s) **Victor:** I would treat it as a target average, not as a clock on the wall. A target can miss and still be the aim. Missing a bar is not proof the metronome is broken. _(sources: producer:omarchy-1796463900-1796461687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:46:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=375406s) **Max:** A self retuning metronome, and ten minutes treated as an average, not a drum hit. The schedule is posted. The feel of the pulse is still an argument. _(sources: producer:omarchy-1796463900-1796461687, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-05 09:31Z — Event Call
 
