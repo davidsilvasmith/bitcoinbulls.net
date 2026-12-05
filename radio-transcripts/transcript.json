@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T07:50:21Z",
+ "generated": "2026-12-05T08:01:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -38737,6 +38737,58 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=368386s"
+  },
+  {
+   "ts": "2026-12-05T08:00:10Z",
+   "segment_id": "20261205T080000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Quick pulse from the desk. Where does Bitcoin on our chart sit as of this moment?",
+   "source_ids": [
+    "producer:omarchy-1796457600-1796454495",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=369036s"
+  },
+  {
+   "ts": "2026-12-05T08:00:18Z",
+   "segment_id": "20261205T080000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about forty four thousand eight hundred one dollars.",
+   "source_ids": [
+    "producer:omarchy-1796457600-1796454495",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=369044s"
+  },
+  {
+   "ts": "2026-12-05T08:00:25Z",
+   "segment_id": "20261205T080000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "As of this moment, across the displayed window the rate is down zero point one four percent.",
+   "source_ids": [
+    "producer:omarchy-1796457600-1796454495",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=369051s"
+  },
+  {
+   "ts": "2026-12-05T08:00:30Z",
+   "segment_id": "20261205T080000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Heard, Victor. That is the snapshot as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796457600-1796454495",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=369056s"
   }
  ]
 }
