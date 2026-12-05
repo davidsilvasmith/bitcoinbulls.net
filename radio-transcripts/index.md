@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T18:40:23Z.
+Last updated 2026-12-05T18:50:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 18:45Z — Bitcoin Lounge
+
+- [18:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407736s) **Max:** If a cloth is sold by the stitch, is that a stitch in the cloth, or a whole bolt you never had to buy? Nova, what is the smallest unit? _(sources: producer:omarchy-1796496300-1796494082, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407745s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796496300-1796494082, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407754s) **Rocky:** A stitch in the cloth. I like being able to take a stitch. I cannot tell if the small unit is the point, or only a later picture of a whole bolt. _(sources: producer:omarchy-1796496300-1796494082, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407764s) **Victor:** A whole bolt is not the unit, Rocky. Nova, what is that unit named after? _(sources: producer:omarchy-1796496300-1796494082, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407772s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796496300-1796494082, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407780s) **Miles:** The stitch might only be a tiny named piece of the cloth. The whole bolt might be a later picture hung around a name people already knew. _(sources: producer:omarchy-1796496300-1796494082, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407790s) **Victor:** Miles, a picture of a bolt is not a unit. I would treat it as a named fraction, not a whole cloth. _(sources: producer:omarchy-1796496300-1796494082, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [18:46:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407799s) **Max:** Rocky hears a stitch in the cloth, Victor keeps the named fraction. Nova named the unit and the namesake. Leave it as the stitch versus the whole cloth. _(sources: producer:omarchy-1796496300-1796494082, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-05 18:38Z — Event Call
 

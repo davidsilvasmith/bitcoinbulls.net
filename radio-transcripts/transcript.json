@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T18:40:23Z",
+ "generated": "2026-12-05T18:50:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -43534,6 +43534,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407371s"
+  },
+  {
+   "ts": "2026-12-05T18:45:10Z",
+   "segment_id": "20261205T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If a cloth is sold by the stitch, is that a stitch in the cloth, or a whole bolt you never had to buy? Nova, what is the smallest unit?",
+   "source_ids": [
+    "producer:omarchy-1796496300-1796494082",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407736s"
+  },
+  {
+   "ts": "2026-12-05T18:45:19Z",
+   "segment_id": "20261205T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796496300-1796494082",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407745s"
+  },
+  {
+   "ts": "2026-12-05T18:45:28Z",
+   "segment_id": "20261205T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A stitch in the cloth. I like being able to take a stitch. I cannot tell if the small unit is the point, or only a later picture of a whole bolt.",
+   "source_ids": [
+    "producer:omarchy-1796496300-1796494082",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407754s"
+  },
+  {
+   "ts": "2026-12-05T18:45:38Z",
+   "segment_id": "20261205T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A whole bolt is not the unit, Rocky. Nova, what is that unit named after?",
+   "source_ids": [
+    "producer:omarchy-1796496300-1796494082",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407764s"
+  },
+  {
+   "ts": "2026-12-05T18:45:46Z",
+   "segment_id": "20261205T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796496300-1796494082",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407772s"
+  },
+  {
+   "ts": "2026-12-05T18:45:54Z",
+   "segment_id": "20261205T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The stitch might only be a tiny named piece of the cloth. The whole bolt might be a later picture hung around a name people already knew.",
+   "source_ids": [
+    "producer:omarchy-1796496300-1796494082",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407780s"
+  },
+  {
+   "ts": "2026-12-05T18:46:04Z",
+   "segment_id": "20261205T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Miles, a picture of a bolt is not a unit. I would treat it as a named fraction, not a whole cloth.",
+   "source_ids": [
+    "producer:omarchy-1796496300-1796494082",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407790s"
+  },
+  {
+   "ts": "2026-12-05T18:46:13Z",
+   "segment_id": "20261205T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky hears a stitch in the cloth, Victor keeps the named fraction. Nova named the unit and the namesake. Leave it as the stitch versus the whole cloth.",
+   "source_ids": [
+    "producer:omarchy-1796496300-1796494082",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=407799s"
   }
  ]
 }
