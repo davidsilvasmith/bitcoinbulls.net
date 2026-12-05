@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T21:51:10Z.
+Last updated 2026-12-05T22:01:05Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 22:00Z — Market Pulse
+
+- [22:00:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=419431s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796507999)_
+- [22:00:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=419450s) **Max:** Bitcoin on our chart is trading at forty three thousand six hundred twenty three dollars. Over the past sixty minutes the range is forty three thousand four hundred seventy one dollars to forty three thousand eight hundred eighty one dollars, and we're up zero point one one percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796507999)_
+- [22:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=419468s) **Rocky:** Here's the tape, Compared with our last quarter hour, when it was at forty three thousand seven hundred twenty one dollars, it's down zero point two two percent. Buy side is fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796507999)_
+- [22:00:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=419482s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796507999)_
 
 ## 2026-12-05 21:45Z — Bitcoin Lounge
 
