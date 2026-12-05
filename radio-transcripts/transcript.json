@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T03:40:35Z",
+ "generated": "2026-12-05T03:50:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -36805,6 +36805,97 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353034s"
+  },
+  {
+   "ts": "2026-12-05T03:45:16Z",
+   "segment_id": "20261205T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Nova, which exchange collapse is still used as a custody lesson? I am less interested in the brand and more in what people say they learned.",
+   "source_ids": [
+    "producer:omarchy-1796442300-1796440099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353742s"
+  },
+  {
+   "ts": "2026-12-05T03:45:29Z",
+   "segment_id": "20261205T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796442300-1796440099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353755s"
+  },
+  {
+   "ts": "2026-12-05T03:45:39Z",
+   "segment_id": "20261205T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Bankruptcy protection, Nova. That is a courtroom phrase, and yet it became a campfire warning with a short, strange name.",
+   "source_ids": [
+    "producer:omarchy-1796442300-1796440099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353765s"
+  },
+  {
+   "ts": "2026-12-05T03:45:48Z",
+   "segment_id": "20261205T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Warnings travel farther than filings, Rocky. Nova, what do later tellings usually attach to that failure?",
+   "source_ids": [
+    "producer:omarchy-1796442300-1796440099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353774s"
+  },
+  {
+   "ts": "2026-12-05T03:45:55Z",
+   "segment_id": "20261205T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796442300-1796440099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353781s"
+  },
+  {
+   "ts": "2026-12-05T03:46:04Z",
+   "segment_id": "20261205T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Often cited is not the same as proven, Nova. The failure might have taught a keys lesson, or it might have given people a famous example to point at.",
+   "source_ids": [
+    "producer:omarchy-1796442300-1796440099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353790s"
+  },
+  {
+   "ts": "2026-12-05T03:46:14Z",
+   "segment_id": "20261205T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Either way, Max, the uncomfortable arithmetic remains. If you cannot move the coins yourself, you may be waiting on someone elses paperwork.",
+   "source_ids": [
+    "producer:omarchy-1796442300-1796440099",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353800s"
   }
  ]
 }

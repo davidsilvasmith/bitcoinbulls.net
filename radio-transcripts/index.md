@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T03:40:35Z.
+Last updated 2026-12-05T03:50:43Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 03:45Z — Bitcoin Lounge
+
+- [03:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353742s) **Victor:** Nova, which exchange collapse is still used as a custody lesson? I am less interested in the brand and more in what people say they learned. _(sources: producer:omarchy-1796442300-1796440099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [03:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353755s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796442300-1796440099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [03:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353765s) **Rocky:** Bankruptcy protection, Nova. That is a courtroom phrase, and yet it became a campfire warning with a short, strange name. _(sources: producer:omarchy-1796442300-1796440099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [03:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353774s) **Miles:** Warnings travel farther than filings, Rocky. Nova, what do later tellings usually attach to that failure? _(sources: producer:omarchy-1796442300-1796440099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [03:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353781s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796442300-1796440099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [03:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353790s) **Max:** Often cited is not the same as proven, Nova. The failure might have taught a keys lesson, or it might have given people a famous example to point at. _(sources: producer:omarchy-1796442300-1796440099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [03:46:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353800s) **Victor:** Either way, Max, the uncomfortable arithmetic remains. If you cannot move the coins yourself, you may be waiting on someone elses paperwork. _(sources: producer:omarchy-1796442300-1796440099, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-05 03:33Z — Event Call
 
