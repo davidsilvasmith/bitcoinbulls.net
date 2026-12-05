@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T16:30:28Z.
+Last updated 2026-12-05T16:40:29Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,22 @@ Last updated 2026-12-05T16:30:28Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 16:36Z — Event Call
+
+- [16:36:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399989s) **Max:** Alert from the desk. The price has dropped, down zero point six one percent in the last five minutes, from forty two thousand four hundred sixty eight dollars to forty two thousand two hundred nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796488552, observed:price_move)_
+- [16:36:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=400000s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796488552, observed:price_move)_
+- [16:36:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=400004s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796488552, observed:price_move)_
+
 ## 2026-12-05 16:30Z — Bull vs Bear
 
 - [16:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399638s) **Max:** If a paper lands on a mailing list and later sounds like a founding, is that a working paper, or a later origin plaque? Nova, when was it published? _(sources: producer:omarchy-1796488200-1796486891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399654s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796488200-1796486891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399669s) **Rocky:** A later origin plaque. I like a working paper that outgrew the specialists. I cannot tell if the list post was the seed, or only a plaque people later hung on it. _(sources: producer:omarchy-1796488200-1796486891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399683s) **Victor:** A plaque is not a publication date, Rocky. Nova, where was it shared, and what does it describe? _(sources: producer:omarchy-1796488200-1796486891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399693s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796488200-1796486891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:31:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399703s) **Miles:** The working paper might have been only a note among specialists. The plaque might be what later tellers hung around a mailing list post. _(sources: producer:omarchy-1796488200-1796486891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:31:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399713s) **Victor:** I would treat it as a dated paper on a cryptography list. A founding plaque is later storytelling, not extra marble. _(sources: producer:omarchy-1796488200-1796486891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:31:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399723s) **Max:** Rocky wants a plaque, Victor keeps a dated paper. Nova named the publication and the list. Leave it as the working paper versus the origin plaque. _(sources: producer:omarchy-1796488200-1796486891, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-05 16:15Z — Event Call
 

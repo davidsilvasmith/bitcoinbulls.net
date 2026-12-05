@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T16:30:28Z",
+ "generated": "2026-12-05T16:40:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -42509,6 +42509,133 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399638s"
+  },
+  {
+   "ts": "2026-12-05T16:30:28Z",
+   "segment_id": "20261205T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796488200-1796486891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399654s"
+  },
+  {
+   "ts": "2026-12-05T16:30:43Z",
+   "segment_id": "20261205T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A later origin plaque. I like a working paper that outgrew the specialists. I cannot tell if the list post was the seed, or only a plaque people later hung on it.",
+   "source_ids": [
+    "producer:omarchy-1796488200-1796486891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399669s"
+  },
+  {
+   "ts": "2026-12-05T16:30:57Z",
+   "segment_id": "20261205T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A plaque is not a publication date, Rocky. Nova, where was it shared, and what does it describe?",
+   "source_ids": [
+    "producer:omarchy-1796488200-1796486891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399683s"
+  },
+  {
+   "ts": "2026-12-05T16:31:07Z",
+   "segment_id": "20261205T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796488200-1796486891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399693s"
+  },
+  {
+   "ts": "2026-12-05T16:31:17Z",
+   "segment_id": "20261205T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The working paper might have been only a note among specialists. The plaque might be what later tellers hung around a mailing list post.",
+   "source_ids": [
+    "producer:omarchy-1796488200-1796486891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399703s"
+  },
+  {
+   "ts": "2026-12-05T16:31:27Z",
+   "segment_id": "20261205T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I would treat it as a dated paper on a cryptography list. A founding plaque is later storytelling, not extra marble.",
+   "source_ids": [
+    "producer:omarchy-1796488200-1796486891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399713s"
+  },
+  {
+   "ts": "2026-12-05T16:31:37Z",
+   "segment_id": "20261205T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky wants a plaque, Victor keeps a dated paper. Nova named the publication and the list. Leave it as the working paper versus the origin plaque.",
+   "source_ids": [
+    "producer:omarchy-1796488200-1796486891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399723s"
+  },
+  {
+   "ts": "2026-12-05T16:36:03Z",
+   "segment_id": "20261205T163552Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point six one percent in the last five minutes, from forty two thousand four hundred sixty eight dollars to forty two thousand two hundred nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796488552",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399989s"
+  },
+  {
+   "ts": "2026-12-05T16:36:14Z",
+   "segment_id": "20261205T163552Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796488552",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=400000s"
+  },
+  {
+   "ts": "2026-12-05T16:36:18Z",
+   "segment_id": "20261205T163552Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796488552",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=400004s"
   }
  ]
 }
