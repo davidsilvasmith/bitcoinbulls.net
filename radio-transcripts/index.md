@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T14:11:07Z.
+Last updated 2026-12-05T14:20:27Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 14:15Z — Beyond the Price
+
+- [14:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391540s) **Max:** If electricians rewire a house behind the walls, did the street get a new building, or the same porch with quieter wires? Nova, what activated first? _(sources: producer:omarchy-1796480100-1796479683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391550s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796480100-1796479683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391563s) **Rocky:** A rewiring behind the walls. I like a porch that still looks like a porch. I cannot tell if spending got quieter, or if we only have a date. _(sources: producer:omarchy-1796480100-1796479683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391573s) **Victor:** A date is not a quieter porch, Rocky. Nova, what activated later? _(sources: producer:omarchy-1796480100-1796479683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391581s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796480100-1796479683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391590s) **Miles:** The later date might be a new lock that still looks like the old keyhole. A passerby might never notice the door had changed. _(sources: producer:omarchy-1796480100-1796479683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391602s) **Victor:** I would treat both as named upgrades on a timeline. A picture of a quieter house is not a count of changed spends. _(sources: producer:omarchy-1796480100-1796479683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:16:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391615s) **Max:** Rocky sees hidden wires, Victor a timeline. Nova named the two upgrades. Leave it as the porch versus the keyhole. _(sources: producer:omarchy-1796480100-1796479683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+
+## 2026-12-05 14:11Z — Event Call
+
+- [14:11:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391332s) **Max:** Alert from the desk. The price has jumped, up one point five percent in the last five minutes, from forty two thousand two hundred ninety seven dollars to forty two thousand nine hundred forty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796479896, observed:price_move)_
+- [14:11:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391343s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796479896, observed:price_move)_
+- [14:12:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391346s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796479896, observed:price_move)_
 
 ## 2026-12-05 14:03Z — Event Call
 

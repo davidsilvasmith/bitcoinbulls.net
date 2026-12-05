@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T14:11:07Z",
+ "generated": "2026-12-05T14:20:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -41439,6 +41439,146 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=390875s"
+  },
+  {
+   "ts": "2026-12-05T14:11:46Z",
+   "segment_id": "20261205T141137Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up one point five percent in the last five minutes, from forty two thousand two hundred ninety seven dollars to forty two thousand nine hundred forty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796479896",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391332s"
+  },
+  {
+   "ts": "2026-12-05T14:11:57Z",
+   "segment_id": "20261205T141137Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796479896",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391343s"
+  },
+  {
+   "ts": "2026-12-05T14:12:00Z",
+   "segment_id": "20261205T141137Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796479896",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391346s"
+  },
+  {
+   "ts": "2026-12-05T14:15:14Z",
+   "segment_id": "20261205T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If electricians rewire a house behind the walls, did the street get a new building, or the same porch with quieter wires? Nova, what activated first?",
+   "source_ids": [
+    "producer:omarchy-1796480100-1796479683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391540s"
+  },
+  {
+   "ts": "2026-12-05T14:15:24Z",
+   "segment_id": "20261205T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796480100-1796479683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391550s"
+  },
+  {
+   "ts": "2026-12-05T14:15:37Z",
+   "segment_id": "20261205T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A rewiring behind the walls. I like a porch that still looks like a porch. I cannot tell if spending got quieter, or if we only have a date.",
+   "source_ids": [
+    "producer:omarchy-1796480100-1796479683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391563s"
+  },
+  {
+   "ts": "2026-12-05T14:15:47Z",
+   "segment_id": "20261205T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A date is not a quieter porch, Rocky. Nova, what activated later?",
+   "source_ids": [
+    "producer:omarchy-1796480100-1796479683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391573s"
+  },
+  {
+   "ts": "2026-12-05T14:15:55Z",
+   "segment_id": "20261205T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796480100-1796479683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391581s"
+  },
+  {
+   "ts": "2026-12-05T14:16:04Z",
+   "segment_id": "20261205T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "The later date might be a new lock that still looks like the old keyhole. A passerby might never notice the door had changed.",
+   "source_ids": [
+    "producer:omarchy-1796480100-1796479683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391590s"
+  },
+  {
+   "ts": "2026-12-05T14:16:16Z",
+   "segment_id": "20261205T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "I would treat both as named upgrades on a timeline. A picture of a quieter house is not a count of changed spends.",
+   "source_ids": [
+    "producer:omarchy-1796480100-1796479683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391602s"
+  },
+  {
+   "ts": "2026-12-05T14:16:29Z",
+   "segment_id": "20261205T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Rocky sees hidden wires, Victor a timeline. Nova named the two upgrades. Leave it as the porch versus the keyhole.",
+   "source_ids": [
+    "producer:omarchy-1796480100-1796479683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391615s"
   }
  ]
 }
