@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T05:10:17Z.
+Last updated 2026-12-05T05:20:23Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 05:15Z — Beyond the Price
+
+- [05:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359139s) **Miles:** Picture a mint that publishes its own last coin in the rulebook. Nova, what ceiling did Bitcoin actually write down? _(sources: producer:omarchy-1796447700-1796447289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359149s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796447700-1796447289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359161s) **Rocky:** A printer with a published last page, Miles. Catchy. Whether anyone still reads that last page is guesswork from here. _(sources: producer:omarchy-1796447700-1796447289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359175s) **Victor:** A last page is still just a number on a rule, Rocky. Nova, when are those last coins even expected to appear? _(sources: producer:omarchy-1796447700-1796447289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359185s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796447700-1796447289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:16:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359197s) **Max:** Twenty one forty sits so far out that the ceiling may matter more as a story than as a date anyone here will feel. A distant date is not a verdict on value. _(sources: producer:omarchy-1796447700-1796447289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:16:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359207s) **Miles:** A map with an edge drawn on it, Max. The edge is the easy part to read. _(sources: producer:omarchy-1796447700-1796447289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+
+## 2026-12-05 05:13Z — Event Call
+
+- [05:13:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359049s) **Miles:** Alert from the desk. The price has dropped, down zero point six one percent in the last five minutes, from forty four thousand nine hundred forty dollars to forty four thousand six hundred sixty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796447608, observed:price_move)_
+- [05:13:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359062s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796447608, observed:price_move)_
+- [05:14:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359069s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796447608, observed:price_move)_
 
 ## 2026-12-05 05:06Z — Event Call
 

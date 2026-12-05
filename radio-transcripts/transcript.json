@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T05:10:17Z",
+ "generated": "2026-12-05T05:20:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -37456,6 +37456,133 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=358642s"
+  },
+  {
+   "ts": "2026-12-05T05:13:43Z",
+   "segment_id": "20261205T051328Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has dropped, down zero point six one percent in the last five minutes, from forty four thousand nine hundred forty dollars to forty four thousand six hundred sixty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796447608",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359049s"
+  },
+  {
+   "ts": "2026-12-05T05:13:56Z",
+   "segment_id": "20261205T051328Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796447608",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359062s"
+  },
+  {
+   "ts": "2026-12-05T05:14:03Z",
+   "segment_id": "20261205T051328Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796447608",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359069s"
+  },
+  {
+   "ts": "2026-12-05T05:15:13Z",
+   "segment_id": "20261205T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Picture a mint that publishes its own last coin in the rulebook. Nova, what ceiling did Bitcoin actually write down?",
+   "source_ids": [
+    "producer:omarchy-1796447700-1796447289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359139s"
+  },
+  {
+   "ts": "2026-12-05T05:15:23Z",
+   "segment_id": "20261205T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796447700-1796447289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359149s"
+  },
+  {
+   "ts": "2026-12-05T05:15:35Z",
+   "segment_id": "20261205T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A printer with a published last page, Miles. Catchy. Whether anyone still reads that last page is guesswork from here.",
+   "source_ids": [
+    "producer:omarchy-1796447700-1796447289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359161s"
+  },
+  {
+   "ts": "2026-12-05T05:15:49Z",
+   "segment_id": "20261205T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A last page is still just a number on a rule, Rocky. Nova, when are those last coins even expected to appear?",
+   "source_ids": [
+    "producer:omarchy-1796447700-1796447289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359175s"
+  },
+  {
+   "ts": "2026-12-05T05:15:59Z",
+   "segment_id": "20261205T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796447700-1796447289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359185s"
+  },
+  {
+   "ts": "2026-12-05T05:16:11Z",
+   "segment_id": "20261205T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Twenty one forty sits so far out that the ceiling may matter more as a story than as a date anyone here will feel. A distant date is not a verdict on value.",
+   "source_ids": [
+    "producer:omarchy-1796447700-1796447289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359197s"
+  },
+  {
+   "ts": "2026-12-05T05:16:21Z",
+   "segment_id": "20261205T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "A map with an edge drawn on it, Max. The edge is the easy part to read.",
+   "source_ids": [
+    "producer:omarchy-1796447700-1796447289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=359207s"
   }
  ]
 }
