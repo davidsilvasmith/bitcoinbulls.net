@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T02:40:59Z.
+Last updated 2026-12-05T02:51:04Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 02:45Z — Bitcoin Lounge
+
+- [02:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=350137s) **Max:** Nova, welcome to the lounge interview seat. If a digital token lives on a separate network yet claims to mirror bitcoin, what is it really? _(sources: producer:omarchy-1796438700-1796436486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=350146s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796438700-1796436486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=350158s) **Rocky:** That sounds like getting an arcade token that stands in for cash at the door, Nova. Does it carry the exact same guarantees as native bitcoin? _(sources: producer:omarchy-1796438700-1796436486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=350168s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796438700-1796436486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=350180s) **Victor:** Notice the extra layer there, Rocky. You are not just checking protocol rules anymore; you might also be trusting software code and a custodian. _(sources: producer:omarchy-1796438700-1796436486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [02:46:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=350193s) **Miles:** It seems convenience on another chain may trade away some simplicity, Victor. Knowing who stands behind the wrapper could matter just as much. _(sources: producer:omarchy-1796438700-1796436486, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-05 02:30Z — Bull vs Bear
 
