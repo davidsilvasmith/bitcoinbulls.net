@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T04:20:18Z",
+ "generated": "2026-12-05T04:30:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -37150,6 +37150,19 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=355770s"
+  },
+  {
+   "ts": "2026-12-05T04:30:20Z",
+   "segment_id": "20261205T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Why do people overlook quiet protocol upgrades when they look back at Bitcoin history? Nova, when did the first of those two big changes go live?",
+   "source_ids": [
+    "producer:omarchy-1796445000-1796443683",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=356446s"
   }
  ]
 }
