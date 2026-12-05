@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T04:40:37Z",
+ "generated": "2026-12-05T04:50:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -37241,6 +37241,133 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=356516s"
+  },
+  {
+   "ts": "2026-12-05T04:45:14Z",
+   "segment_id": "20261205T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Imagine a fictional scene in a quiet reading room on an autumn night. Nova, if we open the story at the very beginning, when did that famous paper appear?",
+   "source_ids": [
+    "producer:omarchy-1796445900-1796443683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357340s"
+  },
+  {
+   "ts": "2026-12-05T04:45:25Z",
+   "segment_id": "20261205T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796445900-1796443683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357351s"
+  },
+  {
+   "ts": "2026-12-05T04:45:35Z",
+   "segment_id": "20261205T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Picture that in our imaginary room, Miles. Halloween night, and a document drops with almost no fanfare, yet it might end up reshaping whole conversations.",
+   "source_ids": [
+    "producer:omarchy-1796445900-1796443683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357361s"
+  },
+  {
+   "ts": "2026-12-05T04:45:46Z",
+   "segment_id": "20261205T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Fanfare is easy to add in hindsight, Rocky. Inside this fiction, Nova, where did that document actually show up and what did it claim to describe?",
+   "source_ids": [
+    "producer:omarchy-1796445900-1796443683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357372s"
+  },
+  {
+   "ts": "2026-12-05T04:45:55Z",
+   "segment_id": "20261205T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796445900-1796443683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357381s"
+  },
+  {
+   "ts": "2026-12-05T04:46:06Z",
+   "segment_id": "20261205T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In a small specialist thread, an idea can look modest at first. Whether readers then sensed anything beyond a clever puzzle is hard to know.",
+   "source_ids": [
+    "producer:omarchy-1796445900-1796443683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357392s"
+  },
+  {
+   "ts": "2026-12-05T04:46:14Z",
+   "segment_id": "20261205T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And in our fictional room, Max, the lamp stays low while a short post sits quietly on the table.",
+   "source_ids": [
+    "producer:omarchy-1796445900-1796443683",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357400s"
+  },
+  {
+   "ts": "2026-12-05T04:47:37Z",
+   "segment_id": "20261205T044727Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from forty four thousand six hundred eleven dollars to forty four thousand three hundred sixty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796446046",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357483s"
+  },
+  {
+   "ts": "2026-12-05T04:47:48Z",
+   "segment_id": "20261205T044727Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796446046",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357494s"
+  },
+  {
+   "ts": "2026-12-05T04:47:53Z",
+   "segment_id": "20261205T044727Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796446046",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357499s"
   }
  ]
 }

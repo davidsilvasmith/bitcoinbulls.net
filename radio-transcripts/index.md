@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T04:40:37Z.
+Last updated 2026-12-05T04:50:26Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 04:47Z — Event Call
+
+- [04:47:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357483s) **Max:** Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from forty four thousand six hundred eleven dollars to forty four thousand three hundred sixty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796446046, observed:price_move)_
+- [04:47:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357494s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796446046, observed:price_move)_
+- [04:47:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357499s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796446046, observed:price_move)_
+
+## 2026-12-05 04:45Z — Bitcoin Lounge
+
+- [04:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357340s) **Miles:** Imagine a fictional scene in a quiet reading room on an autumn night. Nova, if we open the story at the very beginning, when did that famous paper appear? _(sources: producer:omarchy-1796445900-1796443683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357351s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796445900-1796443683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357361s) **Rocky:** Picture that in our imaginary room, Miles. Halloween night, and a document drops with almost no fanfare, yet it might end up reshaping whole conversations. _(sources: producer:omarchy-1796445900-1796443683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357372s) **Victor:** Fanfare is easy to add in hindsight, Rocky. Inside this fiction, Nova, where did that document actually show up and what did it claim to describe? _(sources: producer:omarchy-1796445900-1796443683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357381s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796445900-1796443683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357392s) **Max:** In a small specialist thread, an idea can look modest at first. Whether readers then sensed anything beyond a clever puzzle is hard to know. _(sources: producer:omarchy-1796445900-1796443683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:46:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=357400s) **Miles:** And in our fictional room, Max, the lamp stays low while a short post sits quietly on the table. _(sources: producer:omarchy-1796445900-1796443683, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-05 04:30Z — Bull vs Bear
 
