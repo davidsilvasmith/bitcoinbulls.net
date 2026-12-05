@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T12:10:36Z",
+ "generated": "2026-12-05T12:20:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -40417,6 +40417,146 @@
     "observed:fee_spike"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=383665s"
+  },
+  {
+   "ts": "2026-12-05T12:11:47Z",
+   "segment_id": "20261205T121137Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point six two percent in the last five minutes, from forty three thousand seventy four dollars to forty two thousand eight hundred five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796472696",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384133s"
+  },
+  {
+   "ts": "2026-12-05T12:11:57Z",
+   "segment_id": "20261205T121137Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796472696",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384143s"
+  },
+  {
+   "ts": "2026-12-05T12:12:01Z",
+   "segment_id": "20261205T121137Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796472696",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384147s"
+  },
+  {
+   "ts": "2026-12-05T12:15:16Z",
+   "segment_id": "20261205T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If a museum hands you a postcard of a famous canvas, is the promise the card in your pocket, or the painting in another room? Nova, what is a wrapped bitcoin token designed to be?",
+   "source_ids": [
+    "producer:omarchy-1796472900-1796472495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384342s"
+  },
+  {
+   "ts": "2026-12-05T12:15:25Z",
+   "segment_id": "20261205T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796472900-1796472495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384351s"
+  },
+  {
+   "ts": "2026-12-05T12:15:35Z",
+   "segment_id": "20261205T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A postcard you can carry. I like a picture you can pocket. I cannot tell if the promise is the card, or the canvas it claims to show.",
+   "source_ids": [
+    "producer:omarchy-1796472900-1796472495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384361s"
+  },
+  {
+   "ts": "2026-12-05T12:15:46Z",
+   "segment_id": "20261205T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A postcard is not a painting, Rocky. Nova, what do holders of a wrapped token actually rely on?",
+   "source_ids": [
+    "producer:omarchy-1796472900-1796472495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384372s"
+  },
+  {
+   "ts": "2026-12-05T12:15:57Z",
+   "segment_id": "20261205T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796472900-1796472495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384383s"
+  },
+  {
+   "ts": "2026-12-05T12:16:11Z",
+   "segment_id": "20261205T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "The card might only be a claim about another room. The canvas might stay where it is. I would not pretend the postcard is the painting.",
+   "source_ids": [
+    "producer:omarchy-1796472900-1796472495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384397s"
+  },
+  {
+   "ts": "2026-12-05T12:16:23Z",
+   "segment_id": "20261205T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "I would treat the token as a claim written on another chain. The canvas stays put. The postcard is what travels.",
+   "source_ids": [
+    "producer:omarchy-1796472900-1796472495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384409s"
+  },
+  {
+   "ts": "2026-12-05T12:16:34Z",
+   "segment_id": "20261205T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Keep the postcard in one hand and the canvas in the other. Nova named the design. The argument is which hand is holding the promise.",
+   "source_ids": [
+    "producer:omarchy-1796472900-1796472495",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384420s"
   }
  ]
 }

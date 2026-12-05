@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T12:10:36Z.
+Last updated 2026-12-05T12:20:47Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 12:15Z — Beyond the Price
+
+- [12:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384342s) **Max:** If a museum hands you a postcard of a famous canvas, is the promise the card in your pocket, or the painting in another room? Nova, what is a wrapped bitcoin token designed to be? _(sources: producer:omarchy-1796472900-1796472495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [12:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384351s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796472900-1796472495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [12:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384361s) **Rocky:** A postcard you can carry. I like a picture you can pocket. I cannot tell if the promise is the card, or the canvas it claims to show. _(sources: producer:omarchy-1796472900-1796472495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [12:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384372s) **Victor:** A postcard is not a painting, Rocky. Nova, what do holders of a wrapped token actually rely on? _(sources: producer:omarchy-1796472900-1796472495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [12:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384383s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796472900-1796472495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [12:16:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384397s) **Miles:** The card might only be a claim about another room. The canvas might stay where it is. I would not pretend the postcard is the painting. _(sources: producer:omarchy-1796472900-1796472495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [12:16:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384409s) **Victor:** I would treat the token as a claim written on another chain. The canvas stays put. The postcard is what travels. _(sources: producer:omarchy-1796472900-1796472495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [12:16:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384420s) **Max:** Keep the postcard in one hand and the canvas in the other. Nova named the design. The argument is which hand is holding the promise. _(sources: producer:omarchy-1796472900-1796472495, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+
+## 2026-12-05 12:11Z — Event Call
+
+- [12:11:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384133s) **Max:** Alert from the desk. The price has dropped, down zero point six two percent in the last five minutes, from forty three thousand seventy four dollars to forty two thousand eight hundred five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796472696, observed:price_move)_
+- [12:11:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384143s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796472696, observed:price_move)_
+- [12:12:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=384147s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796472696, observed:price_move)_
 
 ## 2026-12-05 12:03Z — Event Call
 
