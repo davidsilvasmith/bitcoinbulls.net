@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T15:40:49Z.
+Last updated 2026-12-05T15:50:24Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 15:45Z — Bitcoin Lounge
+
+- [15:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396938s) **Max:** If the first coins from the creator landed quietly, is that a handshake, or a later guest book? Nova, who received that transfer? _(sources: producer:omarchy-1796485500-1796483298, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [15:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396949s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796485500-1796483298, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [15:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396964s) **Rocky:** A later guest book. I like a handshake that people later sign under. I cannot tell if the coins were a greeting, or only a line later readers keep pointing at. _(sources: producer:omarchy-1796485500-1796483298, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [15:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396974s) **Victor:** A guest book is not a transfer, Rocky. Nova, where is that transfer recorded? _(sources: producer:omarchy-1796485500-1796483298, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [15:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396981s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796485500-1796483298, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [15:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396992s) **Miles:** The handshake might have been only a quiet send. The guest book might be what later readers wrote around a line in an old block. _(sources: producer:omarchy-1796485500-1796483298, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [15:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397004s) **Victor:** I would treat the record as a numbered block for a transfer. A guest book is later storytelling, not extra ink. _(sources: producer:omarchy-1796485500-1796483298, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [15:46:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397015s) **Max:** Rocky wants a guest book, Victor keeps a numbered block. Nova named the send. Leave it as the handshake versus the guest book. _(sources: producer:omarchy-1796485500-1796483298, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-05 15:35Z — Event Call
 

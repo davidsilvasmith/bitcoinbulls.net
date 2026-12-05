@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T15:40:49Z",
+ "generated": "2026-12-05T15:50:24Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -42227,6 +42227,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396357s"
+  },
+  {
+   "ts": "2026-12-05T15:45:12Z",
+   "segment_id": "20261205T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If the first coins from the creator landed quietly, is that a handshake, or a later guest book? Nova, who received that transfer?",
+   "source_ids": [
+    "producer:omarchy-1796485500-1796483298",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396938s"
+  },
+  {
+   "ts": "2026-12-05T15:45:23Z",
+   "segment_id": "20261205T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796485500-1796483298",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396949s"
+  },
+  {
+   "ts": "2026-12-05T15:45:38Z",
+   "segment_id": "20261205T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A later guest book. I like a handshake that people later sign under. I cannot tell if the coins were a greeting, or only a line later readers keep pointing at.",
+   "source_ids": [
+    "producer:omarchy-1796485500-1796483298",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396964s"
+  },
+  {
+   "ts": "2026-12-05T15:45:48Z",
+   "segment_id": "20261205T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A guest book is not a transfer, Rocky. Nova, where is that transfer recorded?",
+   "source_ids": [
+    "producer:omarchy-1796485500-1796483298",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396974s"
+  },
+  {
+   "ts": "2026-12-05T15:45:55Z",
+   "segment_id": "20261205T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796485500-1796483298",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396981s"
+  },
+  {
+   "ts": "2026-12-05T15:46:06Z",
+   "segment_id": "20261205T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The handshake might have been only a quiet send. The guest book might be what later readers wrote around a line in an old block.",
+   "source_ids": [
+    "producer:omarchy-1796485500-1796483298",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396992s"
+  },
+  {
+   "ts": "2026-12-05T15:46:18Z",
+   "segment_id": "20261205T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I would treat the record as a numbered block for a transfer. A guest book is later storytelling, not extra ink.",
+   "source_ids": [
+    "producer:omarchy-1796485500-1796483298",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397004s"
+  },
+  {
+   "ts": "2026-12-05T15:46:29Z",
+   "segment_id": "20261205T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky wants a guest book, Victor keeps a numbered block. Nova named the send. Leave it as the handshake versus the guest book.",
+   "source_ids": [
+    "producer:omarchy-1796485500-1796483298",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=397015s"
   }
  ]
 }
