@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T19:30:39Z.
+Last updated 2026-12-05T19:40:14Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,22 @@ Last updated 2026-12-05T19:30:39Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-05 19:38Z — Event Call
+
+- [19:38:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410954s) **Max:** Alert from the desk. The price has dropped, down zero point six four percent in the last five minutes, from forty three thousand three hundred sixty six dollars to forty three thousand ninety dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796499521, observed:price_move)_
+- [19:38:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410964s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796499521, observed:price_move)_
+- [19:39:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410968s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796499521, observed:price_move)_
+
 ## 2026-12-05 19:30Z — Bull vs Bear
 
 - [19:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410437s) **Max:** If two boxes arrive and then go cold, is that a doorbell and two boxes, or a later folk tale? Nova, what changed hands that night? _(sources: producer:omarchy-1796499000-1796497682, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [19:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410446s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796499000-1796497682, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [19:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410464s) **Rocky:** A doorbell and two boxes. I like a dinner you can actually eat. I cannot tell if the meal is the point, or only a later folk tale people keep retelling. _(sources: producer:omarchy-1796499000-1796497682, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [19:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410475s) **Victor:** A folk tale is not a payment, Rocky. Nova, how is that order remembered? _(sources: producer:omarchy-1796499000-1796497682, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [19:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410482s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796499000-1796497682, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [19:31:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410494s) **Miles:** The doorbell and two boxes might only be a night of food. The later folk tale might be a later chant hung around a documented purchase. _(sources: producer:omarchy-1796499000-1796497682, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [19:31:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410503s) **Victor:** Miles, a later chant is not a documented purchase. I would treat it as a dated order, not folklore. _(sources: producer:omarchy-1796499000-1796497682, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [19:31:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410516s) **Max:** Rocky takes the doorbell and two boxes, Victor keeps the dated order. Nova named the month and the memory. We leave it as the doorbell and two boxes versus the later folk tale. _(sources: producer:omarchy-1796499000-1796497682, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-05 19:24Z — Event Call
 

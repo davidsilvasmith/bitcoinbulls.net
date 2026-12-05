@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T19:30:39Z",
+ "generated": "2026-12-05T19:40:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -43931,6 +43931,120 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410446s"
+  },
+  {
+   "ts": "2026-12-05T19:30:38Z",
+   "segment_id": "20261205T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A doorbell and two boxes. I like a dinner you can actually eat. I cannot tell if the meal is the point, or only a later folk tale people keep retelling.",
+   "source_ids": [
+    "producer:omarchy-1796499000-1796497682",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410464s"
+  },
+  {
+   "ts": "2026-12-05T19:30:49Z",
+   "segment_id": "20261205T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A folk tale is not a payment, Rocky. Nova, how is that order remembered?",
+   "source_ids": [
+    "producer:omarchy-1796499000-1796497682",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410475s"
+  },
+  {
+   "ts": "2026-12-05T19:30:56Z",
+   "segment_id": "20261205T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796499000-1796497682",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410482s"
+  },
+  {
+   "ts": "2026-12-05T19:31:08Z",
+   "segment_id": "20261205T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The doorbell and two boxes might only be a night of food. The later folk tale might be a later chant hung around a documented purchase.",
+   "source_ids": [
+    "producer:omarchy-1796499000-1796497682",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410494s"
+  },
+  {
+   "ts": "2026-12-05T19:31:17Z",
+   "segment_id": "20261205T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Miles, a later chant is not a documented purchase. I would treat it as a dated order, not folklore.",
+   "source_ids": [
+    "producer:omarchy-1796499000-1796497682",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410503s"
+  },
+  {
+   "ts": "2026-12-05T19:31:30Z",
+   "segment_id": "20261205T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky takes the doorbell and two boxes, Victor keeps the dated order. Nova named the month and the memory. We leave it as the doorbell and two boxes versus the later folk tale.",
+   "source_ids": [
+    "producer:omarchy-1796499000-1796497682",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410516s"
+  },
+  {
+   "ts": "2026-12-05T19:38:48Z",
+   "segment_id": "20261205T193841Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point six four percent in the last five minutes, from forty three thousand three hundred sixty six dollars to forty three thousand ninety dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796499521",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410954s"
+  },
+  {
+   "ts": "2026-12-05T19:38:58Z",
+   "segment_id": "20261205T193841Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796499521",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410964s"
+  },
+  {
+   "ts": "2026-12-05T19:39:02Z",
+   "segment_id": "20261205T193841Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796499521",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410968s"
   }
  ]
 }
