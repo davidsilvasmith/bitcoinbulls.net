@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T03:50:43Z",
+ "generated": "2026-12-05T04:00:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -36896,6 +36896,17 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=353800s"
+  },
+  {
+   "ts": "2026-12-05T04:00:15Z",
+   "segment_id": "20261205T040000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin Bulls Radio. Market Pulse.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796443199"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=354641s"
   }
  ]
 }
