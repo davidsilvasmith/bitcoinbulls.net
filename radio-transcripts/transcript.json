@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T16:20:44Z",
+ "generated": "2026-12-05T16:30:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -42496,6 +42496,19 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=398766s"
+  },
+  {
+   "ts": "2026-12-05T16:30:12Z",
+   "segment_id": "20261205T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a paper lands on a mailing list and later sounds like a founding, is that a working paper, or a later origin plaque? Nova, when was it published?",
+   "source_ids": [
+    "producer:omarchy-1796488200-1796486891",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=399638s"
   }
  ]
 }
