@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T19:40:14Z",
+ "generated": "2026-12-05T19:50:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -44045,6 +44045,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=410968s"
+  },
+  {
+   "ts": "2026-12-05T19:45:10Z",
+   "segment_id": "20261205T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If a first parcel crosses a quiet wire, is that a first ping on the wire, or a later cornerstone? Nova, who received that send?",
+   "source_ids": [
+    "producer:omarchy-1796499900-1796497682",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=411336s"
+  },
+  {
+   "ts": "2026-12-05T19:45:19Z",
+   "segment_id": "20261205T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796499900-1796497682",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=411345s"
+  },
+  {
+   "ts": "2026-12-05T19:45:29Z",
+   "segment_id": "20261205T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A first ping on the wire. I like a parcel that actually arrives. I cannot tell if the ping is the founding, or only a later cornerstone people visit.",
+   "source_ids": [
+    "producer:omarchy-1796499900-1796497682",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=411355s"
+  },
+  {
+   "ts": "2026-12-05T19:45:39Z",
+   "segment_id": "20261205T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A cornerstone is not a transfer, Rocky. Nova, where is that send recorded?",
+   "source_ids": [
+    "producer:omarchy-1796499900-1796497682",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=411365s"
+  },
+  {
+   "ts": "2026-12-05T19:45:45Z",
+   "segment_id": "20261205T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796499900-1796497682",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=411371s"
+  },
+  {
+   "ts": "2026-12-05T19:45:52Z",
+   "segment_id": "20261205T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The first ping on the wire might only be a dated send. The later cornerstone might be a later plaque hung around a recorded block.",
+   "source_ids": [
+    "producer:omarchy-1796499900-1796497682",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=411378s"
+  },
+  {
+   "ts": "2026-12-05T19:46:02Z",
+   "segment_id": "20261205T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Miles, a later plaque is not a block record. I would treat it as a dated transfer, not a shrine.",
+   "source_ids": [
+    "producer:omarchy-1796499900-1796497682",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=411388s"
+  },
+  {
+   "ts": "2026-12-05T19:46:16Z",
+   "segment_id": "20261205T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky takes the first ping on the wire, Victor keeps the dated transfer. Nova named the month and the block. We leave it as the first ping on the wire versus the later cornerstone.",
+   "source_ids": [
+    "producer:omarchy-1796499900-1796497682",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=411402s"
   }
  ]
 }
