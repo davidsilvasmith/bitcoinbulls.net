@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T23:10:14Z.
+Last updated 2026-12-05T23:21:06Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 23:15Z — Beyond the Price
+
+- [23:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=423940s) **Max:** If a neighbor held the only spare key to your shed and suddenly locked the gate, how fast would your habits change? Nova, what moment still shapes how people think about bitcoin custody? _(sources: producer:omarchy-1796512500-1796512090, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=423952s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796512500-1796512090, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=423965s) **Rocky:** That sounds like trusting one busy storefront counter with everyone's spare keys. Maybe convenience felt harmless until the doors shut, though I cannot say what people expected back then. _(sources: producer:omarchy-1796512500-1796512090, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=423977s) **Victor:** A crowded counter concentrates risk in one place, Rocky. Nova, how do listeners usually sum up the takeaway from that collapse? _(sources: producer:omarchy-1796512500-1796512090, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=423986s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796512500-1796512090, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=423996s) **Miles:** Keeping your own key ring can feel heavier than leaving things behind a counter, Victor, yet it might explain why self custody still anchors so many conversations. _(sources: producer:omarchy-1796512500-1796512090, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:16:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=424006s) **Max:** A spare key in your own pocket is harder to misplace than one left with a stranger. Let us keep that lesson handy. _(sources: producer:omarchy-1796512500-1796512090, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-05 23:07Z — Event Call
 
