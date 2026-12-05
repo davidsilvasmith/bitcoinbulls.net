@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T22:10:29Z",
+ "generated": "2026-12-05T22:20:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -45168,6 +45168,97 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=419887s"
+  },
+  {
+   "ts": "2026-12-05T22:15:10Z",
+   "segment_id": "20261205T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "When someone hands you a coat check ticket at the door, are you holding your coat, or trusting the attendant? Nova, what is a wrapped bitcoin token?",
+   "source_ids": [
+    "producer:omarchy-1796508900-1796508498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420336s"
+  },
+  {
+   "ts": "2026-12-05T22:15:18Z",
+   "segment_id": "20261205T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796508900-1796508498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420344s"
+  },
+  {
+   "ts": "2026-12-05T22:15:26Z",
+   "segment_id": "20261205T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "I love the idea of carrying that value onto a faster dance floor, though maybe a ticket is never quite the same as wearing your own coat.",
+   "source_ids": [
+    "producer:omarchy-1796508900-1796508498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420352s"
+  },
+  {
+   "ts": "2026-12-05T22:15:37Z",
+   "segment_id": "20261205T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That distinction matters, Rocky, because a ticket adds another counter between you and the coat. Nova, who do holders actually depend on there?",
+   "source_ids": [
+    "producer:omarchy-1796508900-1796508498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420363s"
+  },
+  {
+   "ts": "2026-12-05T22:15:46Z",
+   "segment_id": "20261205T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796508900-1796508498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420372s"
+  },
+  {
+   "ts": "2026-12-05T22:15:55Z",
+   "segment_id": "20261205T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Perhaps that extra layer makes life easier on another chain, while also asking for a kind of trust that native coins might not require.",
+   "source_ids": [
+    "producer:omarchy-1796508900-1796508498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420381s"
+  },
+  {
+   "ts": "2026-12-05T22:16:03Z",
+   "segment_id": "20261205T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Convenience on one side, extra moving parts on the other. Always worth checking what stands behind the ticket.",
+   "source_ids": [
+    "producer:omarchy-1796508900-1796508498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420389s"
   }
  ]
 }

@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T22:10:29Z.
+Last updated 2026-12-05T22:20:27Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 22:15Z — Beyond the Price
+
+- [22:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420336s) **Max:** When someone hands you a coat check ticket at the door, are you holding your coat, or trusting the attendant? Nova, what is a wrapped bitcoin token? _(sources: producer:omarchy-1796508900-1796508498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [22:15:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420344s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796508900-1796508498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [22:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420352s) **Rocky:** I love the idea of carrying that value onto a faster dance floor, though maybe a ticket is never quite the same as wearing your own coat. _(sources: producer:omarchy-1796508900-1796508498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [22:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420363s) **Victor:** That distinction matters, Rocky, because a ticket adds another counter between you and the coat. Nova, who do holders actually depend on there? _(sources: producer:omarchy-1796508900-1796508498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [22:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420372s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796508900-1796508498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [22:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420381s) **Miles:** Perhaps that extra layer makes life easier on another chain, while also asking for a kind of trust that native coins might not require. _(sources: producer:omarchy-1796508900-1796508498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [22:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=420389s) **Max:** Convenience on one side, extra moving parts on the other. Always worth checking what stands behind the ticket. _(sources: producer:omarchy-1796508900-1796508498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-05 22:07Z — Event Call
 
