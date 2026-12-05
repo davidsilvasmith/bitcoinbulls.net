@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T08:20:45Z",
+ "generated": "2026-12-05T08:30:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -38802,6 +38802,19 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=369940s"
+  },
+  {
+   "ts": "2026-12-05T08:30:12Z",
+   "segment_id": "20261205T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Can a quiet post become a birth certificate without anyone meaning it that way? Nova, when was the Bitcoin white paper published?",
+   "source_ids": [
+    "producer:omarchy-1796459400-1796458088",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=370838s"
   }
  ]
 }
