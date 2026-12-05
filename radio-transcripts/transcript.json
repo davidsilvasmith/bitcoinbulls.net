@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T14:20:27Z",
+ "generated": "2026-12-05T14:30:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -41579,6 +41579,58 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=391615s"
+  },
+  {
+   "ts": "2026-12-05T14:30:12Z",
+   "segment_id": "20261205T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a newspaper clipping rides in the first envelope, is that cargo, or a later motto on the wall? Nova, when was the first Bitcoin block mined?",
+   "source_ids": [
+    "producer:omarchy-1796481000-1796479683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392438s"
+  },
+  {
+   "ts": "2026-12-05T14:30:20Z",
+   "segment_id": "20261205T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796481000-1796479683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392446s"
+  },
+  {
+   "ts": "2026-12-05T14:30:33Z",
+   "segment_id": "20261205T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Cargo with a headline. I like a motto people later hung on the wall. I cannot tell if the clipping was packed as a message, or only as ink that happened to travel.",
+   "source_ids": [
+    "producer:omarchy-1796481000-1796479683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392459s"
+  },
+  {
+   "ts": "2026-12-05T14:30:45Z",
+   "segment_id": "20261205T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A motto is not a coinbase message, Rocky. Nova, what did that message quote?",
+   "source_ids": [
+    "producer:omarchy-1796481000-1796479683",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=392471s"
   }
  ]
 }
