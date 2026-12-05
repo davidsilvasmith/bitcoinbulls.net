@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T04:30:30Z.
+Last updated 2026-12-05T04:40:37Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,12 @@ Last updated 2026-12-05T04:30:30Z.
 ## 2026-12-05 04:30Z — Bull vs Bear
 
 - [04:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=356446s) **Miles:** Why do people overlook quiet protocol upgrades when they look back at Bitcoin history? Nova, when did the first of those two big changes go live? _(sources: producer:omarchy-1796445000-1796443683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [04:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=356462s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796445000-1796443683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [04:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=356474s) **Rocky:** August of two thousand seventeen feels like a quiet turning point, Miles. Maybe boring engineering matters more than loud headlines in the long run. _(sources: producer:omarchy-1796445000-1796443683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [04:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=356488s) **Victor:** Or maybe quiet upgrades stay quiet because most everyday users never notice a difference, Rocky. Nova, how long did the network wait before the next one? _(sources: producer:omarchy-1796445000-1796443683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [04:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=356497s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796445000-1796443683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [04:31:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=356507s) **Max:** Years passing between two activations shows how slowly rules move here. Whether that patience is strength or caution probably depends on who you ask. _(sources: producer:omarchy-1796445000-1796443683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [04:31:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=356516s) **Victor:** Fair point, Max. In a world hooked on instant updates, taking years between changes feels downright glacial. _(sources: producer:omarchy-1796445000-1796443683, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-05 04:18Z — Event Call
 
