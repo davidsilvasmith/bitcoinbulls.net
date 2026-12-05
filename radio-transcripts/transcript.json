@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T15:20:25Z",
+ "generated": "2026-12-05T15:40:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -42087,6 +42087,146 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=395213s"
+  },
+  {
+   "ts": "2026-12-05T15:30:26Z",
+   "segment_id": "20261205T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a pizza night later sounds like a trophy, is that a kitchen order, or a later exhibit? Nova, what did that programmer pay?",
+   "source_ids": [
+    "producer:omarchy-1796484600-1796483298",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396052s"
+  },
+  {
+   "ts": "2026-12-05T15:30:42Z",
+   "segment_id": "20261205T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796484600-1796483298",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396068s"
+  },
+  {
+   "ts": "2026-12-05T15:30:56Z",
+   "segment_id": "20261205T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A later exhibit. I like a kitchen order that outgrew the table. I cannot tell if the dinner was the story, or only the box people later framed.",
+   "source_ids": [
+    "producer:omarchy-1796484600-1796483298",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396082s"
+  },
+  {
+   "ts": "2026-12-05T15:31:08Z",
+   "segment_id": "20261205T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "An exhibit is not a dinner bill, Rocky. Nova, how is that purchase remembered?",
+   "source_ids": [
+    "producer:omarchy-1796484600-1796483298",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396094s"
+  },
+  {
+   "ts": "2026-12-05T15:31:17Z",
+   "segment_id": "20261205T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796484600-1796483298",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396103s"
+  },
+  {
+   "ts": "2026-12-05T15:31:28Z",
+   "segment_id": "20261205T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The kitchen order might have been only a meal. The exhibit might be what later tellers hung around a dinner that is long gone.",
+   "source_ids": [
+    "producer:omarchy-1796484600-1796483298",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396114s"
+  },
+  {
+   "ts": "2026-12-05T15:31:39Z",
+   "segment_id": "20261205T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I would treat the payment as a documented dinner bill. A trophy on the wall is later storytelling, not extra cheese.",
+   "source_ids": [
+    "producer:omarchy-1796484600-1796483298",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396125s"
+  },
+  {
+   "ts": "2026-12-05T15:31:48Z",
+   "segment_id": "20261205T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky wants an exhibit, Victor keeps the kitchen slip. Nova named the dinner. Leave it as the order versus the exhibit.",
+   "source_ids": [
+    "producer:omarchy-1796484600-1796483298",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396134s"
+  },
+  {
+   "ts": "2026-12-05T15:35:14Z",
+   "segment_id": "20261205T153500Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five seven percent in the last five minutes, from forty two thousand nine hundred five dollars to forty two thousand six hundred sixty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796484899",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396340s"
+  },
+  {
+   "ts": "2026-12-05T15:35:24Z",
+   "segment_id": "20261205T153500Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796484899",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396350s"
+  },
+  {
+   "ts": "2026-12-05T15:35:31Z",
+   "segment_id": "20261205T153500Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796484899",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396357s"
   }
  ]
 }

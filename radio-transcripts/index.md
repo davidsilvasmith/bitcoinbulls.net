@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T15:20:25Z.
+Last updated 2026-12-05T15:40:49Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 15:35Z — Event Call
+
+- [15:35:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396340s) **Max:** Alert from the desk. The price has dropped, down zero point five seven percent in the last five minutes, from forty two thousand nine hundred five dollars to forty two thousand six hundred sixty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796484899, observed:price_move)_
+- [15:35:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396350s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796484899, observed:price_move)_
+- [15:35:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396357s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796484899, observed:price_move)_
+
+## 2026-12-05 15:30Z — Bull vs Bear
+
+- [15:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396052s) **Max:** If a pizza night later sounds like a trophy, is that a kitchen order, or a later exhibit? Nova, what did that programmer pay? _(sources: producer:omarchy-1796484600-1796483298, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396068s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796484600-1796483298, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396082s) **Rocky:** A later exhibit. I like a kitchen order that outgrew the table. I cannot tell if the dinner was the story, or only the box people later framed. _(sources: producer:omarchy-1796484600-1796483298, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:31:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396094s) **Victor:** An exhibit is not a dinner bill, Rocky. Nova, how is that purchase remembered? _(sources: producer:omarchy-1796484600-1796483298, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:31:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396103s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796484600-1796483298, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:31:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396114s) **Miles:** The kitchen order might have been only a meal. The exhibit might be what later tellers hung around a dinner that is long gone. _(sources: producer:omarchy-1796484600-1796483298, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:31:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396125s) **Victor:** I would treat the payment as a documented dinner bill. A trophy on the wall is later storytelling, not extra cheese. _(sources: producer:omarchy-1796484600-1796483298, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:31:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=396134s) **Max:** Rocky wants an exhibit, Victor keeps the kitchen slip. Nova named the dinner. Leave it as the order versus the exhibit. _(sources: producer:omarchy-1796484600-1796483298, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-05 15:15Z — Beyond the Price
 
