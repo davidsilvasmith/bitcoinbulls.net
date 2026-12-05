@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T01:10:36Z.
+Last updated 2026-12-05T01:20:25Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 01:15Z — Beyond the Price
+
+- [01:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344751s) **Miles:** Imagine packing for a move and realizing your savings weigh more than a small boat. How could anyone spend money that refuses to budge? _(sources: producer:omarchy-1796433300-1796432901, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344761s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796433300-1796432901, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344769s) **Rocky:** Carved stone discs sound sturdy, Nova, though terrible for pockets. If a giant disc stayed put in the grass, how did anyone actually pay a neighbor? _(sources: producer:omarchy-1796433300-1796432901, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344778s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796433300-1796432901, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344788s) **Victor:** It seems the stone itself acted less like pocket change and more like a public monument, Rocky. Perhaps what really mattered was everyone remembering the same story about who owned it. _(sources: producer:omarchy-1796433300-1796432901, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [01:16:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344799s) **Max:** That might be why shared record keeping outlasts physical heft, Victor. When a whole community agrees on the tally, even immovable rock can change hands cleanly. _(sources: producer:omarchy-1796433300-1796432901, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+
+## 2026-12-05 01:14Z — Event Call
+
+- [01:14:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344723s) **Max:** Alert from the desk. The price has dropped, down zero point five seven percent in the last five minutes, from forty four thousand three hundred thirty five dollars to forty four thousand eighty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796433287, observed:price_move)_
+- [01:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344734s) **Victor:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796433287, observed:price_move)_
+- [01:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344739s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796433287, observed:price_move)_
 
 ## 2026-12-05 01:09Z — Event Call
 

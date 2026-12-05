@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T01:10:36Z",
+ "generated": "2026-12-05T01:20:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -35688,6 +35688,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344436s"
+  },
+  {
+   "ts": "2026-12-05T01:14:57Z",
+   "segment_id": "20261205T011448Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five seven percent in the last five minutes, from forty four thousand three hundred thirty five dollars to forty four thousand eighty two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796433287",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344723s"
+  },
+  {
+   "ts": "2026-12-05T01:15:08Z",
+   "segment_id": "20261205T011448Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796433287",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344734s"
+  },
+  {
+   "ts": "2026-12-05T01:15:13Z",
+   "segment_id": "20261205T011448Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796433287",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344739s"
+  },
+  {
+   "ts": "2026-12-05T01:15:25Z",
+   "segment_id": "20261205T011516Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine packing for a move and realizing your savings weigh more than a small boat. How could anyone spend money that refuses to budge?",
+   "source_ids": [
+    "producer:omarchy-1796433300-1796432901",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344751s"
+  },
+  {
+   "ts": "2026-12-05T01:15:35Z",
+   "segment_id": "20261205T011516Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796433300-1796432901",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344761s"
+  },
+  {
+   "ts": "2026-12-05T01:15:43Z",
+   "segment_id": "20261205T011516Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Carved stone discs sound sturdy, Nova, though terrible for pockets. If a giant disc stayed put in the grass, how did anyone actually pay a neighbor?",
+   "source_ids": [
+    "producer:omarchy-1796433300-1796432901",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344769s"
+  },
+  {
+   "ts": "2026-12-05T01:15:52Z",
+   "segment_id": "20261205T011516Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796433300-1796432901",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344778s"
+  },
+  {
+   "ts": "2026-12-05T01:16:02Z",
+   "segment_id": "20261205T011516Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "It seems the stone itself acted less like pocket change and more like a public monument, Rocky. Perhaps what really mattered was everyone remembering the same story about who owned it.",
+   "source_ids": [
+    "producer:omarchy-1796433300-1796432901",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344788s"
+  },
+  {
+   "ts": "2026-12-05T01:16:13Z",
+   "segment_id": "20261205T011516Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That might be why shared record keeping outlasts physical heft, Victor. When a whole community agrees on the tally, even immovable rock can change hands cleanly.",
+   "source_ids": [
+    "producer:omarchy-1796433300-1796432901",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=344799s"
   }
  ]
 }
