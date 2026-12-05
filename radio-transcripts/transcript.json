@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T12:40:13Z",
+ "generated": "2026-12-05T12:50:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -40697,6 +40697,110 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=385392s"
+  },
+  {
+   "ts": "2026-12-05T12:45:15Z",
+   "segment_id": "20261205T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Imagine this as fiction: a well that halves what it yields on a posted date. Is that a clock cutting the pour, or a council voting the ration? Nova, what does the real schedule say?",
+   "source_ids": [
+    "producer:omarchy-1796474700-1796472495",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386141s"
+  },
+  {
+   "ts": "2026-12-05T12:45:26Z",
+   "segment_id": "20261205T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796474700-1796472495",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386152s"
+  },
+  {
+   "ts": "2026-12-05T12:45:39Z",
+   "segment_id": "20261205T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A well with a posted date. I like a well that keeps its own calendar. I cannot tell if the scarcity is the timer, or the story people tell about the timer.",
+   "source_ids": [
+    "producer:omarchy-1796474700-1796472495",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386165s"
+  },
+  {
+   "ts": "2026-12-05T12:45:50Z",
+   "segment_id": "20261205T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A story is not a schedule, Rocky. Nova, where did that reward start, and where was it cut?",
+   "source_ids": [
+    "producer:omarchy-1796474700-1796472495",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386176s"
+  },
+  {
+   "ts": "2026-12-05T12:46:02Z",
+   "segment_id": "20261205T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796474700-1796472495",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386188s"
+  },
+  {
+   "ts": "2026-12-05T12:46:13Z",
+   "segment_id": "20261205T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The well is only a picture we invented. The posted date might be doing all the work. A council may never have entered the room.",
+   "source_ids": [
+    "producer:omarchy-1796474700-1796472495",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386199s"
+  },
+  {
+   "ts": "2026-12-05T12:46:24Z",
+   "segment_id": "20261205T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I would treat the cut as a preset rule on an interval. A timer can fire with empty chairs. No council has to attend.",
+   "source_ids": [
+    "producer:omarchy-1796474700-1796472495",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386210s"
+  },
+  {
+   "ts": "2026-12-05T12:46:35Z",
+   "segment_id": "20261205T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In the fiction, the well keeps a clock and the council never sits. Nova named the cut. The argument is the timer versus the ration meeting.",
+   "source_ids": [
+    "producer:omarchy-1796474700-1796472495",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386221s"
   }
  ]
 }

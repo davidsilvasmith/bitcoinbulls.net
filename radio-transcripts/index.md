@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-05T12:40:13Z.
+Last updated 2026-12-05T12:50:47Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-05 12:45Z — Bitcoin Lounge
+
+- [12:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386141s) **Max:** Imagine this as fiction: a well that halves what it yields on a posted date. Is that a clock cutting the pour, or a council voting the ration? Nova, what does the real schedule say? _(sources: producer:omarchy-1796474700-1796472495, evergreen.halving.1, evergreen.halving.2)_
+- [12:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386152s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796474700-1796472495, evergreen.halving.1, evergreen.halving.2)_
+- [12:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386165s) **Rocky:** A well with a posted date. I like a well that keeps its own calendar. I cannot tell if the scarcity is the timer, or the story people tell about the timer. _(sources: producer:omarchy-1796474700-1796472495, evergreen.halving.1, evergreen.halving.2)_
+- [12:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386176s) **Victor:** A story is not a schedule, Rocky. Nova, where did that reward start, and where was it cut? _(sources: producer:omarchy-1796474700-1796472495, evergreen.halving.1, evergreen.halving.2)_
+- [12:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386188s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796474700-1796472495, evergreen.halving.1, evergreen.halving.2)_
+- [12:46:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386199s) **Miles:** The well is only a picture we invented. The posted date might be doing all the work. A council may never have entered the room. _(sources: producer:omarchy-1796474700-1796472495, evergreen.halving.1, evergreen.halving.2)_
+- [12:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386210s) **Victor:** I would treat the cut as a preset rule on an interval. A timer can fire with empty chairs. No council has to attend. _(sources: producer:omarchy-1796474700-1796472495, evergreen.halving.1, evergreen.halving.2)_
+- [12:46:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=386221s) **Max:** In the fiction, the well keeps a clock and the council never sits. Nova named the cut. The argument is the timer versus the ration meeting. _(sources: producer:omarchy-1796474700-1796472495, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-05 12:32Z — Event Call
 
