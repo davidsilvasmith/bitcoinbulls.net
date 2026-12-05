@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T11:30:32Z",
+ "generated": "2026-12-05T11:41:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -40075,6 +40075,120 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381648s"
+  },
+  {
+   "ts": "2026-12-05T11:30:36Z",
+   "segment_id": "20261205T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "The slices are gone. I like a lunch that got a date. I cannot tell if we are talking about hunger or about a ticket that outlived the crust.",
+   "source_ids": [
+    "producer:omarchy-1796470200-1796468883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381662s"
+  },
+  {
+   "ts": "2026-12-05T11:30:46Z",
+   "segment_id": "20261205T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hunger is not a purchase record, Rocky. Nova, how is that order remembered?",
+   "source_ids": [
+    "producer:omarchy-1796470200-1796468883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381672s"
+  },
+  {
+   "ts": "2026-12-05T11:30:55Z",
+   "segment_id": "20261205T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796470200-1796468883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381681s"
+  },
+  {
+   "ts": "2026-12-05T11:31:08Z",
+   "segment_id": "20261205T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The meal might have been ordinary. The later memory might have done the heavy work. I would not pretend the food asked to become a holiday.",
+   "source_ids": [
+    "producer:omarchy-1796470200-1796468883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381694s"
+  },
+  {
+   "ts": "2026-12-05T11:31:18Z",
+   "segment_id": "20261205T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I would treat it as a recorded trade, not as a shrine. A lunch ends. A document can linger.",
+   "source_ids": [
+    "producer:omarchy-1796470200-1796468883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381704s"
+  },
+  {
+   "ts": "2026-12-05T11:31:29Z",
+   "segment_id": "20261205T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A meal that vanished, and a date that stayed. The payment is documented. Whether the fame belongs to the food or the paper is still an argument.",
+   "source_ids": [
+    "producer:omarchy-1796470200-1796468883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381715s"
+  },
+  {
+   "ts": "2026-12-05T11:32:30Z",
+   "segment_id": "20261205T113222Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty three thousand eight hundred sixteen dollars to forty four thousand thirty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796470341",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381776s"
+  },
+  {
+   "ts": "2026-12-05T11:32:40Z",
+   "segment_id": "20261205T113222Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796470341",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381786s"
+  },
+  {
+   "ts": "2026-12-05T11:32:43Z",
+   "segment_id": "20261205T113222Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796470341",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=381789s"
   }
  ]
 }
