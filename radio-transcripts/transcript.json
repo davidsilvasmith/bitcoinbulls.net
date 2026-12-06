@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T15:10:49Z",
+ "generated": "2026-12-06T15:20:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -51965,6 +51965,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=481207s"
+  },
+  {
+   "ts": "2026-12-06T15:15:13Z",
+   "segment_id": "20261206T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine trading cash at a music festival gate for wooden tokens that work only inside the grounds. When you hold a wrapped coin on another network, what are you actually relying on?",
+   "source_ids": [
+    "producer:omarchy-1796570100-1796569698",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=481539s"
+  },
+  {
+   "ts": "2026-12-06T15:15:24Z",
+   "segment_id": "20261206T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "At a festival, Miles, you just hope the booth does not run out of lemonade before sunset! Nova, how does that idea translate when bitcoin shows up on a completely different blockchain?",
+   "source_ids": [
+    "producer:omarchy-1796570100-1796569698",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=481550s"
+  },
+  {
+   "ts": "2026-12-06T15:15:34Z",
+   "segment_id": "20261206T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "In practice, a wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796570100-1796569698",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=481560s"
+  },
+  {
+   "ts": "2026-12-06T15:15:46Z",
+   "segment_id": "20261206T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That representation sounds neat on the surface, yet a badge is not the underlying asset itself. Perhaps the real catch is who guarantees the swap still holds if something breaks.",
+   "source_ids": [
+    "producer:omarchy-1796570100-1796569698",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=481572s"
+  },
+  {
+   "ts": "2026-12-06T15:15:58Z",
+   "segment_id": "20261206T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That gets right to the core tradeoff, Victor. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796570100-1796569698",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=481584s"
+  },
+  {
+   "ts": "2026-12-06T15:16:11Z",
+   "segment_id": "20261206T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "So a wrapped token may offer flexibility across networks, while quietly adding extra layers of trust. Knowing which promise you are holding seems just as important as the token itself.",
+   "source_ids": [
+    "producer:omarchy-1796570100-1796569698",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=481597s"
   }
  ]
 }
