@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T21:10:28Z",
+ "generated": "2026-12-06T21:20:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53866,6 +53866,120 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=502664s"
+  },
+  {
+   "ts": "2026-12-06T21:14:27Z",
+   "segment_id": "20261206T211423Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty six thousand five hundred four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796591663",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503093s"
+  },
+  {
+   "ts": "2026-12-06T21:14:32Z",
+   "segment_id": "20261206T211423Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796591663",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503098s"
+  },
+  {
+   "ts": "2026-12-06T21:14:35Z",
+   "segment_id": "20261206T211423Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796591663",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503101s"
+  },
+  {
+   "ts": "2026-12-06T21:15:15Z",
+   "segment_id": "20261206T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine checking your winter coat at a busy ski lodge, then coming back to find the lobby dark and the manager gone. Victor, why do people hand over something valuable just to avoid carrying it?",
+   "source_ids": [
+    "producer:omarchy-1796591700-1796591287",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503141s"
+  },
+  {
+   "ts": "2026-12-06T21:15:28Z",
+   "segment_id": "20261206T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Convenience usually wins the argument until the counter closes, Miles. Handing an item to a custodian feels effortless, yet you instantly trade direct control for a promise.",
+   "source_ids": [
+    "producer:omarchy-1796591700-1796591287",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503154s"
+  },
+  {
+   "ts": "2026-12-06T21:15:40Z",
+   "segment_id": "20261206T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That exact risk played out in early bitcoin history. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796591700-1796591287",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503166s"
+  },
+  {
+   "ts": "2026-12-06T21:15:50Z",
+   "segment_id": "20261206T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, Nova, if a huge trading hub can vanish like that, I wonder how anyone trusted another platform afterward. Did people suddenly change how they guarded their coins?",
+   "source_ids": [
+    "producer:omarchy-1796591700-1796591287",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503176s"
+  },
+  {
+   "ts": "2026-12-06T21:16:00Z",
+   "segment_id": "20261206T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Many did rethink that habit, Rocky. Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796591700-1796591287",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503186s"
+  },
+  {
+   "ts": "2026-12-06T21:16:10Z",
+   "segment_id": "20261206T211501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Maybe that is the lasting lesson from the lodge coatroom. Holding your own keys takes more care, yet it seems to remove the middleman between you and the door.",
+   "source_ids": [
+    "producer:omarchy-1796591700-1796591287",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503196s"
   }
  ]
 }

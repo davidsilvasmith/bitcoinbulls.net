@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T21:10:28Z.
+Last updated 2026-12-06T21:20:56Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 21:15Z — Beyond the Price
+
+- [21:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503141s) **Miles:** Imagine checking your winter coat at a busy ski lodge, then coming back to find the lobby dark and the manager gone. Victor, why do people hand over something valuable just to avoid carrying it? _(sources: producer:omarchy-1796591700-1796591287, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503154s) **Victor:** Convenience usually wins the argument until the counter closes, Miles. Handing an item to a custodian feels effortless, yet you instantly trade direct control for a promise. _(sources: producer:omarchy-1796591700-1796591287, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:15:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503166s) **Nova:** That exact risk played out in early bitcoin history. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796591700-1796591287, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503176s) **Rocky:** Wait, Nova, if a huge trading hub can vanish like that, I wonder how anyone trusted another platform afterward. Did people suddenly change how they guarded their coins? _(sources: producer:omarchy-1796591700-1796591287, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503186s) **Nova:** Many did rethink that habit, Rocky. Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796591700-1796591287, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [21:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503196s) **Max:** Maybe that is the lasting lesson from the lodge coatroom. Holding your own keys takes more care, yet it seems to remove the middleman between you and the door. _(sources: producer:omarchy-1796591700-1796591287, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+
+## 2026-12-06 21:14Z — Event Call
+
+- [21:14:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503093s) **Max:** The price just touched the bottom of the chart window at forty six thousand five hundred four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796591663, observed:window_low)_
+- [21:14:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503098s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796591663, observed:window_low)_
+- [21:14:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503101s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796591663, observed:window_low)_
 
 ## 2026-12-06 21:07Z — Event Call
 
