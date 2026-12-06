@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T00:30:29Z",
+ "generated": "2026-12-06T00:40:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -46214,6 +46214,71 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428445s"
+  },
+  {
+   "ts": "2026-12-06T00:30:31Z",
+   "segment_id": "20261206T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Dropping a blueprint on Halloween sounds almost playful, though maybe the timing was pure coincidence. To me it reads like an open spark left where builders could find it.",
+   "source_ids": [
+    "producer:omarchy-1796517000-1796515696",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428457s"
+  },
+  {
+   "ts": "2026-12-06T00:30:42Z",
+   "segment_id": "20261206T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sparks on paper cost very little, Rocky, and plenty of drafts gather dust in archives. Nova, where was it posted and what did it actually propose?",
+   "source_ids": [
+    "producer:omarchy-1796517000-1796515696",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428468s"
+  },
+  {
+   "ts": "2026-12-06T00:30:51Z",
+   "segment_id": "20261206T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796517000-1796515696",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428477s"
+  },
+  {
+   "ts": "2026-12-06T00:31:00Z",
+   "segment_id": "20261206T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Maybe both views hold a piece of the story, Victor, because a narrow mailing list kept the critique sharp while the cash idea invited wider curiosity.",
+   "source_ids": [
+    "producer:omarchy-1796517000-1796515696",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428486s"
+  },
+  {
+   "ts": "2026-12-06T00:31:10Z",
+   "segment_id": "20261206T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A modest post to a specialist list, and a debate that still echoes years later. Sometimes the room is small even when the question is huge.",
+   "source_ids": [
+    "producer:omarchy-1796517000-1796515696",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428496s"
   }
  ]
 }
