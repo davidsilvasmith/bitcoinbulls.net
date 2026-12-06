@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T07:10:14Z.
+Last updated 2026-12-06T07:20:35Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 07:15Z — Beyond the Price
+
+- [07:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=452734s) **Max:** Imagine trying to pay for dinner with something heavier than a delivery truck, Nova. Where did money actually sit on a porch instead of a pocket? _(sources: producer:omarchy-1796541300-1796540883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [07:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=452743s) **Nova:** On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796541300-1796540883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [07:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=452753s) **Victor:** A stone too heavy for one crew to haul sounds useless at a market stall, Nova. How did anyone actually spend a disc parked in the dirt? _(sources: producer:omarchy-1796541300-1796540883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [07:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=452761s) **Nova:** Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796541300-1796540883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [07:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=452771s) **Rocky:** Hold on, Victor, that makes the whole island look like a giant ledger! Maybe money only needs witnesses who agree who owns what, though trusting oral memory could get tense. _(sources: producer:omarchy-1796541300-1796540883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [07:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=452783s) **Miles:** True, Rocky, gossip can blur over generations. Yet perhaps the sheer weight kept neighbors honest, since nobody could quietly slip a stone wheel under a cloak. _(sources: producer:omarchy-1796541300-1796540883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [07:16:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=452794s) **Max:** Heavy to carve, impossible to pocket, and tracked by the whole village. Sometimes the ledger is the real coin. _(sources: producer:omarchy-1796541300-1796540883, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-06 07:08Z — Event Call
 
