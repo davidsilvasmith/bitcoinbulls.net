@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T11:20:27Z",
+ "generated": "2026-12-06T11:30:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -50659,6 +50659,32 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=467072s"
+  },
+  {
+   "ts": "2026-12-06T11:30:13Z",
+   "segment_id": "20261206T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Suppose you have early digital coins sitting on a home computer and wonder if they can buy real dinner from an actual oven. Nova, who first put that question to the test with pizza?",
+   "source_ids": [
+    "producer:omarchy-1796556600-1796555295",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468039s"
+  },
+  {
+   "ts": "2026-12-06T11:30:27Z",
+   "segment_id": "20261206T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Back in May of two thousand ten, a programmer named Laszlo Hanyecz spent ten thousand bitcoin to buy two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796556600-1796555295",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468053s"
   }
  ]
 }
