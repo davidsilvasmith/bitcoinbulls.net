@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T09:40:31Z.
+Last updated 2026-12-06T09:50:31Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 09:49Z — Event Call
+
+- [09:49:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461973s) **Miles:** The price just reached the top of the chart window at forty four thousand three hundred sixty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796550540, observed:window_high)_
+- [09:49:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461978s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796550540, observed:window_high)_
+- [09:49:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461982s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796550540, observed:window_high)_
+
+## 2026-12-06 09:45Z — Bitcoin Lounge
+
+- [09:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461736s) **Max:** Suppose a treadmill automatically raises its incline whenever runners speed up, just to keep every lap at the exact same pace. Nova, how does Bitcoin keep its block rhythm steady? _(sources: producer:omarchy-1796550300-1796548082, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461745s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796550300-1796548082, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461754s) **Rocky:** Every two weeks the treadmill tilts up or down! Maybe that automatic nudge stops a stampede of new machines from turning the whole race into a blur. _(sources: producer:omarchy-1796550300-1796548082, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461766s) **Victor:** That only works if the target stays fixed, Rocky, otherwise the gauge drifts. Nova, what pace is that adjustment actually aiming to hold? _(sources: producer:omarchy-1796550300-1796548082, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461777s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796550300-1796548082, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461784s) **Miles:** Ten minutes as a long average, not a rigid stopwatch. Perhaps that gentle recalibration keeps the heartbeat steady even when crowds rush in or step away. _(sources: producer:omarchy-1796550300-1796548082, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [09:46:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461794s) **Max:** Faster runners get a steeper hill, slower runners get a breather, and the clock stays on beat. Simple feedback, steady cadence. _(sources: producer:omarchy-1796550300-1796548082, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-06 09:35Z — Event Call
 
