@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T03:30:30Z.
+Last updated 2026-12-06T03:40:41Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,11 @@ Last updated 2026-12-06T03:30:30Z.
 
 - [03:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439236s) **Max:** What does it take to turn lines of experimental code into something that puts warm food on a kitchen table? Nova, who pulled off that famous early trade? _(sources: producer:omarchy-1796527800-1796526493, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [03:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439245s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796527800-1796526493, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439257s) **Rocky:** Trading a stack of coins for supper sounds wild today, Nova, yet maybe someone had to prove the network could actually buy something beyond a screen. _(sources: producer:omarchy-1796527800-1796526493, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439267s) **Victor:** Fair point, Rocky, though at the time it was probably just a Friday night experiment between forum friends. Nova, why do people still bring it up? _(sources: producer:omarchy-1796527800-1796526493, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439276s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796527800-1796526493, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439284s) **Miles:** That might explain why the story outlasted the meal, Victor. Perhaps every new tool needs one ordinary errand to cross from theory into daily life. _(sources: producer:omarchy-1796527800-1796526493, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439295s) **Max:** From a curious forum post to a slice of digital history. Sometimes an everyday errand says more than a textbook ever could. _(sources: producer:omarchy-1796527800-1796526493, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-06 03:22Z — Event Call
 

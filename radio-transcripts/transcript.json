@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T03:30:30Z",
+ "generated": "2026-12-06T03:40:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -47421,6 +47421,71 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439245s"
+  },
+  {
+   "ts": "2026-12-06T03:30:31Z",
+   "segment_id": "20261206T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Trading a stack of coins for supper sounds wild today, Nova, yet maybe someone had to prove the network could actually buy something beyond a screen.",
+   "source_ids": [
+    "producer:omarchy-1796527800-1796526493",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439257s"
+  },
+  {
+   "ts": "2026-12-06T03:30:41Z",
+   "segment_id": "20261206T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fair point, Rocky, though at the time it was probably just a Friday night experiment between forum friends. Nova, why do people still bring it up?",
+   "source_ids": [
+    "producer:omarchy-1796527800-1796526493",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439267s"
+  },
+  {
+   "ts": "2026-12-06T03:30:50Z",
+   "segment_id": "20261206T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796527800-1796526493",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439276s"
+  },
+  {
+   "ts": "2026-12-06T03:30:58Z",
+   "segment_id": "20261206T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That might explain why the story outlasted the meal, Victor. Perhaps every new tool needs one ordinary errand to cross from theory into daily life.",
+   "source_ids": [
+    "producer:omarchy-1796527800-1796526493",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439284s"
+  },
+  {
+   "ts": "2026-12-06T03:31:09Z",
+   "segment_id": "20261206T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "From a curious forum post to a slice of digital history. Sometimes an everyday errand says more than a textbook ever could.",
+   "source_ids": [
+    "producer:omarchy-1796527800-1796526493",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439295s"
   }
  ]
 }
