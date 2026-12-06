@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T11:30:31Z",
+ "generated": "2026-12-06T11:40:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -50685,6 +50685,71 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468053s"
+  },
+  {
+   "ts": "2026-12-06T11:30:37Z",
+   "segment_id": "20261206T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Hot cheese and pepperoni right on the doorstep! Maybe that simple supper did more to make new internet money feel real than pages of theory, though who can say for sure.",
+   "source_ids": [
+    "producer:omarchy-1796556600-1796555295",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468063s"
+  },
+  {
+   "ts": "2026-12-06T11:30:47Z",
+   "segment_id": "20261206T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Wait a second, Rocky, one delivery box does not prove a whole economy overnight. Nova, why do people still bring up that particular meal years later?",
+   "source_ids": [
+    "producer:omarchy-1796556600-1796555295",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468073s"
+  },
+  {
+   "ts": "2026-12-06T11:30:56Z",
+   "segment_id": "20261206T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "People widely remember that order as one of the first documented times someone bought a physical good using bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796556600-1796555295",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468082s"
+  },
+  {
+   "ts": "2026-12-06T11:31:06Z",
+   "segment_id": "20261206T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "That explains why it stuck, Victor. Perhaps the first visible bridge from code to cardboard box matters mostly as a clear historical marker.",
+   "source_ids": [
+    "producer:omarchy-1796556600-1796555295",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468092s"
+  },
+  {
+   "ts": "2026-12-06T11:31:14Z",
+   "segment_id": "20261206T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Two warm pies on a kitchen counter. A quiet proof that numbers on a screen could pay for supper.",
+   "source_ids": [
+    "producer:omarchy-1796556600-1796555295",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468100s"
   }
  ]
 }

@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T11:30:31Z.
+Last updated 2026-12-06T11:40:59Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,11 @@ Last updated 2026-12-06T11:30:31Z.
 
 - [11:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468039s) **Miles:** Suppose you have early digital coins sitting on a home computer and wonder if they can buy real dinner from an actual oven. Nova, who first put that question to the test with pizza? _(sources: producer:omarchy-1796556600-1796555295, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [11:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468053s) **Nova:** Back in May of two thousand ten, a programmer named Laszlo Hanyecz spent ten thousand bitcoin to buy two pizzas. _(sources: producer:omarchy-1796556600-1796555295, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [11:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468063s) **Rocky:** Hot cheese and pepperoni right on the doorstep! Maybe that simple supper did more to make new internet money feel real than pages of theory, though who can say for sure. _(sources: producer:omarchy-1796556600-1796555295, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [11:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468073s) **Victor:** Wait a second, Rocky, one delivery box does not prove a whole economy overnight. Nova, why do people still bring up that particular meal years later? _(sources: producer:omarchy-1796556600-1796555295, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [11:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468082s) **Nova:** People widely remember that order as one of the first documented times someone bought a physical good using bitcoin. _(sources: producer:omarchy-1796556600-1796555295, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [11:31:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468092s) **Max:** That explains why it stuck, Victor. Perhaps the first visible bridge from code to cardboard box matters mostly as a clear historical marker. _(sources: producer:omarchy-1796556600-1796555295, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [11:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468100s) **Miles:** Two warm pies on a kitchen counter. A quiet proof that numbers on a screen could pay for supper. _(sources: producer:omarchy-1796556600-1796555295, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-06 11:13Z — Event Call
 
