@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-05T23:50:49Z",
+ "generated": "2026-12-06T00:00:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -45949,6 +45949,58 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=425785s"
+  },
+  {
+   "ts": "2026-12-06T00:00:26Z",
+   "segment_id": "20261206T000000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before we move on, Rocky, where does the chart stand right now?",
+   "source_ids": [
+    "producer:omarchy-1796515200-1796512090",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=426652s"
+  },
+  {
+   "ts": "2026-12-06T00:00:35Z",
+   "segment_id": "20261206T000000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Bitcoin on our chart is trading at about forty two thousand nine hundred forty nine dollars as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796515200-1796512090",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=426661s"
+  },
+  {
+   "ts": "2026-12-06T00:00:46Z",
+   "segment_id": "20261206T000000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is down one point three eight percent as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796515200-1796512090",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=426672s"
+  },
+  {
+   "ts": "2026-12-06T00:00:54Z",
+   "segment_id": "20261206T000000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Clean and quick, thank you both. Stay tuned as we keep watching the tape.",
+   "source_ids": [
+    "producer:omarchy-1796515200-1796512090",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=426680s"
   }
  ]
 }
