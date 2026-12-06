@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T13:10:56Z",
+ "generated": "2026-12-06T13:20:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -51164,6 +51164,133 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=473793s"
+  },
+  {
+   "ts": "2026-12-06T13:11:47Z",
+   "segment_id": "20261206T131135Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty six thousand seven hundred seventy one dollars to forty six thousand five hundred thirty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796562694",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474133s"
+  },
+  {
+   "ts": "2026-12-06T13:11:59Z",
+   "segment_id": "20261206T131135Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796562694",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474145s"
+  },
+  {
+   "ts": "2026-12-06T13:12:06Z",
+   "segment_id": "20261206T131135Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796562694",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474152s"
+  },
+  {
+   "ts": "2026-12-06T13:15:11Z",
+   "segment_id": "20261206T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Picture a tiny jazz club lobby with only a handful of stools left inside before the set starts. How does a bitcoin transaction get off the lobby bench and into the room?",
+   "source_ids": [
+    "producer:omarchy-1796562900-1796562503",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474337s"
+  },
+  {
+   "ts": "2026-12-06T13:15:20Z",
+   "segment_id": "20261206T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796562900-1796562503",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474346s"
+  },
+  {
+   "ts": "2026-12-06T13:15:32Z",
+   "segment_id": "20261206T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "So the lobby is open to everyone, Rocky, yet space inside is tight. It seems the hard part is not joining the line, it is convincing the doorkeeper to wave you through next.",
+   "source_ids": [
+    "producer:omarchy-1796562900-1796562503",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474358s"
+  },
+  {
+   "ts": "2026-12-06T13:15:42Z",
+   "segment_id": "20261206T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "And if two folks arrive at the lobby door at the very same moment, Nova, what usually decides who gets the open chair first?",
+   "source_ids": [
+    "producer:omarchy-1796562900-1796562503",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474368s"
+  },
+  {
+   "ts": "2026-12-06T13:15:50Z",
+   "segment_id": "20261206T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796562900-1796562503",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474376s"
+  },
+  {
+   "ts": "2026-12-06T13:16:00Z",
+   "segment_id": "20261206T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "I love that wrinkle, Miles, because it is not just the raw tip on the table. Maybe a bulky party taking up several stools has to bid more per seat than someone slipping into a single corner chair.",
+   "source_ids": [
+    "producer:omarchy-1796562900-1796562503",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474386s"
+  },
+  {
+   "ts": "2026-12-06T13:16:10Z",
+   "segment_id": "20261206T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Wait in the lobby, bid for your footprint, and watch the door. No velvet rope needed, just an open auction for the next seat.",
+   "source_ids": [
+    "producer:omarchy-1796562900-1796562503",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474396s"
   }
  ]
 }

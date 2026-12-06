@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T13:10:56Z.
+Last updated 2026-12-06T13:20:36Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 13:15Z — Beyond the Price
+
+- [13:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474337s) **Rocky:** Picture a tiny jazz club lobby with only a handful of stools left inside before the set starts. How does a bitcoin transaction get off the lobby bench and into the room? _(sources: producer:omarchy-1796562900-1796562503, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [13:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474346s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796562900-1796562503, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [13:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474358s) **Victor:** So the lobby is open to everyone, Rocky, yet space inside is tight. It seems the hard part is not joining the line, it is convincing the doorkeeper to wave you through next. _(sources: producer:omarchy-1796562900-1796562503, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [13:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474368s) **Miles:** And if two folks arrive at the lobby door at the very same moment, Nova, what usually decides who gets the open chair first? _(sources: producer:omarchy-1796562900-1796562503, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [13:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474376s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796562900-1796562503, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [13:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474386s) **Rocky:** I love that wrinkle, Miles, because it is not just the raw tip on the table. Maybe a bulky party taking up several stools has to bid more per seat than someone slipping into a single corner chair. _(sources: producer:omarchy-1796562900-1796562503, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [13:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474396s) **Max:** Wait in the lobby, bid for your footprint, and watch the door. No velvet rope needed, just an open auction for the next seat. _(sources: producer:omarchy-1796562900-1796562503, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+
+## 2026-12-06 13:11Z — Event Call
+
+- [13:11:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474133s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty six thousand seven hundred seventy one dollars to forty six thousand five hundred thirty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796562694, observed:price_move)_
+- [13:11:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474145s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796562694, observed:price_move)_
+- [13:12:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474152s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796562694, observed:price_move)_
 
 ## 2026-12-06 13:05Z — Event Call
 
