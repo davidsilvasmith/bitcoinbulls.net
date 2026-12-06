@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T11:40:59Z.
+Last updated 2026-12-06T11:50:11Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 11:45Z — Bitcoin Lounge
+
+- [11:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468937s) **Victor:** Imagine tuning two early ham radios in quiet rooms, waiting to see if the first test signal lands on another speaker. Nova, who caught Bitcoin's earliest transfer? _(sources: producer:omarchy-1796557500-1796555295, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468948s) **Nova:** Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney in January of two thousand nine. _(sources: producer:omarchy-1796557500-1796555295, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468958s) **Miles:** Just two people checking if the wire really carried a voice. Maybe that quiet handoff mattered because someone outside the creator's own desk actually ran the code. _(sources: producer:omarchy-1796557500-1796555295, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468968s) **Rocky:** I love how low key that sounds, Miles! Nova, if someone wanted to check that early radio test today, where on the chain does it actually sit? _(sources: producer:omarchy-1796557500-1796555295, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468976s) **Nova:** You can find that transfer recorded inside block one hundred seventy. _(sources: producer:omarchy-1796557500-1796555295, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468985s) **Victor:** Right there in plain sight, Rocky. It seems having a permanent page number gives skeptics something solid to verify instead of relying on campfire stories. _(sources: producer:omarchy-1796557500-1796555295, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [11:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468995s) **Max:** Two receivers and one short test message. Yet that early entry still sits open for anyone to read. _(sources: producer:omarchy-1796557500-1796555295, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-06 11:30Z — Bull vs Bear
 
