@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T21:20:56Z",
+ "generated": "2026-12-06T21:30:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53980,6 +53980,58 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=503196s"
+  },
+  {
+   "ts": "2026-12-06T21:30:08Z",
+   "segment_id": "20261206T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Nova, welcome to the interview chair. When someone carries an airport lounge voucher instead of cash, they are trusting the airline desk, so how does that compare to a wrapped coin?",
+   "source_ids": [
+    "producer:omarchy-1796592600-1796591287",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504034s"
+  },
+  {
+   "ts": "2026-12-06T21:30:18Z",
+   "segment_id": "20261206T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That voucher picture fits closely, Max. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796592600-1796591287",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504044s"
+  },
+  {
+   "ts": "2026-12-06T21:30:28Z",
+   "segment_id": "20261206T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hold on, Nova, let me press on the fine print there. If it lives on a different ledger, who actually stands behind the promise that it tracks real bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1796592600-1796591287",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504054s"
+  },
+  {
+   "ts": "2026-12-06T21:30:39Z",
+   "segment_id": "20261206T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That is the exact tradeoff, Victor. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796592600-1796591287",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504065s"
   }
  ]
 }
