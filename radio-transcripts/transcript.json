@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T04:10:17Z",
+ "generated": "2026-12-06T04:20:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -47629,6 +47629,97 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441055s"
+  },
+  {
+   "ts": "2026-12-06T04:15:10Z",
+   "segment_id": "20261206T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Suppose you leave your luggage at a busy station depot, and one morning the shutter never lifts. Nova, which early bitcoin collapse turned that fear into history?",
+   "source_ids": [
+    "producer:omarchy-1796530500-1796530082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441936s"
+  },
+  {
+   "ts": "2026-12-06T04:15:18Z",
+   "segment_id": "20261206T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796530500-1796530082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441944s"
+  },
+  {
+   "ts": "2026-12-06T04:15:29Z",
+   "segment_id": "20261206T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "That baggage desk comparison hits close to home, Max. Maybe handing assets to one crowded counter felt easy until the doors locked, though no one knew what came next.",
+   "source_ids": [
+    "producer:omarchy-1796530500-1796530082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441955s"
+  },
+  {
+   "ts": "2026-12-06T04:15:41Z",
+   "segment_id": "20261206T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Convenience always hides a single point of failure, Rocky. Nova, did that shock actually change how people guard their coins, or was it mostly talk?",
+   "source_ids": [
+    "producer:omarchy-1796530500-1796530082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441967s"
+  },
+  {
+   "ts": "2026-12-06T04:15:51Z",
+   "segment_id": "20261206T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796530500-1796530082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441977s"
+  },
+  {
+   "ts": "2026-12-06T04:16:02Z",
+   "segment_id": "20261206T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Holding your own lockbox adds weight, Victor, yet perhaps that lesson stuck because losing access to someone else's desk leaves no easy appeal.",
+   "source_ids": [
+    "producer:omarchy-1796530500-1796530082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441988s"
+  },
+  {
+   "ts": "2026-12-06T04:16:12Z",
+   "segment_id": "20261206T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Easy check-in, hard lesson at pickup. A single shutter coming down taught a generation to check who holds the keys.",
+   "source_ids": [
+    "producer:omarchy-1796530500-1796530082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441998s"
   }
  ]
 }

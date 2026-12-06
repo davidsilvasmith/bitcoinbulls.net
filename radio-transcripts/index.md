@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T04:10:17Z.
+Last updated 2026-12-06T04:20:43Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 04:15Z — Beyond the Price
+
+- [04:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441936s) **Max:** Suppose you leave your luggage at a busy station depot, and one morning the shutter never lifts. Nova, which early bitcoin collapse turned that fear into history? _(sources: producer:omarchy-1796530500-1796530082, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [04:15:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441944s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796530500-1796530082, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [04:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441955s) **Rocky:** That baggage desk comparison hits close to home, Max. Maybe handing assets to one crowded counter felt easy until the doors locked, though no one knew what came next. _(sources: producer:omarchy-1796530500-1796530082, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [04:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441967s) **Victor:** Convenience always hides a single point of failure, Rocky. Nova, did that shock actually change how people guard their coins, or was it mostly talk? _(sources: producer:omarchy-1796530500-1796530082, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [04:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441977s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796530500-1796530082, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [04:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441988s) **Miles:** Holding your own lockbox adds weight, Victor, yet perhaps that lesson stuck because losing access to someone else's desk leaves no easy appeal. _(sources: producer:omarchy-1796530500-1796530082, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [04:16:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441998s) **Max:** Easy check-in, hard lesson at pickup. A single shutter coming down taught a generation to check who holds the keys. _(sources: producer:omarchy-1796530500-1796530082, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-06 04:00Z — Market Pulse
 
