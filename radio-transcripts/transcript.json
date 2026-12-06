@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T01:40:32Z",
+ "generated": "2026-12-06T01:50:17Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -46676,6 +46676,97 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432112s"
+  },
+  {
+   "ts": "2026-12-06T01:45:08Z",
+   "segment_id": "20261206T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If extra rowers climb aboard a boat, you would expect it to cross the lake faster, right? Nova, why does Bitcoin not just speed up forever when more mining power joins?",
+   "source_ids": [
+    "producer:omarchy-1796521500-1796519289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432934s"
+  },
+  {
+   "ts": "2026-12-06T01:45:17Z",
+   "segment_id": "20261206T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796521500-1796519289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432943s"
+  },
+  {
+   "ts": "2026-12-06T01:45:28Z",
+   "segment_id": "20261206T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Oh, I love that image, like trimming the sails every fortnight whenever the wind picks up or dies down. Maybe that automatic retuning keeps newcomers from blowing the schedule apart, though I am guessing.",
+   "source_ids": [
+    "producer:omarchy-1796521500-1796519289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432954s"
+  },
+  {
+   "ts": "2026-12-06T01:45:41Z",
+   "segment_id": "20261206T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Trimming sails only makes sense if you know what pace you are aiming for, Rocky. Nova, what target pace is that regular adjustment actually trying to hold?",
+   "source_ids": [
+    "producer:omarchy-1796521500-1796519289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432967s"
+  },
+  {
+   "ts": "2026-12-06T01:45:51Z",
+   "segment_id": "20261206T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796521500-1796519289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432977s"
+  },
+  {
+   "ts": "2026-12-06T01:46:02Z",
+   "segment_id": "20261206T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Notice she said average, Victor, so any single stretch can still run quick or slow. Perhaps the system cares less about perfection on one block than holding a steady rhythm across seasons.",
+   "source_ids": [
+    "producer:omarchy-1796521500-1796519289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432988s"
+  },
+  {
+   "ts": "2026-12-06T01:46:14Z",
+   "segment_id": "20261206T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "More wind or calm seas, the network trims its sails every couple of weeks. A steady heartbeat built out of shifting effort.",
+   "source_ids": [
+    "producer:omarchy-1796521500-1796519289",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=433000s"
   }
  ]
 }

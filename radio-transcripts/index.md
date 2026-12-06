@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T01:40:32Z.
+Last updated 2026-12-06T01:50:17Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 01:45Z — Bitcoin Lounge
+
+- [01:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432934s) **Max:** If extra rowers climb aboard a boat, you would expect it to cross the lake faster, right? Nova, why does Bitcoin not just speed up forever when more mining power joins? _(sources: producer:omarchy-1796521500-1796519289, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432943s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796521500-1796519289, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432954s) **Rocky:** Oh, I love that image, like trimming the sails every fortnight whenever the wind picks up or dies down. Maybe that automatic retuning keeps newcomers from blowing the schedule apart, though I am guessing. _(sources: producer:omarchy-1796521500-1796519289, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432967s) **Victor:** Trimming sails only makes sense if you know what pace you are aiming for, Rocky. Nova, what target pace is that regular adjustment actually trying to hold? _(sources: producer:omarchy-1796521500-1796519289, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432977s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796521500-1796519289, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432988s) **Miles:** Notice she said average, Victor, so any single stretch can still run quick or slow. Perhaps the system cares less about perfection on one block than holding a steady rhythm across seasons. _(sources: producer:omarchy-1796521500-1796519289, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:46:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=433000s) **Max:** More wind or calm seas, the network trims its sails every couple of weeks. A steady heartbeat built out of shifting effort. _(sources: producer:omarchy-1796521500-1796519289, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-06 01:30Z — Bull vs Bear
 
