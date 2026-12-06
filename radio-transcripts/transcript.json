@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T18:40:36Z",
+ "generated": "2026-12-06T18:50:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53098,6 +53098,84 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493314s"
+  },
+  {
+   "ts": "2026-12-06T18:45:10Z",
+   "segment_id": "20261206T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Suppose your town kept a giant bronze bell bolted in the middle of the square, and people traded ownership of it without ever unbolting a screw. Miles, would that still feel like real money to you?",
+   "source_ids": [
+    "producer:omarchy-1796582700-1796580499",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=494136s"
+  },
+  {
+   "ts": "2026-12-06T18:45:23Z",
+   "segment_id": "20261206T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It sounds strange until you think about what money actually settles, Rocky. Maybe what matters most is not what fits in your coat pocket, but what the whole village agrees belongs to you.",
+   "source_ids": [
+    "producer:omarchy-1796582700-1796580499",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=494149s"
+  },
+  {
+   "ts": "2026-12-06T18:45:35Z",
+   "segment_id": "20261206T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "There is a famous historical example of that idea, Miles. On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796582700-1796580499",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=494161s"
+  },
+  {
+   "ts": "2026-12-06T18:45:49Z",
+   "segment_id": "20261206T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Wait, if nobody can haul the disc away, checking who owns what would seem to depend on reliable witnesses. Perhaps a small community can keep track orally, while larger crowds might struggle without written records.",
+   "source_ids": [
+    "producer:omarchy-1796582700-1796580499",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=494175s"
+  },
+  {
+   "ts": "2026-12-06T18:46:03Z",
+   "segment_id": "20261206T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Shared memory really did carry the weight there, Victor. Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796582700-1796580499",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=494189s"
+  },
+  {
+   "ts": "2026-12-06T18:46:14Z",
+   "segment_id": "20261206T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "So a ledger might be older than paper or software itself. Whether carved in stone or tracked across a shared network, trust in who owns what could start with community consensus.",
+   "source_ids": [
+    "producer:omarchy-1796582700-1796580499",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=494200s"
   }
  ]
 }
