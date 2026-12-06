@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T19:20:13Z",
+ "generated": "2026-12-06T19:30:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53345,6 +53345,32 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496008s"
+  },
+  {
+   "ts": "2026-12-06T19:30:16Z",
+   "segment_id": "20261206T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Suppose a coastal town carves a fixed count of harbor mooring deeds into granite and forbids adding one more. Rocky, does that hard limit build confidence or box the town in?",
+   "source_ids": [
+    "producer:omarchy-1796585400-1796584097",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496842s"
+  },
+  {
+   "ts": "2026-12-06T19:30:31Z",
+   "segment_id": "20261206T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Carving it in stone makes the rules easy to trust, Victor. Maybe folks plan better when nobody can quietly print extra deeds during a busy season.",
+   "source_ids": [
+    "producer:omarchy-1796585400-1796584097",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496857s"
   }
  ]
 }
