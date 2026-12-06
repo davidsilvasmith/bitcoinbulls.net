@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T06:20:15Z",
+ "generated": "2026-12-06T06:31:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -48586,6 +48586,71 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=449425s"
+  },
+  {
+   "ts": "2026-12-06T06:30:13Z",
+   "segment_id": "20261206T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Imagine sealing a fresh front page inside the cornerstone of a brand new building so anyone digging later sees the exact day it opened. Nova, when was Bitcoin's first block mined?",
+   "source_ids": [
+    "producer:omarchy-1796538600-1796537299",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450039s"
+  },
+  {
+   "ts": "2026-12-06T06:30:23Z",
+   "segment_id": "20261206T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796538600-1796537299",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450049s"
+  },
+  {
+   "ts": "2026-12-06T06:30:34Z",
+   "segment_id": "20261206T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A quiet start in the dead of winter, yet there is a famous hidden note tucked right inside that opening block. Nova, what line did the creator leave behind?",
+   "source_ids": [
+    "producer:omarchy-1796538600-1796537299",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450060s"
+  },
+  {
+   "ts": "2026-12-06T06:30:43Z",
+   "segment_id": "20261206T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796538600-1796537299",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450069s"
+  },
+  {
+   "ts": "2026-12-06T06:30:53Z",
+   "segment_id": "20261206T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That feels like a bold editorial banner hung right over the front door, Victor! Maybe the creator wanted to contrast open software with rescued banks, though we can never know every motive.",
+   "source_ids": [
+    "producer:omarchy-1796538600-1796537299",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450079s"
   }
  ]
 }
