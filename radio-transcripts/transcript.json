@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T02:30:15Z",
+ "generated": "2026-12-06T02:40:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -46962,6 +46962,97 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435633s"
+  },
+  {
+   "ts": "2026-12-06T02:30:17Z",
+   "segment_id": "20261206T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796524200-1796522895",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435643s"
+  },
+  {
+   "ts": "2026-12-06T02:30:23Z",
+   "segment_id": "20261206T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A fresh start right in the middle of a winter storm, Nova. What did the note tucked inside that very first block actually say?",
+   "source_ids": [
+    "producer:omarchy-1796524200-1796522895",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435649s"
+  },
+  {
+   "ts": "2026-12-06T02:30:32Z",
+   "segment_id": "20261206T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796524200-1796522895",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435658s"
+  },
+  {
+   "ts": "2026-12-06T02:30:44Z",
+   "segment_id": "20261206T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "To me that sounds like someone taping a protest sign right onto the front gate, though I could be reading too much into it. Maybe the whole project was answering that headline.",
+   "source_ids": [
+    "producer:omarchy-1796524200-1796522895",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435670s"
+  },
+  {
+   "ts": "2026-12-06T02:30:58Z",
+   "segment_id": "20261206T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hold on, Rocky, it could just be practical proof that nobody premined the block earlier, like holding up today's newspaper in a snapshot. Perhaps both motives fit, and we cannot know which weighed more.",
+   "source_ids": [
+    "producer:omarchy-1796524200-1796522895",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435684s"
+  },
+  {
+   "ts": "2026-12-06T02:31:11Z",
+   "segment_id": "20261206T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "A calendar mark and a quiet jab can share the same line of ink, Victor. Maybe that single quote lingered precisely because listeners can read either lesson into it.",
+   "source_ids": [
+    "producer:omarchy-1796524200-1796522895",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435697s"
+  },
+  {
+   "ts": "2026-12-06T02:31:21Z",
+   "segment_id": "20261206T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "One newspaper line, two very different readings. Proof on the calendar or a banner on the door, depending on how you squint.",
+   "source_ids": [
+    "producer:omarchy-1796524200-1796522895",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435707s"
   }
  ]
 }

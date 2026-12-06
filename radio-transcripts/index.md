@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T02:30:15Z.
+Last updated 2026-12-06T02:40:54Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,13 @@ Last updated 2026-12-06T02:30:15Z.
 ## 2026-12-06 02:30Z — Bull vs Bear
 
 - [02:30:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435633s) **Max:** Why tuck a line from a morning paper inside a piece of software? Nova, when did Bitcoin's opening block actually appear? _(sources: producer:omarchy-1796524200-1796522895, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435643s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796524200-1796522895, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435649s) **Rocky:** A fresh start right in the middle of a winter storm, Nova. What did the note tucked inside that very first block actually say? _(sources: producer:omarchy-1796524200-1796522895, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435658s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796524200-1796522895, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435670s) **Rocky:** To me that sounds like someone taping a protest sign right onto the front gate, though I could be reading too much into it. Maybe the whole project was answering that headline. _(sources: producer:omarchy-1796524200-1796522895, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435684s) **Victor:** Hold on, Rocky, it could just be practical proof that nobody premined the block earlier, like holding up today's newspaper in a snapshot. Perhaps both motives fit, and we cannot know which weighed more. _(sources: producer:omarchy-1796524200-1796522895, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435697s) **Miles:** A calendar mark and a quiet jab can share the same line of ink, Victor. Maybe that single quote lingered precisely because listeners can read either lesson into it. _(sources: producer:omarchy-1796524200-1796522895, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [02:31:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435707s) **Max:** One newspaper line, two very different readings. Proof on the calendar or a banner on the door, depending on how you squint. _(sources: producer:omarchy-1796524200-1796522895, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-06 02:15Z — Beyond the Price
 
