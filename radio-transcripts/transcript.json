@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T04:51:04Z",
+ "generated": "2026-12-06T05:00:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -47974,6 +47974,94 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443881s"
+  },
+  {
+   "ts": "2026-12-06T04:58:47Z",
+   "segment_id": "20261206T045839Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty four thousand two hundred twenty seven dollars to forty three thousand nine hundred ninety eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796533118",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=444553s"
+  },
+  {
+   "ts": "2026-12-06T04:58:59Z",
+   "segment_id": "20261206T045839Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796533118",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=444565s"
+  },
+  {
+   "ts": "2026-12-06T04:59:02Z",
+   "segment_id": "20261206T045839Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796533118",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=444568s"
+  },
+  {
+   "ts": "2026-12-06T05:00:10Z",
+   "segment_id": "20261206T050000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Where does our live chart sit at this point in the hour? Rocky, give us the headline figure first.",
+   "source_ids": [
+    "producer:omarchy-1796533200-1796530082",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=444636s"
+  },
+  {
+   "ts": "2026-12-06T05:00:18Z",
+   "segment_id": "20261206T050000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "As of this moment, Bitcoin on our chart is trading at about forty four thousand one hundred seventy four dollars.",
+   "source_ids": [
+    "producer:omarchy-1796533200-1796530082",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=444644s"
+  },
+  {
+   "ts": "2026-12-06T05:00:25Z",
+   "segment_id": "20261206T050000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "And as of this moment, across the displayed window the rate is up zero point two two percent.",
+   "source_ids": [
+    "producer:omarchy-1796533200-1796530082",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=444651s"
+  },
+  {
+   "ts": "2026-12-06T05:00:32Z",
+   "segment_id": "20261206T050000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Clean and brief from the desk, Rocky and Victor. We will return to the live board later in the broadcast.",
+   "source_ids": [
+    "producer:omarchy-1796533200-1796530082",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=444658s"
   }
  ]
 }
