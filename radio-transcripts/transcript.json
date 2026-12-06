@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T04:00:30Z",
+ "generated": "2026-12-06T04:10:17Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -47616,6 +47616,19 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441046s"
+  },
+  {
+   "ts": "2026-12-06T04:00:29Z",
+   "segment_id": "20261206T040000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Two quick numbers from the live board, Rocky and Victor. We will check back in on the chart later on.",
+   "source_ids": [
+    "producer:omarchy-1796529600-1796526493",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=441055s"
   }
  ]
 }
