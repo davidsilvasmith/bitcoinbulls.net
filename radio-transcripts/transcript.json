@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T00:10:22Z",
+ "generated": "2026-12-06T00:20:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -46037,6 +46037,97 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=426763s"
+  },
+  {
+   "ts": "2026-12-06T00:15:09Z",
+   "segment_id": "20261206T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "When an old bridge gets stronger while traffic keeps rolling across it, do commuters ever notice the work? Nova, which quiet milestone came first in Bitcoin's upgrade history?",
+   "source_ids": [
+    "producer:omarchy-1796516100-1796515696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427535s"
+  },
+  {
+   "ts": "2026-12-06T00:15:19Z",
+   "segment_id": "20261206T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796516100-1796515696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427545s"
+  },
+  {
+   "ts": "2026-12-06T00:15:27Z",
+   "segment_id": "20261206T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "I picture a crew sliding extra beams underneath the deck without blocking a single lane. Maybe people remember drama more than smooth engineering, though I am only guessing.",
+   "source_ids": [
+    "producer:omarchy-1796516100-1796515696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427553s"
+  },
+  {
+   "ts": "2026-12-06T00:15:37Z",
+   "segment_id": "20261206T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Smoothness is easy to misread as stagnation, Rocky, when nothing breaks on the surface. Nova, how long did the network wait before the next major change arrived?",
+   "source_ids": [
+    "producer:omarchy-1796516100-1796515696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427563s"
+  },
+  {
+   "ts": "2026-12-06T00:15:48Z",
+   "segment_id": "20261206T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796516100-1796515696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427574s"
+  },
+  {
+   "ts": "2026-12-06T00:15:57Z",
+   "segment_id": "20261206T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "More than four years between those two dates suggests patience, Victor, rather than rushing new rules out the door. Perhaps lasting tools change slowly on purpose.",
+   "source_ids": [
+    "producer:omarchy-1796516100-1796515696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427583s"
+  },
+  {
+   "ts": "2026-12-06T00:16:09Z",
+   "segment_id": "20261206T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Quiet repairs rarely make noisy headlines, yet they hold up the road for years. Good reminder to watch the foundation as much as the traffic.",
+   "source_ids": [
+    "producer:omarchy-1796516100-1796515696",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427595s"
   }
  ]
 }
