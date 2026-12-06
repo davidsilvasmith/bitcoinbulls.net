@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T14:10:54Z.
+Last updated 2026-12-06T14:20:18Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 14:19Z — Event Call
+
+- [14:19:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=478207s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty six thousand one hundred forty five dollars to forty five thousand nine hundred six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796566772, observed:price_move)_
+- [14:19:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=478218s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796566772, observed:price_move)_
+- [14:19:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=478222s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796566772, observed:price_move)_
+
+## 2026-12-06 14:15Z — Beyond the Price
+
+- [14:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=477940s) **Miles:** Imagine a frontier town whose well has a mechanical gate that shrinks the bucket size after a set number of pulls. Why would a digital currency ever build a slowdown like that right into its rules? _(sources: producer:omarchy-1796566500-1796566086, evergreen.halving.1, evergreen.halving.2)_
+- [14:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=477955s) **Rocky:** Wait, Miles, shrinking the bucket just when everyone gets thirsty sounds like a tough sell at town hall! Nova, how fast does that supply gate actually click down in Bitcoin? _(sources: producer:omarchy-1796566500-1796566086, evergreen.halving.1, evergreen.halving.2)_
+- [14:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=477965s) **Nova:** Every two hundred ten thousand blocks, or roughly every four years, the reward for mining a block gets cut in half. _(sources: producer:omarchy-1796566500-1796566086, evergreen.halving.1, evergreen.halving.2)_
+- [14:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=477979s) **Victor:** Hold on, Rocky, maybe shrinking the payout is the whole point. If new supply drops on a fixed schedule instead of surging when demand rises, perhaps scarcity becomes predictable rather than arbitrary. _(sources: producer:omarchy-1796566500-1796566086, evergreen.halving.1, evergreen.halving.2)_
+- [14:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=477993s) **Rocky:** Fair enough, Victor, predictable scarcity beats a surprise flood, though I still wonder how tiny the reward has already gotten. Nova, where did that payout start, and where does it sit today? _(sources: producer:omarchy-1796566500-1796566086, evergreen.halving.1, evergreen.halving.2)_
+- [14:16:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=478005s) **Nova:** That mining reward began at fifty bitcoin, and in April of two thousand twenty four it was cut to three point one two five bitcoin. _(sources: producer:omarchy-1796566500-1796566086, evergreen.halving.1, evergreen.halving.2)_
+- [14:16:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=478016s) **Max:** From fifty down to three point one two five leaves a lot less fresh issuance per block, though miners still face real costs. Whether rising fees or shifting demand balance that drop over time remains an open question. _(sources: producer:omarchy-1796566500-1796566086, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-06 14:01Z — Event Call
 
