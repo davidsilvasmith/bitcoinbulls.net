@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T10:20:32Z",
+ "generated": "2026-12-06T10:30:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -50340,6 +50340,19 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=463593s"
+  },
+  {
+   "ts": "2026-12-06T10:30:12Z",
+   "segment_id": "20261206T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Suppose a crew stamps a morning newsstand banner right onto the very first rail tie of a new line. Nova, what sits inside Bitcoin's opening block?",
+   "source_ids": [
+    "producer:omarchy-1796553000-1796551695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464438s"
   }
  ]
 }
