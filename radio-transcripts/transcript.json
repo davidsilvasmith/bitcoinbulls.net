@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T17:50:52Z",
+ "generated": "2026-12-06T18:00:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52818,6 +52818,58 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=490545s"
+  },
+  {
+   "ts": "2026-12-06T18:00:11Z",
+   "segment_id": "20261206T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Ready for a quick glance at the board, Rocky? Where do things sit on our chart right now?",
+   "source_ids": [
+    "producer:omarchy-1796580000-1796576884",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=491437s"
+  },
+  {
+   "ts": "2026-12-06T18:00:25Z",
+   "segment_id": "20261206T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Sure thing, Max, here is the live read. As of this moment, Bitcoin on our chart is trading at about forty six thousand seven hundred fifty four dollars.",
+   "source_ids": [
+    "producer:omarchy-1796580000-1796576884",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=491451s"
+  },
+  {
+   "ts": "2026-12-06T18:00:37Z",
+   "segment_id": "20261206T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "And here is the window move beside that quote. As of this moment, the rate is up zero point six four percent across the displayed window.",
+   "source_ids": [
+    "producer:omarchy-1796580000-1796576884",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=491463s"
+  },
+  {
+   "ts": "2026-12-06T18:00:46Z",
+   "segment_id": "20261206T180000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Clean snapshot, thank you both. Keep it right here as the program rolls on.",
+   "source_ids": [
+    "producer:omarchy-1796580000-1796576884",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=491472s"
   }
  ]
 }
