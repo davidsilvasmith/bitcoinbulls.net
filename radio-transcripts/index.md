@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T07:40:21Z.
+Last updated 2026-12-06T07:50:23Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 07:49Z — Event Call
+
+- [07:49:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454808s) **Miles:** The price just reached the top of the chart window at forty three thousand nine hundred seventy four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796543376, observed:window_high)_
+- [07:49:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454814s) **Rocky:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796543376, observed:window_high)_
+- [07:49:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454817s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796543376, observed:window_high)_
+
+## 2026-12-06 07:45Z — Bitcoin Lounge
+
+- [07:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454536s) **Max:** A brand new telegraph wire means nothing until someone sits at the far end and hears a tap back. Nova, who answered Bitcoin's very first test transfer? _(sources: producer:omarchy-1796543100-1796540883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454544s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796543100-1796540883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454552s) **Rocky:** What a moment, Nova! Maybe that first handshake proved two separate machines could actually agree on a payment without a bank clerk in the middle. _(sources: producer:omarchy-1796543100-1796540883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454562s) **Victor:** A handshake between two pioneers is a nice story, Rocky, yet anyone can tell a tall tale later. Nova, can anyone still verify where that transfer landed? _(sources: producer:omarchy-1796543100-1796540883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454571s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796543100-1796540883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454581s) **Miles:** Leaving that early test etched right into the ledger feels humble and lasting at once. Perhaps early builders never guessed how closely strangers would study that block later. _(sources: producer:omarchy-1796543100-1796540883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [07:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=454592s) **Max:** One quiet signal down a brand new wire, still sitting in the logbook years later. Sometimes the simplest test writes the longest chapter. _(sources: producer:omarchy-1796543100-1796540883, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-06 07:32Z — Event Call
 
