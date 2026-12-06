@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T16:00:21Z.
+Last updated 2026-12-06T16:10:36Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,10 @@ Last updated 2026-12-06T16:00:21Z.
 ## 2026-12-06 16:00Z — Market Pulse
 
 - [16:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484234s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796572799)_
+- [16:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484259s) **Max:** Bitcoin on our chart is trading at forty six thousand three hundred eighty four dollars. Over the past sixty minutes the range is forty five thousand nine hundred forty one dollars to forty six thousand nine hundred thirty two dollars, and we're up zero point nine one percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796572799)_
+- [16:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484276s) **Rocky:** Let me add some color. Compared with our last quarter hour, when it was at forty six thousand seven hundred fifty one dollars, it's down zero point seven eight percent. Buy side is fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796572799)_
+- [16:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484289s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796572799)_
+- [16:01:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484298s) **Max:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796572799)_
 
 ## 2026-12-06 15:48Z — Event Call
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T16:00:21Z",
+ "generated": "2026-12-06T16:10:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52318,6 +52318,50 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796572799"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484234s"
+  },
+  {
+   "ts": "2026-12-06T16:00:33Z",
+   "segment_id": "20261206T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin on our chart is trading at forty six thousand three hundred eighty four dollars. Over the past sixty minutes the range is forty five thousand nine hundred forty one dollars to forty six thousand nine hundred thirty two dollars, and we're up zero point nine one percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796572799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484259s"
+  },
+  {
+   "ts": "2026-12-06T16:00:50Z",
+   "segment_id": "20261206T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Let me add some color. Compared with our last quarter hour, when it was at forty six thousand seven hundred fifty one dollars, it's down zero point seven eight percent. Buy side is fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796572799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484276s"
+  },
+  {
+   "ts": "2026-12-06T16:01:03Z",
+   "segment_id": "20261206T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796572799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484289s"
+  },
+  {
+   "ts": "2026-12-06T16:01:12Z",
+   "segment_id": "20261206T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Stay with us.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796572799"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484298s"
   }
  ]
 }
