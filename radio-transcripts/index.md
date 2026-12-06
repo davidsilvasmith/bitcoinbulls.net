@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T06:31:08Z.
+Last updated 2026-12-06T06:40:47Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 06:40Z — Event Call
+
+- [06:40:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450659s) **Miles:** The price just touched the bottom of the chart window at forty three thousand seven hundred eighty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796539227, observed:window_low)_
+- [06:40:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450666s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796539227, observed:window_low)_
+- [06:40:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450670s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796539227, observed:window_low)_
 
 ## 2026-12-06 06:30Z — Bull vs Bear
 
@@ -23,6 +29,9 @@ Last updated 2026-12-06T06:31:08Z.
 - [06:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450060s) **Rocky:** A quiet start in the dead of winter, yet there is a famous hidden note tucked right inside that opening block. Nova, what line did the creator leave behind? _(sources: producer:omarchy-1796538600-1796537299, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [06:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450069s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796538600-1796537299, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [06:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450079s) **Rocky:** That feels like a bold editorial banner hung right over the front door, Victor! Maybe the creator wanted to contrast open software with rescued banks, though we can never know every motive. _(sources: producer:omarchy-1796538600-1796537299, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450097s) **Victor:** Or maybe it was mostly a practical calendar check, Rocky. A daily newspaper headline makes it harder to claim the block was mined earlier, even if the choice of story also carried a sharp edge. _(sources: producer:omarchy-1796538600-1796537299, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:31:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450110s) **Miles:** Both readings can sit side by side without canceling each other out. Perhaps a cornerstone works best when it marks the hour on the clock and the mood on the street at once. _(sources: producer:omarchy-1796538600-1796537299, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:31:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450122s) **Max:** One headline, sealed forever in the foundation, still sparks debate at the table. Time stamp or manifesto, everyone reads that cornerstone their own way. _(sources: producer:omarchy-1796538600-1796537299, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-06 06:19Z — Event Call
 

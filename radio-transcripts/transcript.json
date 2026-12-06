@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T06:31:08Z",
+ "generated": "2026-12-06T06:40:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -48651,6 +48651,81 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450079s"
+  },
+  {
+   "ts": "2026-12-06T06:31:11Z",
+   "segment_id": "20261206T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Or maybe it was mostly a practical calendar check, Rocky. A daily newspaper headline makes it harder to claim the block was mined earlier, even if the choice of story also carried a sharp edge.",
+   "source_ids": [
+    "producer:omarchy-1796538600-1796537299",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450097s"
+  },
+  {
+   "ts": "2026-12-06T06:31:24Z",
+   "segment_id": "20261206T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Both readings can sit side by side without canceling each other out. Perhaps a cornerstone works best when it marks the hour on the clock and the mood on the street at once.",
+   "source_ids": [
+    "producer:omarchy-1796538600-1796537299",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450110s"
+  },
+  {
+   "ts": "2026-12-06T06:31:36Z",
+   "segment_id": "20261206T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "One headline, sealed forever in the foundation, still sparks debate at the table. Time stamp or manifesto, everyone reads that cornerstone their own way.",
+   "source_ids": [
+    "producer:omarchy-1796538600-1796537299",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450122s"
+  },
+  {
+   "ts": "2026-12-06T06:40:33Z",
+   "segment_id": "20261206T064027Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at forty three thousand seven hundred eighty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796539227",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450659s"
+  },
+  {
+   "ts": "2026-12-06T06:40:40Z",
+   "segment_id": "20261206T064027Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796539227",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450666s"
+  },
+  {
+   "ts": "2026-12-06T06:40:44Z",
+   "segment_id": "20261206T064027Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796539227",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450670s"
   }
  ]
 }
