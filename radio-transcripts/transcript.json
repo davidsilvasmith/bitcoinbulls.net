@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T19:40:58Z",
+ "generated": "2026-12-06T19:50:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53423,6 +53423,144 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496898s"
+  },
+  {
+   "ts": "2026-12-06T19:45:01Z",
+   "segment_id": "20261206T194457Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty six thousand two hundred sixty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796586297",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497727s"
+  },
+  {
+   "ts": "2026-12-06T19:45:09Z",
+   "segment_id": "20261206T194457Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796586297",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497735s"
+  },
+  {
+   "ts": "2026-12-06T19:45:12Z",
+   "segment_id": "20261206T194457Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796586297",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497738s"
+  },
+  {
+   "ts": "2026-12-06T19:45:21Z",
+   "segment_id": "20261206T194514Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Picture a rowing crew trying to cross the finish line every ten minutes, even as extra rowers hop aboard or headwinds slow them down. Miles, how do you keep that pace steady?",
+   "source_ids": [
+    "producer:omarchy-1796586300-1796584097",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497747s"
+  },
+  {
+   "ts": "2026-12-06T19:45:34Z",
+   "segment_id": "20261206T194514Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Without someone adjusting the stroke, Rocky, a stronger crew would sprint ahead and arrive early. Maybe the boat itself would have to feel heavier when more oars hit the water.",
+   "source_ids": [
+    "producer:omarchy-1796586300-1796584097",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497760s"
+  },
+  {
+   "ts": "2026-12-06T19:45:46Z",
+   "segment_id": "20261206T194514Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That is close to how the network calibrates itself, Miles. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796586300-1796584097",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497772s"
+  },
+  {
+   "ts": "2026-12-06T19:46:00Z",
+   "segment_id": "20261206T194514Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Checking the clock every couple of weeks sounds orderly, though sudden storms in between could still make individual rounds feel bumpy. Perhaps averages matter more than any single sprint.",
+   "source_ids": [
+    "producer:omarchy-1796586300-1796584097",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497786s"
+  },
+  {
+   "ts": "2026-12-06T19:46:12Z",
+   "segment_id": "20261206T194514Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Exactly, it smooths out the rhythm over time. The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796586300-1796584097",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497798s"
+  },
+  {
+   "ts": "2026-12-06T19:46:21Z",
+   "segment_id": "20261206T194514Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "So extra horsepower does not speed up the calendar for long. Instead, the puzzle appears to tighten or loosen so the network keeps marching to the same beat.",
+   "source_ids": [
+    "producer:omarchy-1796586300-1796584097",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497807s"
+  },
+  {
+   "ts": "2026-12-06T19:50:29Z",
+   "segment_id": "20261206T195024Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty six thousand four hundred forty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796586624",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=498055s"
+  },
+  {
+   "ts": "2026-12-06T19:50:35Z",
+   "segment_id": "20261206T195024Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796586624",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=498061s"
   }
  ]
 }

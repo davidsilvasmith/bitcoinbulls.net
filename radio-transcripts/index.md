@@ -8,13 +8,33 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T19:40:58Z.
+Last updated 2026-12-06T19:50:43Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 19:50Z — Event Call
+
+- [19:50:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=498055s) **Max:** The price just reached the top of the chart window at forty six thousand four hundred forty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796586624, observed:window_high)_
+- [19:50:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=498061s) **Rocky:** Buys are fifty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796586624, observed:window_high)_
+
+## 2026-12-06 19:45Z — Bitcoin Lounge
+
+- [19:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497747s) **Rocky:** Picture a rowing crew trying to cross the finish line every ten minutes, even as extra rowers hop aboard or headwinds slow them down. Miles, how do you keep that pace steady? _(sources: producer:omarchy-1796586300-1796584097, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497760s) **Miles:** Without someone adjusting the stroke, Rocky, a stronger crew would sprint ahead and arrive early. Maybe the boat itself would have to feel heavier when more oars hit the water. _(sources: producer:omarchy-1796586300-1796584097, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497772s) **Nova:** That is close to how the network calibrates itself, Miles. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796586300-1796584097, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497786s) **Victor:** Checking the clock every couple of weeks sounds orderly, though sudden storms in between could still make individual rounds feel bumpy. Perhaps averages matter more than any single sprint. _(sources: producer:omarchy-1796586300-1796584097, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497798s) **Nova:** Exactly, it smooths out the rhythm over time. The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796586300-1796584097, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:46:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497807s) **Max:** So extra horsepower does not speed up the calendar for long. Instead, the puzzle appears to tighten or loosen so the network keeps marching to the same beat. _(sources: producer:omarchy-1796586300-1796584097, evergreen.difficulty.1, evergreen.difficulty.2)_
+
+## 2026-12-06 19:45Z — Event Call
+
+- [19:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497727s) **Max:** The price just reached the top of the chart window at forty six thousand two hundred sixty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796586297, observed:window_high)_
+- [19:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497735s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796586297, observed:window_high)_
+- [19:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=497738s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796586297, observed:window_high)_
 
 ## 2026-12-06 19:30Z — Bull vs Bear
 
