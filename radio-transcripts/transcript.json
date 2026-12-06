@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T07:30:23Z",
+ "generated": "2026-12-06T07:40:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -49048,6 +49048,120 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453636s"
+  },
+  {
+   "ts": "2026-12-06T07:30:23Z",
+   "segment_id": "20261206T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796542200-1796540883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453649s"
+  },
+  {
+   "ts": "2026-12-06T07:30:32Z",
+   "segment_id": "20261206T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Paying that much for two boxes of dough and cheese sounds wild in hindsight, though at the time those coins may have felt closer to spare arcade tickets.",
+   "source_ids": [
+    "producer:omarchy-1796542200-1796540883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453658s"
+  },
+  {
+   "ts": "2026-12-06T07:30:42Z",
+   "segment_id": "20261206T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, Victor, why did that single takeout order stick in everyone's memory for so long, Nova? Was it really the first real-world swap?",
+   "source_ids": [
+    "producer:omarchy-1796542200-1796540883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453668s"
+  },
+  {
+   "ts": "2026-12-06T07:30:50Z",
+   "segment_id": "20261206T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796542200-1796540883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453676s"
+  },
+  {
+   "ts": "2026-12-06T07:31:01Z",
+   "segment_id": "20261206T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Perhaps every new tool needs one ordinary moment to prove it works outside a lab. A warm meal on a kitchen table probably made abstract code feel real for a moment.",
+   "source_ids": [
+    "producer:omarchy-1796542200-1796540883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453687s"
+  },
+  {
+   "ts": "2026-12-06T07:31:13Z",
+   "segment_id": "20261206T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Expensive in hindsight, unforgettable in folklore. Two slices turned a quiet experiment into a calendar milestone.",
+   "source_ids": [
+    "producer:omarchy-1796542200-1796540883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453699s"
+  },
+  {
+   "ts": "2026-12-06T07:32:18Z",
+   "segment_id": "20261206T073207Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty three thousand six hundred thirteen dollars to forty three thousand eight hundred thirty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796542327",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453764s"
+  },
+  {
+   "ts": "2026-12-06T07:32:31Z",
+   "segment_id": "20261206T073207Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796542327",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453777s"
+  },
+  {
+   "ts": "2026-12-06T07:32:34Z",
+   "segment_id": "20261206T073207Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796542327",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453780s"
   }
  ]
 }

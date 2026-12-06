@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T07:30:23Z.
+Last updated 2026-12-06T07:40:21Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,21 @@ Last updated 2026-12-06T07:30:23Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-06 07:32Z — Event Call
+
+- [07:32:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453764s) **Miles:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty three thousand six hundred thirteen dollars to forty three thousand eight hundred thirty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796542327, observed:price_move)_
+- [07:32:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453777s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796542327, observed:price_move)_
+- [07:32:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453780s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796542327, observed:price_move)_
+
 ## 2026-12-06 07:30Z — Bull vs Bear
 
 - [07:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453636s) **Max:** Before software tokens ever buy groceries, somebody has to test whether they can even buy lunch. Nova, who placed that famous early order? _(sources: producer:omarchy-1796542200-1796540883, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453649s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796542200-1796540883, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453658s) **Victor:** Paying that much for two boxes of dough and cheese sounds wild in hindsight, though at the time those coins may have felt closer to spare arcade tickets. _(sources: producer:omarchy-1796542200-1796540883, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453668s) **Rocky:** Wait, Victor, why did that single takeout order stick in everyone's memory for so long, Nova? Was it really the first real-world swap? _(sources: producer:omarchy-1796542200-1796540883, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453676s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796542200-1796540883, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453687s) **Miles:** Perhaps every new tool needs one ordinary moment to prove it works outside a lab. A warm meal on a kitchen table probably made abstract code feel real for a moment. _(sources: producer:omarchy-1796542200-1796540883, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:31:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453699s) **Max:** Expensive in hindsight, unforgettable in folklore. Two slices turned a quiet experiment into a calendar milestone. _(sources: producer:omarchy-1796542200-1796540883, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-06 07:15Z — Beyond the Price
 
