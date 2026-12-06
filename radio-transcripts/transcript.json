@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T11:50:11Z",
+ "generated": "2026-12-06T12:00:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -50841,6 +50841,55 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=468995s"
+  },
+  {
+   "ts": "2026-12-06T11:55:59Z",
+   "segment_id": "20261206T115551Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty five thousand two hundred forty four dollars to forty five thousand twelve dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796558150",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=469585s"
+  },
+  {
+   "ts": "2026-12-06T11:56:09Z",
+   "segment_id": "20261206T115551Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796558150",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=469595s"
+  },
+  {
+   "ts": "2026-12-06T11:56:13Z",
+   "segment_id": "20261206T115551Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796558150",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=469599s"
+  },
+  {
+   "ts": "2026-12-06T12:00:07Z",
+   "segment_id": "20261206T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Time for a quick glance at the board. Rocky, where does the price sit right now?",
+   "source_ids": [
+    "producer:omarchy-1796558400-1796555295",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=469833s"
   }
  ]
 }
