@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T16:40:26Z",
+ "generated": "2026-12-06T16:50:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52489,6 +52489,120 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486140s"
+  },
+  {
+   "ts": "2026-12-06T16:40:30Z",
+   "segment_id": "20261206T164015Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty six thousand eight hundred sixty four dollars to forty six thousand six hundred twenty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796575215",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486656s"
+  },
+  {
+   "ts": "2026-12-06T16:40:42Z",
+   "segment_id": "20261206T164015Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796575215",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486668s"
+  },
+  {
+   "ts": "2026-12-06T16:40:46Z",
+   "segment_id": "20261206T164015Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796575215",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486672s"
+  },
+  {
+   "ts": "2026-12-06T16:45:18Z",
+   "segment_id": "20261206T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What follows is fiction, so imagine our team inside a quiet clocktower workshop watching artisans swap worn brass gears while the pendulum keeps swinging. How could a live network change its own rules without halting?",
+   "source_ids": [
+    "producer:omarchy-1796575500-1796573290",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486944s"
+  },
+  {
+   "ts": "2026-12-06T16:45:33Z",
+   "segment_id": "20261206T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In this imaginary tower, Miles, I would probably drop a tiny spring into the floorboards right before noon! Nova, what milestone first arrived on Bitcoin's real timeline?",
+   "source_ids": [
+    "producer:omarchy-1796575500-1796573290",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486959s"
+  },
+  {
+   "ts": "2026-12-06T16:45:47Z",
+   "segment_id": "20261206T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Looking at the real timeline behind our little workshop scene, Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796575500-1796573290",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486973s"
+  },
+  {
+   "ts": "2026-12-06T16:46:01Z",
+   "segment_id": "20261206T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In our story, swapping gears mid tick sounds risky, and real software upgrades probably carry similar caution. Maybe that slow pacing suggests why changes arrive years apart instead of every season.",
+   "source_ids": [
+    "producer:omarchy-1796575500-1796573290",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486987s"
+  },
+  {
+   "ts": "2026-12-06T16:46:18Z",
+   "segment_id": "20261206T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Years apart is right, Victor, and another major shift followed later. The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796575500-1796573290",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=487004s"
+  },
+  {
+   "ts": "2026-12-06T16:46:28Z",
+   "segment_id": "20261206T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "So back in our imagined belfry, the lesson may be patience over speed. Quietly refining how spending rules fit together could matter more over time than flashy daily tweaks.",
+   "source_ids": [
+    "producer:omarchy-1796575500-1796573290",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=487014s"
   }
  ]
 }

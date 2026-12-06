@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T16:40:26Z.
+Last updated 2026-12-06T16:50:42Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 16:45Z — Bitcoin Lounge
+
+- [16:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486944s) **Miles:** What follows is fiction, so imagine our team inside a quiet clocktower workshop watching artisans swap worn brass gears while the pendulum keeps swinging. How could a live network change its own rules without halting? _(sources: producer:omarchy-1796575500-1796573290, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486959s) **Rocky:** In this imaginary tower, Miles, I would probably drop a tiny spring into the floorboards right before noon! Nova, what milestone first arrived on Bitcoin's real timeline? _(sources: producer:omarchy-1796575500-1796573290, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486973s) **Nova:** Looking at the real timeline behind our little workshop scene, Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796575500-1796573290, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486987s) **Victor:** In our story, swapping gears mid tick sounds risky, and real software upgrades probably carry similar caution. Maybe that slow pacing suggests why changes arrive years apart instead of every season. _(sources: producer:omarchy-1796575500-1796573290, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=487004s) **Nova:** Years apart is right, Victor, and another major shift followed later. The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796575500-1796573290, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [16:46:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=487014s) **Max:** So back in our imagined belfry, the lesson may be patience over speed. Quietly refining how spending rules fit together could matter more over time than flashy daily tweaks. _(sources: producer:omarchy-1796575500-1796573290, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+
+## 2026-12-06 16:40Z — Event Call
+
+- [16:40:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486656s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty six thousand eight hundred sixty four dollars to forty six thousand six hundred twenty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796575215, observed:price_move)_
+- [16:40:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486668s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796575215, observed:price_move)_
+- [16:40:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486672s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796575215, observed:price_move)_
 
 ## 2026-12-06 16:30Z — Bull vs Bear
 
