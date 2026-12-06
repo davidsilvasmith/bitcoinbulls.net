@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T18:21:11Z",
+ "generated": "2026-12-06T18:31:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53020,6 +53020,58 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492548s"
+  },
+  {
+   "ts": "2026-12-06T18:30:17Z",
+   "segment_id": "20261206T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Picture a crowded commuter platform where only a limited number of trunks fit into the next train car. Rocky, should the conductor load bags strictly by who arrived first, or by who offers the most for space?",
+   "source_ids": [
+    "producer:omarchy-1796581800-1796580499",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493243s"
+  },
+  {
+   "ts": "2026-12-06T18:30:34Z",
+   "segment_id": "20261206T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A straight line feels polite at first, Victor, until someone has an urgent delivery that cannot wait. Perhaps letting folks bid for space helps the tightest errands clear the platform sooner.",
+   "source_ids": [
+    "producer:omarchy-1796581800-1796580499",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493260s"
+  },
+  {
+   "ts": "2026-12-06T18:30:46Z",
+   "segment_id": "20261206T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin handles that bottleneck with a staging area, you two. Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796581800-1796580499",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493272s"
+  },
+  {
+   "ts": "2026-12-06T18:31:01Z",
+   "segment_id": "20261206T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That waiting area sounds calm on paper, yet a sudden rush might leave smaller travelers watching several trains pull away. Maybe patience becomes part of the cost when seats are scarce.",
+   "source_ids": [
+    "producer:omarchy-1796581800-1796580499",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493287s"
   }
  ]
 }
