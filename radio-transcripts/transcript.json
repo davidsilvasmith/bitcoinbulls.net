@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T21:40:30Z",
+ "generated": "2026-12-06T21:50:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -54058,6 +54058,84 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504089s"
+  },
+  {
+   "ts": "2026-12-06T21:45:09Z",
+   "segment_id": "20261206T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Here is a trivia puzzle for the lounge. If you only want a foot of ribbon for a gift box, you do not buy the entire factory spool, so how tiny can a slice of bitcoin get?",
+   "source_ids": [
+    "producer:omarchy-1796593500-1796591287",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504935s"
+  },
+  {
+   "ts": "2026-12-06T21:45:21Z",
+   "segment_id": "20261206T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "People often fixate on whole numbers, Rocky, which can make any asset look out of reach. In practice, dividing a unit down to tiny fractions probably changes how folks approach it.",
+   "source_ids": [
+    "producer:omarchy-1796593500-1796591287",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504947s"
+  },
+  {
+   "ts": "2026-12-06T21:45:32Z",
+   "segment_id": "20261206T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The smallest slice is surprisingly fine, Victor. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796593500-1796591287",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504958s"
+  },
+  {
+   "ts": "2026-12-06T21:45:41Z",
+   "segment_id": "20261206T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "One hundred millionth is a gentle reminder that small steps count, Nova. Do we know where that distinctive little name came from?",
+   "source_ids": [
+    "producer:omarchy-1796593500-1796591287",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504967s"
+  },
+  {
+   "ts": "2026-12-06T21:45:49Z",
+   "segment_id": "20261206T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "We do, Miles, at least on the naming side. The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796593500-1796591287",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504975s"
+  },
+  {
+   "ts": "2026-12-06T21:45:56Z",
+   "segment_id": "20261206T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That wraps up the trivia round nicely. You do not need a whole spool when a single inch still fits the box.",
+   "source_ids": [
+    "producer:omarchy-1796593500-1796591287",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504982s"
   }
  ]
 }

@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T21:40:30Z.
+Last updated 2026-12-06T21:50:50Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 21:45Z — Bitcoin Lounge
+
+- [21:45:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504935s) **Rocky:** Here is a trivia puzzle for the lounge. If you only want a foot of ribbon for a gift box, you do not buy the entire factory spool, so how tiny can a slice of bitcoin get? _(sources: producer:omarchy-1796593500-1796591287, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504947s) **Victor:** People often fixate on whole numbers, Rocky, which can make any asset look out of reach. In practice, dividing a unit down to tiny fractions probably changes how folks approach it. _(sources: producer:omarchy-1796593500-1796591287, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504958s) **Nova:** The smallest slice is surprisingly fine, Victor. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796593500-1796591287, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504967s) **Miles:** One hundred millionth is a gentle reminder that small steps count, Nova. Do we know where that distinctive little name came from? _(sources: producer:omarchy-1796593500-1796591287, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504975s) **Nova:** We do, Miles, at least on the naming side. The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796593500-1796591287, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [21:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504982s) **Max:** That wraps up the trivia round nicely. You do not need a whole spool when a single inch still fits the box. _(sources: producer:omarchy-1796593500-1796591287, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-06 21:30Z — Bull vs Bear
 
