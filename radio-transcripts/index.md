@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T00:20:23Z.
+Last updated 2026-12-06T00:30:29Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 00:30Z — Bull vs Bear
+
+- [00:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428436s) **Max:** If a stranger mailed a short technical blueprint to a small hobbyist club, would you bet it could outlast whole institutions? Nova, when did Bitcoin's founding document appear? _(sources: producer:omarchy-1796517000-1796515696, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428445s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796517000-1796515696, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
+## 2026-12-06 00:28Z — Event Call
+
+- [00:28:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428350s) **Max:** Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty three thousand one hundred twenty four dollars to forty three thousand three hundred forty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796516917, observed:price_move)_
+- [00:28:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428361s) **Rocky:** Buys are fifty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796516917, observed:price_move)_
+- [00:28:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428364s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796516917, observed:price_move)_
+
+## 2026-12-06 00:22Z — Event Call
+
+- [00:22:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427979s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty three thousand two hundred eighty seven dollars to forty three thousand seventy dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796516544, observed:price_move)_
+- [00:22:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427989s) **Victor:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796516544, observed:price_move)_
 
 ## 2026-12-06 00:15Z — Beyond the Price
 

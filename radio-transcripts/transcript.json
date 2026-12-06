@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T00:20:23Z",
+ "generated": "2026-12-06T00:30:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -46128,6 +46128,92 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427595s"
+  },
+  {
+   "ts": "2026-12-06T00:22:33Z",
+   "segment_id": "20261206T002224Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty three thousand two hundred eighty seven dollars to forty three thousand seventy dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796516544",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427979s"
+  },
+  {
+   "ts": "2026-12-06T00:22:43Z",
+   "segment_id": "20261206T002224Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796516544",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=427989s"
+  },
+  {
+   "ts": "2026-12-06T00:28:44Z",
+   "segment_id": "20261206T002837Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty three thousand one hundred twenty four dollars to forty three thousand three hundred forty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796516917",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428350s"
+  },
+  {
+   "ts": "2026-12-06T00:28:55Z",
+   "segment_id": "20261206T002837Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796516917",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428361s"
+  },
+  {
+   "ts": "2026-12-06T00:28:58Z",
+   "segment_id": "20261206T002837Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796516917",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428364s"
+  },
+  {
+   "ts": "2026-12-06T00:30:10Z",
+   "segment_id": "20261206T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a stranger mailed a short technical blueprint to a small hobbyist club, would you bet it could outlast whole institutions? Nova, when did Bitcoin's founding document appear?",
+   "source_ids": [
+    "producer:omarchy-1796517000-1796515696",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428436s"
+  },
+  {
+   "ts": "2026-12-06T00:30:19Z",
+   "segment_id": "20261206T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796517000-1796515696",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=428445s"
   }
  ]
 }
