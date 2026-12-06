@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T03:40:41Z",
+ "generated": "2026-12-06T03:51:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -47486,6 +47486,97 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=439295s"
+  },
+  {
+   "ts": "2026-12-06T03:45:12Z",
+   "segment_id": "20261206T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "When a brand new payment network first switches on, who do you even test it with when almost nobody else is there? Nova, who received the very first transfer?",
+   "source_ids": [
+    "producer:omarchy-1796528700-1796526493",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=440138s"
+  },
+  {
+   "ts": "2026-12-06T03:45:22Z",
+   "segment_id": "20261206T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796528700-1796526493",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=440148s"
+  },
+  {
+   "ts": "2026-12-06T03:45:34Z",
+   "segment_id": "20261206T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It almost feels like mailing a postcard to the only other mailbox on the street, Nova. Maybe that quiet test mattered more than any grand launch.",
+   "source_ids": [
+    "producer:omarchy-1796528700-1796526493",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=440160s"
+  },
+  {
+   "ts": "2026-12-06T03:45:46Z",
+   "segment_id": "20261206T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A small sanity check between two cryptographers makes sense, Miles. Nova, can anyone still point to where that transfer lives in the ledger?",
+   "source_ids": [
+    "producer:omarchy-1796528700-1796526493",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=440172s"
+  },
+  {
+   "ts": "2026-12-06T03:45:55Z",
+   "segment_id": "20261206T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796528700-1796526493",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=440181s"
+  },
+  {
+   "ts": "2026-12-06T03:46:06Z",
+   "segment_id": "20261206T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Still sitting right there in public view after all these years, Victor. I guess even a quiet test run can turn into a lasting chapter when the ledger never forgets.",
+   "source_ids": [
+    "producer:omarchy-1796528700-1796526493",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=440192s"
+  },
+  {
+   "ts": "2026-12-06T03:46:17Z",
+   "segment_id": "20261206T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Two mailboxes on an open road, and a record that stayed put. Every sprawling network starts with one small hello.",
+   "source_ids": [
+    "producer:omarchy-1796528700-1796526493",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=440203s"
   }
  ]
 }
