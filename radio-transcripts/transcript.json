@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T01:10:32Z",
+ "generated": "2026-12-06T01:20:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -46494,6 +46494,97 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=430593s"
+  },
+  {
+   "ts": "2026-12-06T01:15:10Z",
+   "segment_id": "20261206T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Picture a busy ferry dock where passengers wait on the pier while every boat carries only so much cargo. Nova, where do bitcoin transfers wait before they get onto the ledger?",
+   "source_ids": [
+    "producer:omarchy-1796519700-1796519289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431136s"
+  },
+  {
+   "ts": "2026-12-06T01:15:19Z",
+   "segment_id": "20261206T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796519700-1796519289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431145s"
+  },
+  {
+   "ts": "2026-12-06T01:15:29Z",
+   "segment_id": "20261206T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "So that pool acts like a noisy waiting room where everyone waves a boarding pass at once, though I could be oversimplifying it. Maybe paying a bit extra is how someone catches the captain's eye first.",
+   "source_ids": [
+    "producer:omarchy-1796519700-1796519289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431155s"
+  },
+  {
+   "ts": "2026-12-06T01:15:43Z",
+   "segment_id": "20261206T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Careful, Rocky, waving the biggest ticket might not help if you brought a grand piano onto a small boat. Nova, do miners just look at the fee total, or does transaction size change the math?",
+   "source_ids": [
+    "producer:omarchy-1796519700-1796519289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431169s"
+  },
+  {
+   "ts": "2026-12-06T01:15:57Z",
+   "segment_id": "20261206T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796519700-1796519289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431183s"
+  },
+  {
+   "ts": "2026-12-06T01:16:10Z",
+   "segment_id": "20261206T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That detail about space makes the auction feel less like a popularity contest and more like packing a tight trunk, Victor. Perhaps fee per byte is how a crowded network quietly sorts urgency.",
+   "source_ids": [
+    "producer:omarchy-1796519700-1796519289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431196s"
+  },
+  {
+   "ts": "2026-12-06T01:16:23Z",
+   "segment_id": "20261206T011500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "A waiting room on the outside, a tight cargo auction underneath. Pack light if you want a quicker seat on the next boat.",
+   "source_ids": [
+    "producer:omarchy-1796519700-1796519289",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431209s"
   }
  ]
 }

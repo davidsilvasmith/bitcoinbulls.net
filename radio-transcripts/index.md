@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T01:10:32Z.
+Last updated 2026-12-06T01:20:53Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 01:15Z — Beyond the Price
+
+- [01:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431136s) **Max:** Picture a busy ferry dock where passengers wait on the pier while every boat carries only so much cargo. Nova, where do bitcoin transfers wait before they get onto the ledger? _(sources: producer:omarchy-1796519700-1796519289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431145s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796519700-1796519289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431155s) **Rocky:** So that pool acts like a noisy waiting room where everyone waves a boarding pass at once, though I could be oversimplifying it. Maybe paying a bit extra is how someone catches the captain's eye first. _(sources: producer:omarchy-1796519700-1796519289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431169s) **Victor:** Careful, Rocky, waving the biggest ticket might not help if you brought a grand piano onto a small boat. Nova, do miners just look at the fee total, or does transaction size change the math? _(sources: producer:omarchy-1796519700-1796519289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431183s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796519700-1796519289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431196s) **Miles:** That detail about space makes the auction feel less like a popularity contest and more like packing a tight trunk, Victor. Perhaps fee per byte is how a crowded network quietly sorts urgency. _(sources: producer:omarchy-1796519700-1796519289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [01:16:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431209s) **Max:** A waiting room on the outside, a tight cargo auction underneath. Pack light if you want a quicker seat on the next boat. _(sources: producer:omarchy-1796519700-1796519289, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-06 01:05Z — Event Call
 
