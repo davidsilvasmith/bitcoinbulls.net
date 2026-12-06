@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T01:20:53Z",
+ "generated": "2026-12-06T01:40:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -46585,6 +46585,97 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=431209s"
+  },
+  {
+   "ts": "2026-12-06T01:30:19Z",
+   "segment_id": "20261206T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "What happens to how people treat a resource when the blueprint locks in the final total from day one? Nova, what ceiling does Bitcoin's code actually set?",
+   "source_ids": [
+    "producer:omarchy-1796520600-1796519289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432045s"
+  },
+  {
+   "ts": "2026-12-06T01:30:28Z",
+   "segment_id": "20261206T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796520600-1796519289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432054s"
+  },
+  {
+   "ts": "2026-12-06T01:30:38Z",
+   "segment_id": "20261206T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A hard ceiling on paper is one thing, yet people often argue whether scarcity alone creates steady value. Maybe a fixed cap mostly changes expectations rather than guaranteeing calm.",
+   "source_ids": [
+    "producer:omarchy-1796520600-1796519289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432064s"
+  },
+  {
+   "ts": "2026-12-06T01:30:51Z",
+   "segment_id": "20261206T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, Victor, even if you doubt the hype, knowing nobody can quietly print a fresh batch next Tuesday seems huge to me, though I could be wrong. Nova, how long does it take to reach that ceiling?",
+   "source_ids": [
+    "producer:omarchy-1796520600-1796519289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432077s"
+  },
+  {
+   "ts": "2026-12-06T01:31:02Z",
+   "segment_id": "20261206T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796520600-1796519289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432088s"
+  },
+  {
+   "ts": "2026-12-06T01:31:14Z",
+   "segment_id": "20261206T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Stretching the final trickle past our own lifetimes feels like planting an orchard whose last harvest belongs to another century, Rocky. Perhaps that slow horizon invites longer thinking.",
+   "source_ids": [
+    "producer:omarchy-1796520600-1796519289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432100s"
+  },
+  {
+   "ts": "2026-12-06T01:31:26Z",
+   "segment_id": "20261206T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A fixed wall at the top and a very long runway to get there. Plenty of time for folks to keep debating what scarcity means.",
+   "source_ids": [
+    "producer:omarchy-1796520600-1796519289",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432112s"
   }
  ]
 }

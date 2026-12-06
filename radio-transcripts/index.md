@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T01:20:53Z.
+Last updated 2026-12-06T01:40:32Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 01:30Z — Bull vs Bear
+
+- [01:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432045s) **Max:** What happens to how people treat a resource when the blueprint locks in the final total from day one? Nova, what ceiling does Bitcoin's code actually set? _(sources: producer:omarchy-1796520600-1796519289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432054s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796520600-1796519289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432064s) **Victor:** A hard ceiling on paper is one thing, yet people often argue whether scarcity alone creates steady value. Maybe a fixed cap mostly changes expectations rather than guaranteeing calm. _(sources: producer:omarchy-1796520600-1796519289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432077s) **Rocky:** Wait, Victor, even if you doubt the hype, knowing nobody can quietly print a fresh batch next Tuesday seems huge to me, though I could be wrong. Nova, how long does it take to reach that ceiling? _(sources: producer:omarchy-1796520600-1796519289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432088s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796520600-1796519289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432100s) **Miles:** Stretching the final trickle past our own lifetimes feels like planting an orchard whose last harvest belongs to another century, Rocky. Perhaps that slow horizon invites longer thinking. _(sources: producer:omarchy-1796520600-1796519289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=432112s) **Max:** A fixed wall at the top and a very long runway to get there. Plenty of time for folks to keep debating what scarcity means. _(sources: producer:omarchy-1796520600-1796519289, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-06 01:15Z — Beyond the Price
 
