@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T05:00:51Z.
+Last updated 2026-12-06T05:20:16Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 05:15Z — Beyond the Price
+
+- [05:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445537s) **Max:** Imagine retooling a busy post office sorting room while every morning mailbag still has to go out on schedule. Nova, when did Bitcoin first roll out a quiet upgrade to how transactions are built? _(sources: producer:omarchy-1796534100-1796533685, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:15:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445547s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796534100-1796533685, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445558s) **Rocky:** Changing the sorting chutes mid shift sounds risky, Max, yet I love that the network kept running. Maybe quiet plumbing upgrades matter more than flashy headlines, though I cannot be sure how much users noticed at first. _(sources: producer:omarchy-1796534100-1796533685, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445571s) **Victor:** Plumbing changes still carry risk if old and new rules collide, Rocky. Nova, did the network stop there, or was there a second major spending upgrade years later? _(sources: producer:omarchy-1796534100-1796533685, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445580s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796534100-1796533685, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445590s) **Miles:** Taking years between major steps suggests a cautious pace, Victor. Perhaps moving slowly helps builders stay aligned, even if others might wish for faster changes. _(sources: producer:omarchy-1796534100-1796533685, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [05:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445600s) **Max:** New chutes, fresh seals, and the morning mail never missed a truck. Quiet changes on the sorting floor can reshape the whole route over time. _(sources: producer:omarchy-1796534100-1796533685, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-06 05:00Z — Market Pulse
 

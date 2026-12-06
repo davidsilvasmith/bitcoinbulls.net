@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T05:00:51Z",
+ "generated": "2026-12-06T05:20:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -48062,6 +48062,97 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=444658s"
+  },
+  {
+   "ts": "2026-12-06T05:15:11Z",
+   "segment_id": "20261206T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Imagine retooling a busy post office sorting room while every morning mailbag still has to go out on schedule. Nova, when did Bitcoin first roll out a quiet upgrade to how transactions are built?",
+   "source_ids": [
+    "producer:omarchy-1796534100-1796533685",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445537s"
+  },
+  {
+   "ts": "2026-12-06T05:15:21Z",
+   "segment_id": "20261206T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796534100-1796533685",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445547s"
+  },
+  {
+   "ts": "2026-12-06T05:15:32Z",
+   "segment_id": "20261206T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Changing the sorting chutes mid shift sounds risky, Max, yet I love that the network kept running. Maybe quiet plumbing upgrades matter more than flashy headlines, though I cannot be sure how much users noticed at first.",
+   "source_ids": [
+    "producer:omarchy-1796534100-1796533685",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445558s"
+  },
+  {
+   "ts": "2026-12-06T05:15:45Z",
+   "segment_id": "20261206T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Plumbing changes still carry risk if old and new rules collide, Rocky. Nova, did the network stop there, or was there a second major spending upgrade years later?",
+   "source_ids": [
+    "producer:omarchy-1796534100-1796533685",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445571s"
+  },
+  {
+   "ts": "2026-12-06T05:15:54Z",
+   "segment_id": "20261206T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796534100-1796533685",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445580s"
+  },
+  {
+   "ts": "2026-12-06T05:16:04Z",
+   "segment_id": "20261206T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Taking years between major steps suggests a cautious pace, Victor. Perhaps moving slowly helps builders stay aligned, even if others might wish for faster changes.",
+   "source_ids": [
+    "producer:omarchy-1796534100-1796533685",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445590s"
+  },
+  {
+   "ts": "2026-12-06T05:16:14Z",
+   "segment_id": "20261206T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "New chutes, fresh seals, and the morning mail never missed a truck. Quiet changes on the sorting floor can reshape the whole route over time.",
+   "source_ids": [
+    "producer:omarchy-1796534100-1796533685",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=445600s"
   }
  ]
 }
