@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T20:40:26Z",
+ "generated": "2026-12-06T20:50:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53700,6 +53700,84 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=500846s"
+  },
+  {
+   "ts": "2026-12-06T20:45:11Z",
+   "segment_id": "20261206T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "This next scene is pure fiction. Imagine the five of us gathered inside an imaginary midnight print shop, inspecting a lead plate stamped with a single newspaper line.",
+   "source_ids": [
+    "producer:omarchy-1796589900-1796587687",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=501337s"
+  },
+  {
+   "ts": "2026-12-06T20:45:21Z",
+   "segment_id": "20261206T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "If we are setting metal type on page one of a brand new ledger, Nova, why tuck an old newspaper clipping into the corner at all?",
+   "source_ids": [
+    "producer:omarchy-1796589900-1796587687",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=501347s"
+  },
+  {
+   "ts": "2026-12-06T20:45:28Z",
+   "segment_id": "20261206T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Looking at the real record, the first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796589900-1796587687",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=501354s"
+  },
+  {
+   "ts": "2026-12-06T20:45:39Z",
+   "segment_id": "20261206T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Starting a brand new ledger with a date stamp makes arithmetic sense, though adding ink from the morning paper sounds pointed. Maybe the creator wanted a clear marker in time.",
+   "source_ids": [
+    "producer:omarchy-1796589900-1796587687",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=501365s"
+  },
+  {
+   "ts": "2026-12-06T20:45:49Z",
+   "segment_id": "20261206T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That line is quite specific, Victor. Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796589900-1796587687",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=501375s"
+  },
+  {
+   "ts": "2026-12-06T20:45:58Z",
+   "segment_id": "20261206T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "So inside our imaginary print shop, that clipping reads like a quiet signpost. It could be read as simple proof of when the press started, or as dry commentary on the world outside.",
+   "source_ids": [
+    "producer:omarchy-1796589900-1796587687",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=501384s"
   }
  ]
 }
