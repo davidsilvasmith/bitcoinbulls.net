@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T07:20:35Z",
+ "generated": "2026-12-06T07:30:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -49035,6 +49035,19 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=452794s"
+  },
+  {
+   "ts": "2026-12-06T07:30:10Z",
+   "segment_id": "20261206T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Before software tokens ever buy groceries, somebody has to test whether they can even buy lunch. Nova, who placed that famous early order?",
+   "source_ids": [
+    "producer:omarchy-1796542200-1796540883",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=453636s"
   }
  ]
 }
