@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T05:30:31Z",
+ "generated": "2026-12-06T05:40:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -48215,6 +48215,71 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446445s"
+  },
+  {
+   "ts": "2026-12-06T05:30:32Z",
+   "segment_id": "20261206T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A clear boundary right on the blueprint feels refreshing, Max. Maybe knowing no committee can move the quarry wall gives savers confidence, though nobody can predict how demand behaves over decades.",
+   "source_ids": [
+    "producer:omarchy-1796535000-1796533685",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446458s"
+  },
+  {
+   "ts": "2026-12-06T05:30:44Z",
+   "segment_id": "20261206T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Staking the wall is the easy part, Rocky, while living inside a fixed limit raises harder arithmetic questions later. Nova, how far into the future does the mining schedule actually stretch?",
+   "source_ids": [
+    "producer:omarchy-1796535000-1796533685",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446470s"
+  },
+  {
+   "ts": "2026-12-06T05:30:57Z",
+   "segment_id": "20261206T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796535000-1796533685",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446483s"
+  },
+  {
+   "ts": "2026-12-06T05:31:09Z",
+   "segment_id": "20261206T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That horizon reaches well past everyone in this room, Victor. Perhaps a century long tail gives the network time to adapt before the quarry empties, even if the long term outcome remains uncertain.",
+   "source_ids": [
+    "producer:omarchy-1796535000-1796533685",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446495s"
+  },
+  {
+   "ts": "2026-12-06T05:31:22Z",
+   "segment_id": "20261206T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "One boundary carved at the start, and more than a century to reach the final stone. Whether that rim feels reassuring or tight depends on who holds the chisel.",
+   "source_ids": [
+    "producer:omarchy-1796535000-1796533685",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446508s"
   }
  ]
 }

@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T05:30:31Z.
+Last updated 2026-12-06T05:40:46Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,11 @@ Last updated 2026-12-06T05:30:31Z.
 
 - [05:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446436s) **Max:** Suppose a town stakes out a stone quarry whose outer wall can never be pushed wider, no matter how many builders arrive. Nova, what rule sets that boundary in Bitcoin? _(sources: producer:omarchy-1796535000-1796533685, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [05:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446445s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796535000-1796533685, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446458s) **Rocky:** A clear boundary right on the blueprint feels refreshing, Max. Maybe knowing no committee can move the quarry wall gives savers confidence, though nobody can predict how demand behaves over decades. _(sources: producer:omarchy-1796535000-1796533685, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446470s) **Victor:** Staking the wall is the easy part, Rocky, while living inside a fixed limit raises harder arithmetic questions later. Nova, how far into the future does the mining schedule actually stretch? _(sources: producer:omarchy-1796535000-1796533685, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446483s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796535000-1796533685, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446495s) **Miles:** That horizon reaches well past everyone in this room, Victor. Perhaps a century long tail gives the network time to adapt before the quarry empties, even if the long term outcome remains uncertain. _(sources: producer:omarchy-1796535000-1796533685, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [05:31:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=446508s) **Max:** One boundary carved at the start, and more than a century to reach the final stone. Whether that rim feels reassuring or tight depends on who holds the chisel. _(sources: producer:omarchy-1796535000-1796533685, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-06 05:22Z — Event Call
 
