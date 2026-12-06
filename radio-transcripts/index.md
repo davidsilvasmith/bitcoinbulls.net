@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T08:00:34Z.
+Last updated 2026-12-06T08:10:13Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,25 @@ Last updated 2026-12-06T08:00:34Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-06 08:09Z — Event Call
+
+- [08:09:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=455999s) **Miles:** Alert from the desk. The price has dropped, down zero point six one percent in the last five minutes, from forty four thousand one hundred sixty two dollars to forty three thousand eight hundred ninety four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796544565, observed:price_move)_
+- [08:09:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456013s) **Victor:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796544565, observed:price_move)_
+- [08:09:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456017s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796544565, observed:price_move)_
+
+## 2026-12-06 08:02Z — Event Call
+
+- [08:02:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=455562s) **Miles:** The price just reached the top of the chart window at forty four thousand eighty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796544131, observed:window_high)_
+- [08:02:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=455568s) **Rocky:** Buys are fifty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796544131, observed:window_high)_
+- [08:02:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=455571s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796544131, observed:window_high)_
+
 ## 2026-12-06 08:00Z — Market Pulse
 
 - [08:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=455433s) **Miles:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796543999)_
 - [08:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=455449s) **Miles:** Bitcoin on our chart is trading at forty three thousand nine hundred sixty three dollars. Over the past sixty minutes the range is forty three thousand three hundred seventy six dollars to forty four thousand seventy nine dollars, and we're up zero point eight four percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796543999)_
+- [08:00:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=455471s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at forty three thousand eight hundred eighty eight dollars, it's up zero point one seven percent. Buy side is fifty seven percent of recent swap volume, compared with about fifty one percent on average since we came on air. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796543999)_
+- [08:01:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=455488s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796543999)_
+- [08:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=455497s) **Miles:** More ahead, with music in between. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796543999)_
 
 ## 2026-12-06 07:49Z — Event Call
 
