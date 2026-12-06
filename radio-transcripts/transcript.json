@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T08:21:00Z",
+ "generated": "2026-12-06T08:30:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -49507,6 +49507,45 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456417s"
+  },
+  {
+   "ts": "2026-12-06T08:30:13Z",
+   "segment_id": "20261206T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Think back to reading a dense technical note in your inbox before any software was running, Nova. When did Bitcoin's founding document first appear?",
+   "source_ids": [
+    "producer:omarchy-1796545800-1796544498",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457239s"
+  },
+  {
+   "ts": "2026-12-06T08:30:21Z",
+   "segment_id": "20261206T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796545800-1796544498",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457247s"
+  },
+  {
+   "ts": "2026-12-06T08:30:34Z",
+   "segment_id": "20261206T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "On Halloween, no less! Maybe tossing a clean sailboat rig sketch into a club newsletter was the smartest way to invite curious builders to test the waters.",
+   "source_ids": [
+    "producer:omarchy-1796545800-1796544498",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457260s"
   }
  ]
 }
