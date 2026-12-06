@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T16:10:36Z.
+Last updated 2026-12-06T16:20:25Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 16:15Z — Beyond the Price
+
+- [16:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=485138s) **Miles:** Suppose builders seal a crisp morning paper inside the cornerstone of a new stone bridge before anyone crosses it. Why tuck a front page clipping into digital code? _(sources: producer:omarchy-1796573700-1796573290, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+
+## 2026-12-06 16:13Z — Event Call
+
+- [16:13:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=485033s) **Max:** Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty six thousand four hundred sixty two dollars to forty six thousand six hundred ninety six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796573596, observed:price_move)_
+- [16:13:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=485043s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796573596, observed:price_move)_
+- [16:13:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=485047s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796573596, observed:price_move)_
 
 ## 2026-12-06 16:00Z — Market Pulse
 

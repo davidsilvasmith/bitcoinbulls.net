@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T16:10:36Z",
+ "generated": "2026-12-06T16:20:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52362,6 +52362,55 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796572799"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=484298s"
+  },
+  {
+   "ts": "2026-12-06T16:13:27Z",
+   "segment_id": "20261206T161316Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty six thousand four hundred sixty two dollars to forty six thousand six hundred ninety six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796573596",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=485033s"
+  },
+  {
+   "ts": "2026-12-06T16:13:37Z",
+   "segment_id": "20261206T161316Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796573596",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=485043s"
+  },
+  {
+   "ts": "2026-12-06T16:13:41Z",
+   "segment_id": "20261206T161316Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796573596",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=485047s"
+  },
+  {
+   "ts": "2026-12-06T16:15:12Z",
+   "segment_id": "20261206T161500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose builders seal a crisp morning paper inside the cornerstone of a new stone bridge before anyone crosses it. Why tuck a front page clipping into digital code?",
+   "source_ids": [
+    "producer:omarchy-1796573700-1796573290",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=485138s"
   }
  ]
 }
