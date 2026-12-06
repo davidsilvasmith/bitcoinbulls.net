@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T22:30:21Z.
+Last updated 2026-12-06T22:40:18Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,20 @@ Last updated 2026-12-06T22:30:21Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-06 22:34Z — Event Call
+
+- [22:34:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507917s) **Max:** Alert from the desk. The price has dropped, down zero point five five percent in the last five minutes, from forty six thousand sixty seven dollars to forty five thousand eight hundred sixteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796596484, observed:price_move)_
+- [22:35:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507928s) **Victor:** Buys are thirty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796596484, observed:price_move)_
+- [22:35:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507932s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796596484, observed:price_move)_
+
 ## 2026-12-06 22:30Z — Bull vs Bear
 
 - [22:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507645s) **Victor:** Suppose someone trades a mint prototype stamp for a hot lunch just to see if the shopkeeper accepts it. Rocky, is that a clever proof of concept or a painful misstep? _(sources: producer:omarchy-1796596200-1796594899, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507655s) **Rocky:** I call it bold trailblazing, Victor, even if my stomach hurts thinking about it later. Somebody always has to test whether digital tokens can actually buy dinner. _(sources: producer:omarchy-1796596200-1796594899, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507668s) **Nova:** That exact debate goes back to an early milestone, both of you. In May of two thousand ten, a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796596200-1796594899, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507679s) **Miles:** Numbers aside, the moment carried real weight at the time, Nova. It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796596200-1796594899, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507691s) **Victor:** Sure, Miles, proving a token can settle a meal probably mattered back then. Still, arithmetic makes me wonder if keeping a little patience beats rushing to the oven. _(sources: producer:omarchy-1796596200-1796594899, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [22:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507701s) **Max:** Maybe both sides have a slice of the truth, Victor. One hungry programmer turned an abstract experiment into supper, and folks still argue about the tab. _(sources: producer:omarchy-1796596200-1796594899, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-06 22:27Z — Event Call
 
