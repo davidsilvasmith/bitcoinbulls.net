@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T08:10:13Z.
+Last updated 2026-12-06T08:21:00Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 08:15Z — Beyond the Price
+
+- [08:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456350s) **Max:** Suppose you want your winter coat represented while you stroll through a completely different building, Nova. How does a wrapped coin pull off that trick? _(sources: producer:omarchy-1796544900-1796544498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456359s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796544900-1796544498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456371s) **Rocky:** Ah, so maybe it acts like a brass coat check tag from a theater lobby! You get to carry the tag into another room, though I suppose a tag is only as good as the closet behind it. _(sources: producer:omarchy-1796544900-1796544498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456381s) **Victor:** That is the catch, Rocky. When you hold that tag instead of the real coat, who is actually guarding the rack, Nova? _(sources: producer:omarchy-1796544900-1796544498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456393s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796544900-1796544498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:16:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456405s) **Miles:** Perhaps that extra layer is the quiet bargain people make for convenience. A claim ticket can travel light, yet it seems you are trusting both the original vault and the lobby attendant. _(sources: producer:omarchy-1796544900-1796544498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:16:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456417s) **Max:** Handy for crossing hallways, heavier on trust at the counter. Knowing who holds the key makes all the difference. _(sources: producer:omarchy-1796544900-1796544498, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-06 08:09Z — Event Call
 

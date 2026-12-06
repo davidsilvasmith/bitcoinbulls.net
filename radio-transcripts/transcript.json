@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T08:10:13Z",
+ "generated": "2026-12-06T08:21:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -49416,6 +49416,97 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456017s"
+  },
+  {
+   "ts": "2026-12-06T08:15:24Z",
+   "segment_id": "20261206T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Suppose you want your winter coat represented while you stroll through a completely different building, Nova. How does a wrapped coin pull off that trick?",
+   "source_ids": [
+    "producer:omarchy-1796544900-1796544498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456350s"
+  },
+  {
+   "ts": "2026-12-06T08:15:33Z",
+   "segment_id": "20261206T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796544900-1796544498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456359s"
+  },
+  {
+   "ts": "2026-12-06T08:15:45Z",
+   "segment_id": "20261206T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Ah, so maybe it acts like a brass coat check tag from a theater lobby! You get to carry the tag into another room, though I suppose a tag is only as good as the closet behind it.",
+   "source_ids": [
+    "producer:omarchy-1796544900-1796544498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456371s"
+  },
+  {
+   "ts": "2026-12-06T08:15:55Z",
+   "segment_id": "20261206T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That is the catch, Rocky. When you hold that tag instead of the real coat, who is actually guarding the rack, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796544900-1796544498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456381s"
+  },
+  {
+   "ts": "2026-12-06T08:16:07Z",
+   "segment_id": "20261206T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796544900-1796544498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456393s"
+  },
+  {
+   "ts": "2026-12-06T08:16:19Z",
+   "segment_id": "20261206T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Perhaps that extra layer is the quiet bargain people make for convenience. A claim ticket can travel light, yet it seems you are trusting both the original vault and the lobby attendant.",
+   "source_ids": [
+    "producer:omarchy-1796544900-1796544498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456405s"
+  },
+  {
+   "ts": "2026-12-06T08:16:31Z",
+   "segment_id": "20261206T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Handy for crossing hallways, heavier on trust at the counter. Knowing who holds the key makes all the difference.",
+   "source_ids": [
+    "producer:omarchy-1796544900-1796544498",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=456417s"
   }
  ]
 }
