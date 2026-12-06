@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T13:41:00Z",
+ "generated": "2026-12-06T13:50:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -51418,6 +51418,97 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475614s"
+  },
+  {
+   "ts": "2026-12-06T13:45:10Z",
+   "segment_id": "20261206T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Think back to a quiet bulletin board where builders trade late night sketches under pen names. Nova, when did Bitcoin first appear as a written blueprint?",
+   "source_ids": [
+    "producer:omarchy-1796564700-1796562503",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476136s"
+  },
+  {
+   "ts": "2026-12-06T13:45:19Z",
+   "segment_id": "20261206T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796564700-1796562503",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476145s"
+  },
+  {
+   "ts": "2026-12-06T13:45:31Z",
+   "segment_id": "20261206T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "An unsigned note posted under a pseudonym does not sound like a grand launch, Max. Maybe a quiet debut kept the spotlight on the design itself rather than on a famous author.",
+   "source_ids": [
+    "producer:omarchy-1796564700-1796562503",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476157s"
+  },
+  {
+   "ts": "2026-12-06T13:45:45Z",
+   "segment_id": "20261206T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I can see the appeal of letting the blueprint speak first, Victor. Still, where did that paper actually land, and what kind of system was it pitching?",
+   "source_ids": [
+    "producer:omarchy-1796564700-1796562503",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476171s"
+  },
+  {
+   "ts": "2026-12-06T13:45:55Z",
+   "segment_id": "20261206T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796564700-1796562503",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476181s"
+  },
+  {
+   "ts": "2026-12-06T13:46:08Z",
+   "segment_id": "20261206T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Sending it straight to cryptographers feels like asking tough mechanics to inspect your engine before turning the key. Perhaps those early readers helped stress test the idea before any coin existed.",
+   "source_ids": [
+    "producer:omarchy-1796564700-1796562503",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476194s"
+  },
+  {
+   "ts": "2026-12-06T13:46:20Z",
+   "segment_id": "20261206T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "No ribbon cutting, no crowded stage, just an open note sent to a niche inbox. Funny how a quiet mailing list post can echo for years.",
+   "source_ids": [
+    "producer:omarchy-1796564700-1796562503",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476206s"
   }
  ]
 }

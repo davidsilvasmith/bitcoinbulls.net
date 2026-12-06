@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T13:41:00Z.
+Last updated 2026-12-06T13:50:45Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 13:45Z — Bitcoin Lounge
+
+- [13:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476136s) **Max:** Think back to a quiet bulletin board where builders trade late night sketches under pen names. Nova, when did Bitcoin first appear as a written blueprint? _(sources: producer:omarchy-1796564700-1796562503, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476145s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796564700-1796562503, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476157s) **Victor:** An unsigned note posted under a pseudonym does not sound like a grand launch, Max. Maybe a quiet debut kept the spotlight on the design itself rather than on a famous author. _(sources: producer:omarchy-1796564700-1796562503, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476171s) **Rocky:** I can see the appeal of letting the blueprint speak first, Victor. Still, where did that paper actually land, and what kind of system was it pitching? _(sources: producer:omarchy-1796564700-1796562503, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476181s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796564700-1796562503, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:46:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476194s) **Miles:** Sending it straight to cryptographers feels like asking tough mechanics to inspect your engine before turning the key. Perhaps those early readers helped stress test the idea before any coin existed. _(sources: producer:omarchy-1796564700-1796562503, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [13:46:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=476206s) **Max:** No ribbon cutting, no crowded stage, just an open note sent to a niche inbox. Funny how a quiet mailing list post can echo for years. _(sources: producer:omarchy-1796564700-1796562503, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-06 13:36Z — Event Call
 
