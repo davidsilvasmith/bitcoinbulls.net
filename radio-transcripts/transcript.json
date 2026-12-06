@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T15:30:53Z",
+ "generated": "2026-12-06T15:40:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52118,6 +52118,81 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482465s"
+  },
+  {
+   "ts": "2026-12-06T15:30:54Z",
+   "segment_id": "20261206T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Two weeks is not instant, though, so a sharp swing in mining power could briefly stretch or compress block times between checkpoints. Still, I suppose a fixed window keeps the target predictable.",
+   "source_ids": [
+    "producer:omarchy-1796571000-1796569698",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482480s"
+  },
+  {
+   "ts": "2026-12-06T15:31:08Z",
+   "segment_id": "20261206T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That steady target is the whole goal, Victor. The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796571000-1796569698",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482494s"
+  },
+  {
+   "ts": "2026-12-06T15:31:19Z",
+   "segment_id": "20261206T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So whether computing power surges or dips, the difficulty dial nudges the pace back toward center. That steady heartbeat may help explain why issuance stays roughly on schedule over time.",
+   "source_ids": [
+    "producer:omarchy-1796571000-1796569698",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482505s"
+  },
+  {
+   "ts": "2026-12-06T15:32:34Z",
+   "segment_id": "20261206T153228Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty six thousand eight hundred eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796571148",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482580s"
+  },
+  {
+   "ts": "2026-12-06T15:32:39Z",
+   "segment_id": "20261206T153228Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796571148",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482585s"
+  },
+  {
+   "ts": "2026-12-06T15:32:43Z",
+   "segment_id": "20261206T153228Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796571148",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482589s"
   }
  ]
 }
