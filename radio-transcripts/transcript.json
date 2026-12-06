@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T08:30:36Z",
+ "generated": "2026-12-06T08:40:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -49546,6 +49546,58 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457260s"
+  },
+  {
+   "ts": "2026-12-06T08:30:49Z",
+   "segment_id": "20261206T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hold on, Rocky, a neat sailboat drawing stays dry on a kitchen table until someone actually launches it. Nova, where did that paper even land, and what did it claim to build?",
+   "source_ids": [
+    "producer:omarchy-1796545800-1796544498",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457275s"
+  },
+  {
+   "ts": "2026-12-06T08:31:02Z",
+   "segment_id": "20261206T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796545800-1796544498",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457288s"
+  },
+  {
+   "ts": "2026-12-06T08:31:15Z",
+   "segment_id": "20261206T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Perhaps both views hold some truth, Victor. Sharing it with skeptical cryptographers meant the idea might survive sharp questions before anyone trusted a single line of code.",
+   "source_ids": [
+    "producer:omarchy-1796545800-1796544498",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457301s"
+  },
+  {
+   "ts": "2026-12-06T08:31:28Z",
+   "segment_id": "20261206T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "One quiet Halloween post, debated by specialists long before the crowd showed up. Paper alone never sails, yet every voyage starts with a chart.",
+   "source_ids": [
+    "producer:omarchy-1796545800-1796544498",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457314s"
   }
  ]
 }

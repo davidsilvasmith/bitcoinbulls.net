@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T08:30:36Z.
+Last updated 2026-12-06T08:40:45Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,10 @@ Last updated 2026-12-06T08:30:36Z.
 - [08:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457239s) **Max:** Think back to reading a dense technical note in your inbox before any software was running, Nova. When did Bitcoin's founding document first appear? _(sources: producer:omarchy-1796545800-1796544498, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [08:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457247s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796545800-1796544498, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [08:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457260s) **Rocky:** On Halloween, no less! Maybe tossing a clean sailboat rig sketch into a club newsletter was the smartest way to invite curious builders to test the waters. _(sources: producer:omarchy-1796545800-1796544498, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [08:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457275s) **Victor:** Hold on, Rocky, a neat sailboat drawing stays dry on a kitchen table until someone actually launches it. Nova, where did that paper even land, and what did it claim to build? _(sources: producer:omarchy-1796545800-1796544498, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [08:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457288s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796545800-1796544498, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [08:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457301s) **Miles:** Perhaps both views hold some truth, Victor. Sharing it with skeptical cryptographers meant the idea might survive sharp questions before anyone trusted a single line of code. _(sources: producer:omarchy-1796545800-1796544498, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [08:31:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=457314s) **Max:** One quiet Halloween post, debated by specialists long before the crowd showed up. Paper alone never sails, yet every voyage starts with a chart. _(sources: producer:omarchy-1796545800-1796544498, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-06 08:15Z — Beyond the Price
 
