@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T05:40:46Z.
+Last updated 2026-12-06T05:50:40Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 05:45Z — Bitcoin Lounge
+
+- [05:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=447336s) **Max:** Picture a bicycle that automatically shifts its gear ratio whenever more riders start pedaling hard or dropping off the team. Nova, how often does Bitcoin retune its own mining gears? _(sources: producer:omarchy-1796535900-1796533685, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [05:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=447346s) **Nova:** Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796535900-1796533685, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [05:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=447355s) **Victor:** Two weeks is a slow gear shift if computing power swings sharply in between, Nova. What steady rhythm is that calculation actually trying to preserve? _(sources: producer:omarchy-1796535900-1796533685, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [05:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=447365s) **Nova:** The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796535900-1796533685, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [05:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=447377s) **Rocky:** That automatic gear shift makes the whole system feel resilient, Victor. Maybe aiming for an average rather than forcing every single lap to match lets miners join or leave without breaking the pace, though short bursts could still feel bumpy. _(sources: producer:omarchy-1796535900-1796533685, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [05:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=447392s) **Miles:** Holding a steady cadence across changing terrain seems wiser than chasing perfection on every block, Rocky. Perhaps that simple feedback loop helps keep the network predictable when conditions shift. _(sources: producer:omarchy-1796535900-1796533685, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [05:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=447404s) **Max:** Steeper hills get heavier gears, flat roads spin easier, and the target cadence stays the same. A quiet piece of math keeps the pedals turning smoothly. _(sources: producer:omarchy-1796535900-1796533685, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-06 05:30Z — Bull vs Bear
 
