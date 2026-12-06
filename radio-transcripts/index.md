@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T03:01:05Z.
+Last updated 2026-12-06T03:10:12Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 03:07Z — Event Call
+
+- [03:07:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=437885s) **Max:** Alert from the desk. The price has jumped, up zero point five four percent in the last five minutes, from forty three thousand six hundred three dollars to forty three thousand eight hundred thirty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796526450, observed:price_move)_
+- [03:07:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=437896s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796526450, observed:price_move)_
+- [03:07:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=437899s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796526450, observed:price_move)_
 
 ## 2026-12-06 03:00Z — Market Pulse
 
