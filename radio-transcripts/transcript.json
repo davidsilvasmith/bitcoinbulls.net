@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T19:30:33Z",
+ "generated": "2026-12-06T19:40:58Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53371,6 +53371,58 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496857s"
+  },
+  {
+   "ts": "2026-12-06T19:30:40Z",
+   "segment_id": "20261206T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That hard ceiling is baked directly into the code. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796585400-1796584097",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496866s"
+  },
+  {
+   "ts": "2026-12-06T19:30:51Z",
+   "segment_id": "20261206T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Yet a growing town might worry about how a fixed pool handles newcomers over generations. Perhaps a ceiling shifts the debate from how much exists to how finely it divides.",
+   "source_ids": [
+    "producer:omarchy-1796585400-1796584097",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496877s"
+  },
+  {
+   "ts": "2026-12-06T19:31:02Z",
+   "segment_id": "20261206T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The timeline stretches far beyond our own lifetimes, Miles. The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796585400-1796584097",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496888s"
+  },
+  {
+   "ts": "2026-12-06T19:31:12Z",
+   "segment_id": "20261206T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So the ceiling sets the boundary early while issuance stretches far ahead. Whether steady rules beat flexible supply could remain an open debate.",
+   "source_ids": [
+    "producer:omarchy-1796585400-1796584097",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496898s"
   }
  ]
 }

@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T19:30:33Z.
+Last updated 2026-12-06T19:40:58Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,10 @@ Last updated 2026-12-06T19:30:33Z.
 
 - [19:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496842s) **Victor:** Suppose a coastal town carves a fixed count of harbor mooring deeds into granite and forbids adding one more. Rocky, does that hard limit build confidence or box the town in? _(sources: producer:omarchy-1796585400-1796584097, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [19:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496857s) **Rocky:** Carving it in stone makes the rules easy to trust, Victor. Maybe folks plan better when nobody can quietly print extra deeds during a busy season. _(sources: producer:omarchy-1796585400-1796584097, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496866s) **Nova:** That hard ceiling is baked directly into the code. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796585400-1796584097, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496877s) **Miles:** Yet a growing town might worry about how a fixed pool handles newcomers over generations. Perhaps a ceiling shifts the debate from how much exists to how finely it divides. _(sources: producer:omarchy-1796585400-1796584097, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496888s) **Nova:** The timeline stretches far beyond our own lifetimes, Miles. The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796585400-1796584097, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [19:31:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496898s) **Max:** So the ceiling sets the boundary early while issuance stretches far ahead. Whether steady rules beat flexible supply could remain an open debate. _(sources: producer:omarchy-1796585400-1796584097, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-06 19:15Z — Beyond the Price
 
