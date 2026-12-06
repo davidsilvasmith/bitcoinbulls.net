@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T22:40:18Z.
+Last updated 2026-12-06T22:50:42Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 22:45Z — Bitcoin Lounge
+
+- [22:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=508534s) **Max:** Nova, welcome to the interview seat. When an inventor builds a brand new radio transmitter, how much does that very first reply from a second listener really matter? _(sources: producer:omarchy-1796597100-1796594899, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=508546s) **Nova:** That first connection changes everything, Max. In January of two thousand nine, Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796597100-1796594899, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=508558s) **Rocky:** Wait, Nova, just sending coins from one desk to another seems simple today. Back then, though, seeing someone else receive the signal must have felt electric. _(sources: producer:omarchy-1796597100-1796594899, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=508567s) **Nova:** And anyone can still inspect that early test, Rocky. That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796597100-1796594899, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=508578s) **Victor:** That public record is the part I appreciate most, Nova. Instead of taking someone at their word about an early test, a skeptic can verify the entry directly. _(sources: producer:omarchy-1796597100-1796594899, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=508588s) **Miles:** A quiet handshake preserved in plain sight, Victor. Maybe every new network begins the moment a second person answers the call. _(sources: producer:omarchy-1796597100-1796594899, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-06 22:34Z — Event Call
 
