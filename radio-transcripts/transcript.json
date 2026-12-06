@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T13:20:36Z",
+ "generated": "2026-12-06T13:41:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -51291,6 +51291,133 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=474396s"
+  },
+  {
+   "ts": "2026-12-06T13:30:17Z",
+   "segment_id": "20261206T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Suppose you sold your boat, Rocky, and your buyer pointed to a boulder you could never lift onto your shoulder. Could something bolted to the ground ever work as real money?",
+   "source_ids": [
+    "producer:omarchy-1796563800-1796562503",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475243s"
+  },
+  {
+   "ts": "2026-12-06T13:30:29Z",
+   "segment_id": "20261206T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, if I cannot slide it into my pocket, how do I even brag about payday? Nova, please tell me there is a real place that actually tried this.",
+   "source_ids": [
+    "producer:omarchy-1796563800-1796562503",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475255s"
+  },
+  {
+   "ts": "2026-12-06T13:30:38Z",
+   "segment_id": "20261206T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796563800-1796562503",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475264s"
+  },
+  {
+   "ts": "2026-12-06T13:30:51Z",
+   "segment_id": "20261206T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hold on, Rocky, maybe the weight was not a flaw at all. If nobody can haul a giant stone onto a ship at midnight, perhaps theft gets harder when the whole town knows where the rock sits.",
+   "source_ids": [
+    "producer:omarchy-1796563800-1796562503",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475277s"
+  },
+  {
+   "ts": "2026-12-06T13:31:04Z",
+   "segment_id": "20261206T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796563800-1796562503",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475290s"
+  },
+  {
+   "ts": "2026-12-06T13:31:14Z",
+   "segment_id": "20261206T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fair point, Victor, though relying on everyone's memory sounds risky if neighbors start arguing. It makes me wonder whether shared agreement only holds when a community stays tight and honest.",
+   "source_ids": [
+    "producer:omarchy-1796563800-1796562503",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475300s"
+  },
+  {
+   "ts": "2026-12-06T13:31:24Z",
+   "segment_id": "20261206T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So the stone stays put while the claim travels by word of mouth. That suggests money might rest less on what fits in a pocket and more on what a community agrees to recognize.",
+   "source_ids": [
+    "producer:omarchy-1796563800-1796562503",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475310s"
+  },
+  {
+   "ts": "2026-12-06T13:36:12Z",
+   "segment_id": "20261206T133600Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty six thousand five hundred seventy five dollars to forty six thousand three hundred thirty seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796564159",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475598s"
+  },
+  {
+   "ts": "2026-12-06T13:36:24Z",
+   "segment_id": "20261206T133600Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796564159",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475610s"
+  },
+  {
+   "ts": "2026-12-06T13:36:28Z",
+   "segment_id": "20261206T133600Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796564159",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=475614s"
   }
  ]
 }
