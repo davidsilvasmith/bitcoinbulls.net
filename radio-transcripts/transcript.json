@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T09:20:45Z",
+ "generated": "2026-12-06T09:30:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -49868,6 +49868,45 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=459993s"
+  },
+  {
+   "ts": "2026-12-06T09:30:13Z",
+   "segment_id": "20261206T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Imagine an island town that surveys every building lot on day one and refuses to dredge new land. Nova, how hard does Bitcoin's rulebook set its supply ceiling?",
+   "source_ids": [
+    "producer:omarchy-1796549400-1796548082",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460839s"
+  },
+  {
+   "ts": "2026-12-06T09:30:23Z",
+   "segment_id": "20261206T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796549400-1796548082",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460849s"
+  },
+  {
+   "ts": "2026-12-06T09:30:32Z",
+   "segment_id": "20261206T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A fixed map from the start! Maybe knowing nobody can quietly tack on an extra neighborhood gives builders a clearer sense of what they are working with, though I could be wrong.",
+   "source_ids": [
+    "producer:omarchy-1796549400-1796548082",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460858s"
   }
  ]
 }
