@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T04:40:15Z.
+Last updated 2026-12-06T04:51:04Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 04:47Z — Event Call
+
+- [04:47:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443868s) **Max:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty three thousand eight hundred ninety three dollars to forty four thousand one hundred nineteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796532435, observed:price_move)_
+- [04:47:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443878s) **Rocky:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796532435, observed:price_move)_
+- [04:47:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443881s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796532435, observed:price_move)_
+
+## 2026-12-06 04:45Z — Bitcoin Lounge
+
+- [04:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443740s) **Max:** In an imagined fictional tale set at a coastal saltworks, why would the foreman's counter slice kettle payouts in half on a clockwork tally? Nova, how does bitcoin set its real schedule? _(sources: producer:omarchy-1796532300-1796530082, evergreen.halving.1, evergreen.halving.2)_
+- [04:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443750s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796532300-1796530082, evergreen.halving.1, evergreen.halving.2)_
+- [04:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443762s) **Miles:** In our fictional saltworks, tying cuts to batches instead of moods might keep the crew from arguing at the gate. Perhaps predictable scarcity calms a noisy room. _(sources: producer:omarchy-1796532300-1796530082, evergreen.halving.1, evergreen.halving.2)_
+- [04:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443776s) **Victor:** Calm is one theory, Miles, though half the pay for the same haul could push weaker kettles to shut down. Nova, how far has the real block reward already stepped down? _(sources: producer:omarchy-1796532300-1796530082, evergreen.halving.1, evergreen.halving.2)_
+- [04:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443788s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796532300-1796530082, evergreen.halving.1, evergreen.halving.2)_
+- [04:46:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443799s) **Rocky:** From fifty down to three point one two five is a steep staircase, Victor. Maybe the trick is that everyone at the saltworks could read the rulebook years ahead of time. _(sources: producer:omarchy-1796532300-1796530082, evergreen.halving.1, evergreen.halving.2)_
+- [04:46:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443809s) **Max:** A fictional saltworks with a very real rulebook. Fewer coins per block over time, and no surprise announcements needed. _(sources: producer:omarchy-1796532300-1796530082, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-06 04:30Z — Bull vs Bear
 

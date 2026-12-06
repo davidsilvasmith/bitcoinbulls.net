@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T04:40:15Z",
+ "generated": "2026-12-06T04:51:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -47847,6 +47847,133 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442894s"
+  },
+  {
+   "ts": "2026-12-06T04:45:14Z",
+   "segment_id": "20261206T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In an imagined fictional tale set at a coastal saltworks, why would the foreman's counter slice kettle payouts in half on a clockwork tally? Nova, how does bitcoin set its real schedule?",
+   "source_ids": [
+    "producer:omarchy-1796532300-1796530082",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443740s"
+  },
+  {
+   "ts": "2026-12-06T04:45:24Z",
+   "segment_id": "20261206T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796532300-1796530082",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443750s"
+  },
+  {
+   "ts": "2026-12-06T04:45:36Z",
+   "segment_id": "20261206T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In our fictional saltworks, tying cuts to batches instead of moods might keep the crew from arguing at the gate. Perhaps predictable scarcity calms a noisy room.",
+   "source_ids": [
+    "producer:omarchy-1796532300-1796530082",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443762s"
+  },
+  {
+   "ts": "2026-12-06T04:45:50Z",
+   "segment_id": "20261206T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Calm is one theory, Miles, though half the pay for the same haul could push weaker kettles to shut down. Nova, how far has the real block reward already stepped down?",
+   "source_ids": [
+    "producer:omarchy-1796532300-1796530082",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443776s"
+  },
+  {
+   "ts": "2026-12-06T04:46:02Z",
+   "segment_id": "20261206T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796532300-1796530082",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443788s"
+  },
+  {
+   "ts": "2026-12-06T04:46:13Z",
+   "segment_id": "20261206T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "From fifty down to three point one two five is a steep staircase, Victor. Maybe the trick is that everyone at the saltworks could read the rulebook years ahead of time.",
+   "source_ids": [
+    "producer:omarchy-1796532300-1796530082",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443799s"
+  },
+  {
+   "ts": "2026-12-06T04:46:23Z",
+   "segment_id": "20261206T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A fictional saltworks with a very real rulebook. Fewer coins per block over time, and no surprise announcements needed.",
+   "source_ids": [
+    "producer:omarchy-1796532300-1796530082",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443809s"
+  },
+  {
+   "ts": "2026-12-06T04:47:22Z",
+   "segment_id": "20261206T044715Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty three thousand eight hundred ninety three dollars to forty four thousand one hundred nineteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796532435",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443868s"
+  },
+  {
+   "ts": "2026-12-06T04:47:32Z",
+   "segment_id": "20261206T044715Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796532435",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443878s"
+  },
+  {
+   "ts": "2026-12-06T04:47:35Z",
+   "segment_id": "20261206T044715Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796532435",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=443881s"
   }
  ]
 }
