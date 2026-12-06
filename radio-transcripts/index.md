@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T14:41:06Z.
+Last updated 2026-12-06T14:50:47Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 14:45Z — Bitcoin Lounge
+
+- [14:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=479740s) **Rocky:** Picture a valley water board announcing that it will issue a fixed set of shares once and never print another drop certificate. Could an economy thrive under a hard ceiling, or would folks feel boxed in? _(sources: producer:omarchy-1796568300-1796566086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=479753s) **Miles:** A hard limit could teach careful stewardship, Rocky, though it might also make people hesitant to part with their shares. Nova, what exact ceiling does Bitcoin set in its code? _(sources: producer:omarchy-1796568300-1796566086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=479765s) **Nova:** Under Bitcoin's protocol, the total supply is limited to twenty one million coins. _(sources: producer:omarchy-1796568300-1796566086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:45:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=479779s) **Victor:** Twenty one million sounds tidy on paper, Miles, yet a fixed cap does not tell you how fast those units trickle out. If the entire batch vanished overnight, the early rush might look very different from a slow drip. _(sources: producer:omarchy-1796568300-1796566086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:46:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=479794s) **Rocky:** Good catch, Victor, because pacing matters almost as much as the final total. Nova, when is the very last batch of new coins supposed to wrap up? _(sources: producer:omarchy-1796568300-1796566086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:46:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=479802s) **Nova:** Mining of the last coins is expected to wrap up around the year twenty one forty. _(sources: producer:omarchy-1796568300-1796566086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:46:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=479813s) **Max:** Stretching issuance past a century gives the market generations to adapt, though nobody can predict how people will use it by then. A known ceiling simply shifts the debate from how many coins exist to how they circulate. _(sources: producer:omarchy-1796568300-1796566086, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-06 14:37Z — Event Call
 
