@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T16:31:07Z",
+ "generated": "2026-12-06T16:40:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52450,6 +52450,45 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486086s"
+  },
+  {
+   "ts": "2026-12-06T16:31:23Z",
+   "segment_id": "20261206T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That scale of division changes the mental picture for me. When something breaks into such fine grains, owning a modest slice might feel less like chasing a trophy and more like using pocket change.",
+   "source_ids": [
+    "producer:omarchy-1796574600-1796573290",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486109s"
+  },
+  {
+   "ts": "2026-12-06T16:31:39Z",
+   "segment_id": "20261206T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Even the name carries a nod to where it started, Miles. The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796574600-1796573290",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486125s"
+  },
+  {
+   "ts": "2026-12-06T16:31:54Z",
+   "segment_id": "20261206T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So the debate may come down to habit rather than math. Whether you count in whole coins or tiny satoshis, the underlying unit stays the same while the hurdle in your head could shrink.",
+   "source_ids": [
+    "producer:omarchy-1796574600-1796573290",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486140s"
   }
  ]
 }

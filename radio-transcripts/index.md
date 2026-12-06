@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T16:31:07Z.
+Last updated 2026-12-06T16:40:26Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,9 @@ Last updated 2026-12-06T16:31:07Z.
 - [16:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486051s) **Rocky:** Picture walking up to an apothecary scale for a pinch of gold dust instead of hauling home a heavy bar. Why do folks assume you have to acquire a whole coin at once? _(sources: producer:omarchy-1796574600-1796573290, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 - [16:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486069s) **Victor:** People like round units, Rocky, and tiny decimals can make everyday math feel clumsy. Perhaps a headline unit looks too large for small errands unless the smaller pieces feel natural to count. _(sources: producer:omarchy-1796574600-1796573290, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 - [16:31:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486086s) **Nova:** The protocol already splits the unit way down, Victor. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796574600-1796573290, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [16:31:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486109s) **Miles:** That scale of division changes the mental picture for me. When something breaks into such fine grains, owning a modest slice might feel less like chasing a trophy and more like using pocket change. _(sources: producer:omarchy-1796574600-1796573290, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [16:31:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486125s) **Nova:** Even the name carries a nod to where it started, Miles. The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796574600-1796573290, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [16:31:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486140s) **Max:** So the debate may come down to habit rather than math. Whether you count in whole coins or tiny satoshis, the underlying unit stays the same while the hurdle in your head could shrink. _(sources: producer:omarchy-1796574600-1796573290, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-06 16:15Z — Beyond the Price
 
