@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T09:30:42Z.
+Last updated 2026-12-06T09:40:31Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,21 @@ Last updated 2026-12-06T09:30:42Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-06 09:35Z — Event Call
+
+- [09:35:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461174s) **Miles:** The price just reached the top of the chart window at forty four thousand two hundred twenty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796549742, observed:window_high)_
+- [09:35:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461179s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796549742, observed:window_high)_
+- [09:35:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461183s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796549742, observed:window_high)_
+
 ## 2026-12-06 09:30Z — Bull vs Bear
 
 - [09:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460839s) **Max:** Imagine an island town that surveys every building lot on day one and refuses to dredge new land. Nova, how hard does Bitcoin's rulebook set its supply ceiling? _(sources: producer:omarchy-1796549400-1796548082, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [09:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460849s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796549400-1796548082, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 - [09:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460858s) **Rocky:** A fixed map from the start! Maybe knowing nobody can quietly tack on an extra neighborhood gives builders a clearer sense of what they are working with, though I could be wrong. _(sources: producer:omarchy-1796549400-1796548082, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [09:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460872s) **Victor:** Wait a minute, Rocky, drawing every lot early does not tell us when the last homes get finished. Nova, roughly how far out does that issuance schedule stretch? _(sources: producer:omarchy-1796549400-1796548082, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [09:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460881s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796549400-1796548082, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [09:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460891s) **Miles:** Over a century away, Victor. Perhaps that slow release feels less like a sudden fence and more like a long timeline where the rules stay predictable across generations. _(sources: producer:omarchy-1796549400-1796548082, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [09:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460901s) **Max:** One fixed boundary on the map, stretched across more than a hundred years. Clear rules up front, patience built into the calendar. _(sources: producer:omarchy-1796549400-1796548082, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-06 09:15Z — Beyond the Price
 

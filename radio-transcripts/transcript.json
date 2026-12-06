@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T09:30:42Z",
+ "generated": "2026-12-06T09:40:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -49907,6 +49907,94 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460858s"
+  },
+  {
+   "ts": "2026-12-06T09:30:46Z",
+   "segment_id": "20261206T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Wait a minute, Rocky, drawing every lot early does not tell us when the last homes get finished. Nova, roughly how far out does that issuance schedule stretch?",
+   "source_ids": [
+    "producer:omarchy-1796549400-1796548082",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460872s"
+  },
+  {
+   "ts": "2026-12-06T09:30:55Z",
+   "segment_id": "20261206T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796549400-1796548082",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460881s"
+  },
+  {
+   "ts": "2026-12-06T09:31:05Z",
+   "segment_id": "20261206T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Over a century away, Victor. Perhaps that slow release feels less like a sudden fence and more like a long timeline where the rules stay predictable across generations.",
+   "source_ids": [
+    "producer:omarchy-1796549400-1796548082",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460891s"
+  },
+  {
+   "ts": "2026-12-06T09:31:15Z",
+   "segment_id": "20261206T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "One fixed boundary on the map, stretched across more than a hundred years. Clear rules up front, patience built into the calendar.",
+   "source_ids": [
+    "producer:omarchy-1796549400-1796548082",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=460901s"
+  },
+  {
+   "ts": "2026-12-06T09:35:48Z",
+   "segment_id": "20261206T093542Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at forty four thousand two hundred twenty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796549742",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461174s"
+  },
+  {
+   "ts": "2026-12-06T09:35:53Z",
+   "segment_id": "20261206T093542Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796549742",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461179s"
+  },
+  {
+   "ts": "2026-12-06T09:35:57Z",
+   "segment_id": "20261206T093542Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796549742",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=461183s"
   }
  ]
 }
