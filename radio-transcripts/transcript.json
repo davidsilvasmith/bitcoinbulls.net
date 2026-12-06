@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T21:30:46Z",
+ "generated": "2026-12-06T21:40:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -54032,6 +54032,32 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504065s"
+  },
+  {
+   "ts": "2026-12-06T21:30:53Z",
+   "segment_id": "20261206T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I love the speed of hopping onto another chain, though I have to admit that extra layer makes me pause. Maybe you gain flexibility while taking on new software and issuer risk.",
+   "source_ids": [
+    "producer:omarchy-1796592600-1796591287",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504079s"
+  },
+  {
+   "ts": "2026-12-06T21:31:03Z",
+   "segment_id": "20261206T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That seems like the heart of the interview, Rocky. Convenience across networks appears to ask for a little more trust than holding native coins.",
+   "source_ids": [
+    "producer:omarchy-1796592600-1796591287",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=504089s"
   }
  ]
 }
