@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T09:10:31Z",
+ "generated": "2026-12-06T09:20:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -49777,6 +49777,97 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=459141s"
+  },
+  {
+   "ts": "2026-12-06T09:15:10Z",
+   "segment_id": "20261206T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Suppose you hand your car keys to a busy valet stand every night instead of keeping them yourself. Nova, what major exchange collapse made people rethink trusting someone else with their bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1796548500-1796548082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=459936s"
+  },
+  {
+   "ts": "2026-12-06T09:15:20Z",
+   "segment_id": "20261206T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796548500-1796548082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=459946s"
+  },
+  {
+   "ts": "2026-12-06T09:15:29Z",
+   "segment_id": "20261206T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Oof, handing your keys to a valet who suddenly closes the garage sounds rough! Maybe convenience feels great until you realize a ticket stub is not the steering wheel.",
+   "source_ids": [
+    "producer:omarchy-1796548500-1796548082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=459955s"
+  },
+  {
+   "ts": "2026-12-06T09:15:39Z",
+   "segment_id": "20261206T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "And a lot of folks only notice the risk after the doors lock, Rocky. Nova, how did that collapse change the way people think about holding bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1796548500-1796548082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=459965s"
+  },
+  {
+   "ts": "2026-12-06T09:15:48Z",
+   "segment_id": "20261206T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796548500-1796548082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=459974s"
+  },
+  {
+   "ts": "2026-12-06T09:15:57Z",
+   "segment_id": "20261206T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Perhaps the lasting lesson is about where responsibility sits. Keeping your own key might feel slower at first, yet it seems to remove the middleman from the equation.",
+   "source_ids": [
+    "producer:omarchy-1796548500-1796548082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=459983s"
+  },
+  {
+   "ts": "2026-12-06T09:16:07Z",
+   "segment_id": "20261206T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Easier to hand the keys over at the curb, harder to walk home if the stand disappears. Knowing who holds custody still matters.",
+   "source_ids": [
+    "producer:omarchy-1796548500-1796548082",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=459993s"
   }
  ]
 }
