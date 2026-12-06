@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T00:40:31Z.
+Last updated 2026-12-06T00:50:59Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 00:50Z — Event Call
+
+- [00:50:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429648s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty three thousand two hundred ninety six dollars to forty three thousand seventy nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796518213, observed:price_move)_
+- [00:50:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429658s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796518213, observed:price_move)_
+- [00:50:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429662s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796518213, observed:price_move)_
+
+## 2026-12-06 00:45Z — Bitcoin Lounge
+
+- [00:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429337s) **Max:** Imagine a fictional desert wellhouse where the ladle shrinks automatically on a stone tally instead of a town vote. Nova, in reality, how does Bitcoin pace new supply? _(sources: producer:omarchy-1796517900-1796515696, evergreen.halving.1, evergreen.halving.2)_
+- [00:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429348s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796517900-1796515696, evergreen.halving.1, evergreen.halving.2)_
+- [00:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429359s) **Rocky:** In that pretend wellhouse, nobody has to bribe the water keeper because the wheel already knows when to switch ladles. It seems reassuring, though dry seasons could still test patience. _(sources: producer:omarchy-1796517900-1796515696, evergreen.halving.1, evergreen.halving.2)_
+- [00:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429372s) **Victor:** A rigid wheel might prevent favoritism, Rocky, yet it also refuses to bend when travelers arrive thirsty. Nova, how far has that real reward shrunk since the start? _(sources: producer:omarchy-1796517900-1796515696, evergreen.halving.1, evergreen.halving.2)_
+- [00:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429384s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796517900-1796515696, evergreen.halving.1, evergreen.halving.2)_
+- [00:46:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429396s) **Miles:** Going from fifty down to that tiny fraction suggests why a fixed notch can feel steady to some and unforgiving to others, Victor. In fiction or fact, rules trade flexibility for clarity. _(sources: producer:omarchy-1796517900-1796515696, evergreen.halving.1, evergreen.halving.2)_
+- [00:46:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=429409s) **Max:** Whether by a carved wheel in an imaginary wellhouse or a block count on a ledger, the schedule never asks for applause. It simply keeps turning. _(sources: producer:omarchy-1796517900-1796515696, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-06 00:30Z — Bull vs Bear
 
