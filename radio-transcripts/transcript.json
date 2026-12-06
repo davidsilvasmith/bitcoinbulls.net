@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T22:20:42Z",
+ "generated": "2026-12-06T22:30:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -54325,6 +54325,55 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=506784s"
+  },
+  {
+   "ts": "2026-12-06T22:27:47Z",
+   "segment_id": "20261206T222743Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty six thousand one hundred fourteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796596063",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507493s"
+  },
+  {
+   "ts": "2026-12-06T22:27:53Z",
+   "segment_id": "20261206T222743Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796596063",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507499s"
+  },
+  {
+   "ts": "2026-12-06T22:27:56Z",
+   "segment_id": "20261206T222743Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796596063",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507502s"
+  },
+  {
+   "ts": "2026-12-06T22:30:19Z",
+   "segment_id": "20261206T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Suppose someone trades a mint prototype stamp for a hot lunch just to see if the shopkeeper accepts it. Rocky, is that a clever proof of concept or a painful misstep?",
+   "source_ids": [
+    "producer:omarchy-1796596200-1796594899",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=507645s"
   }
  ]
 }
