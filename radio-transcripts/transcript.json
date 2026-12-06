@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T22:10:48Z",
+ "generated": "2026-12-06T22:20:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -54247,6 +54247,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=506454s"
+  },
+  {
+   "ts": "2026-12-06T22:15:08Z",
+   "segment_id": "20261206T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine widening a busy bridge lane without closing the road to traffic for even one morning. Nova, how does a shared digital network ever change its rules without stalling?",
+   "source_ids": [
+    "producer:omarchy-1796595300-1796594899",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=506734s"
+  },
+  {
+   "ts": "2026-12-06T22:15:18Z",
+   "segment_id": "20261206T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Careful coordination is key, Miles. Back in August of two thousand seventeen, Segregated Witness activated on Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796595300-1796594899",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=506744s"
+  },
+  {
+   "ts": "2026-12-06T22:15:29Z",
+   "segment_id": "20261206T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That slow timeline sounds cautious, Nova, almost conservative by software standards. Maybe people running nodes prefer steady compatibility over rushing flashy features.",
+   "source_ids": [
+    "producer:omarchy-1796595300-1796594899",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=506755s"
+  },
+  {
+   "ts": "2026-12-06T22:15:39Z",
+   "segment_id": "20261206T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Another patient milestone arrived later on, Victor. In November of two thousand twenty one, the Taproot upgrade activated.",
+   "source_ids": [
+    "producer:omarchy-1796595300-1796594899",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=506765s"
+  },
+  {
+   "ts": "2026-12-06T22:15:49Z",
+   "segment_id": "20261206T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, so users can spend coins with cleaner tools while older software still keeps humming? It feels like swapping out heavy locks on a vault door without changing the frame.",
+   "source_ids": [
+    "producer:omarchy-1796595300-1796594899",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=506775s"
+  },
+  {
+   "ts": "2026-12-06T22:15:58Z",
+   "segment_id": "20261206T221500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That bridge lane picture fits nicely, Rocky. Quiet engineering may not grab loud headlines, yet it keeps the road open for everyone traveling across.",
+   "source_ids": [
+    "producer:omarchy-1796595300-1796594899",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=506784s"
   }
  ]
 }
