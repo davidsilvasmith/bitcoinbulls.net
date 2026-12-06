@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T16:20:25Z",
+ "generated": "2026-12-06T16:31:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52411,6 +52411,45 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=485138s"
+  },
+  {
+   "ts": "2026-12-06T16:30:25Z",
+   "segment_id": "20261206T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Picture walking up to an apothecary scale for a pinch of gold dust instead of hauling home a heavy bar. Why do folks assume you have to acquire a whole coin at once?",
+   "source_ids": [
+    "producer:omarchy-1796574600-1796573290",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486051s"
+  },
+  {
+   "ts": "2026-12-06T16:30:43Z",
+   "segment_id": "20261206T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "People like round units, Rocky, and tiny decimals can make everyday math feel clumsy. Perhaps a headline unit looks too large for small errands unless the smaller pieces feel natural to count.",
+   "source_ids": [
+    "producer:omarchy-1796574600-1796573290",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486069s"
+  },
+  {
+   "ts": "2026-12-06T16:31:00Z",
+   "segment_id": "20261206T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The protocol already splits the unit way down, Victor. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796574600-1796573290",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486086s"
   }
  ]
 }

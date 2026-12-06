@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T16:20:25Z.
+Last updated 2026-12-06T16:31:07Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 16:30Z — Bull vs Bear
+
+- [16:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486051s) **Rocky:** Picture walking up to an apothecary scale for a pinch of gold dust instead of hauling home a heavy bar. Why do folks assume you have to acquire a whole coin at once? _(sources: producer:omarchy-1796574600-1796573290, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [16:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486069s) **Victor:** People like round units, Rocky, and tiny decimals can make everyday math feel clumsy. Perhaps a headline unit looks too large for small errands unless the smaller pieces feel natural to count. _(sources: producer:omarchy-1796574600-1796573290, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [16:31:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=486086s) **Nova:** The protocol already splits the unit way down, Victor. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796574600-1796573290, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-06 16:15Z — Beyond the Price
 
