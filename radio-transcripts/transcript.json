@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T02:20:18Z",
+ "generated": "2026-12-06T02:30:15Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -46949,6 +46949,19 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=434796s"
+  },
+  {
+   "ts": "2026-12-06T02:30:07Z",
+   "segment_id": "20261206T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Why tuck a line from a morning paper inside a piece of software? Nova, when did Bitcoin's opening block actually appear?",
+   "source_ids": [
+    "producer:omarchy-1796524200-1796522895",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435633s"
   }
  ]
 }
