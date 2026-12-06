@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T10:10:53Z",
+ "generated": "2026-12-06T10:20:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -50249,6 +50249,97 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=462860s"
+  },
+  {
+   "ts": "2026-12-06T10:15:10Z",
+   "segment_id": "20261206T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Imagine rewiring a coastal lighthouse lens room while the beam still has to sweep the bay every night. Nova, how did Bitcoin pull off quiet upgrades without halting the network?",
+   "source_ids": [
+    "producer:omarchy-1796552100-1796551695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=463536s"
+  },
+  {
+   "ts": "2026-12-06T10:15:19Z",
+   "segment_id": "20261206T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796552100-1796551695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=463545s"
+  },
+  {
+   "ts": "2026-12-06T10:15:28Z",
+   "segment_id": "20261206T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Working on a live lantern sounds tricky! Maybe giving everyone time to adjust the wiring keeps the beam steady for old boats and new ones alike, though I might be off.",
+   "source_ids": [
+    "producer:omarchy-1796552100-1796551695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=463554s"
+  },
+  {
+   "ts": "2026-12-06T10:15:39Z",
+   "segment_id": "20261206T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Hold on, Rocky, tidying one shelf does not mean the crew rushed back in the next week. Nova, when did the next major change actually arrive?",
+   "source_ids": [
+    "producer:omarchy-1796552100-1796551695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=463565s"
+  },
+  {
+   "ts": "2026-12-06T10:15:48Z",
+   "segment_id": "20261206T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796552100-1796551695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=463574s"
+  },
+  {
+   "ts": "2026-12-06T10:15:58Z",
+   "segment_id": "20261206T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Years apart, Victor. Perhaps taking that much time between milestones helps a shared network change carefully without breaking older setups.",
+   "source_ids": [
+    "producer:omarchy-1796552100-1796551695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=463584s"
+  },
+  {
+   "ts": "2026-12-06T10:16:07Z",
+   "segment_id": "20261206T101500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "No dark nights, no sudden switchover. Just steady work on the lens while the beam keeps turning.",
+   "source_ids": [
+    "producer:omarchy-1796552100-1796551695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=463593s"
   }
  ]
 }
