@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T18:10:45Z.
+Last updated 2026-12-06T18:21:11Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,26 @@ Last updated 2026-12-06T18:10:45Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-06 18:18Z — Event Call
+
+- [18:18:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492539s) **Max:** The price just touched the bottom of the chart window at forty six thousand two hundred twenty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796581108, observed:window_low)_
+- [18:18:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492544s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796581108, observed:window_low)_
+- [18:18:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492548s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796581108, observed:window_low)_
+
+## 2026-12-06 18:15Z — Beyond the Price
+
+- [18:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492341s) **Miles:** Imagine launching a big new idea with zero billboards, no press conference, and no ribbon cutting. Rocky, why would anyone introduce a monetary concept by quietly dropping a text file into an inbox? _(sources: producer:omarchy-1796580900-1796580499, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [18:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492354s) **Rocky:** Wait, no flashy launch party at all, Miles? Honestly, that kind of quiet confidence makes me wonder if the author just wanted the ideas tested without any noise getting in the way. _(sources: producer:omarchy-1796580900-1796580499, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [18:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492365s) **Nova:** That matches the actual history, Rocky. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796580900-1796580499, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [18:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492377s) **Victor:** Releasing it under a pseudonym in late autumn might suggest the author wanted readers judging the design rather than a personality. Perhaps keeping the audience small helped keep early feedback sharp. _(sources: producer:omarchy-1796580900-1796580499, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [18:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492390s) **Nova:** Where it landed tells part of that story too, Victor. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796580900-1796580499, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [18:16:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492399s) **Max:** So a modest post to specialists could carry further than a loud speech on a big stage. Maybe good engineering travels farthest when curious readers pass it along on their own. _(sources: producer:omarchy-1796580900-1796580499, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
 ## 2026-12-06 18:10Z — Event Call
 
 - [18:10:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492068s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty six thousand five hundred eighty three dollars to forty six thousand three hundred forty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796580627, observed:price_move)_
+- [18:10:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492079s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796580627, observed:price_move)_
+- [18:10:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=492083s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796580627, observed:price_move)_
 
 ## 2026-12-06 18:00Z — Market Pulse
 
