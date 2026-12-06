@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T18:31:10Z",
+ "generated": "2026-12-06T18:40:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53072,6 +53072,32 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493287s"
+  },
+  {
+   "ts": "2026-12-06T18:31:18Z",
+   "segment_id": "20261206T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "And room inside each car is what drives the sorting, Miles. Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796581800-1796580499",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493304s"
+  },
+  {
+   "ts": "2026-12-06T18:31:28Z",
+   "segment_id": "20261206T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So the line behaves less like a velvet rope and more like a live auction for cargo room. Whether you pay up for speed or wait out the crowd could simply depend on how urgent your trip is.",
+   "source_ids": [
+    "producer:omarchy-1796581800-1796580499",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493314s"
   }
  ]
 }

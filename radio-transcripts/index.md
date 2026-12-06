@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T18:31:10Z.
+Last updated 2026-12-06T18:40:36Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,8 @@ Last updated 2026-12-06T18:31:10Z.
 - [18:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493260s) **Rocky:** A straight line feels polite at first, Victor, until someone has an urgent delivery that cannot wait. Perhaps letting folks bid for space helps the tightest errands clear the platform sooner. _(sources: producer:omarchy-1796581800-1796580499, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 - [18:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493272s) **Nova:** Bitcoin handles that bottleneck with a staging area, you two. Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796581800-1796580499, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 - [18:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493287s) **Miles:** That waiting area sounds calm on paper, yet a sudden rush might leave smaller travelers watching several trains pull away. Maybe patience becomes part of the cost when seats are scarce. _(sources: producer:omarchy-1796581800-1796580499, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [18:31:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493304s) **Nova:** And room inside each car is what drives the sorting, Miles. Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796581800-1796580499, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [18:31:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=493314s) **Max:** So the line behaves less like a velvet rope and more like a live auction for cargo room. Whether you pay up for speed or wait out the crowd could simply depend on how urgent your trip is. _(sources: producer:omarchy-1796581800-1796580499, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-06 18:18Z — Event Call
 
