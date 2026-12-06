@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T10:40:22Z.
+Last updated 2026-12-06T10:50:18Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 10:45Z — Bitcoin Lounge
+
+- [10:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465336s) **Miles:** When you only need a short trim for a cuff, you do not have to haul home the tailor's entire bolt of cloth. Nova, how finely does Bitcoin let people split a coin? _(sources: producer:omarchy-1796553900-1796551695, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [10:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465346s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796553900-1796551695, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [10:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465354s) **Rocky:** Snipping just a sliver! Maybe thinking about a whole bolt feels daunting at first, when really you can measure out tiny pieces, though everyone views that differently. _(sources: producer:omarchy-1796553900-1796551695, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [10:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465364s) **Victor:** Numbers aside, Rocky, someone still had to pick a name for those tiny threads. Where did the label satoshi come from, Nova? _(sources: producer:omarchy-1796553900-1796551695, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [10:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465373s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796553900-1796551695, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [10:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465381s) **Miles:** A small nod to a mysterious beginning. Perhaps thinking in satoshis makes the scale feel a bit more everyday than staring at a full bolt. _(sources: producer:omarchy-1796553900-1796551695, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [10:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465390s) **Max:** You take the length you actually need, not the whole shelf. Simple scissors, same cloth. _(sources: producer:omarchy-1796553900-1796551695, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-06 10:30Z — Bull vs Bear
 

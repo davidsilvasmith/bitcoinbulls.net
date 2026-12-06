@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T10:40:22Z",
+ "generated": "2026-12-06T10:50:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -50444,6 +50444,97 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464510s"
+  },
+  {
+   "ts": "2026-12-06T10:45:10Z",
+   "segment_id": "20261206T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "When you only need a short trim for a cuff, you do not have to haul home the tailor's entire bolt of cloth. Nova, how finely does Bitcoin let people split a coin?",
+   "source_ids": [
+    "producer:omarchy-1796553900-1796551695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465336s"
+  },
+  {
+   "ts": "2026-12-06T10:45:20Z",
+   "segment_id": "20261206T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796553900-1796551695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465346s"
+  },
+  {
+   "ts": "2026-12-06T10:45:28Z",
+   "segment_id": "20261206T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Snipping just a sliver! Maybe thinking about a whole bolt feels daunting at first, when really you can measure out tiny pieces, though everyone views that differently.",
+   "source_ids": [
+    "producer:omarchy-1796553900-1796551695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465354s"
+  },
+  {
+   "ts": "2026-12-06T10:45:38Z",
+   "segment_id": "20261206T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Numbers aside, Rocky, someone still had to pick a name for those tiny threads. Where did the label satoshi come from, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796553900-1796551695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465364s"
+  },
+  {
+   "ts": "2026-12-06T10:45:47Z",
+   "segment_id": "20261206T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796553900-1796551695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465373s"
+  },
+  {
+   "ts": "2026-12-06T10:45:55Z",
+   "segment_id": "20261206T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A small nod to a mysterious beginning. Perhaps thinking in satoshis makes the scale feel a bit more everyday than staring at a full bolt.",
+   "source_ids": [
+    "producer:omarchy-1796553900-1796551695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465381s"
+  },
+  {
+   "ts": "2026-12-06T10:46:04Z",
+   "segment_id": "20261206T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "You take the length you actually need, not the whole shelf. Simple scissors, same cloth.",
+   "source_ids": [
+    "producer:omarchy-1796553900-1796551695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=465390s"
   }
  ]
 }
