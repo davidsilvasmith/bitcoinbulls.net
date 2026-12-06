@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T15:20:36Z.
+Last updated 2026-12-06T15:30:53Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 15:30Z — Bull vs Bear
+
+- [15:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482438s) **Rocky:** Think about setting cruise control on a hilly highway so your car holds the same speed uphill and downhill. How does Bitcoin keep its block rhythm steady when miners come and go? _(sources: producer:omarchy-1796571000-1796569698, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [15:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482452s) **Miles:** Without some kind of self correction, a rush of new machines might speed blocks up while a sudden drop could leave everyone waiting. Maybe the rules have to recalibrate on a regular schedule. _(sources: producer:omarchy-1796571000-1796569698, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [15:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482465s) **Nova:** They do recalibrate on a set cadence, Miles. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796571000-1796569698, evergreen.difficulty.1, evergreen.difficulty.2)_
+
+## 2026-12-06 15:26Z — Event Call
+
+- [15:26:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482213s) **Max:** The price just reached the top of the chart window at forty six thousand four hundred twenty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796570781, observed:window_high)_
+- [15:26:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482218s) **Rocky:** Buys are fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796570781, observed:window_high)_
+- [15:26:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482222s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796570781, observed:window_high)_
 
 ## 2026-12-06 15:15Z — Beyond the Price
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T15:20:36Z",
+ "generated": "2026-12-06T15:30:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52043,6 +52043,81 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=481597s"
+  },
+  {
+   "ts": "2026-12-06T15:26:27Z",
+   "segment_id": "20261206T152622Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty six thousand four hundred twenty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796570781",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482213s"
+  },
+  {
+   "ts": "2026-12-06T15:26:32Z",
+   "segment_id": "20261206T152622Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796570781",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482218s"
+  },
+  {
+   "ts": "2026-12-06T15:26:36Z",
+   "segment_id": "20261206T152622Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796570781",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482222s"
+  },
+  {
+   "ts": "2026-12-06T15:30:12Z",
+   "segment_id": "20261206T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Think about setting cruise control on a hilly highway so your car holds the same speed uphill and downhill. How does Bitcoin keep its block rhythm steady when miners come and go?",
+   "source_ids": [
+    "producer:omarchy-1796571000-1796569698",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482438s"
+  },
+  {
+   "ts": "2026-12-06T15:30:26Z",
+   "segment_id": "20261206T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Without some kind of self correction, a rush of new machines might speed blocks up while a sudden drop could leave everyone waiting. Maybe the rules have to recalibrate on a regular schedule.",
+   "source_ids": [
+    "producer:omarchy-1796571000-1796569698",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482452s"
+  },
+  {
+   "ts": "2026-12-06T15:30:39Z",
+   "segment_id": "20261206T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "They do recalibrate on a set cadence, Miles. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796571000-1796569698",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482465s"
   }
  ]
 }
