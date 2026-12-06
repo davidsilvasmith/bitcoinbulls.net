@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T02:40:54Z",
+ "generated": "2026-12-06T02:50:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -47053,6 +47053,97 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=435707s"
+  },
+  {
+   "ts": "2026-12-06T02:45:08Z",
+   "segment_id": "20261206T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If a sticker price looks huge, people often assume you have to buy a whole unit at once. Nova, how small can a piece of bitcoin actually get?",
+   "source_ids": [
+    "producer:omarchy-1796525100-1796522895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436534s"
+  },
+  {
+   "ts": "2026-12-06T02:45:16Z",
+   "segment_id": "20261206T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796525100-1796522895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436542s"
+  },
+  {
+   "ts": "2026-12-06T02:45:24Z",
+   "segment_id": "20261206T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Eight decimal places instead of two like cents on a dollar, Nova. Where did the name for that tiny slice come from?",
+   "source_ids": [
+    "producer:omarchy-1796525100-1796522895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436550s"
+  },
+  {
+   "ts": "2026-12-06T02:45:31Z",
+   "segment_id": "20261206T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796525100-1796522895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436557s"
+  },
+  {
+   "ts": "2026-12-06T02:45:41Z",
+   "segment_id": "20261206T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, usually a country names the big bill after a founder, not the pocket change, though maybe that fits Bitcoin better. Thinking in satoshis could make small amounts feel less intimidating, I guess.",
+   "source_ids": [
+    "producer:omarchy-1796525100-1796522895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436567s"
+  },
+  {
+   "ts": "2026-12-06T02:45:52Z",
+   "segment_id": "20261206T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That might be why people keep bringing up the smaller label, Rocky. When you count stair steps instead of the whole tower, perhaps the scale feels less daunting.",
+   "source_ids": [
+    "producer:omarchy-1796525100-1796522895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436578s"
+  },
+  {
+   "ts": "2026-12-06T02:46:01Z",
+   "segment_id": "20261206T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Tiny steps built right into the unit. You do not need the whole staircase just to take a single step.",
+   "source_ids": [
+    "producer:omarchy-1796525100-1796522895",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436587s"
   }
  ]
 }

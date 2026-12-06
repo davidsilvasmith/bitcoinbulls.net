@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T02:40:54Z.
+Last updated 2026-12-06T02:50:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 02:45Z — Bitcoin Lounge
+
+- [02:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436534s) **Max:** If a sticker price looks huge, people often assume you have to buy a whole unit at once. Nova, how small can a piece of bitcoin actually get? _(sources: producer:omarchy-1796525100-1796522895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436542s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796525100-1796522895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436550s) **Victor:** Eight decimal places instead of two like cents on a dollar, Nova. Where did the name for that tiny slice come from? _(sources: producer:omarchy-1796525100-1796522895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436557s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796525100-1796522895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436567s) **Rocky:** Wait, usually a country names the big bill after a founder, not the pocket change, though maybe that fits Bitcoin better. Thinking in satoshis could make small amounts feel less intimidating, I guess. _(sources: producer:omarchy-1796525100-1796522895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436578s) **Miles:** That might be why people keep bringing up the smaller label, Rocky. When you count stair steps instead of the whole tower, perhaps the scale feels less daunting. _(sources: producer:omarchy-1796525100-1796522895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [02:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=436587s) **Max:** Tiny steps built right into the unit. You do not need the whole staircase just to take a single step. _(sources: producer:omarchy-1796525100-1796522895, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-06 02:30Z — Bull vs Bear
 
