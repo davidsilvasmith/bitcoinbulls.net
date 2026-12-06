@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T19:01:08Z",
+ "generated": "2026-12-06T19:20:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -53267,6 +53267,84 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796583600"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=495085s"
+  },
+  {
+   "ts": "2026-12-06T19:15:14Z",
+   "segment_id": "20261206T191501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine an apple orchard where every fourth autumn, the growers deliberately cut the harvest in half. Rocky, why would anyone build a schedule that shrinks its own fresh supply?",
+   "source_ids": [
+    "producer:omarchy-1796584500-1796584097",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=495940s"
+  },
+  {
+   "ts": "2026-12-06T19:15:25Z",
+   "segment_id": "20261206T191501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "At first it sounds backwards, Miles, like turning away willing buyers. Maybe tightening the flow on a calendar keeps people from flooding the market all at once.",
+   "source_ids": [
+    "producer:omarchy-1796584500-1796584097",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=495951s"
+  },
+  {
+   "ts": "2026-12-06T19:15:37Z",
+   "segment_id": "20261206T191501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin follows a strict cadence like that. Every two hundred ten thousand blocks, roughly every four years, the reward for mining a block is cut in half.",
+   "source_ids": [
+    "producer:omarchy-1796584500-1796584097",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=495963s"
+  },
+  {
+   "ts": "2026-12-06T19:15:53Z",
+   "segment_id": "20261206T191501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A predictable schedule sounds neat, though miners still face real power bills when their payout drops. Perhaps only leaner operators stay comfortable after each cut.",
+   "source_ids": [
+    "producer:omarchy-1796584500-1796584097",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=495979s"
+  },
+  {
+   "ts": "2026-12-06T19:16:11Z",
+   "segment_id": "20261206T191501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "We have watched that staircase step down over time, Victor. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796584500-1796584097",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=495997s"
+  },
+  {
+   "ts": "2026-12-06T19:16:22Z",
+   "segment_id": "20261206T191501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "So the rulebook trades sudden surprises for a slow, visible taper. Whether that feels comforting or strict could depend on how far ahead you tend to look.",
+   "source_ids": [
+    "producer:omarchy-1796584500-1796584097",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=496008s"
   }
  ]
 }
