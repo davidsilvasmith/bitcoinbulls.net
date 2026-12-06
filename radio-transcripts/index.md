@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T03:10:12Z.
+Last updated 2026-12-06T03:20:34Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 03:15Z — Beyond the Price
+
+- [03:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438334s) **Max:** If you want to use an asset on a completely different network, what kind of promise are you actually holding? Nova, how do wrapped tokens work? _(sources: producer:omarchy-1796526900-1796526493, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438343s) **Nova:** A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796526900-1796526493, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438353s) **Rocky:** Hold on, Nova, that sounds almost like carrying a travel voucher honored by a partner airline. Does it behave just like the original coin underneath? _(sources: producer:omarchy-1796526900-1796526493, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438363s) **Nova:** Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796526900-1796526493, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438374s) **Victor:** That voucher analogy cuts both ways, Rocky. You might gain speed on another chain, yet you add an extra layer of code and rules to trust. _(sources: producer:omarchy-1796526900-1796526493, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438385s) **Miles:** Perhaps that is the real trade people weigh, Victor. Convenience on a neighboring road may come with an extra promise written into the bridge. _(sources: producer:omarchy-1796526900-1796526493, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:16:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438394s) **Max:** Same label on the ticket, different rules behind the counter. Knowing who stands behind the voucher makes all the difference. _(sources: producer:omarchy-1796526900-1796526493, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+
+## 2026-12-06 03:12Z — Event Call
+
+- [03:12:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438185s) **Max:** Alert from the desk. The price has jumped, up zero point six three percent in the last five minutes, from forty three thousand seven hundred ninety seven dollars to forty four thousand seventy two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796526750, observed:price_move)_
+- [03:12:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438195s) **Rocky:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796526750, observed:price_move)_
+- [03:12:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=438199s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796526750, observed:price_move)_
 
 ## 2026-12-06 03:07Z — Event Call
 
