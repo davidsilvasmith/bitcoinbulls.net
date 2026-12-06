@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T20:00:21Z.
+Last updated 2026-12-06T20:10:59Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,10 @@ Last updated 2026-12-06T20:00:21Z.
 ## 2026-12-06 20:00Z — Market Pulse
 
 - [20:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=498634s) **Max:** Bitcoin Bulls Radio. Market Pulse. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796587199)_
+- [20:00:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=498654s) **Max:** Bitcoin on our chart is trading at forty six thousand six hundred sixty four dollars. Over the past sixty minutes the range is forty five thousand nine hundred forty nine dollars to forty six thousand eight hundred sixty two dollars, and we're up one point four percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796587199)_
+- [20:00:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=498671s) **Rocky:** Here's the tape, Compared with our last quarter hour, when it was at forty six thousand two hundred thirty seven dollars, it's up zero point nine two percent. Buy side is fifty nine percent of recent swap volume, compared with about fifty percent on average since we came on air. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796587199)_
+- [20:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=498686s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796587199)_
+- [20:01:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=498696s) **Max:** We'll be back at the next quarter hour. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796587199)_
 
 ## 2026-12-06 19:55Z — Event Call
 
