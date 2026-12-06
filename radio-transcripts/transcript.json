@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T11:10:22Z",
+ "generated": "2026-12-06T11:20:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -50623,6 +50623,42 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=466417s"
+  },
+  {
+   "ts": "2026-12-06T11:13:51Z",
+   "segment_id": "20261206T111343Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty five thousand two hundred seventy seven dollars to forty five thousand thirty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796555623",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=467057s"
+  },
+  {
+   "ts": "2026-12-06T11:14:01Z",
+   "segment_id": "20261206T111343Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796555623",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=467067s"
+  },
+  {
+   "ts": "2026-12-06T11:14:06Z",
+   "segment_id": "20261206T111343Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796555623",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=467072s"
   }
  ]
 }
