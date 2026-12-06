@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T10:30:20Z",
+ "generated": "2026-12-06T10:40:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -50353,6 +50353,97 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464438s"
+  },
+  {
+   "ts": "2026-12-06T10:30:22Z",
+   "segment_id": "20261206T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796553000-1796551695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464448s"
+  },
+  {
+   "ts": "2026-12-06T10:30:31Z",
+   "segment_id": "20261206T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A winter launch, all right. What exact message did that first block carry along with it, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796553000-1796551695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464457s"
+  },
+  {
+   "ts": "2026-12-06T10:30:40Z",
+   "segment_id": "20261206T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796553000-1796551695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464466s"
+  },
+  {
+   "ts": "2026-12-06T10:30:50Z",
+   "segment_id": "20261206T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Talk about drama on the opening track! Maybe whoever built it wanted a pointed reminder of why an independent ledger mattered, though we can only guess the mood.",
+   "source_ids": [
+    "producer:omarchy-1796553000-1796551695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464476s"
+  },
+  {
+   "ts": "2026-12-06T10:31:02Z",
+   "segment_id": "20261206T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Or maybe it was mostly a practical timestamp, Rocky. Pointing to that morning's paper could just show nobody prebuilt the chain in secret weeks earlier.",
+   "source_ids": [
+    "producer:omarchy-1796553000-1796551695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464488s"
+  },
+  {
+   "ts": "2026-12-06T10:31:15Z",
+   "segment_id": "20261206T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Both readings seem to sit comfortably side by side. A plain calendar mark and a quiet reflection on the times, stamped into the same first tie.",
+   "source_ids": [
+    "producer:omarchy-1796553000-1796551695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464501s"
+  },
+  {
+   "ts": "2026-12-06T10:31:24Z",
+   "segment_id": "20261206T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "One line of ink from a winter morning, still riding under every mile of track laid since.",
+   "source_ids": [
+    "producer:omarchy-1796553000-1796551695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464510s"
   }
  ]
 }

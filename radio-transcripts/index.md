@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T10:30:20Z.
+Last updated 2026-12-06T10:40:22Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,13 @@ Last updated 2026-12-06T10:30:20Z.
 ## 2026-12-06 10:30Z — Bull vs Bear
 
 - [10:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464438s) **Max:** Suppose a crew stamps a morning newsstand banner right onto the very first rail tie of a new line. Nova, what sits inside Bitcoin's opening block? _(sources: producer:omarchy-1796553000-1796551695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464448s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796553000-1796551695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464457s) **Victor:** A winter launch, all right. What exact message did that first block carry along with it, Nova? _(sources: producer:omarchy-1796553000-1796551695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464466s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796553000-1796551695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464476s) **Rocky:** Talk about drama on the opening track! Maybe whoever built it wanted a pointed reminder of why an independent ledger mattered, though we can only guess the mood. _(sources: producer:omarchy-1796553000-1796551695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464488s) **Victor:** Or maybe it was mostly a practical timestamp, Rocky. Pointing to that morning's paper could just show nobody prebuilt the chain in secret weeks earlier. _(sources: producer:omarchy-1796553000-1796551695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464501s) **Miles:** Both readings seem to sit comfortably side by side. A plain calendar mark and a quiet reflection on the times, stamped into the same first tie. _(sources: producer:omarchy-1796553000-1796551695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:31:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=464510s) **Max:** One line of ink from a winter morning, still riding under every mile of track laid since. _(sources: producer:omarchy-1796553000-1796551695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-06 10:15Z — Beyond the Price
 
