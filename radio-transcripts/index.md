@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T15:40:16Z.
+Last updated 2026-12-06T15:50:46Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 15:48Z — Event Call
+
+- [15:48:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483511s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty six thousand seven hundred eighteen dollars to forty six thousand four hundred eighty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796572072, observed:price_move)_
+- [15:48:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483522s) **Victor:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796572072, observed:price_move)_
+- [15:48:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483527s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796572072, observed:price_move)_
+
+## 2026-12-06 15:45Z — Bitcoin Lounge
+
+- [15:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483341s) **Miles:** Suppose you rent a storage locker across town because it feels easier than carrying your valuables home, and one morning the landlord padlocks the gate. What changed people's minds about leaving coins on early exchanges? _(sources: producer:omarchy-1796571900-1796569698, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483354s) **Victor:** Convenience always looks attractive until the middleman closes the doors, Miles. Sometimes it takes one high profile failure for folks to notice who actually holds the keys. _(sources: producer:omarchy-1796571900-1796569698, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483365s) **Nova:** One turning point sits right in Bitcoin history. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796571900-1796569698, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483377s) **Rocky:** Whoa, Victor, that is definitely a louder wake up call than forgetting your own locker combination! Nova, how did that collapse reshape the way everyday users thought about custody? _(sources: producer:omarchy-1796571900-1796569698, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483387s) **Nova:** It left a lasting mark on the culture, Rocky. Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796571900-1796569698, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [15:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483398s) **Max:** Holding your own keys asks for more personal care, whereas leaving funds with a platform trades control for ease. That tradeoff may be why custody remains one of the oldest lessons in Bitcoin. _(sources: producer:omarchy-1796571900-1796569698, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-06 15:32Z — Event Call
 

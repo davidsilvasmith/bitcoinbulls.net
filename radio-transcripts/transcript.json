@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T15:40:16Z",
+ "generated": "2026-12-06T15:50:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52193,6 +52193,120 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=482589s"
+  },
+  {
+   "ts": "2026-12-06T15:45:15Z",
+   "segment_id": "20261206T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Suppose you rent a storage locker across town because it feels easier than carrying your valuables home, and one morning the landlord padlocks the gate. What changed people's minds about leaving coins on early exchanges?",
+   "source_ids": [
+    "producer:omarchy-1796571900-1796569698",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483341s"
+  },
+  {
+   "ts": "2026-12-06T15:45:28Z",
+   "segment_id": "20261206T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Convenience always looks attractive until the middleman closes the doors, Miles. Sometimes it takes one high profile failure for folks to notice who actually holds the keys.",
+   "source_ids": [
+    "producer:omarchy-1796571900-1796569698",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483354s"
+  },
+  {
+   "ts": "2026-12-06T15:45:39Z",
+   "segment_id": "20261206T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "One turning point sits right in Bitcoin history. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796571900-1796569698",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483365s"
+  },
+  {
+   "ts": "2026-12-06T15:45:51Z",
+   "segment_id": "20261206T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Whoa, Victor, that is definitely a louder wake up call than forgetting your own locker combination! Nova, how did that collapse reshape the way everyday users thought about custody?",
+   "source_ids": [
+    "producer:omarchy-1796571900-1796569698",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483377s"
+  },
+  {
+   "ts": "2026-12-06T15:46:01Z",
+   "segment_id": "20261206T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It left a lasting mark on the culture, Rocky. Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796571900-1796569698",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483387s"
+  },
+  {
+   "ts": "2026-12-06T15:46:12Z",
+   "segment_id": "20261206T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Holding your own keys asks for more personal care, whereas leaving funds with a platform trades control for ease. That tradeoff may be why custody remains one of the oldest lessons in Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796571900-1796569698",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483398s"
+  },
+  {
+   "ts": "2026-12-06T15:48:05Z",
+   "segment_id": "20261206T154753Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty six thousand seven hundred eighteen dollars to forty six thousand four hundred eighty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796572072",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483511s"
+  },
+  {
+   "ts": "2026-12-06T15:48:16Z",
+   "segment_id": "20261206T154753Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796572072",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483522s"
+  },
+  {
+   "ts": "2026-12-06T15:48:21Z",
+   "segment_id": "20261206T154753Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796572072",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=483527s"
   }
  ]
 }
