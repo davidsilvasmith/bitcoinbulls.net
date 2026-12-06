@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T17:01:02Z",
+ "generated": "2026-12-06T17:20:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -52655,6 +52655,84 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=487859s"
+  },
+  {
+   "ts": "2026-12-06T17:15:15Z",
+   "segment_id": "20261206T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose someone slides fresh digital club tokens across a diner counter to pay for supper. Rocky, how does a brand new network step off a computer screen and buy something ordinary?",
+   "source_ids": [
+    "producer:omarchy-1796577300-1796576884",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=488741s"
+  },
+  {
+   "ts": "2026-12-06T17:15:28Z",
+   "segment_id": "20261206T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Ha, Miles, hunger might be the fastest bridge in technology! You can talk theory all week, yet someone eventually wants to see if those coins can actually settle a real tab.",
+   "source_ids": [
+    "producer:omarchy-1796577300-1796576884",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=488754s"
+  },
+  {
+   "ts": "2026-12-06T17:15:41Z",
+   "segment_id": "20261206T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A famous story from early software history answers that question, Rocky. Laszlo Hanyecz, a programmer, paid ten thousand bitcoin for two pizzas back in May of two thousand ten.",
+   "source_ids": [
+    "producer:omarchy-1796577300-1796576884",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=488767s"
+  },
+  {
+   "ts": "2026-12-06T17:15:57Z",
+   "segment_id": "20261206T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Ten thousand units for a pair of pies sounds steep on paper, Nova. Yet at that early moment, maybe nobody had a firm yardstick for what a brand new digital token was supposed to cover.",
+   "source_ids": [
+    "producer:omarchy-1796577300-1796576884",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=488783s"
+  },
+  {
+   "ts": "2026-12-06T17:16:10Z",
+   "segment_id": "20261206T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That shared test is why people still bring up the order, Victor. Observers widely remember it as one of the first documented purchases of a physical good using bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796577300-1796576884",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=488796s"
+  },
+  {
+   "ts": "2026-12-06T17:16:19Z",
+   "segment_id": "20261206T171500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "So a simple supper may have served as proof that strangers could agree on value outside a lab. Sometimes a small everyday trade could carry more weight than a long manifesto.",
+   "source_ids": [
+    "producer:omarchy-1796577300-1796576884",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=488805s"
   }
  ]
 }
