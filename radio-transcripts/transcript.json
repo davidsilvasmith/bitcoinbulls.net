@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T04:30:15Z",
+ "generated": "2026-12-06T04:40:15Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -47769,6 +47769,84 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442837s"
+  },
+  {
+   "ts": "2026-12-06T04:30:19Z",
+   "segment_id": "20261206T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796531400-1796530082",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442845s"
+  },
+  {
+   "ts": "2026-12-06T04:30:28Z",
+   "segment_id": "20261206T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Dropping a proposal on Halloween could look like a bold opening move, Max. Maybe a clean blueprint was all builders needed to start sketching out something fresh.",
+   "source_ids": [
+    "producer:omarchy-1796531400-1796530082",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442854s"
+  },
+  {
+   "ts": "2026-12-06T04:30:40Z",
+   "segment_id": "20261206T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A blueprint on paper does not prove a machine can run under real strain, Rocky. Nova, where did that note even circulate, and what did it actually propose?",
+   "source_ids": [
+    "producer:omarchy-1796531400-1796530082",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442866s"
+  },
+  {
+   "ts": "2026-12-06T04:30:49Z",
+   "segment_id": "20261206T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796531400-1796530082",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442875s"
+  },
+  {
+   "ts": "2026-12-06T04:30:58Z",
+   "segment_id": "20261206T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Sending it to cryptographers seems telling, Victor. Perhaps the author wanted skeptical eyes first, knowing a sketch only matters if someone tests the math.",
+   "source_ids": [
+    "producer:omarchy-1796531400-1796530082",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442884s"
+  },
+  {
+   "ts": "2026-12-06T04:31:08Z",
+   "segment_id": "20261206T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "One inbox posting, two very different readings. Optimists see a starting gun, while skeptics ask to see the gears turn.",
+   "source_ids": [
+    "producer:omarchy-1796531400-1796530082",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442894s"
   }
  ]
 }

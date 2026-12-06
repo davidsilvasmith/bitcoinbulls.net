@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T04:30:15Z.
+Last updated 2026-12-06T04:40:15Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,12 @@ Last updated 2026-12-06T04:30:15Z.
 ## 2026-12-06 04:30Z — Bull vs Bear
 
 - [04:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442837s) **Max:** How does a short technical note sent to a niche crowd turn into an idea people still debate years later? Nova, when did that document first appear? _(sources: producer:omarchy-1796531400-1796530082, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442845s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796531400-1796530082, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442854s) **Rocky:** Dropping a proposal on Halloween could look like a bold opening move, Max. Maybe a clean blueprint was all builders needed to start sketching out something fresh. _(sources: producer:omarchy-1796531400-1796530082, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442866s) **Victor:** A blueprint on paper does not prove a machine can run under real strain, Rocky. Nova, where did that note even circulate, and what did it actually propose? _(sources: producer:omarchy-1796531400-1796530082, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442875s) **Nova:** It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796531400-1796530082, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442884s) **Miles:** Sending it to cryptographers seems telling, Victor. Perhaps the author wanted skeptical eyes first, knowing a sketch only matters if someone tests the math. _(sources: producer:omarchy-1796531400-1796530082, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [04:31:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=442894s) **Max:** One inbox posting, two very different readings. Optimists see a starting gun, while skeptics ask to see the gears turn. _(sources: producer:omarchy-1796531400-1796530082, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-06 04:22Z — Event Call
 
