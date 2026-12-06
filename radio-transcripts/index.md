@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-06T06:40:47Z.
+Last updated 2026-12-06T06:51:03Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-06 06:45Z — Bitcoin Lounge
+
+- [06:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450940s) **Max:** Nobody walks into a spice shop insisting on taking home an entire crate when a single pinch fits the recipe. Nova, how finely can a single bitcoin actually be divided? _(sources: producer:omarchy-1796539500-1796537299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450949s) **Nova:** A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796539500-1796537299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450960s) **Victor:** Dividing each coin that finely gives the arithmetic plenty of room to breathe, Max. That probably explains why whole coin stickers intimidate newcomers even when tiny fractions work fine. _(sources: producer:omarchy-1796539500-1796537299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450972s) **Rocky:** Right, Victor, counting in satoshis feels way friendlier than staring at a pile of zeros after a decimal point! Nova, where did that catchy unit name come from? _(sources: producer:omarchy-1796539500-1796537299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450982s) **Nova:** The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796539500-1796537299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450995s) **Miles:** Naming the smallest speck after the architect seems like a fitting quiet nod, Rocky. Perhaps everyday users eventually think in small pieces first, though habits with money change slowly. _(sources: producer:omarchy-1796539500-1796537299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [06:46:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=451007s) **Max:** From full barrels down to single pinches, the scale is built right into the recipe. Small units keep the door open without changing the whole jar. _(sources: producer:omarchy-1796539500-1796537299, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-06 06:40Z — Event Call
 

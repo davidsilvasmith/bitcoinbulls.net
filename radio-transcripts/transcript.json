@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T06:40:47Z",
+ "generated": "2026-12-06T06:51:03Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -48726,6 +48726,97 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450670s"
+  },
+  {
+   "ts": "2026-12-06T06:45:14Z",
+   "segment_id": "20261206T064506Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Nobody walks into a spice shop insisting on taking home an entire crate when a single pinch fits the recipe. Nova, how finely can a single bitcoin actually be divided?",
+   "source_ids": [
+    "producer:omarchy-1796539500-1796537299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450940s"
+  },
+  {
+   "ts": "2026-12-06T06:45:23Z",
+   "segment_id": "20261206T064506Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796539500-1796537299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450949s"
+  },
+  {
+   "ts": "2026-12-06T06:45:34Z",
+   "segment_id": "20261206T064506Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Dividing each coin that finely gives the arithmetic plenty of room to breathe, Max. That probably explains why whole coin stickers intimidate newcomers even when tiny fractions work fine.",
+   "source_ids": [
+    "producer:omarchy-1796539500-1796537299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450960s"
+  },
+  {
+   "ts": "2026-12-06T06:45:46Z",
+   "segment_id": "20261206T064506Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Right, Victor, counting in satoshis feels way friendlier than staring at a pile of zeros after a decimal point! Nova, where did that catchy unit name come from?",
+   "source_ids": [
+    "producer:omarchy-1796539500-1796537299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450972s"
+  },
+  {
+   "ts": "2026-12-06T06:45:56Z",
+   "segment_id": "20261206T064506Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796539500-1796537299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450982s"
+  },
+  {
+   "ts": "2026-12-06T06:46:09Z",
+   "segment_id": "20261206T064506Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Naming the smallest speck after the architect seems like a fitting quiet nod, Rocky. Perhaps everyday users eventually think in small pieces first, though habits with money change slowly.",
+   "source_ids": [
+    "producer:omarchy-1796539500-1796537299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=450995s"
+  },
+  {
+   "ts": "2026-12-06T06:46:21Z",
+   "segment_id": "20261206T064506Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "From full barrels down to single pinches, the scale is built right into the recipe. Small units keep the door open without changing the whole jar.",
+   "source_ids": [
+    "producer:omarchy-1796539500-1796537299",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=451007s"
   }
  ]
 }
