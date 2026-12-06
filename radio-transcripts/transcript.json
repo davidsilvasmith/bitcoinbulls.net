@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-06T10:01:07Z",
+ "generated": "2026-12-06T10:10:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -50191,6 +50191,64 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796551199"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=462671s"
+  },
+  {
+   "ts": "2026-12-06T10:01:08Z",
+   "segment_id": "20261206T100000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796551199"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=462694s"
+  },
+  {
+   "ts": "2026-12-06T10:01:18Z",
+   "segment_id": "20261206T100000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "We'll be back at the next quarter hour.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796551199"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=462704s"
+  },
+  {
+   "ts": "2026-12-06T10:03:37Z",
+   "segment_id": "20261206T100328Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty four thousand five hundred ninety two dollars to forty four thousand eight hundred fifteen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796551408",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=462843s"
+  },
+  {
+   "ts": "2026-12-06T10:03:50Z",
+   "segment_id": "20261206T100328Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are sixty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796551408",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=462856s"
+  },
+  {
+   "ts": "2026-12-06T10:03:54Z",
+   "segment_id": "20261206T100328Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796551408",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=462860s"
   }
  ]
 }
