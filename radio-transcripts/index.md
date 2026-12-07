@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T11:01:08Z.
+Last updated 2026-12-07T11:11:08Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,8 @@ Last updated 2026-12-07T11:01:08Z.
 ## 2026-12-07 11:00Z — Event Call
 
 - [11:00:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=552683s) **Max:** The price just touched the bottom of the chart window at forty seven thousand four hundred sixty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796641250, observed:window_low)_
+- [11:01:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=552694s) **Victor:** Buys are forty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796641250, observed:window_low)_
+- [11:01:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=552699s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796641250, observed:window_low)_
 
 ## 2026-12-07 11:00Z — Market Pulse
 
