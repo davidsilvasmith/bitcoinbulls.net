@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T06:40:42Z",
+ "generated": "2026-12-07T06:50:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -57199,6 +57199,84 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536506s"
+  },
+  {
+   "ts": "2026-12-07T06:45:12Z",
+   "segment_id": "20261207T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Imagine a lighthouse keeper opening a fresh station logbook by copying the morning front page onto line one. Did Bitcoin begin its ledger with a nod to the outside world?",
+   "source_ids": [
+    "producer:omarchy-1796625900-1796623695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537338s"
+  },
+  {
+   "ts": "2026-12-07T06:45:22Z",
+   "segment_id": "20261207T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A quiet timestamp disguised as small talk, Miles. Nova, when was that opening entry actually recorded?",
+   "source_ids": [
+    "producer:omarchy-1796625900-1796623695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537348s"
+  },
+  {
+   "ts": "2026-12-07T06:45:32Z",
+   "segment_id": "20261207T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It happened right at the start of the year, Max. The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796625900-1796623695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537358s"
+  },
+  {
+   "ts": "2026-12-07T06:45:40Z",
+   "segment_id": "20261207T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That winter was a wild moment for finance, Nova! What exact note got tucked inside that opening block?",
+   "source_ids": [
+    "producer:omarchy-1796625900-1796623695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537366s"
+  },
+  {
+   "ts": "2026-12-07T06:45:53Z",
+   "segment_id": "20261207T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The creator left a pointed clue inside the data, Rocky. Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796625900-1796623695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537379s"
+  },
+  {
+   "ts": "2026-12-07T06:46:07Z",
+   "segment_id": "20261207T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Putting a dated headline in the record may prove no coins existed earlier, while perhaps hinting at frustration with bank rescues. Of course, we can only guess what the author had in mind.",
+   "source_ids": [
+    "producer:omarchy-1796625900-1796623695",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537393s"
   }
  ]
 }

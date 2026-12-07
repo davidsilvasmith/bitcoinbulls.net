@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T06:40:42Z.
+Last updated 2026-12-07T06:50:46Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 06:45Z — Bitcoin Lounge
+
+- [06:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537338s) **Miles:** Imagine a lighthouse keeper opening a fresh station logbook by copying the morning front page onto line one. Did Bitcoin begin its ledger with a nod to the outside world? _(sources: producer:omarchy-1796625900-1796623695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537348s) **Max:** A quiet timestamp disguised as small talk, Miles. Nova, when was that opening entry actually recorded? _(sources: producer:omarchy-1796625900-1796623695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537358s) **Nova:** It happened right at the start of the year, Max. The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796625900-1796623695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537366s) **Rocky:** That winter was a wild moment for finance, Nova! What exact note got tucked inside that opening block? _(sources: producer:omarchy-1796625900-1796623695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:45:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537379s) **Nova:** The creator left a pointed clue inside the data, Rocky. Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796625900-1796623695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [06:46:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=537393s) **Victor:** Putting a dated headline in the record may prove no coins existed earlier, while perhaps hinting at frustration with bank rescues. Of course, we can only guess what the author had in mind. _(sources: producer:omarchy-1796625900-1796623695, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-07 06:31Z — Event Call
 
