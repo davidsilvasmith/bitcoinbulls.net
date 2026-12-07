@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T02:20:53Z",
+ "generated": "2026-12-07T02:51:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -55698,6 +55698,120 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=521191s"
+  },
+  {
+   "ts": "2026-12-07T02:45:14Z",
+   "segment_id": "20261207T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Imagine a bustling port where merchants lock all their goods inside one shared harbor warehouse because carrying keys feels tedious. Max, what happens if that warehouse roof caves in?",
+   "source_ids": [
+    "producer:omarchy-1796611500-1796609283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522940s"
+  },
+  {
+   "ts": "2026-12-07T02:45:27Z",
+   "segment_id": "20261207T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Everyone ends up standing on the dock holding paper slips while arguing over who gets what is left, Miles. Nova, which early chapter in Bitcoin history taught folks that lesson?",
+   "source_ids": [
+    "producer:omarchy-1796611500-1796609283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522953s"
+  },
+  {
+   "ts": "2026-12-07T02:45:39Z",
+   "segment_id": "20261207T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That turning point centered on one dominant early trading venue, Max. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796611500-1796609283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522965s"
+  },
+  {
+   "ts": "2026-12-07T02:45:50Z",
+   "segment_id": "20261207T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, when a major warehouse shuts its doors like that, it must shake people's confidence in handing coins over to middlemen. Did that moment change how holders thought afterward?",
+   "source_ids": [
+    "producer:omarchy-1796611500-1796609283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522976s"
+  },
+  {
+   "ts": "2026-12-07T02:46:00Z",
+   "segment_id": "20261207T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Many longtime observers point right back to that collapse, Rocky. Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796611500-1796609283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522986s"
+  },
+  {
+   "ts": "2026-12-07T02:46:11Z",
+   "segment_id": "20261207T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Keeping your own keys may mean carrying more personal responsibility if you lose a backup. Yet relying on someone else's warehouse door seems to carry its own steep gamble.",
+   "source_ids": [
+    "producer:omarchy-1796611500-1796609283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522997s"
+  },
+  {
+   "ts": "2026-12-07T02:49:32Z",
+   "segment_id": "20261207T024922Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty six thousand nine hundred thirty six dollars to forty seven thousand one hundred seventy six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796611762",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=523198s"
+  },
+  {
+   "ts": "2026-12-07T02:49:43Z",
+   "segment_id": "20261207T024922Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796611762",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=523209s"
+  },
+  {
+   "ts": "2026-12-07T02:49:46Z",
+   "segment_id": "20261207T024922Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796611762",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=523212s"
   }
  ]
 }

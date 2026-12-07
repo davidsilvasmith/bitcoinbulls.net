@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T02:20:53Z.
+Last updated 2026-12-07T02:51:00Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 02:49Z — Event Call
+
+- [02:49:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=523198s) **Max:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty six thousand nine hundred thirty six dollars to forty seven thousand one hundred seventy six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796611762, observed:price_move)_
+- [02:49:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=523209s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796611762, observed:price_move)_
+- [02:49:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=523212s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796611762, observed:price_move)_
+
+## 2026-12-07 02:45Z — Bitcoin Lounge
+
+- [02:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522940s) **Miles:** Imagine a bustling port where merchants lock all their goods inside one shared harbor warehouse because carrying keys feels tedious. Max, what happens if that warehouse roof caves in? _(sources: producer:omarchy-1796611500-1796609283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [02:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522953s) **Max:** Everyone ends up standing on the dock holding paper slips while arguing over who gets what is left, Miles. Nova, which early chapter in Bitcoin history taught folks that lesson? _(sources: producer:omarchy-1796611500-1796609283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [02:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522965s) **Nova:** That turning point centered on one dominant early trading venue, Max. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796611500-1796609283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [02:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522976s) **Rocky:** Wait, when a major warehouse shuts its doors like that, it must shake people's confidence in handing coins over to middlemen. Did that moment change how holders thought afterward? _(sources: producer:omarchy-1796611500-1796609283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [02:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522986s) **Nova:** Many longtime observers point right back to that collapse, Rocky. Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796611500-1796609283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [02:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=522997s) **Victor:** Keeping your own keys may mean carrying more personal responsibility if you lose a backup. Yet relying on someone else's warehouse door seems to carry its own steep gamble. _(sources: producer:omarchy-1796611500-1796609283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-07 02:15Z — Beyond the Price
 
