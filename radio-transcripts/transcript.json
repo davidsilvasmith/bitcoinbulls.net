@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T23:30:44Z",
+ "generated": "2026-12-07T23:40:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63718,6 +63718,45 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597658s"
+  },
+  {
+   "ts": "2026-12-07T23:30:44Z",
+   "segment_id": "20261207T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796686200-1796684899",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597670s"
+  },
+  {
+   "ts": "2026-12-07T23:30:54Z",
+   "segment_id": "20261207T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That does not sound like an accidental grocery receipt, Victor! Maybe the creator wanted both a timestamp and a reminder, though we can only guess what was in their head.",
+   "source_ids": [
+    "producer:omarchy-1796686200-1796684899",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597680s"
+  },
+  {
+   "ts": "2026-12-07T23:31:04Z",
+   "segment_id": "20261207T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Either way, pairing an unforgeable calendar mark with a critique of rescue loans might explain why listeners still talk about that opening line.",
+   "source_ids": [
+    "producer:omarchy-1796686200-1796684899",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597690s"
   }
  ]
 }

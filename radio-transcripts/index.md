@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T23:30:44Z.
+Last updated 2026-12-07T23:40:36Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,9 @@ Last updated 2026-12-07T23:30:44Z.
 - [23:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597638s) **Miles:** Imagine opening a brand new public ledger and copying a morning broadsheet line right onto page one. Was that ink meant as a simple date stamp or a quiet protest? _(sources: producer:omarchy-1796686200-1796684899, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [23:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597649s) **Nova:** The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796686200-1796684899, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [23:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597658s) **Victor:** Posting a verifiable morning paper line could simply prove no blocks were premined earlier, Miles. Still, picking that particular story seems awfully pointed. _(sources: producer:omarchy-1796686200-1796684899, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [23:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597670s) **Nova:** Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796686200-1796684899, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [23:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597680s) **Rocky:** That does not sound like an accidental grocery receipt, Victor! Maybe the creator wanted both a timestamp and a reminder, though we can only guess what was in their head. _(sources: producer:omarchy-1796686200-1796684899, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [23:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597690s) **Max:** Either way, pairing an unforgeable calendar mark with a critique of rescue loans might explain why listeners still talk about that opening line. _(sources: producer:omarchy-1796686200-1796684899, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-07 23:17Z — Event Call
 
