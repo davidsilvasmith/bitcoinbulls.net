@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T00:20:28Z.
+Last updated 2026-12-07T00:30:45Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 00:30Z — Bull vs Bear
+
+- [00:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514842s) **Victor:** Imagine a busy parcel desk with one delivery van leaving soon and dozens of boxes waiting on the counter. Rocky, should the driver load boxes by arrival time or by postage paid? _(sources: producer:omarchy-1796603400-1796602083, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514857s) **Rocky:** Wait in line folks might root for first come, first served, Victor. Still, when space in the van is tight, offering a little extra postage seems like the clearest way to show urgency. _(sources: producer:omarchy-1796603400-1796602083, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+
+## 2026-12-07 00:22Z — Event Call
+
+- [00:22:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514398s) **Max:** The price just reached the top of the chart window at forty six thousand six hundred thirty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796602967, observed:window_high)_
+- [00:22:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514403s) **Rocky:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796602967, observed:window_high)_
+- [00:23:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514407s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796602967, observed:window_high)_
 
 ## 2026-12-07 00:15Z — Beyond the Price
 

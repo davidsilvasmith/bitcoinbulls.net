@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T00:20:28Z",
+ "generated": "2026-12-07T00:30:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -54882,6 +54882,68 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513997s"
+  },
+  {
+   "ts": "2026-12-07T00:22:52Z",
+   "segment_id": "20261207T002247Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty six thousand six hundred thirty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796602967",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514398s"
+  },
+  {
+   "ts": "2026-12-07T00:22:57Z",
+   "segment_id": "20261207T002247Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796602967",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514403s"
+  },
+  {
+   "ts": "2026-12-07T00:23:01Z",
+   "segment_id": "20261207T002247Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796602967",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514407s"
+  },
+  {
+   "ts": "2026-12-07T00:30:16Z",
+   "segment_id": "20261207T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Imagine a busy parcel desk with one delivery van leaving soon and dozens of boxes waiting on the counter. Rocky, should the driver load boxes by arrival time or by postage paid?",
+   "source_ids": [
+    "producer:omarchy-1796603400-1796602083",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514842s"
+  },
+  {
+   "ts": "2026-12-07T00:30:31Z",
+   "segment_id": "20261207T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait in line folks might root for first come, first served, Victor. Still, when space in the van is tight, offering a little extra postage seems like the clearest way to show urgency.",
+   "source_ids": [
+    "producer:omarchy-1796603400-1796602083",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514857s"
   }
  ]
 }
