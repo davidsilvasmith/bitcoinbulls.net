@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T05:40:20Z",
+ "generated": "2026-12-07T05:50:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -56795,6 +56795,84 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532900s"
+  },
+  {
+   "ts": "2026-12-07T05:45:12Z",
+   "segment_id": "20261207T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Suppose a hillside orchard sets a strict rule to cut its picking basket in half every fourth autumn so the grove lasts. Does Bitcoin follow a clock like that?",
+   "source_ids": [
+    "producer:omarchy-1796622300-1796620101",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=533738s"
+  },
+  {
+   "ts": "2026-12-07T05:45:22Z",
+   "segment_id": "20261207T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "An automatic slow down built right into the harvest, Miles. Nova, how does the protocol actually schedule that supply drop?",
+   "source_ids": [
+    "producer:omarchy-1796622300-1796620101",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=533748s"
+  },
+  {
+   "ts": "2026-12-07T05:45:36Z",
+   "segment_id": "20261207T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It runs on a block counter rather than a committee vote, Max. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796622300-1796620101",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=533762s"
+  },
+  {
+   "ts": "2026-12-07T05:45:48Z",
+   "segment_id": "20261207T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Counting blocks keeps human politics out of the schedule, Nova, I will grant you that. How far down has that payout actually stepped since day one?",
+   "source_ids": [
+    "producer:omarchy-1796622300-1796620101",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=533774s"
+  },
+  {
+   "ts": "2026-12-07T05:46:00Z",
+   "segment_id": "20261207T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The drop over time is easy to trace on the ledger, Victor. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796622300-1796620101",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=533786s"
+  },
+  {
+   "ts": "2026-12-07T05:46:14Z",
+   "segment_id": "20261207T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, shrinking the new harvest by half on a timer could make fresh supply feel tighter over time. Of course, demand always has a vote too, so nothing guarantees how anyone values it.",
+   "source_ids": [
+    "producer:omarchy-1796622300-1796620101",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=533800s"
   }
  ]
 }
