@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T04:40:56Z",
+ "generated": "2026-12-07T04:51:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -56414,6 +56414,107 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=529375s"
+  },
+  {
+   "ts": "2026-12-07T04:45:11Z",
+   "segment_id": "20261207T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "This scene is pure fiction, so imagine us sitting in an imaginary quiet diner booth when a slim technical draft slides across the table. Rocky, would you even skim a stranger's proposal?",
+   "source_ids": [
+    "producer:omarchy-1796618700-1796616495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=530137s"
+  },
+  {
+   "ts": "2026-12-07T04:45:24Z",
+   "segment_id": "20261207T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In this imaginary booth, Max, I would grab it before the fries arrive! Most wild ideas vanish fast, yet every once in a while a plain draft changes everything.",
+   "source_ids": [
+    "producer:omarchy-1796618700-1796616495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=530150s"
+  },
+  {
+   "ts": "2026-12-07T04:45:38Z",
+   "segment_id": "20261207T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Stepping back to the real timeline behind our little story, Rocky, there is a clear starting date. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796618700-1796616495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=530164s"
+  },
+  {
+   "ts": "2026-12-07T04:45:51Z",
+   "segment_id": "20261207T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "An October release right in the middle of a noisy season is one thing, Nova. Where did that paper actually land first, and what did it claim to describe?",
+   "source_ids": [
+    "producer:omarchy-1796618700-1796616495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=530177s"
+  },
+  {
+   "ts": "2026-12-07T04:46:06Z",
+   "segment_id": "20261207T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It went straight to a skeptical technical crowd, Victor. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796618700-1796616495",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=530192s"
+  },
+  {
+   "ts": "2026-12-07T04:46:16Z",
+   "segment_id": "20261207T044606Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty seven thousand five hundred eleven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796618765",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=530202s"
+  },
+  {
+   "ts": "2026-12-07T04:46:21Z",
+   "segment_id": "20261207T044606Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796618765",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=530207s"
+  },
+  {
+   "ts": "2026-12-07T04:46:25Z",
+   "segment_id": "20261207T044606Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796618765",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=530211s"
   }
  ]
 }
