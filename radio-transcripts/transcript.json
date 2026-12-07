@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T08:10:14Z",
+ "generated": "2026-12-07T08:20:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -57726,6 +57726,84 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796630399"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=541896s"
+  },
+  {
+   "ts": "2026-12-07T08:15:29Z",
+   "segment_id": "20261207T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Suppose a partner airline hands you a boarding pass for a flight run by another carrier. If that pass promises you a seat, who do you actually have to trust to get onboard?",
+   "source_ids": [
+    "producer:omarchy-1796631300-1796630884",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542755s"
+  },
+  {
+   "ts": "2026-12-07T08:15:40Z",
+   "segment_id": "20261207T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "You end up trusting both the partner counter and the plane waiting on the tarmac, Max. One bad link in that chain could leave a traveler stranded even if the aircraft is fine.",
+   "source_ids": [
+    "producer:omarchy-1796631300-1796630884",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542766s"
+  },
+  {
+   "ts": "2026-12-07T08:15:52Z",
+   "segment_id": "20261207T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That split setup is right at the heart of the design, Victor. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796631300-1796630884",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542778s"
+  },
+  {
+   "ts": "2026-12-07T08:16:04Z",
+   "segment_id": "20261207T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Wait, so if it wears the bitcoin name on another chain, does it still run by the exact same rules, Nova? I always wonder if a proxy token adds extra moving parts.",
+   "source_ids": [
+    "producer:omarchy-1796631300-1796630884",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542790s"
+  },
+  {
+   "ts": "2026-12-07T08:16:16Z",
+   "segment_id": "20261207T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Extra layers definitely enter the picture, Rocky. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796631300-1796630884",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542802s"
+  },
+  {
+   "ts": "2026-12-07T08:16:29Z",
+   "segment_id": "20261207T081500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "A voucher can make travel between ecosystems much smoother, yet the promise is only as solid as the issuer behind it. Perhaps convenience always asks you to read the extra fine print.",
+   "source_ids": [
+    "producer:omarchy-1796631300-1796630884",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542815s"
   }
  ]
 }

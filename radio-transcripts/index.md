@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T08:10:14Z.
+Last updated 2026-12-07T08:20:16Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 08:15Z — Beyond the Price
+
+- [08:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542755s) **Max:** Suppose a partner airline hands you a boarding pass for a flight run by another carrier. If that pass promises you a seat, who do you actually have to trust to get onboard? _(sources: producer:omarchy-1796631300-1796630884, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:15:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542766s) **Victor:** You end up trusting both the partner counter and the plane waiting on the tarmac, Max. One bad link in that chain could leave a traveler stranded even if the aircraft is fine. _(sources: producer:omarchy-1796631300-1796630884, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542778s) **Nova:** That split setup is right at the heart of the design, Victor. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796631300-1796630884, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542790s) **Rocky:** Wait, so if it wears the bitcoin name on another chain, does it still run by the exact same rules, Nova? I always wonder if a proxy token adds extra moving parts. _(sources: producer:omarchy-1796631300-1796630884, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542802s) **Nova:** Extra layers definitely enter the picture, Rocky. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796631300-1796630884, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [08:16:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542815s) **Miles:** A voucher can make travel between ecosystems much smoother, yet the promise is only as solid as the issuer behind it. Perhaps convenience always asks you to read the extra fine print. _(sources: producer:omarchy-1796631300-1796630884, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-07 08:00Z — Market Pulse
 
