@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T22:30:51Z",
+ "generated": "2026-12-07T22:40:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63337,6 +63337,68 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594069s"
+  },
+  {
+   "ts": "2026-12-07T22:30:59Z",
+   "segment_id": "20261207T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A shrinking block reward forces miners to lean harder on transaction fees over time, Rocky. Maybe a fixed schedule keeps supply disciplined, or maybe it just squeezes thin margins.",
+   "source_ids": [
+    "producer:omarchy-1796682600-1796681287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594085s"
+  },
+  {
+   "ts": "2026-12-07T22:31:14Z",
+   "segment_id": "20261207T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Both worries can sit side by side. The rule simply trades flexible supply for a promise nobody can rewrite on a whim, and time may show which side weighs more.",
+   "source_ids": [
+    "producer:omarchy-1796682600-1796681287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594100s"
+  },
+  {
+   "ts": "2026-12-07T22:40:37Z",
+   "segment_id": "20261207T224032Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty seven thousand eight hundred sixty two dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796683232",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594663s"
+  },
+  {
+   "ts": "2026-12-07T22:40:42Z",
+   "segment_id": "20261207T224032Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are sixty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796683232",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594668s"
+  },
+  {
+   "ts": "2026-12-07T22:40:50Z",
+   "segment_id": "20261207T224032Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796683232",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594676s"
   }
  ]
 }
