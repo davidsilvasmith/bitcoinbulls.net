@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T06:00:45Z",
+ "generated": "2026-12-07T06:20:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -56961,6 +56961,156 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=534668s"
+  },
+  {
+   "ts": "2026-12-07T06:10:59Z",
+   "segment_id": "20261207T061052Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at forty seven thousand nine hundred ninety six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796623852",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535285s"
+  },
+  {
+   "ts": "2026-12-07T06:11:08Z",
+   "segment_id": "20261207T061052Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796623852",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535294s"
+  },
+  {
+   "ts": "2026-12-07T06:11:12Z",
+   "segment_id": "20261207T061052Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796623852",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535298s"
+  },
+  {
+   "ts": "2026-12-07T06:15:20Z",
+   "segment_id": "20261207T061501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Suppose a silversmith stamps a set of medallions and then melts the mold for good. Could an economy run smoothly when nobody can ever strike another coin?",
+   "source_ids": [
+    "producer:omarchy-1796624100-1796623695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535546s"
+  },
+  {
+   "ts": "2026-12-07T06:15:36Z",
+   "segment_id": "20261207T061501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That leaves zero room for emergency minting, Victor. Nova, does Bitcoin actually lock its total issuance under a hard roof like that?",
+   "source_ids": [
+    "producer:omarchy-1796624100-1796623695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535562s"
+  },
+  {
+   "ts": "2026-12-07T06:15:47Z",
+   "segment_id": "20261207T061501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The rule is written straight into the code, Max. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796624100-1796623695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535573s"
+  },
+  {
+   "ts": "2026-12-07T06:15:59Z",
+   "segment_id": "20261207T061501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Twenty one million sounds tidy on paper, Nova! With new coins still appearing every day, how long before miners scrape the bottom of the barrel?",
+   "source_ids": [
+    "producer:omarchy-1796624100-1796623695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535585s"
+  },
+  {
+   "ts": "2026-12-07T06:16:12Z",
+   "segment_id": "20261207T061501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The release stretches out across generations, Rocky. The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796624100-1796623695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535598s"
+  },
+  {
+   "ts": "2026-12-07T06:16:30Z",
+   "segment_id": "20261207T061501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "A fixed ceiling may give savers clarity, though critics might worry an inflexible supply cannot bend during lean seasons. Perhaps people value predictability most when nobody holds the mold.",
+   "source_ids": [
+    "producer:omarchy-1796624100-1796623695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535616s"
+  },
+  {
+   "ts": "2026-12-07T06:17:31Z",
+   "segment_id": "20261207T061725Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at forty eight thousand one hundred eighty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796624244",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535677s"
+  },
+  {
+   "ts": "2026-12-07T06:17:38Z",
+   "segment_id": "20261207T061725Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796624244",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535684s"
+  },
+  {
+   "ts": "2026-12-07T06:17:41Z",
+   "segment_id": "20261207T061725Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796624244",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535687s"
   }
  ]
 }

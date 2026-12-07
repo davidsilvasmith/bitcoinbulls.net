@@ -8,13 +8,34 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T06:00:45Z.
+Last updated 2026-12-07T06:20:53Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 06:17Z — Event Call
+
+- [06:17:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535677s) **Miles:** The price just reached the top of the chart window at forty eight thousand one hundred eighty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796624244, observed:window_high)_
+- [06:17:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535684s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796624244, observed:window_high)_
+- [06:17:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535687s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796624244, observed:window_high)_
+
+## 2026-12-07 06:15Z — Beyond the Price
+
+- [06:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535546s) **Victor:** Suppose a silversmith stamps a set of medallions and then melts the mold for good. Could an economy run smoothly when nobody can ever strike another coin? _(sources: producer:omarchy-1796624100-1796623695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [06:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535562s) **Max:** That leaves zero room for emergency minting, Victor. Nova, does Bitcoin actually lock its total issuance under a hard roof like that? _(sources: producer:omarchy-1796624100-1796623695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [06:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535573s) **Nova:** The rule is written straight into the code, Max. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796624100-1796623695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [06:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535585s) **Rocky:** Twenty one million sounds tidy on paper, Nova! With new coins still appearing every day, how long before miners scrape the bottom of the barrel? _(sources: producer:omarchy-1796624100-1796623695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [06:16:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535598s) **Nova:** The release stretches out across generations, Rocky. The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796624100-1796623695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [06:16:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535616s) **Miles:** A fixed ceiling may give savers clarity, though critics might worry an inflexible supply cannot bend during lean seasons. Perhaps people value predictability most when nobody holds the mold. _(sources: producer:omarchy-1796624100-1796623695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+
+## 2026-12-07 06:10Z — Event Call
+
+- [06:10:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535285s) **Miles:** The price just reached the top of the chart window at forty seven thousand nine hundred ninety six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796623852, observed:window_high)_
+- [06:11:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535294s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796623852, observed:window_high)_
+- [06:11:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535298s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796623852, observed:window_high)_
 
 ## 2026-12-07 06:00Z — Market Pulse
 
