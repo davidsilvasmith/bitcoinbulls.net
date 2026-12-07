@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T05:30:53Z",
+ "generated": "2026-12-07T05:40:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -56769,6 +56769,32 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532871s"
+  },
+  {
+   "ts": "2026-12-07T05:30:59Z",
+   "segment_id": "20261207T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "They skipped the heavy lifting entirely, Rocky. Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796621400-1796620101",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532885s"
+  },
+  {
+   "ts": "2026-12-07T05:31:14Z",
+   "segment_id": "20261207T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "That story suggests money may depend less on physical weight than on shared memory. Perhaps a trusted record of who owns what matters more than holding the object in your hand.",
+   "source_ids": [
+    "producer:omarchy-1796621400-1796620101",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532900s"
   }
  ]
 }
