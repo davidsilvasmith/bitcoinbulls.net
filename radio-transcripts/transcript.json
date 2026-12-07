@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T14:20:32Z",
+ "generated": "2026-12-07T14:31:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -60158,6 +60158,81 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564646s"
+  },
+  {
+   "ts": "2026-12-07T14:27:12Z",
+   "segment_id": "20261207T142707Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty six thousand four hundred sixty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796653626",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565058s"
+  },
+  {
+   "ts": "2026-12-07T14:27:17Z",
+   "segment_id": "20261207T142707Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796653626",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565063s"
+  },
+  {
+   "ts": "2026-12-07T14:27:21Z",
+   "segment_id": "20261207T142707Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796653626",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565067s"
+  },
+  {
+   "ts": "2026-12-07T14:30:17Z",
+   "segment_id": "20261207T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Imagine masons sealing a folded morning newspaper inside the cornerstone of a new town hall. Would you read that as a simple date stamp or as a pointed message?",
+   "source_ids": [
+    "producer:omarchy-1796653800-1796652501",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565243s"
+  },
+  {
+   "ts": "2026-12-07T14:30:32Z",
+   "segment_id": "20261207T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A cornerstone paper might just prove nobody laid the stone a week earlier, Miles. Reading grand philosophy into every brick could be giving the builder too much credit.",
+   "source_ids": [
+    "producer:omarchy-1796653800-1796652501",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565258s"
+  },
+  {
+   "ts": "2026-12-07T14:30:45Z",
+   "segment_id": "20261207T143000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That debate goes right back to the very opening page of the ledger, Victor. The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796653800-1796652501",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565271s"
   }
  ]
 }
