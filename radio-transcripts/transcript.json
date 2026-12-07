@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T12:30:25Z",
+ "generated": "2026-12-07T12:41:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -59439,6 +59439,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=557885s"
+  },
+  {
+   "ts": "2026-12-07T12:30:24Z",
+   "segment_id": "20261207T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If you built a brand new design for locks, would you tape the blueprint inside a small locksmith club or announce it from a parade float? Which path gives a fragile idea a better chance?",
+   "source_ids": [
+    "producer:omarchy-1796646600-1796645288",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558050s"
+  },
+  {
+   "ts": "2026-12-07T12:30:40Z",
+   "segment_id": "20261207T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I am tempted to shout from the parade float, Max, though I might be wrong about loud crowds. Big applause feels exciting, yet maybe a small workshop catches the real flaws before anything breaks.",
+   "source_ids": [
+    "producer:omarchy-1796646600-1796645288",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558066s"
+  },
+  {
+   "ts": "2026-12-07T12:30:57Z",
+   "segment_id": "20261207T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin actually started closer to that quiet locksmith club than a parade. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796646600-1796645288",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558083s"
+  },
+  {
+   "ts": "2026-12-07T12:31:15Z",
+   "segment_id": "20261207T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Publishing on Halloween sounds memorable enough, Nova, though dates alone do not prove an idea works. Where did that document go, and what system did it actually propose?",
+   "source_ids": [
+    "producer:omarchy-1796646600-1796645288",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558101s"
+  },
+  {
+   "ts": "2026-12-07T12:31:28Z",
+   "segment_id": "20261207T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It went straight to readers who spent their time testing math and code. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796646600-1796645288",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558114s"
+  },
+  {
+   "ts": "2026-12-07T12:31:42Z",
+   "segment_id": "20261207T123000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Sharing a draft with skeptics first might keep an author honest when hype could hide weak spots. Perhaps an idea that survives tough questions in a small room is better prepared for the wider world.",
+   "source_ids": [
+    "producer:omarchy-1796646600-1796645288",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558128s"
   }
  ]
 }

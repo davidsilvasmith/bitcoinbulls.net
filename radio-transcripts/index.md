@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T12:30:25Z.
+Last updated 2026-12-07T12:41:12Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 12:30Z — Bull vs Bear
+
+- [12:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558050s) **Max:** If you built a brand new design for locks, would you tape the blueprint inside a small locksmith club or announce it from a parade float? Which path gives a fragile idea a better chance? _(sources: producer:omarchy-1796646600-1796645288, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558066s) **Rocky:** I am tempted to shout from the parade float, Max, though I might be wrong about loud crowds. Big applause feels exciting, yet maybe a small workshop catches the real flaws before anything breaks. _(sources: producer:omarchy-1796646600-1796645288, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558083s) **Nova:** Bitcoin actually started closer to that quiet locksmith club than a parade. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796646600-1796645288, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558101s) **Victor:** Publishing on Halloween sounds memorable enough, Nova, though dates alone do not prove an idea works. Where did that document go, and what system did it actually propose? _(sources: producer:omarchy-1796646600-1796645288, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:31:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558114s) **Nova:** It went straight to readers who spent their time testing math and code. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796646600-1796645288, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [12:31:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558128s) **Miles:** Sharing a draft with skeptics first might keep an author honest when hype could hide weak spots. Perhaps an idea that survives tough questions in a small room is better prepared for the wider world. _(sources: producer:omarchy-1796646600-1796645288, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-07 12:27Z — Event Call
 
