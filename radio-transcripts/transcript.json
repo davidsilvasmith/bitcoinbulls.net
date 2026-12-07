@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T14:40:38Z",
+ "generated": "2026-12-07T14:50:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -60344,6 +60344,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565676s"
+  },
+  {
+   "ts": "2026-12-07T14:45:11Z",
+   "segment_id": "20261207T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Picture a city theater whose charter forbids adding a single new chair, no matter how large the crowd grows. Does a rigid seat limit protect quality or create pressure?",
+   "source_ids": [
+    "producer:omarchy-1796654700-1796652501",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566137s"
+  },
+  {
+   "ts": "2026-12-07T14:45:26Z",
+   "segment_id": "20261207T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Both outcomes seem plausible, Max, depending on whether you already hold a ticket. Fixed supply may deter dilution, yet it might also struggle to cushion sharp demand swings.",
+   "source_ids": [
+    "producer:omarchy-1796654700-1796652501",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566152s"
+  },
+  {
+   "ts": "2026-12-07T14:45:41Z",
+   "segment_id": "20261207T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That tension sits right at the heart of how Bitcoin approaches scarcity, Victor. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796654700-1796652501",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566167s"
+  },
+  {
+   "ts": "2026-12-07T14:45:53Z",
+   "segment_id": "20261207T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Whoa, an ironclad ceiling sounds bold when most systems just print more chairs! How far out does that schedule stretch before the final seat is claimed?",
+   "source_ids": [
+    "producer:omarchy-1796654700-1796652501",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566179s"
+  },
+  {
+   "ts": "2026-12-07T14:46:09Z",
+   "segment_id": "20261207T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The schedule stretches out over many generations, Rocky, rather than ending overnight. The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796654700-1796652501",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566195s"
+  },
+  {
+   "ts": "2026-12-07T14:46:24Z",
+   "segment_id": "20261207T144500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Knowing the final count in advance can give savers a clearer map, even if the road stays bumpy. Perhaps the real test of a fixed ceiling is patience across decades.",
+   "source_ids": [
+    "producer:omarchy-1796654700-1796652501",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566210s"
   }
  ]
 }

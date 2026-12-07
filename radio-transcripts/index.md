@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T14:40:38Z.
+Last updated 2026-12-07T14:50:37Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 14:45Z — Bitcoin Lounge
+
+- [14:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566137s) **Max:** Picture a city theater whose charter forbids adding a single new chair, no matter how large the crowd grows. Does a rigid seat limit protect quality or create pressure? _(sources: producer:omarchy-1796654700-1796652501, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566152s) **Victor:** Both outcomes seem plausible, Max, depending on whether you already hold a ticket. Fixed supply may deter dilution, yet it might also struggle to cushion sharp demand swings. _(sources: producer:omarchy-1796654700-1796652501, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566167s) **Nova:** That tension sits right at the heart of how Bitcoin approaches scarcity, Victor. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796654700-1796652501, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:45:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566179s) **Rocky:** Whoa, an ironclad ceiling sounds bold when most systems just print more chairs! How far out does that schedule stretch before the final seat is claimed? _(sources: producer:omarchy-1796654700-1796652501, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566195s) **Nova:** The schedule stretches out over many generations, Rocky, rather than ending overnight. The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796654700-1796652501, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [14:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=566210s) **Miles:** Knowing the final count in advance can give savers a clearer map, even if the road stays bumpy. Perhaps the real test of a fixed ceiling is patience across decades. _(sources: producer:omarchy-1796654700-1796652501, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-07 14:37Z — Event Call
 
