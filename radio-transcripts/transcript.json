@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T10:30:41Z",
+ "generated": "2026-12-07T10:40:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58696,6 +58696,94 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550855s"
+  },
+  {
+   "ts": "2026-12-07T10:30:47Z",
+   "segment_id": "20261207T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin actually opens its ledger with a moment just like that. The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796639400-1796638083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550873s"
+  },
+  {
+   "ts": "2026-12-07T10:30:55Z",
+   "segment_id": "20261207T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "And that opening block did not stay silent, did it, Nova? What exact words were tucked right into the start of that chain?",
+   "source_ids": [
+    "producer:omarchy-1796639400-1796638083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550881s"
+  },
+  {
+   "ts": "2026-12-07T10:31:08Z",
+   "segment_id": "20261207T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It carried a very specific line from the press that day, Max. Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796639400-1796638083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550894s"
+  },
+  {
+   "ts": "2026-12-07T10:31:20Z",
+   "segment_id": "20261207T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Whether it was meant to prove the date or sharpen a contrast, the note stays readable forever. Perhaps a single line of news might frame an entire experiment.",
+   "source_ids": [
+    "producer:omarchy-1796639400-1796638083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550906s"
+  },
+  {
+   "ts": "2026-12-07T10:33:51Z",
+   "segment_id": "20261207T103345Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at forty seven thousand seven hundred ninety seven dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796639625",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551057s"
+  },
+  {
+   "ts": "2026-12-07T10:33:58Z",
+   "segment_id": "20261207T103345Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796639625",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551064s"
+  },
+  {
+   "ts": "2026-12-07T10:34:04Z",
+   "segment_id": "20261207T103345Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796639625",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551070s"
   }
  ]
 }

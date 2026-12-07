@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T10:30:41Z.
+Last updated 2026-12-07T10:40:18Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,20 @@ Last updated 2026-12-07T10:30:41Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 10:33Z — Event Call
+
+- [10:33:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551057s) **Miles:** The price just touched the bottom of the chart window at forty seven thousand seven hundred ninety seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796639625, observed:window_low)_
+- [10:33:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551064s) **Victor:** Buys are forty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796639625, observed:window_low)_
+- [10:34:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551070s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796639625, observed:window_low)_
+
 ## 2026-12-07 10:30Z — Bull vs Bear
 
 - [10:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550841s) **Victor:** If a clockmaker engraved a sharp political headline inside the very first pocket watch, would that be a date stamp or a protest? Why tuck commentary inside machinery? _(sources: producer:omarchy-1796639400-1796638083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [10:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550855s) **Rocky:** It could easily be both at the exact same time, Victor! Maybe the builder wanted to mark the hour while winking at why people might want a different timepiece. _(sources: producer:omarchy-1796639400-1796638083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550873s) **Nova:** Bitcoin actually opens its ledger with a moment just like that. The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796639400-1796638083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550881s) **Max:** And that opening block did not stay silent, did it, Nova? What exact words were tucked right into the start of that chain? _(sources: producer:omarchy-1796639400-1796638083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:31:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550894s) **Nova:** It carried a very specific line from the press that day, Max. Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796639400-1796638083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [10:31:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550906s) **Miles:** Whether it was meant to prove the date or sharpen a contrast, the note stays readable forever. Perhaps a single line of news might frame an entire experiment. _(sources: producer:omarchy-1796639400-1796638083, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-07 10:15Z — Beyond the Price
 
