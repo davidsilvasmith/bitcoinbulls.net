@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T15:21:01Z",
+ "generated": "2026-12-07T15:30:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -60552,6 +60552,68 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568017s"
+  },
+  {
+   "ts": "2026-12-07T15:28:25Z",
+   "segment_id": "20261207T152815Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from forty seven thousand two hundred sixty nine dollars to forty seven thousand three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796657295",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568731s"
+  },
+  {
+   "ts": "2026-12-07T15:28:35Z",
+   "segment_id": "20261207T152815Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty five percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796657295",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568741s"
+  },
+  {
+   "ts": "2026-12-07T15:28:39Z",
+   "segment_id": "20261207T152815Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796657295",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568745s"
+  },
+  {
+   "ts": "2026-12-07T15:30:11Z",
+   "segment_id": "20261207T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Suppose you held a stack of experimental club stamps that barely anyone accepted yet. Would you trade the whole stack just to get hot supper delivered?",
+   "source_ids": [
+    "producer:omarchy-1796657400-1796656095",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568837s"
+  },
+  {
+   "ts": "2026-12-07T15:30:27Z",
+   "segment_id": "20261207T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "If nobody else took them, Rocky, turning untested numbers into an actual hot meal might look pretty smart in the moment. Hindsight is usually where the math gets painful.",
+   "source_ids": [
+    "producer:omarchy-1796657400-1796656095",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568853s"
   }
  ]
 }
