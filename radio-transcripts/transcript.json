@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T15:51:05Z",
+ "generated": "2026-12-07T16:01:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -60828,6 +60828,50 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569803s"
+  },
+  {
+   "ts": "2026-12-07T16:00:09Z",
+   "segment_id": "20261207T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin Bulls Radio. Market Pulse.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796659200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=570635s"
+  },
+  {
+   "ts": "2026-12-07T16:00:25Z",
+   "segment_id": "20261207T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin on our chart is trading at forty seven thousand six hundred six dollars. Over the past sixty minutes the range is forty six thousand nine hundred seventy one dollars to forty eight thousand sixty three dollars, and we're up zero point eight nine percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796659200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=570651s"
+  },
+  {
+   "ts": "2026-12-07T16:00:45Z",
+   "segment_id": "20261207T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Okay, here's what I'm watching. Compared with our last quarter hour, when it was at forty seven thousand five hundred ninety one dollars, it's little changed. Buy side is fifty four percent of recent swap volume, compared with about forty eight percent on average since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796659200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=570671s"
+  },
+  {
+   "ts": "2026-12-07T16:01:00Z",
+   "segment_id": "20261207T160000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796659200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=570686s"
   }
  ]
 }
