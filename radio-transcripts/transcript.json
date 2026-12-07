@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T20:30:54Z",
+ "generated": "2026-12-07T20:40:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -62657,6 +62657,58 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586871s"
+  },
+  {
+   "ts": "2026-12-07T20:31:01Z",
+   "segment_id": "20261207T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It arrived with very little fanfare at all, Max. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796675400-1796674095",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586887s"
+  },
+  {
+   "ts": "2026-12-07T20:31:16Z",
+   "segment_id": "20261207T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "October in two thousand eight was an unsettled autumn for global banking, Nova. Where was the document sent, and what kind of design did it lay out?",
+   "source_ids": [
+    "producer:omarchy-1796675400-1796674095",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586902s"
+  },
+  {
+   "ts": "2026-12-07T20:31:29Z",
+   "segment_id": "20261207T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It went straight to specialists rather than a wide crowd, Miles. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796675400-1796674095",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586915s"
+  },
+  {
+   "ts": "2026-12-07T20:31:41Z",
+   "segment_id": "20261207T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I still love a good foghorn, yet maybe starting in a tiny room of code readers let the idea survive scrutiny! Quiet beginnings can sometimes carry farther than noise.",
+   "source_ids": [
+    "producer:omarchy-1796675400-1796674095",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586927s"
   }
  ]
 }

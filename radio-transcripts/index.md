@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T20:30:54Z.
+Last updated 2026-12-07T20:40:34Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,10 @@ Last updated 2026-12-07T20:30:54Z.
 - [20:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586844s) **Rocky:** Would you announce a wild new invention by blasting a harbor foghorn at sunrise, or by tacking a folded note onto a quiet observatory corkboard? Which launch actually builds real momentum? _(sources: producer:omarchy-1796675400-1796674095, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [20:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586860s) **Victor:** A loud foghorn mostly draws curious onlookers who miss the math, Rocky. Tacking a note where careful skeptics read it might invite tougher testing early on. _(sources: producer:omarchy-1796675400-1796674095, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 - [20:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586871s) **Max:** Testing an idea among tough readers before anyone cheers makes sense, Victor. Nova, how did the early document behind Bitcoin first appear? _(sources: producer:omarchy-1796675400-1796674095, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586887s) **Nova:** It arrived with very little fanfare at all, Max. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796675400-1796674095, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586902s) **Miles:** October in two thousand eight was an unsettled autumn for global banking, Nova. Where was the document sent, and what kind of design did it lay out? _(sources: producer:omarchy-1796675400-1796674095, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586915s) **Nova:** It went straight to specialists rather than a wide crowd, Miles. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796675400-1796674095, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [20:31:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586927s) **Rocky:** I still love a good foghorn, yet maybe starting in a tiny room of code readers let the idea survive scrutiny! Quiet beginnings can sometimes carry farther than noise. _(sources: producer:omarchy-1796675400-1796674095, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-07 20:15Z — Beyond the Price
 
