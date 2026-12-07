@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T11:20:41Z",
+ "generated": "2026-12-07T11:40:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -59009,6 +59009,84 @@
     "evergreen.difficulty.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=553600s"
+  },
+  {
+   "ts": "2026-12-07T11:30:20Z",
+   "segment_id": "20261207T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Suppose you invent brand new digital coupons on your computer that nobody in town has ever spent. Would you feel silly trading a huge pile of them just to get dinner delivered?",
+   "source_ids": [
+    "producer:omarchy-1796643000-1796641687",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=554446s"
+  },
+  {
+   "ts": "2026-12-07T11:30:33Z",
+   "segment_id": "20261207T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "It might feel awkward at the doorstep, Rocky, though an untested coupon is worth nothing until someone accepts it. Maybe spending it on a real meal is the only honest test.",
+   "source_ids": [
+    "producer:omarchy-1796643000-1796641687",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=554459s"
+  },
+  {
+   "ts": "2026-12-07T11:30:46Z",
+   "segment_id": "20261207T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "History actually has a famous dinner trade just like that. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796643000-1796641687",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=554472s"
+  },
+  {
+   "ts": "2026-12-07T11:30:57Z",
+   "segment_id": "20261207T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Ten thousand coins for two pies sounds wild in hindsight, Nova. Why do people still bring up that particular evening when talking about early Bitcoin history?",
+   "source_ids": [
+    "producer:omarchy-1796643000-1796641687",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=554483s"
+  },
+  {
+   "ts": "2026-12-07T11:31:10Z",
+   "segment_id": "20261207T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It marked a clear turning point from lines of code to the real world. It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796643000-1796641687",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=554496s"
+  },
+  {
+   "ts": "2026-12-07T11:31:23Z",
+   "segment_id": "20261207T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Looking back, those ten thousand coins seem staggering only because the network later grew. At the time, proving software could buy supper may have been the real value.",
+   "source_ids": [
+    "producer:omarchy-1796643000-1796641687",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=554509s"
   }
  ]
 }
