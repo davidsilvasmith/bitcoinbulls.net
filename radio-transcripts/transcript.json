@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T14:00:26Z",
+ "generated": "2026-12-07T14:10:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -60018,6 +60018,32 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=563449s"
+  },
+  {
+   "ts": "2026-12-07T14:00:35Z",
+   "segment_id": "20261207T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is down one point zero nine percent. That move holds as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796652000-1796648891",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=563461s"
+  },
+  {
+   "ts": "2026-12-07T14:00:43Z",
+   "segment_id": "20261207T140000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Short, clear, and right on the numbers, thank you both. We will leave the ticker there and get back to the show.",
+   "source_ids": [
+    "producer:omarchy-1796652000-1796648891",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=563469s"
   }
  ]
 }
