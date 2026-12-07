@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T00:50:52Z",
+ "generated": "2026-12-07T01:00:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -55074,6 +55074,81 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515794s"
+  },
+  {
+   "ts": "2026-12-07T00:55:52Z",
+   "segment_id": "20261207T005547Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty six thousand three hundred nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796604946",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=516378s"
+  },
+  {
+   "ts": "2026-12-07T00:55:59Z",
+   "segment_id": "20261207T005547Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796604946",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=516385s"
+  },
+  {
+   "ts": "2026-12-07T00:56:03Z",
+   "segment_id": "20261207T005547Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796604946",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=516389s"
+  },
+  {
+   "ts": "2026-12-07T01:00:14Z",
+   "segment_id": "20261207T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before we head back to the studio lounge, let us check the live desk. Rocky, where does the chart mark stand right now?",
+   "source_ids": [
+    "producer:omarchy-1796605200-1796602083",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=516640s"
+  },
+  {
+   "ts": "2026-12-07T01:00:24Z",
+   "segment_id": "20261207T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Right as of this moment, Max, here is the live mark. Bitcoin on our chart is trading at about forty six thousand five hundred three dollars.",
+   "source_ids": [
+    "producer:omarchy-1796605200-1796602083",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=516650s"
+  },
+  {
+   "ts": "2026-12-07T01:00:39Z",
+   "segment_id": "20261207T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Checking the window movement as of this moment, that mark sits slightly higher. Across the displayed window the rate is up zero point seven four percent.",
+   "source_ids": [
+    "producer:omarchy-1796605200-1796602083",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=516665s"
   }
  ]
 }
