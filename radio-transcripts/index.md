@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T13:30:39Z.
+Last updated 2026-12-07T13:40:22Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,10 @@ Last updated 2026-12-07T13:30:39Z.
 
 - [13:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=561640s) **Miles:** Picture coastal salt pans where the town charter cuts the permitted scoop size in half every fourth summer. Would knowing that schedule in advance change how you plan your winter? _(sources: producer:omarchy-1796650200-1796648891, evergreen.halving.1, evergreen.halving.2)_
 - [13:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=561653s) **Rocky:** It sounds stressful at first, Miles, though I might love knowing nobody can suddenly double the scoop behind my back! Still, I am never totally sure how a strict rule feels in a lean year. _(sources: producer:omarchy-1796650200-1796648891, evergreen.halving.1, evergreen.halving.2)_
+- [13:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=561671s) **Nova:** Bitcoin bakes a similar countdown straight into its issuance schedule. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796650200-1796648891, evergreen.halving.1, evergreen.halving.2)_
+- [13:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=561684s) **Victor:** Cutting a payout in half sounds simple in arithmetic, Nova, until you track how many cuts have already stacked up. Where did that reward start, and where does it sit now? _(sources: producer:omarchy-1796650200-1796648891, evergreen.halving.1, evergreen.halving.2)_
+- [13:31:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=561704s) **Nova:** The step down from the early days is steep when you lay the figures side by side. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796650200-1796648891, evergreen.halving.1, evergreen.halving.2)_
+- [13:31:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=561719s) **Max:** A fixed calendar can make new supply easier to anticipate, though demand remains anybody's guess. Perhaps the real intrigue is watching how a rigid clock interacts with an unpredictable world. _(sources: producer:omarchy-1796650200-1796648891, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-07 13:16Z — Event Call
 
