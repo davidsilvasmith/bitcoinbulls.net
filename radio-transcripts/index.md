@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T15:40:52Z.
+Last updated 2026-12-07T15:51:05Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 15:45Z — Bitcoin Lounge
+
+- [15:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569737s) **Miles:** Picture an orchestra whose tempo must stay steady even when dozens of new musicians suddenly take the stage. How would a conductor keep the piece from racing ahead? _(sources: producer:omarchy-1796658300-1796656095, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [15:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569751s) **Victor:** Without a strict rule, Miles, extra hands would probably push the beat faster and faster. You might need to hand the whole group harder sheet music whenever they rush. _(sources: producer:omarchy-1796658300-1796656095, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [15:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569765s) **Nova:** Bitcoin uses a built in rhythm check that works a bit like tougher sheet music, Victor. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796658300-1796656095, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [15:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569777s) **Rocky:** Wait, so if a huge wave of new machines joins the race, the puzzle gets tougher on purpose? That sounds like moving the finish line back right when everyone starts sprinting! _(sources: producer:omarchy-1796658300-1796656095, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [15:46:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569791s) **Nova:** That pushback is deliberate, Rocky, and it works in the opposite direction if machines leave too. The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796658300-1796656095, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [15:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569803s) **Max:** So instead of letting faster hardware turn blocks into a blur, the rules recalibrate every couple of weeks. That steady pacing may explain why the schedule stays so predictable. _(sources: producer:omarchy-1796658300-1796656095, evergreen.difficulty.1, evergreen.difficulty.2)_
+
+## 2026-12-07 15:43Z — Event Call
+
+- [15:43:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569660s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty seven thousand eight hundred eighty five dollars to forty seven thousand six hundred forty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796658224, observed:price_move)_
+- [15:44:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569672s) **Victor:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796658224, observed:price_move)_
+- [15:44:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569675s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796658224, observed:price_move)_
 
 ## 2026-12-07 15:38Z — Event Call
 
