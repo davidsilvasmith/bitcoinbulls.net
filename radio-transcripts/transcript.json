@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T09:10:36Z",
+ "generated": "2026-12-07T09:20:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58159,6 +58159,84 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796634000"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=545499s"
+  },
+  {
+   "ts": "2026-12-07T09:15:10Z",
+   "segment_id": "20261207T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "How do you rebuild the gears inside a town clock tower without ever letting the hands stop moving? On a running network, even a quiet rule change sounds tricky.",
+   "source_ids": [
+    "producer:omarchy-1796634900-1796634500",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546336s"
+  },
+  {
+   "ts": "2026-12-07T09:15:20Z",
+   "segment_id": "20261207T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Carefully, Max, or not at all if folks cannot agree on the blueprints. Changing live rules might always carry a risk of splitting the room.",
+   "source_ids": [
+    "producer:omarchy-1796634900-1796634500",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546346s"
+  },
+  {
+   "ts": "2026-12-07T09:15:33Z",
+   "segment_id": "20261207T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin has actually pulled off two major shifts that way, Victor. Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796634900-1796634500",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546359s"
+  },
+  {
+   "ts": "2026-12-07T09:15:43Z",
+   "segment_id": "20261207T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "That milestone feels like ages ago in software years, Nova! Did things stay frozen after that, or did another quiet shift come along?",
+   "source_ids": [
+    "producer:omarchy-1796634900-1796634500",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546369s"
+  },
+  {
+   "ts": "2026-12-07T09:15:52Z",
+   "segment_id": "20261207T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Another major step arrived later on, Rocky. The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796634900-1796634500",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546378s"
+  },
+  {
+   "ts": "2026-12-07T09:16:03Z",
+   "segment_id": "20261207T091500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Spacing those changes far apart suggests patience might matter more than speed. Perhaps keeping a shared ledger steady means moving carefully.",
+   "source_ids": [
+    "producer:omarchy-1796634900-1796634500",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546389s"
   }
  ]
 }

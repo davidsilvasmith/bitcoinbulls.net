@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T09:10:36Z.
+Last updated 2026-12-07T09:20:46Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 09:15Z — Beyond the Price
+
+- [09:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546336s) **Max:** How do you rebuild the gears inside a town clock tower without ever letting the hands stop moving? On a running network, even a quiet rule change sounds tricky. _(sources: producer:omarchy-1796634900-1796634500, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546346s) **Victor:** Carefully, Max, or not at all if folks cannot agree on the blueprints. Changing live rules might always carry a risk of splitting the room. _(sources: producer:omarchy-1796634900-1796634500, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546359s) **Nova:** Bitcoin has actually pulled off two major shifts that way, Victor. Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796634900-1796634500, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546369s) **Rocky:** That milestone feels like ages ago in software years, Nova! Did things stay frozen after that, or did another quiet shift come along? _(sources: producer:omarchy-1796634900-1796634500, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546378s) **Nova:** Another major step arrived later on, Rocky. The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796634900-1796634500, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [09:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546389s) **Miles:** Spacing those changes far apart suggests patience might matter more than speed. Perhaps keeping a shared ledger steady means moving carefully. _(sources: producer:omarchy-1796634900-1796634500, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-07 09:00Z — Market Pulse
 
