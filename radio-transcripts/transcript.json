@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T23:20:43Z",
+ "generated": "2026-12-07T23:30:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63679,6 +63679,45 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596897s"
+  },
+  {
+   "ts": "2026-12-07T23:30:12Z",
+   "segment_id": "20261207T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Imagine opening a brand new public ledger and copying a morning broadsheet line right onto page one. Was that ink meant as a simple date stamp or a quiet protest?",
+   "source_ids": [
+    "producer:omarchy-1796686200-1796684899",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597638s"
+  },
+  {
+   "ts": "2026-12-07T23:30:23Z",
+   "segment_id": "20261207T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796686200-1796684899",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597649s"
+  },
+  {
+   "ts": "2026-12-07T23:30:32Z",
+   "segment_id": "20261207T233000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Posting a verifiable morning paper line could simply prove no blocks were premined earlier, Miles. Still, picking that particular story seems awfully pointed.",
+   "source_ids": [
+    "producer:omarchy-1796686200-1796684899",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597658s"
   }
  ]
 }
