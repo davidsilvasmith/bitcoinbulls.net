@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T17:30:39Z",
+ "generated": "2026-12-07T17:40:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61430,6 +61430,107 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576053s"
+  },
+  {
+   "ts": "2026-12-07T17:30:44Z",
+   "segment_id": "20261207T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A fixed spigot schedule keeps everyone guessing less about tomorrow's pour, Victor. Nova, how does Bitcoin enforce that kind of shrinking tap in practice?",
+   "source_ids": [
+    "producer:omarchy-1796664600-1796663283",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576070s"
+  },
+  {
+   "ts": "2026-12-07T17:30:54Z",
+   "segment_id": "20261207T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The rule is built right into the mining schedule, Max. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796664600-1796663283",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576080s"
+  },
+  {
+   "ts": "2026-12-07T17:31:11Z",
+   "segment_id": "20261207T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Cutting the payout in half over and over must make each slice look quite different from the earliest days, Nova. Where did that reward start, and where did the most recent cut leave it?",
+   "source_ids": [
+    "producer:omarchy-1796664600-1796663283",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576097s"
+  },
+  {
+   "ts": "2026-12-07T17:31:22Z",
+   "segment_id": "20261207T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796664600-1796663283",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576108s"
+  },
+  {
+   "ts": "2026-12-07T17:31:36Z",
+   "segment_id": "20261207T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "From fifty down to three point one two five makes that maple spigot look downright stingy over time, though I guess scarcity alone never guarantees demand. Still, a transparent rule book might beat guessing what a committee will pour next.",
+   "source_ids": [
+    "producer:omarchy-1796664600-1796663283",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576122s"
+  },
+  {
+   "ts": "2026-12-07T17:32:22Z",
+   "segment_id": "20261207T173216Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty seven thousand one hundred seventy dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796664735",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576168s"
+  },
+  {
+   "ts": "2026-12-07T17:32:28Z",
+   "segment_id": "20261207T173216Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796664735",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576174s"
+  },
+  {
+   "ts": "2026-12-07T17:32:33Z",
+   "segment_id": "20261207T173216Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796664735",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576179s"
   }
  ]
 }

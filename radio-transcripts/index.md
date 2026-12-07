@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T17:30:39Z.
+Last updated 2026-12-07T17:40:32Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,21 @@ Last updated 2026-12-07T17:30:39Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 17:32Z — Event Call
+
+- [17:32:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576168s) **Max:** The price just touched the bottom of the chart window at forty seven thousand one hundred seventy dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796664735, observed:window_low)_
+- [17:32:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576174s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796664735, observed:window_low)_
+- [17:32:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576179s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796664735, observed:window_low)_
+
 ## 2026-12-07 17:30Z — Bull vs Bear
 
 - [17:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576040s) **Rocky:** Picture a mountain maple grove whose sap spigot cuts its pour in half every four winters, even if twice as many pancake lovers show up with jugs. Why would anyone design a supply tap that shrinks on a timer? _(sources: producer:omarchy-1796664600-1796663283, evergreen.halving.1, evergreen.halving.2)_
 - [17:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576053s) **Victor:** Maybe because promises are cheap when someone can widen the pipe whenever the crowd complains, Rocky. Locking the spigot onto a rigid calendar might be a way to keep new supply predictable. _(sources: producer:omarchy-1796664600-1796663283, evergreen.halving.1, evergreen.halving.2)_
+- [17:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576070s) **Max:** A fixed spigot schedule keeps everyone guessing less about tomorrow's pour, Victor. Nova, how does Bitcoin enforce that kind of shrinking tap in practice? _(sources: producer:omarchy-1796664600-1796663283, evergreen.halving.1, evergreen.halving.2)_
+- [17:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576080s) **Nova:** The rule is built right into the mining schedule, Max. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796664600-1796663283, evergreen.halving.1, evergreen.halving.2)_
+- [17:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576097s) **Miles:** Cutting the payout in half over and over must make each slice look quite different from the earliest days, Nova. Where did that reward start, and where did the most recent cut leave it? _(sources: producer:omarchy-1796664600-1796663283, evergreen.halving.1, evergreen.halving.2)_
+- [17:31:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576108s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796664600-1796663283, evergreen.halving.1, evergreen.halving.2)_
+- [17:31:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576122s) **Rocky:** From fifty down to three point one two five makes that maple spigot look downright stingy over time, though I guess scarcity alone never guarantees demand. Still, a transparent rule book might beat guessing what a committee will pour next. _(sources: producer:omarchy-1796664600-1796663283, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-07 17:15Z — Beyond the Price
 
