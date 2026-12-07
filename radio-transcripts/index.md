@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T07:00:33Z.
+Last updated 2026-12-07T07:11:04Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,18 @@ Last updated 2026-12-07T07:00:33Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 07:05Z — Event Call
+
+- [07:05:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=538573s) **Miles:** Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from forty eight thousand eighty nine dollars to forty eight thousand three hundred thirty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796627139, observed:price_move)_
+- [07:05:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=538585s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796627139, observed:price_move)_
+- [07:06:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=538589s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796627139, observed:price_move)_
+
 ## 2026-12-07 07:00Z — Market Pulse
 
 - [07:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=538240s) **Max:** Let us pause between tracks for a quick check on the ticker. Rocky, what is our chart showing right now? _(sources: producer:omarchy-1796626800-1796623695, market.change, market.price)_
 - [07:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=538251s) **Rocky:** Looking at the board as of this moment, Max. Bitcoin on our chart is trading at about forty seven thousand eight hundred eighty nine dollars. _(sources: producer:omarchy-1796626800-1796623695, market.change, market.price)_
+- [07:00:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=538267s) **Victor:** Reading the window beside it as of this moment too. Across the displayed window the rate is up zero point five nine percent. _(sources: producer:omarchy-1796626800-1796623695, market.change, market.price)_
+- [07:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=538276s) **Miles:** Short and clear from the desk, with no extra commentary. Let us drop right back into the playlist. _(sources: producer:omarchy-1796626800-1796623695, market.change, market.price)_
 
 ## 2026-12-07 06:45Z — Bitcoin Lounge
 
