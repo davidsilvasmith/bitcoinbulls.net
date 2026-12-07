@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T22:40:52Z",
+ "generated": "2026-12-07T22:50:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63399,6 +63399,84 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594676s"
+  },
+  {
+   "ts": "2026-12-07T22:45:07Z",
+   "segment_id": "20261207T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Nova, welcome to the lounge interview chair. Picture folks huddled at a rainy theater curb hoping to catch the next cab home: where do bitcoin payments wait before they clear?",
+   "source_ids": [
+    "producer:omarchy-1796683500-1796681287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594933s"
+  },
+  {
+   "ts": "2026-12-07T22:45:17Z",
+   "segment_id": "20261207T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796683500-1796681287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594943s"
+  },
+  {
+   "ts": "2026-12-07T22:45:24Z",
+   "segment_id": "20261207T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "So it is not strictly first come, first served at the curb? What nudges one pending payment ahead of another when space gets tight?",
+   "source_ids": [
+    "producer:omarchy-1796683500-1796681287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594950s"
+  },
+  {
+   "ts": "2026-12-07T22:45:30Z",
+   "segment_id": "20261207T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796683500-1796681287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594956s"
+  },
+  {
+   "ts": "2026-12-07T22:45:39Z",
+   "segment_id": "20261207T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Ha, so a tiny compact note waving a generous tip could beat a bulky suitcase! Still, I am never quite sure how high people will bid when everyone rushes the door at once.",
+   "source_ids": [
+    "producer:omarchy-1796683500-1796681287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594965s"
+  },
+  {
+   "ts": "2026-12-07T22:45:52Z",
+   "segment_id": "20261207T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Notice she said for the space they take up, not the amount moved inside. Paying a higher fee per byte probably buys speed when blocks fill, though calm hours could keep costs modest.",
+   "source_ids": [
+    "producer:omarchy-1796683500-1796681287",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594978s"
   }
  ]
 }

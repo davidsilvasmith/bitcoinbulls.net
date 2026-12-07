@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T22:40:52Z.
+Last updated 2026-12-07T22:50:46Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 22:45Z — Bitcoin Lounge
+
+- [22:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594933s) **Max:** Nova, welcome to the lounge interview chair. Picture folks huddled at a rainy theater curb hoping to catch the next cab home: where do bitcoin payments wait before they clear? _(sources: producer:omarchy-1796683500-1796681287, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [22:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594943s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796683500-1796681287, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [22:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594950s) **Max:** So it is not strictly first come, first served at the curb? What nudges one pending payment ahead of another when space gets tight? _(sources: producer:omarchy-1796683500-1796681287, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [22:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594956s) **Nova:** Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796683500-1796681287, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [22:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594965s) **Rocky:** Ha, so a tiny compact note waving a generous tip could beat a bulky suitcase! Still, I am never quite sure how high people will bid when everyone rushes the door at once. _(sources: producer:omarchy-1796683500-1796681287, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [22:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594978s) **Victor:** Notice she said for the space they take up, not the amount moved inside. Paying a higher fee per byte probably buys speed when blocks fill, though calm hours could keep costs modest. _(sources: producer:omarchy-1796683500-1796681287, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-07 22:40Z — Event Call
 
