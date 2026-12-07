@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T05:20:45Z",
+ "generated": "2026-12-07T05:30:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -56717,6 +56717,58 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532075s"
+  },
+  {
+   "ts": "2026-12-07T05:30:12Z",
+   "segment_id": "20261207T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "People assume money has to jingle in a pocket or fit in a wallet to count. Would anyone trust a coin so massive you could never haul it down the road?",
+   "source_ids": [
+    "producer:omarchy-1796621400-1796620101",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532838s"
+  },
+  {
+   "ts": "2026-12-07T05:30:22Z",
+   "segment_id": "20261207T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "That sounds like an economics puzzle built to trip up a merchant, Victor. Nova, has any real community actually traded with money that stayed put?",
+   "source_ids": [
+    "producer:omarchy-1796621400-1796620101",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532848s"
+  },
+  {
+   "ts": "2026-12-07T05:30:34Z",
+   "segment_id": "20261207T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "One famous example comes straight from island history, Max. On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796621400-1796620101",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532860s"
+  },
+  {
+   "ts": "2026-12-07T05:30:45Z",
+   "segment_id": "20261207T053000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Imagine trying to hand a boulder over a counter for supper! How on earth did anyone spend a stone disc without calling in a whole rowing crew?",
+   "source_ids": [
+    "producer:omarchy-1796621400-1796620101",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532871s"
   }
  ]
 }
