@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T01:40:28Z.
+Last updated 2026-12-07T01:50:41Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 01:45Z — Bitcoin Lounge
+
+- [01:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519338s) **Max:** Picture a riverside watermill whose wooden sluice gate rises during a dry spell and drops during spring floods to keep the wheel steady. Nova, does Bitcoin use a trick like that? _(sources: producer:omarchy-1796607900-1796605695, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519352s) **Nova:** That watermill gate is a great comparison, Max, because the network recalibrates itself automatically. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796607900-1796605695, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519365s) **Rocky:** Hold on, Nova, I always get turned around on the target. Why bother changing the puzzle toughness at all instead of letting faster machines just race ahead? _(sources: producer:omarchy-1796607900-1796605695, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519377s) **Nova:** Because without a governor, faster hardware would burn through the schedule in a flash, Rocky. The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796607900-1796605695, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519390s) **Victor:** So even if mining power surges or drops off, the protocol tries to pull the rhythm back toward center. Still, luck on any given afternoon could make a single block feel early or late. _(sources: producer:omarchy-1796607900-1796605695, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [01:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519403s) **Miles:** That steady beat may be what gives a leaderless network its calm feel. Like a mill wheel pacing the river, the mechanism seems built to outlast sudden rushes. _(sources: producer:omarchy-1796607900-1796605695, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-07 01:30Z — Bull vs Bear
 

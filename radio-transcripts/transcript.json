@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T01:40:28Z",
+ "generated": "2026-12-07T01:50:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -55426,6 +55426,84 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518517s"
+  },
+  {
+   "ts": "2026-12-07T01:45:12Z",
+   "segment_id": "20261207T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Picture a riverside watermill whose wooden sluice gate rises during a dry spell and drops during spring floods to keep the wheel steady. Nova, does Bitcoin use a trick like that?",
+   "source_ids": [
+    "producer:omarchy-1796607900-1796605695",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519338s"
+  },
+  {
+   "ts": "2026-12-07T01:45:26Z",
+   "segment_id": "20261207T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That watermill gate is a great comparison, Max, because the network recalibrates itself automatically. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796607900-1796605695",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519352s"
+  },
+  {
+   "ts": "2026-12-07T01:45:39Z",
+   "segment_id": "20261207T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on, Nova, I always get turned around on the target. Why bother changing the puzzle toughness at all instead of letting faster machines just race ahead?",
+   "source_ids": [
+    "producer:omarchy-1796607900-1796605695",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519365s"
+  },
+  {
+   "ts": "2026-12-07T01:45:51Z",
+   "segment_id": "20261207T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Because without a governor, faster hardware would burn through the schedule in a flash, Rocky. The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796607900-1796605695",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519377s"
+  },
+  {
+   "ts": "2026-12-07T01:46:04Z",
+   "segment_id": "20261207T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "So even if mining power surges or drops off, the protocol tries to pull the rhythm back toward center. Still, luck on any given afternoon could make a single block feel early or late.",
+   "source_ids": [
+    "producer:omarchy-1796607900-1796605695",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519390s"
+  },
+  {
+   "ts": "2026-12-07T01:46:17Z",
+   "segment_id": "20261207T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That steady beat may be what gives a leaderless network its calm feel. Like a mill wheel pacing the river, the mechanism seems built to outlast sudden rushes.",
+   "source_ids": [
+    "producer:omarchy-1796607900-1796605695",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=519403s"
   }
  ]
 }
