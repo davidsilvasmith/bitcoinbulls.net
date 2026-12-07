@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T08:41:03Z.
+Last updated 2026-12-07T08:50:25Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 08:45Z — Bitcoin Lounge
+
+- [08:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=544541s) **Miles:** Imagine an imaginary midnight study where two early builders sit before glowing screens in a work of pure fiction. When brand new software finally moves from one machine to another, what actually changes? _(sources: producer:omarchy-1796633100-1796630884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [08:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=544554s) **Rocky:** In that fictional moment, Miles, it might feel like hearing the first crackle on a freshly strung telegraph wire. Before someone else catches the signal, you are basically talking to an empty room. _(sources: producer:omarchy-1796633100-1796630884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [08:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=544568s) **Nova:** Leaving fiction aside for the real history, Rocky, that first handoff is well documented. In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796633100-1796630884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [08:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=544581s) **Victor:** Ten coins moving between two keyboards sounds modest on paper, Nova. If anyone wanted to check that event years later, where does the ledger keep the receipt? _(sources: producer:omarchy-1796633100-1796630884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [08:46:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=544591s) **Nova:** The public record keeps that early milestone right near the front of the chain, Victor. That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796633100-1796630884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [08:46:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=544601s) **Max:** An imaginary midnight check captures the spirit, though the real ledger entry seems even simpler. Perhaps a second participant is what turns lone code into a working network. _(sources: producer:omarchy-1796633100-1796630884, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+
+## 2026-12-07 08:41Z — Event Call
+
+- [08:41:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=544341s) **Miles:** Alert from the desk. The price has dropped, down zero point five three percent in the last five minutes, from forty eight thousand six hundred ten dollars to forty eight thousand three hundred fifty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796632904, observed:price_move)_
+- [08:42:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=544354s) **Victor:** Buys are fifty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796632904, observed:price_move)_
+- [08:42:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=544358s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796632904, observed:price_move)_
 
 ## 2026-12-07 08:34Z — Event Call
 
