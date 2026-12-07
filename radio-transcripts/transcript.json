@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T09:40:18Z",
+ "generated": "2026-12-07T09:50:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58387,6 +58387,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547803s"
+  },
+  {
+   "ts": "2026-12-07T09:45:12Z",
+   "segment_id": "20261207T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "When a small mail plane only has so much room inside the hold, how does the pilot decide whose parcel flies first? Is it first come, or something else?",
+   "source_ids": [
+    "producer:omarchy-1796636700-1796634500",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=548138s"
+  },
+  {
+   "ts": "2026-12-07T09:45:25Z",
+   "segment_id": "20261207T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A strict line sounds polite, Miles, though tight cargo space usually turns into a bidding contest. Shippers with urgent packages might just pay extra.",
+   "source_ids": [
+    "producer:omarchy-1796636700-1796634500",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=548151s"
+  },
+  {
+   "ts": "2026-12-07T09:45:40Z",
+   "segment_id": "20261207T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin handles pending transfers in a remarkably similar holding area, Victor. Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796636700-1796634500",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=548166s"
+  },
+  {
+   "ts": "2026-12-07T09:45:53Z",
+   "segment_id": "20261207T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, so if everyone is waiting in the same lobby, does a bigger package get pushed to the back? How do miners pick who boards next, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796636700-1796634500",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=548179s"
+  },
+  {
+   "ts": "2026-12-07T09:46:05Z",
+   "segment_id": "20261207T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It comes down to what each sender offers for the room used, Rocky. Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796636700-1796634500",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=548191s"
+  },
+  {
+   "ts": "2026-12-07T09:46:14Z",
+   "segment_id": "20261207T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Treating block space like a compact cargo hold could explain why impatient senders bid up. Still, patient folks might simply wait for a quieter flight.",
+   "source_ids": [
+    "producer:omarchy-1796636700-1796634500",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=548200s"
   }
  ]
 }
