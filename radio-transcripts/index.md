@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T01:10:53Z.
+Last updated 2026-12-07T01:20:25Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 01:15Z — Beyond the Price
+
+- [01:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=517557s) **Max:** Suppose a remote mountain outpost shares one firewood shed, and at fixed calendar dates the crew cuts each new bundle in half. Rocky, would that make folks treat each log differently? _(sources: producer:omarchy-1796606100-1796605695, evergreen.halving.1, evergreen.halving.2)_
+- [01:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=517568s) **Rocky:** People might grumble at first, Max, though a shrinking ration could make everyone waste less kindling. Still, it seems hard to guess how fast habits shift when new supply slows. _(sources: producer:omarchy-1796606100-1796605695, evergreen.halving.1, evergreen.halving.2)_
+- [01:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=517581s) **Nova:** That scheduled step down is built right into Bitcoin's issuance, Rocky. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796606100-1796605695, evergreen.halving.1, evergreen.halving.2)_
+- [01:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=517593s) **Victor:** Cutting new issuance on a clock sounds tidy on paper, Nova. Yet where did that reward start on day one, and what did the most recent cut leave it at? _(sources: producer:omarchy-1796606100-1796605695, evergreen.halving.1, evergreen.halving.2)_
+- [01:16:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=517606s) **Nova:** The arithmetic steps down sharply over time, Victor. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796606100-1796605695, evergreen.halving.1, evergreen.halving.2)_
+- [01:16:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=517618s) **Miles:** Knowing the ration shrinks on schedule may help people plan without guessing what a committee will decide next. Perhaps predictable scarcity feels steadier than surprise announcements. _(sources: producer:omarchy-1796606100-1796605695, evergreen.halving.1, evergreen.halving.2)_
+
+## 2026-12-07 01:15Z — Event Call
+
+- [01:15:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=517533s) **Max:** Alert from the desk. The price has jumped, up zero point five two percent in the last five minutes, from forty five thousand eight hundred sixty three dollars to forty six thousand one hundred four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796606095, observed:price_move)_
+- [01:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=517542s) **Rocky:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796606095, observed:price_move)_
+- [01:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=517545s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796606095, observed:price_move)_
 
 ## 2026-12-07 01:01Z — Event Call
 
