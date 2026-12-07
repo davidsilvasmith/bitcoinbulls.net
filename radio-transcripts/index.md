@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T00:30:45Z.
+Last updated 2026-12-07T00:40:52Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,10 @@ Last updated 2026-12-07T00:30:45Z.
 
 - [00:30:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514842s) **Victor:** Imagine a busy parcel desk with one delivery van leaving soon and dozens of boxes waiting on the counter. Rocky, should the driver load boxes by arrival time or by postage paid? _(sources: producer:omarchy-1796603400-1796602083, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 - [00:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514857s) **Rocky:** Wait in line folks might root for first come, first served, Victor. Still, when space in the van is tight, offering a little extra postage seems like the clearest way to show urgency. _(sources: producer:omarchy-1796603400-1796602083, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514873s) **Nova:** That sorting counter has a real parallel on the network, both of you. Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796603400-1796602083, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514888s) **Miles:** So once everything sits in that shared holding area, Nova, what decides who gets packed into the next block first? Is it pure luck, or is there an auction happening? _(sources: producer:omarchy-1796603400-1796602083, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:31:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514899s) **Nova:** It works much closer to an auction for room, Miles. Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796603400-1796602083, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [00:31:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514909s) **Victor:** That arithmetic makes sense when room is scarce, though I wonder how patient senders feel during a rush. Maybe fairness on a shared ledger simply looks like open bidding. _(sources: producer:omarchy-1796603400-1796602083, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-07 00:22Z — Event Call
 

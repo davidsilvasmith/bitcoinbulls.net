@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T00:30:45Z",
+ "generated": "2026-12-07T00:40:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -54944,6 +54944,58 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514857s"
+  },
+  {
+   "ts": "2026-12-07T00:30:47Z",
+   "segment_id": "20261207T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That sorting counter has a real parallel on the network, both of you. Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796603400-1796602083",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514873s"
+  },
+  {
+   "ts": "2026-12-07T00:31:02Z",
+   "segment_id": "20261207T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "So once everything sits in that shared holding area, Nova, what decides who gets packed into the next block first? Is it pure luck, or is there an auction happening?",
+   "source_ids": [
+    "producer:omarchy-1796603400-1796602083",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514888s"
+  },
+  {
+   "ts": "2026-12-07T00:31:13Z",
+   "segment_id": "20261207T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It works much closer to an auction for room, Miles. Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796603400-1796602083",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514899s"
+  },
+  {
+   "ts": "2026-12-07T00:31:23Z",
+   "segment_id": "20261207T003000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That arithmetic makes sense when room is scarce, though I wonder how patient senders feel during a rush. Maybe fairness on a shared ledger simply looks like open bidding.",
+   "source_ids": [
+    "producer:omarchy-1796603400-1796602083",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514909s"
   }
  ]
 }
