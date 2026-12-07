@@ -8,13 +8,34 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T11:40:48Z.
+Last updated 2026-12-07T11:50:40Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 11:49Z — Event Call
+
+- [11:49:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555612s) **Max:** Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from forty seven thousand seven hundred eighty seven dollars to forty seven thousand five hundred twenty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796644176, observed:price_move)_
+- [11:49:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555623s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796644176, observed:price_move)_
+- [11:50:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555629s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796644176, observed:price_move)_
+
+## 2026-12-07 11:45Z — Bitcoin Lounge
+
+- [11:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555336s) **Max:** If you only need to mail a single birthday card, you would never buy an entire post office roll of stamps. Why do people assume digital coins must come in whole units? _(sources: producer:omarchy-1796643900-1796641687, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [11:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555345s) **Rocky:** Whole numbers just look neater on a chalkboard, Max! Folks forget you can peel off a tiny corner instead of hauling home the whole sheet. _(sources: producer:omarchy-1796643900-1796641687, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [11:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555356s) **Nova:** Bitcoin actually divides much finer than a sheet of stamps. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796643900-1796641687, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [11:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555367s) **Victor:** One hundred million parts inside a single coin leaves plenty of room for tiny arithmetic, Nova. Where did a name like satoshi come from in the first place? _(sources: producer:omarchy-1796643900-1796641687, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [11:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555376s) **Nova:** It carries a nod to the very beginning of the project. The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796643900-1796641687, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [11:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555385s) **Miles:** Having such tiny slices might keep a system practical even if a full coin feels out of reach. People may find it easier to think in small pieces than whole units. _(sources: producer:omarchy-1796643900-1796641687, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+
+## 2026-12-07 11:44Z — Event Call
+
+- [11:44:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555307s) **Max:** The price just reached the top of the chart window at forty seven thousand eight hundred four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796643876, observed:window_high)_
+- [11:44:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555311s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796643876, observed:window_high)_
+- [11:44:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555315s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796643876, observed:window_high)_
 
 ## 2026-12-07 11:30Z — Bull vs Bear
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T11:40:48Z",
+ "generated": "2026-12-07T11:50:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -59087,6 +59087,156 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=554509s"
+  },
+  {
+   "ts": "2026-12-07T11:44:41Z",
+   "segment_id": "20261207T114436Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty seven thousand eight hundred four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796643876",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555307s"
+  },
+  {
+   "ts": "2026-12-07T11:44:45Z",
+   "segment_id": "20261207T114436Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796643876",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555311s"
+  },
+  {
+   "ts": "2026-12-07T11:44:49Z",
+   "segment_id": "20261207T114436Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796643876",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555315s"
+  },
+  {
+   "ts": "2026-12-07T11:45:10Z",
+   "segment_id": "20261207T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "If you only need to mail a single birthday card, you would never buy an entire post office roll of stamps. Why do people assume digital coins must come in whole units?",
+   "source_ids": [
+    "producer:omarchy-1796643900-1796641687",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555336s"
+  },
+  {
+   "ts": "2026-12-07T11:45:19Z",
+   "segment_id": "20261207T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Whole numbers just look neater on a chalkboard, Max! Folks forget you can peel off a tiny corner instead of hauling home the whole sheet.",
+   "source_ids": [
+    "producer:omarchy-1796643900-1796641687",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555345s"
+  },
+  {
+   "ts": "2026-12-07T11:45:30Z",
+   "segment_id": "20261207T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin actually divides much finer than a sheet of stamps. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796643900-1796641687",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555356s"
+  },
+  {
+   "ts": "2026-12-07T11:45:41Z",
+   "segment_id": "20261207T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "One hundred million parts inside a single coin leaves plenty of room for tiny arithmetic, Nova. Where did a name like satoshi come from in the first place?",
+   "source_ids": [
+    "producer:omarchy-1796643900-1796641687",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555367s"
+  },
+  {
+   "ts": "2026-12-07T11:45:50Z",
+   "segment_id": "20261207T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It carries a nod to the very beginning of the project. The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796643900-1796641687",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555376s"
+  },
+  {
+   "ts": "2026-12-07T11:45:59Z",
+   "segment_id": "20261207T114500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Having such tiny slices might keep a system practical even if a full coin feels out of reach. People may find it easier to think in small pieces than whole units.",
+   "source_ids": [
+    "producer:omarchy-1796643900-1796641687",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555385s"
+  },
+  {
+   "ts": "2026-12-07T11:49:46Z",
+   "segment_id": "20261207T114936Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five six percent in the last five minutes, from forty seven thousand seven hundred eighty seven dollars to forty seven thousand five hundred twenty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796644176",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555612s"
+  },
+  {
+   "ts": "2026-12-07T11:49:57Z",
+   "segment_id": "20261207T114936Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796644176",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555623s"
+  },
+  {
+   "ts": "2026-12-07T11:50:03Z",
+   "segment_id": "20261207T114936Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796644176",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555629s"
   }
  ]
 }
