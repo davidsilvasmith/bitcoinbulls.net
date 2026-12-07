@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T03:30:55Z.
+Last updated 2026-12-07T03:40:56Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,8 @@ Last updated 2026-12-07T03:30:55Z.
 - [03:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525654s) **Victor:** You are trusting the booth keeper and the lock on that wooden box, Miles, not just the silver inside. Why does that fairground bargain remind me of certain digital tokens? _(sources: producer:omarchy-1796614200-1796612892, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 - [03:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525665s) **Nova:** You spotted the exact parallel, Victor. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796614200-1796612892, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 - [03:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525674s) **Rocky:** Moving onto another track sounds handy if you want different tools, Nova. Still, does that wrapper carry the exact same guarantees as holding the original coin? _(sources: producer:omarchy-1796614200-1796612892, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525687s) **Nova:** Not quite the same setup, Rocky. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796614200-1796612892, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525697s) **Max:** So convenience across chains may always come with an extra layer of rules to inspect. Whether that tradeoff seems worth it probably depends on how closely someone watches the issuer. _(sources: producer:omarchy-1796614200-1796612892, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-07 03:28Z — Event Call
 

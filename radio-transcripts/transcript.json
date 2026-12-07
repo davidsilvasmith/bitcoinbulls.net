@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T03:30:55Z",
+ "generated": "2026-12-07T03:40:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -56072,6 +56072,32 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525674s"
+  },
+  {
+   "ts": "2026-12-07T03:31:01Z",
+   "segment_id": "20261207T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Not quite the same setup, Rocky. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796614200-1796612892",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525687s"
+  },
+  {
+   "ts": "2026-12-07T03:31:11Z",
+   "segment_id": "20261207T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So convenience across chains may always come with an extra layer of rules to inspect. Whether that tradeoff seems worth it probably depends on how closely someone watches the issuer.",
+   "source_ids": [
+    "producer:omarchy-1796614200-1796612892",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525697s"
   }
  ]
 }
