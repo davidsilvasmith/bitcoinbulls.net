@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T21:21:09Z.
+Last updated 2026-12-07T21:30:15Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,21 @@ Last updated 2026-12-07T21:21:09Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 21:30Z — Bull vs Bear
+
+- [21:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590435s) **Max:** Coming up, Market Watch. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796678999)_
+
+## 2026-12-07 21:27Z — Event Call
+
+- [21:27:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590250s) **Max:** Alert from the desk. The price has jumped, up zero point five percent in the last five minutes, from forty seven thousand three hundred thirty seven dollars to forty seven thousand five hundred seventy five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796678814, observed:price_move)_
+- [21:27:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590261s) **Rocky:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796678814, observed:price_move)_
+- [21:27:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590265s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796678814, observed:price_move)_
+
 ## 2026-12-07 21:20Z — Event Call
 
 - [21:20:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589882s) **Max:** The price just touched the bottom of the chart window at forty seven thousand four hundred fifty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796678451, observed:window_low)_
+- [21:21:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589894s) **Victor:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796678451, observed:window_low)_
+- [21:21:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589898s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796678451, observed:window_low)_
 
 ## 2026-12-07 21:15Z — Beyond the Price
 
