@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T16:40:14Z.
+Last updated 2026-12-07T16:50:51Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 16:45Z — Bitcoin Lounge
+
+- [16:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573342s) **Miles:** What follows is an imaginary scene, pure fiction set in a quiet campus library corner late at night. Imagine two friends staring at a glowing screen, wondering if an untested signal can even arrive. _(sources: producer:omarchy-1796661900-1796659699, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [16:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573360s) **Rocky:** In that imaginary library, Miles, I bet the silence felt endless while waiting for a chime. Sending digital value to a friend with no bank in between might have looked like magic. _(sources: producer:omarchy-1796661900-1796659699, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [16:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573376s) **Victor:** Magic is fine for fiction, Rocky, though a real engineer would probably just check if the numbers balanced. Still, seeing a test note land safely across the wire could settle plenty of doubts. _(sources: producer:omarchy-1796661900-1796659699, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [16:46:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573391s) **Nova:** Real history actually gave that test a concrete moment, Victor. In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796661900-1796659699, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [16:46:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573402s) **Max:** That real handoff turns the story from theory into a working trail, Nova. Can anyone still verify where that early transfer landed? _(sources: producer:omarchy-1796661900-1796659699, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [16:46:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573411s) **Nova:** The ledger still holds that exact milestone, Max. That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796661900-1796659699, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [16:46:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573421s) **Miles:** Back in our imaginary library, that quiet ping would probably feel less like hype and more like proof. Even a small test can echo long after the room goes dark. _(sources: producer:omarchy-1796661900-1796659699, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-07 16:36Z — Event Call
 

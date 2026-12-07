@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T16:40:14Z",
+ "generated": "2026-12-07T16:50:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61111,6 +61111,97 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572816s"
+  },
+  {
+   "ts": "2026-12-07T16:45:16Z",
+   "segment_id": "20261207T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What follows is an imaginary scene, pure fiction set in a quiet campus library corner late at night. Imagine two friends staring at a glowing screen, wondering if an untested signal can even arrive.",
+   "source_ids": [
+    "producer:omarchy-1796661900-1796659699",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573342s"
+  },
+  {
+   "ts": "2026-12-07T16:45:34Z",
+   "segment_id": "20261207T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In that imaginary library, Miles, I bet the silence felt endless while waiting for a chime. Sending digital value to a friend with no bank in between might have looked like magic.",
+   "source_ids": [
+    "producer:omarchy-1796661900-1796659699",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573360s"
+  },
+  {
+   "ts": "2026-12-07T16:45:50Z",
+   "segment_id": "20261207T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Magic is fine for fiction, Rocky, though a real engineer would probably just check if the numbers balanced. Still, seeing a test note land safely across the wire could settle plenty of doubts.",
+   "source_ids": [
+    "producer:omarchy-1796661900-1796659699",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573376s"
+  },
+  {
+   "ts": "2026-12-07T16:46:05Z",
+   "segment_id": "20261207T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Real history actually gave that test a concrete moment, Victor. In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796661900-1796659699",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573391s"
+  },
+  {
+   "ts": "2026-12-07T16:46:16Z",
+   "segment_id": "20261207T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That real handoff turns the story from theory into a working trail, Nova. Can anyone still verify where that early transfer landed?",
+   "source_ids": [
+    "producer:omarchy-1796661900-1796659699",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573402s"
+  },
+  {
+   "ts": "2026-12-07T16:46:25Z",
+   "segment_id": "20261207T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The ledger still holds that exact milestone, Max. That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796661900-1796659699",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573411s"
+  },
+  {
+   "ts": "2026-12-07T16:46:35Z",
+   "segment_id": "20261207T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Back in our imaginary library, that quiet ping would probably feel less like hype and more like proof. Even a small test can echo long after the room goes dark.",
+   "source_ids": [
+    "producer:omarchy-1796661900-1796659699",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=573421s"
   }
  ]
 }
