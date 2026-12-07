@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T04:10:25Z.
+Last updated 2026-12-07T04:20:36Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 04:17Z — Event Call
+
+- [04:17:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528459s) **Max:** The price just reached the top of the chart window at forty seven thousand two hundred eighty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796617024, observed:window_high)_
+- [04:17:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528464s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796617024, observed:window_high)_
+- [04:17:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528469s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796617024, observed:window_high)_
+
+## 2026-12-07 04:15Z — Beyond the Price
+
+- [04:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528341s) **Rocky:** Imagine mailing a single blank postcard across town just to see if a brand new mailbox actually delivers. Who got the very first test note on Bitcoin, Max? _(sources: producer:omarchy-1796616900-1796616495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528350s) **Max:** Somebody had to stand at the other end of the line and check the slot, Rocky. Nova, who stepped up to receive that first transfer? _(sources: producer:omarchy-1796616900-1796616495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528363s) **Nova:** It was an early cryptography pioneer on the receiving end, Max. In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796616900-1796616495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528376s) **Victor:** A friendly handshake sounds neat in theory, Nova, yet anyone can claim they mailed a letter. Is there an actual ledger stamp proving that send happened? _(sources: producer:omarchy-1796616900-1796616495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528388s) **Nova:** There is a permanent entry sitting right near the front of the chain, Victor. That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796616900-1796616495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [04:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528402s) **Miles:** That early test may have meant far more than moving coins between two desks. Perhaps having a second participant verify the ledger helped prove the network could actually run. _(sources: producer:omarchy-1796616900-1796616495, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-07 04:06Z — Event Call
 

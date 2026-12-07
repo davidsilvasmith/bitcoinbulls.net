@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T04:10:25Z",
+ "generated": "2026-12-07T04:20:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -56264,6 +56264,120 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=527826s"
+  },
+  {
+   "ts": "2026-12-07T04:15:15Z",
+   "segment_id": "20261207T041503Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Imagine mailing a single blank postcard across town just to see if a brand new mailbox actually delivers. Who got the very first test note on Bitcoin, Max?",
+   "source_ids": [
+    "producer:omarchy-1796616900-1796616495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528341s"
+  },
+  {
+   "ts": "2026-12-07T04:15:24Z",
+   "segment_id": "20261207T041503Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Somebody had to stand at the other end of the line and check the slot, Rocky. Nova, who stepped up to receive that first transfer?",
+   "source_ids": [
+    "producer:omarchy-1796616900-1796616495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528350s"
+  },
+  {
+   "ts": "2026-12-07T04:15:37Z",
+   "segment_id": "20261207T041503Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It was an early cryptography pioneer on the receiving end, Max. In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796616900-1796616495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528363s"
+  },
+  {
+   "ts": "2026-12-07T04:15:50Z",
+   "segment_id": "20261207T041503Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A friendly handshake sounds neat in theory, Nova, yet anyone can claim they mailed a letter. Is there an actual ledger stamp proving that send happened?",
+   "source_ids": [
+    "producer:omarchy-1796616900-1796616495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528376s"
+  },
+  {
+   "ts": "2026-12-07T04:16:02Z",
+   "segment_id": "20261207T041503Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "There is a permanent entry sitting right near the front of the chain, Victor. That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796616900-1796616495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528388s"
+  },
+  {
+   "ts": "2026-12-07T04:16:16Z",
+   "segment_id": "20261207T041503Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That early test may have meant far more than moving coins between two desks. Perhaps having a second participant verify the ledger helped prove the network could actually run.",
+   "source_ids": [
+    "producer:omarchy-1796616900-1796616495",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528402s"
+  },
+  {
+   "ts": "2026-12-07T04:17:13Z",
+   "segment_id": "20261207T041704Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty seven thousand two hundred eighty three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796617024",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528459s"
+  },
+  {
+   "ts": "2026-12-07T04:17:18Z",
+   "segment_id": "20261207T041704Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796617024",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528464s"
+  },
+  {
+   "ts": "2026-12-07T04:17:23Z",
+   "segment_id": "20261207T041704Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796617024",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=528469s"
   }
  ]
 }
