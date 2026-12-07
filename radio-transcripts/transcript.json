@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T22:10:29Z",
+ "generated": "2026-12-07T22:20:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63207,6 +63207,84 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796680799"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=592286s"
+  },
+  {
+   "ts": "2026-12-07T22:15:10Z",
+   "segment_id": "20261207T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Picture dropping one stamped postcard into a brand-new neighborhood postbox just to see if the route works. Who actually caught Bitcoin's very first coin transfer?",
+   "source_ids": [
+    "producer:omarchy-1796681700-1796681287",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593136s"
+  },
+  {
+   "ts": "2026-12-07T22:15:20Z",
+   "segment_id": "20261207T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796681700-1796681287",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593146s"
+  },
+  {
+   "ts": "2026-12-07T22:15:32Z",
+   "segment_id": "20261207T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Sending coins to a fellow cryptographer seems like a careful live test rather than a grand launch. Maybe nobody outside a tiny circle even noticed it happen.",
+   "source_ids": [
+    "producer:omarchy-1796681700-1796681287",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593158s"
+  },
+  {
+   "ts": "2026-12-07T22:15:41Z",
+   "segment_id": "20261207T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796681700-1796681287",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593167s"
+  },
+  {
+   "ts": "2026-12-07T22:15:51Z",
+   "segment_id": "20261207T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Now that is a clean digital receipt! Funny how a routine network test turns into a milestone only in hindsight, even if I am not totally sure how they pictured its future.",
+   "source_ids": [
+    "producer:omarchy-1796681700-1796681287",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593177s"
+  },
+  {
+   "ts": "2026-12-07T22:16:04Z",
+   "segment_id": "20261207T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Two people quietly testing whether a new post route delivers intact feels very grounded. Perhaps proving the pipes held together was the real payoff of that afternoon.",
+   "source_ids": [
+    "producer:omarchy-1796681700-1796681287",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593190s"
   }
  ]
 }

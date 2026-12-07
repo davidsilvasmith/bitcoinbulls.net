@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T22:10:29Z.
+Last updated 2026-12-07T22:20:35Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 22:15Z — Beyond the Price
+
+- [22:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593136s) **Max:** Picture dropping one stamped postcard into a brand-new neighborhood postbox just to see if the route works. Who actually caught Bitcoin's very first coin transfer? _(sources: producer:omarchy-1796681700-1796681287, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593146s) **Nova:** In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796681700-1796681287, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593158s) **Victor:** Sending coins to a fellow cryptographer seems like a careful live test rather than a grand launch. Maybe nobody outside a tiny circle even noticed it happen. _(sources: producer:omarchy-1796681700-1796681287, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593167s) **Nova:** That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796681700-1796681287, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593177s) **Rocky:** Now that is a clean digital receipt! Funny how a routine network test turns into a milestone only in hindsight, even if I am not totally sure how they pictured its future. _(sources: producer:omarchy-1796681700-1796681287, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [22:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593190s) **Miles:** Two people quietly testing whether a new post route delivers intact feels very grounded. Perhaps proving the pipes held together was the real payoff of that afternoon. _(sources: producer:omarchy-1796681700-1796681287, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-07 22:00Z — Market Pulse
 
