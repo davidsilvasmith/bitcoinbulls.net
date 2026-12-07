@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T20:51:05Z.
+Last updated 2026-12-07T21:00:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 21:00Z — Market Pulse
+
+- [21:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=588634s) **Max:** Where does our live chart stand right at this minute before the next track begins? Rocky, give us the headline figure. _(sources: producer:omarchy-1796677200-1796674095, market.change, market.price)_
+- [21:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=588644s) **Rocky:** Bitcoin on our chart is trading at about forty seven thousand seven hundred seventy four dollars. That quote is accurate as of this moment. _(sources: producer:omarchy-1796677200-1796674095, market.change, market.price)_
+- [21:00:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=588655s) **Victor:** Across the displayed window the rate is up zero point four two percent. That window figure stands as of this moment. _(sources: producer:omarchy-1796677200-1796674095, market.change, market.price)_
+- [21:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=588663s) **Max:** Short and clear from both of you. Back to the music now while we keep watching the board. _(sources: producer:omarchy-1796677200-1796674095, market.change, market.price)_
 
 ## 2026-12-07 20:49Z — Event Call
 

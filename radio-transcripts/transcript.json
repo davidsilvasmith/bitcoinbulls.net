@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T20:51:05Z",
+ "generated": "2026-12-07T21:00:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -62849,6 +62849,58 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=587988s"
+  },
+  {
+   "ts": "2026-12-07T21:00:08Z",
+   "segment_id": "20261207T210000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Where does our live chart stand right at this minute before the next track begins? Rocky, give us the headline figure.",
+   "source_ids": [
+    "producer:omarchy-1796677200-1796674095",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=588634s"
+  },
+  {
+   "ts": "2026-12-07T21:00:18Z",
+   "segment_id": "20261207T210000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Bitcoin on our chart is trading at about forty seven thousand seven hundred seventy four dollars. That quote is accurate as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796677200-1796674095",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=588644s"
+  },
+  {
+   "ts": "2026-12-07T21:00:29Z",
+   "segment_id": "20261207T210000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is up zero point four two percent. That window figure stands as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796677200-1796674095",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=588655s"
+  },
+  {
+   "ts": "2026-12-07T21:00:37Z",
+   "segment_id": "20261207T210000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Short and clear from both of you. Back to the music now while we keep watching the board.",
+   "source_ids": [
+    "producer:omarchy-1796677200-1796674095",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=588663s"
   }
  ]
 }
