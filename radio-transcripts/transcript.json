@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T07:30:50Z",
+ "generated": "2026-12-07T07:40:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -57518,6 +57518,45 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540059s"
+  },
+  {
+   "ts": "2026-12-07T07:30:49Z",
+   "segment_id": "20261207T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Ten thousand coins for two pies sounds eye watering if you count with hindsight, Nova. Maybe early spenders simply treated those tokens like play chips before any wider value seemed likely.",
+   "source_ids": [
+    "producer:omarchy-1796628600-1796627296",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540075s"
+  },
+  {
+   "ts": "2026-12-07T07:31:02Z",
+   "segment_id": "20261207T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Looking only at the price tag misses why folks still tell the tale, Victor. It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796628600-1796627296",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540088s"
+  },
+  {
+   "ts": "2026-12-07T07:31:15Z",
+   "segment_id": "20261207T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Without someone willing to spend first, a currency might stay trapped inside spreadsheets forever. Perhaps every lasting tool needs a first practical errand, however comical the receipt looks later.",
+   "source_ids": [
+    "producer:omarchy-1796628600-1796627296",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540101s"
   }
  ]
 }

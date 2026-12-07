@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T07:30:50Z.
+Last updated 2026-12-07T07:40:55Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,9 @@ Last updated 2026-12-07T07:30:50Z.
 - [07:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540038s) **Rocky:** Imagine boarding an untested neighborhood ferry just to fetch takeout and prove the boat floats. Could one ordinary dinner really show whether experimental digital money works? _(sources: producer:omarchy-1796628600-1796627296, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [07:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540047s) **Max:** Proof of motion beats endless theory, Rocky. Nova, who actually stepped up to place that famous early order? _(sources: producer:omarchy-1796628600-1796627296, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [07:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540059s) **Nova:** The story comes straight from the early community logs, Max. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796628600-1796627296, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540075s) **Victor:** Ten thousand coins for two pies sounds eye watering if you count with hindsight, Nova. Maybe early spenders simply treated those tokens like play chips before any wider value seemed likely. _(sources: producer:omarchy-1796628600-1796627296, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540088s) **Nova:** Looking only at the price tag misses why folks still tell the tale, Victor. It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796628600-1796627296, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [07:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540101s) **Miles:** Without someone willing to spend first, a currency might stay trapped inside spreadsheets forever. Perhaps every lasting tool needs a first practical errand, however comical the receipt looks later. _(sources: producer:omarchy-1796628600-1796627296, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-07 07:18Z — Event Call
 
