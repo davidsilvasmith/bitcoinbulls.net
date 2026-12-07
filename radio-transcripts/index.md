@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T07:40:55Z.
+Last updated 2026-12-07T07:50:38Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 07:45Z — Bitcoin Lounge
+
+- [07:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540938s) **Max:** If a builder only wants one paving stone for a garden path, nobody forces them to haul away an entire quarry. Victor, why do newcomers still assume you have to acquire a whole bitcoin at once? _(sources: producer:omarchy-1796629500-1796627296, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [07:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540953s) **Victor:** Whole numbers look tidy on a chalkboard, Max, so folks often overlook the smaller pieces underneath. Nova, how tiny is the smallest slice on the ledger? _(sources: producer:omarchy-1796629500-1796627296, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [07:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540965s) **Nova:** The divisibility goes much deeper than two decimal places, Victor. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796629500-1796627296, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [07:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540974s) **Rocky:** One hundred million pieces inside a single coin makes my calculator dizzy, Nova! Where did a tiny unit like that get its name? _(sources: producer:omarchy-1796629500-1796627296, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [07:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540982s) **Nova:** That label tips its hat to the origin story, Rocky. The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796629500-1796627296, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [07:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540995s) **Miles:** Breaking a big unit into tiny pieces may help ordinary budgets participate without needing a whole coin. Perhaps small fractions keep the door open even when whole units feel out of reach. _(sources: producer:omarchy-1796629500-1796627296, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+
+## 2026-12-07 07:41Z — Event Call
+
+- [07:41:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540715s) **Miles:** The price just touched the bottom of the chart window at forty seven thousand nine hundred thirty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796629283, observed:window_low)_
+- [07:41:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540721s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796629283, observed:window_low)_
+- [07:41:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540726s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796629283, observed:window_low)_
 
 ## 2026-12-07 07:30Z — Bull vs Bear
 
