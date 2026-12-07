@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T07:20:40Z",
+ "generated": "2026-12-07T07:30:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -57479,6 +57479,45 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539331s"
+  },
+  {
+   "ts": "2026-12-07T07:30:12Z",
+   "segment_id": "20261207T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Imagine boarding an untested neighborhood ferry just to fetch takeout and prove the boat floats. Could one ordinary dinner really show whether experimental digital money works?",
+   "source_ids": [
+    "producer:omarchy-1796628600-1796627296",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540038s"
+  },
+  {
+   "ts": "2026-12-07T07:30:21Z",
+   "segment_id": "20261207T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Proof of motion beats endless theory, Rocky. Nova, who actually stepped up to place that famous early order?",
+   "source_ids": [
+    "producer:omarchy-1796628600-1796627296",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540047s"
+  },
+  {
+   "ts": "2026-12-07T07:30:33Z",
+   "segment_id": "20261207T073000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The story comes straight from the early community logs, Max. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796628600-1796627296",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=540059s"
   }
  ]
 }
