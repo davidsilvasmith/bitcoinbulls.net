@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T19:21:07Z",
+ "generated": "2026-12-07T19:41:02Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -62221,6 +62221,97 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=582420s"
+  },
+  {
+   "ts": "2026-12-07T19:30:22Z",
+   "segment_id": "20261207T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Imagine minting shiny digital tokens on a spare computer and using a huge stack of them to order dinner to your door. Would you call that a wild bargain or a bold experiment?",
+   "source_ids": [
+    "producer:omarchy-1796671800-1796670486",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583248s"
+  },
+  {
+   "ts": "2026-12-07T19:30:38Z",
+   "segment_id": "20261207T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A skeptic might ask if the dinner tasted better because the coins had almost no market tag yet, Rocky. Trading untested software credits for hot food probably felt like a fun lark.",
+   "source_ids": [
+    "producer:omarchy-1796671800-1796670486",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583264s"
+  },
+  {
+   "ts": "2026-12-07T19:30:49Z",
+   "segment_id": "20261207T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A lark or a milestone, that supper still comes up every spring, Victor. Nova, who actually placed the famous order and how much did it take?",
+   "source_ids": [
+    "producer:omarchy-1796671800-1796670486",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583275s"
+  },
+  {
+   "ts": "2026-12-07T19:31:01Z",
+   "segment_id": "20261207T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The receipt sits right in early forum history, Max. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796671800-1796670486",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583287s"
+  },
+  {
+   "ts": "2026-12-07T19:31:16Z",
+   "segment_id": "20261207T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Two hot pies for a mountain of early coins makes everyone wince in hindsight, Nova. Beyond the punchline, why do people still bring up that delivery?",
+   "source_ids": [
+    "producer:omarchy-1796671800-1796670486",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583302s"
+  },
+  {
+   "ts": "2026-12-07T19:31:28Z",
+   "segment_id": "20261207T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It proved digital entries could cross into the physical world, Miles. It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796671800-1796670486",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583314s"
+  },
+  {
+   "ts": "2026-12-07T19:31:38Z",
+   "segment_id": "20261207T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Someone had to place that first order just to see if digital coins could buy real cheese and crust! Maybe every new tool needs one brave supper to get rolling.",
+   "source_ids": [
+    "producer:omarchy-1796671800-1796670486",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583324s"
   }
  ]
 }
