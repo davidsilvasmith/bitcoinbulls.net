@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T05:10:51Z",
+ "generated": "2026-12-07T05:20:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -56603,6 +56603,120 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531650s"
+  },
+  {
+   "ts": "2026-12-07T05:15:14Z",
+   "segment_id": "20261207T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Picture a crowded ferry dock where only so many cars can roll aboard before the ramp lifts. Does Bitcoin load people first come first served, or is there a silent bid?",
+   "source_ids": [
+    "producer:omarchy-1796620500-1796620101",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531940s"
+  },
+  {
+   "ts": "2026-12-07T05:15:27Z",
+   "segment_id": "20261207T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Good setup, Rocky, because every traveler wants on the next sailing. Nova, where do those transfers wait before anyone stamps their ticket?",
+   "source_ids": [
+    "producer:omarchy-1796620500-1796620101",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531953s"
+  },
+  {
+   "ts": "2026-12-07T05:15:38Z",
+   "segment_id": "20261207T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "They hold right outside the gate, Max. Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796620500-1796620101",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531964s"
+  },
+  {
+   "ts": "2026-12-07T05:15:50Z",
+   "segment_id": "20261207T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Waiting in a line sounds polite enough, Nova, until the ferry deck fills up. How does the captain pick who boards first when everyone arrives at once?",
+   "source_ids": [
+    "producer:omarchy-1796620500-1796620101",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531976s"
+  },
+  {
+   "ts": "2026-12-07T05:16:02Z",
+   "segment_id": "20261207T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It works by size and bid rather than arrival time, Victor. Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796620500-1796620101",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531988s"
+  },
+  {
+   "ts": "2026-12-07T05:16:17Z",
+   "segment_id": "20261207T051500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That may turn a quiet queue into a calm auction for room on the deck. Perhaps paying for space rather than standing early keeps urgent transfers moving when traffic spikes.",
+   "source_ids": [
+    "producer:omarchy-1796620500-1796620101",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532003s"
+  },
+  {
+   "ts": "2026-12-07T05:17:19Z",
+   "segment_id": "20261207T051713Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at forty seven thousand seven hundred fifty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796620632",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532065s"
+  },
+  {
+   "ts": "2026-12-07T05:17:26Z",
+   "segment_id": "20261207T051713Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796620632",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532072s"
+  },
+  {
+   "ts": "2026-12-07T05:17:29Z",
+   "segment_id": "20261207T051713Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796620632",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532075s"
   }
  ]
 }

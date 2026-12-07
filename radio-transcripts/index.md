@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T05:10:51Z.
+Last updated 2026-12-07T05:20:45Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 05:17Z — Event Call
+
+- [05:17:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532065s) **Miles:** The price just reached the top of the chart window at forty seven thousand seven hundred fifty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796620632, observed:window_high)_
+- [05:17:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532072s) **Rocky:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796620632, observed:window_high)_
+- [05:17:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532075s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796620632, observed:window_high)_
+
+## 2026-12-07 05:15Z — Beyond the Price
+
+- [05:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531940s) **Rocky:** Picture a crowded ferry dock where only so many cars can roll aboard before the ramp lifts. Does Bitcoin load people first come first served, or is there a silent bid? _(sources: producer:omarchy-1796620500-1796620101, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531953s) **Max:** Good setup, Rocky, because every traveler wants on the next sailing. Nova, where do those transfers wait before anyone stamps their ticket? _(sources: producer:omarchy-1796620500-1796620101, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531964s) **Nova:** They hold right outside the gate, Max. Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796620500-1796620101, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531976s) **Victor:** Waiting in a line sounds polite enough, Nova, until the ferry deck fills up. How does the captain pick who boards first when everyone arrives at once? _(sources: producer:omarchy-1796620500-1796620101, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=531988s) **Nova:** It works by size and bid rather than arrival time, Victor. Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796620500-1796620101, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [05:16:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=532003s) **Miles:** That may turn a quiet queue into a calm auction for room on the deck. Perhaps paying for space rather than standing early keeps urgent transfers moving when traffic spikes. _(sources: producer:omarchy-1796620500-1796620101, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
 
 ## 2026-12-07 05:10Z — Event Call
 
