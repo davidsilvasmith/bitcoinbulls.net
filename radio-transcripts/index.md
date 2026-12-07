@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T14:31:01Z.
+Last updated 2026-12-07T14:40:38Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,26 @@ Last updated 2026-12-07T14:31:01Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 14:37Z — Event Call
+
+- [14:37:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565662s) **Max:** Alert from the desk. The price has jumped, up zero point seven four percent in the last five minutes, from forty six thousand one hundred seven dollars to forty six thousand four hundred forty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796654227, observed:price_move)_
+- [14:37:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565672s) **Rocky:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796654227, observed:price_move)_
+- [14:37:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565676s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796654227, observed:price_move)_
+
+## 2026-12-07 14:32Z — Event Call
+
+- [14:32:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565362s) **Max:** Alert from the desk. The price has dropped, down zero point seven eight percent in the last five minutes, from forty six thousand five hundred sixteen dollars to forty six thousand one hundred fifty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796653926, observed:price_move)_
+- [14:32:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565373s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796653926, observed:price_move)_
+- [14:32:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565376s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796653926, observed:price_move)_
+
 ## 2026-12-07 14:30Z — Bull vs Bear
 
 - [14:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565243s) **Miles:** Imagine masons sealing a folded morning newspaper inside the cornerstone of a new town hall. Would you read that as a simple date stamp or as a pointed message? _(sources: producer:omarchy-1796653800-1796652501, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [14:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565258s) **Victor:** A cornerstone paper might just prove nobody laid the stone a week earlier, Miles. Reading grand philosophy into every brick could be giving the builder too much credit. _(sources: producer:omarchy-1796653800-1796652501, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [14:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565271s) **Nova:** That debate goes right back to the very opening page of the ledger, Victor. The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796653800-1796652501, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [14:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565290s) **Rocky:** Okay, Nova, I love a good origin clue! What exact words got tucked into that very first entry, and why does everyone still argue over them? _(sources: producer:omarchy-1796653800-1796652501, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [14:31:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565306s) **Nova:** The text leaves plenty of room for debate, Rocky, because it points straight to the news of that day. Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796653800-1796652501, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [14:31:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=565322s) **Max:** It may have served as proof of timing, a quiet jab at banking rescues, or perhaps both at once. Either way, that single line still invites fresh arguments years later. _(sources: producer:omarchy-1796653800-1796652501, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-07 14:27Z — Event Call
 
