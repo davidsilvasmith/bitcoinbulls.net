@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T12:10:22Z",
+ "generated": "2026-12-07T12:20:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -59325,6 +59325,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556432s"
+  },
+  {
+   "ts": "2026-12-07T12:15:20Z",
+   "segment_id": "20261207T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Suppose every sailor on a busy harbor leaves their spare boat key on one wooden peg inside the harbormaster shed. What happens to your weekend trip if that shed suddenly bolts its doors?",
+   "source_ids": [
+    "producer:omarchy-1796645700-1796645288",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=557146s"
+  },
+  {
+   "ts": "2026-12-07T12:15:34Z",
+   "segment_id": "20261207T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "You end up eating sandwiches on the pier instead of catching fish, Victor! I would guess most folks trust that peg right up until the morning the padlock jams.",
+   "source_ids": [
+    "producer:omarchy-1796645700-1796645288",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=557160s"
+  },
+  {
+   "ts": "2026-12-07T12:15:47Z",
+   "segment_id": "20261207T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Early bitcoin users faced a painful version of that exact bottleneck. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796645700-1796645288",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=557173s"
+  },
+  {
+   "ts": "2026-12-07T12:16:00Z",
+   "segment_id": "20261207T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That sounds like a rude wake up call for anyone keeping coins on a shared platform, Nova. How did that collapse shift the way people think about holding digital assets?",
+   "source_ids": [
+    "producer:omarchy-1796645700-1796645288",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=557186s"
+  },
+  {
+   "ts": "2026-12-07T12:16:14Z",
+   "segment_id": "20261207T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It turned a quiet technical habit into a much louder rule of thumb. Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796645700-1796645288",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=557200s"
+  },
+  {
+   "ts": "2026-12-07T12:16:27Z",
+   "segment_id": "20261207T121500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Perhaps trusting a busy middleman feels effortless until something goes wrong behind closed doors. Holding your own key might add real responsibility, yet it may also spare you from waiting on someone else's ledger.",
+   "source_ids": [
+    "producer:omarchy-1796645700-1796645288",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=557213s"
   }
  ]
 }
