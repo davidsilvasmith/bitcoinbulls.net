@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T09:20:46Z",
+ "generated": "2026-12-07T09:30:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58237,6 +58237,45 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=546389s"
+  },
+  {
+   "ts": "2026-12-07T09:30:13Z",
+   "segment_id": "20261207T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "If a silver mine forced its hoist bucket to shrink on a strict calendar, no matter how many crews showed up, what would that even accomplish?",
+   "source_ids": [
+    "producer:omarchy-1796635800-1796634500",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547239s"
+  },
+  {
+   "ts": "2026-12-07T09:30:25Z",
+   "segment_id": "20261207T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Maybe it stops anyone from flooding the market all at once, Victor! Then again, a rigid rule might feel unforgiving if conditions shift fast.",
+   "source_ids": [
+    "producer:omarchy-1796635800-1796634500",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547251s"
+  },
+  {
+   "ts": "2026-12-07T09:30:41Z",
+   "segment_id": "20261207T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That shrinking bucket is a lot like Bitcoin issuance, both of you. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796635800-1796634500",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547267s"
   }
  ]
 }

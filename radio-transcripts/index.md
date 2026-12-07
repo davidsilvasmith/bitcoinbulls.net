@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T09:20:46Z.
+Last updated 2026-12-07T09:30:44Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 09:30Z — Bull vs Bear
+
+- [09:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547239s) **Victor:** If a silver mine forced its hoist bucket to shrink on a strict calendar, no matter how many crews showed up, what would that even accomplish? _(sources: producer:omarchy-1796635800-1796634500, evergreen.halving.1, evergreen.halving.2)_
+- [09:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547251s) **Rocky:** Maybe it stops anyone from flooding the market all at once, Victor! Then again, a rigid rule might feel unforgiving if conditions shift fast. _(sources: producer:omarchy-1796635800-1796634500, evergreen.halving.1, evergreen.halving.2)_
+- [09:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547267s) **Nova:** That shrinking bucket is a lot like Bitcoin issuance, both of you. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796635800-1796634500, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-07 09:15Z — Beyond the Price
 
