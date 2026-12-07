@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T21:00:55Z.
+Last updated 2026-12-07T21:21:09Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 21:20Z — Event Call
+
+- [21:20:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589882s) **Max:** The price just touched the bottom of the chart window at forty seven thousand four hundred fifty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796678451, observed:window_low)_
+
+## 2026-12-07 21:15Z — Beyond the Price
+
+- [21:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589531s) **Max:** Coming up, Beyond the Price. _(sources: evergreen:segwit (Bitcoin SegWit activation))_
+- [21:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589540s) **Nova:** I'm Nova. Today's technology item. Segregated Witness, or SegWit, activated in August two thousand seventeen. _(sources: evergreen:segwit (Bitcoin SegWit activation))_
+- [21:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589550s) **Nova:** It moved signature data into a separate witness area, which is why block capacity is counted in virtual bytes. _(sources: evergreen:segwit (Bitcoin SegWit activation))_
+- [21:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589557s) **Rocky:** That is where the virtual byte comes from. _(sources: evergreen:segwit (Bitcoin SegWit activation))_
 
 ## 2026-12-07 21:00Z — Market Pulse
 

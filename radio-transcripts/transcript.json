@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T21:00:55Z",
+ "generated": "2026-12-07T21:21:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -62901,6 +62901,62 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=588663s"
+  },
+  {
+   "ts": "2026-12-07T21:15:05Z",
+   "segment_id": "20261207T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Coming up, Beyond the Price.",
+   "source_ids": [
+    "evergreen:segwit (Bitcoin SegWit activation)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589531s"
+  },
+  {
+   "ts": "2026-12-07T21:15:14Z",
+   "segment_id": "20261207T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's technology item. Segregated Witness, or SegWit, activated in August two thousand seventeen.",
+   "source_ids": [
+    "evergreen:segwit (Bitcoin SegWit activation)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589540s"
+  },
+  {
+   "ts": "2026-12-07T21:15:24Z",
+   "segment_id": "20261207T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It moved signature data into a separate witness area, which is why block capacity is counted in virtual bytes.",
+   "source_ids": [
+    "evergreen:segwit (Bitcoin SegWit activation)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589550s"
+  },
+  {
+   "ts": "2026-12-07T21:15:31Z",
+   "segment_id": "20261207T211500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "That is where the virtual byte comes from.",
+   "source_ids": [
+    "evergreen:segwit (Bitcoin SegWit activation)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589557s"
+  },
+  {
+   "ts": "2026-12-07T21:20:56Z",
+   "segment_id": "20261207T212052Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty seven thousand four hundred fifty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796678451",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=589882s"
   }
  ]
 }
