@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T22:20:35Z.
+Last updated 2026-12-07T22:30:51Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 22:30Z — Bull vs Bear
+
+- [22:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594039s) **Victor:** Imagine a quarry that slices its stone output in half on a rigid calendar, storm or shine. Does locking supply to a clock make sense when demand swings wildly? _(sources: producer:omarchy-1796682600-1796681287, evergreen.halving.1, evergreen.halving.2)_
+- [22:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594050s) **Nova:** The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796682600-1796681287, evergreen.halving.1, evergreen.halving.2)_
+- [22:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594059s) **Rocky:** I love the stubborn clarity of that clock, Victor! Nobody votes to print extra coins in a pinch, though I admit predictable issuance might not guarantee steady demand. _(sources: producer:omarchy-1796682600-1796681287, evergreen.halving.1, evergreen.halving.2)_
+- [22:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594069s) **Nova:** The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796682600-1796681287, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-07 22:15Z — Beyond the Price
 

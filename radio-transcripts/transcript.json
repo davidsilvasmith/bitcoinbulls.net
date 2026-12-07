@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T22:20:35Z",
+ "generated": "2026-12-07T22:30:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63285,6 +63285,58 @@
     "evergreen.first_transaction.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=593190s"
+  },
+  {
+   "ts": "2026-12-07T22:30:13Z",
+   "segment_id": "20261207T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Imagine a quarry that slices its stone output in half on a rigid calendar, storm or shine. Does locking supply to a clock make sense when demand swings wildly?",
+   "source_ids": [
+    "producer:omarchy-1796682600-1796681287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594039s"
+  },
+  {
+   "ts": "2026-12-07T22:30:24Z",
+   "segment_id": "20261207T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1796682600-1796681287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594050s"
+  },
+  {
+   "ts": "2026-12-07T22:30:33Z",
+   "segment_id": "20261207T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I love the stubborn clarity of that clock, Victor! Nobody votes to print extra coins in a pinch, though I admit predictable issuance might not guarantee steady demand.",
+   "source_ids": [
+    "producer:omarchy-1796682600-1796681287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594059s"
+  },
+  {
+   "ts": "2026-12-07T22:30:43Z",
+   "segment_id": "20261207T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796682600-1796681287",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=594069s"
   }
  ]
 }
