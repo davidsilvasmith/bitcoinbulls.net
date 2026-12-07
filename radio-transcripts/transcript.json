@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T10:10:25Z",
+ "generated": "2026-12-07T10:20:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58592,6 +58592,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549171s"
+  },
+  {
+   "ts": "2026-12-07T10:15:10Z",
+   "segment_id": "20261207T101501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Imagine buying a fishing boat with a giant millstone resting in the mud by the river. Would you actually rent a wagon to haul that rock into your own yard?",
+   "source_ids": [
+    "producer:omarchy-1796638500-1796638083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549936s"
+  },
+  {
+   "ts": "2026-12-07T10:15:21Z",
+   "segment_id": "20261207T101501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Not a chance, Max, my back hurts just thinking about lifting it! Maybe the whole village just remembers who owns the rock so nobody has to break a sweat.",
+   "source_ids": [
+    "producer:omarchy-1796638500-1796638083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549947s"
+  },
+  {
+   "ts": "2026-12-07T10:15:33Z",
+   "segment_id": "20261207T101501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That idea actually worked in real history, Rocky. On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796638500-1796638083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549959s"
+  },
+  {
+   "ts": "2026-12-07T10:15:45Z",
+   "segment_id": "20261207T101501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Hold on, Nova, how does a payment finish if the coin stays planted in the dirt? Without a receipt in my hand, I might wonder who proves the trade happened.",
+   "source_ids": [
+    "producer:omarchy-1796638500-1796638083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549971s"
+  },
+  {
+   "ts": "2026-12-07T10:15:57Z",
+   "segment_id": "20261207T101501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The proof lived in the community itself, Victor. Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796638500-1796638083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549983s"
+  },
+  {
+   "ts": "2026-12-07T10:16:08Z",
+   "segment_id": "20261207T101501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So the real ledger was social trust rather than muscle power. That might remind us that money could be more about shared records than shiny objects you pocket.",
+   "source_ids": [
+    "producer:omarchy-1796638500-1796638083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549994s"
   }
  ]
 }
