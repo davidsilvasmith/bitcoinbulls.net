@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T18:30:40Z.
+Last updated 2026-12-07T18:40:20Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,11 @@ Last updated 2026-12-07T18:30:40Z.
 
 - [18:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579640s) **Rocky:** Imagine a shipwright tucking a fresh morning newspaper into a hollow slot inside a new schooner's wooden keel before launching it. Was that meant as a practical calendar stamp or a cheeky protest? _(sources: producer:omarchy-1796668200-1796666888, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 - [18:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579655s) **Victor:** Could be both, Rocky, though a cynic might say a dated newspaper mostly proves the builder did not lay that timber weeks earlier. Proof of timing does not require a political speech. _(sources: producer:omarchy-1796668200-1796666888, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579673s) **Max:** Timing proof versus social commentary is a classic split, Victor. Nova, what is the actual record sitting inside Bitcoin's very first block? _(sources: producer:omarchy-1796668200-1796666888, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579682s) **Nova:** We can check the opening entry directly, Max. The first Bitcoin block was mined in January of two thousand nine. _(sources: producer:omarchy-1796668200-1796666888, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579696s) **Miles:** Starting the ledger at the opening of the year already marks a clear starting line, Nova. What did that hidden message inside the block actually quote? _(sources: producer:omarchy-1796668200-1796666888, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:31:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579707s) **Nova:** It pointed straight to the day's front page, Miles. Its coinbase message quotes a Times of London headline about a second bailout for banks. _(sources: producer:omarchy-1796668200-1796666888, evergreen.genesis_block.1, evergreen.genesis_block.2)_
+- [18:31:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579724s) **Miles:** Choosing a bailout headline instead of a weather forecast probably hints at frustration with fragile banks, even if it also served as a date stamp. Either way, that brief note still sparks debate. _(sources: producer:omarchy-1796668200-1796666888, evergreen.genesis_block.1, evergreen.genesis_block.2)_
 
 ## 2026-12-07 18:16Z — Event Call
 

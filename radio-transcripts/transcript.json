@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T18:30:40Z",
+ "generated": "2026-12-07T18:40:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61886,6 +61886,71 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579655s"
+  },
+  {
+   "ts": "2026-12-07T18:30:47Z",
+   "segment_id": "20261207T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Timing proof versus social commentary is a classic split, Victor. Nova, what is the actual record sitting inside Bitcoin's very first block?",
+   "source_ids": [
+    "producer:omarchy-1796668200-1796666888",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579673s"
+  },
+  {
+   "ts": "2026-12-07T18:30:56Z",
+   "segment_id": "20261207T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "We can check the opening entry directly, Max. The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796668200-1796666888",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579682s"
+  },
+  {
+   "ts": "2026-12-07T18:31:10Z",
+   "segment_id": "20261207T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Starting the ledger at the opening of the year already marks a clear starting line, Nova. What did that hidden message inside the block actually quote?",
+   "source_ids": [
+    "producer:omarchy-1796668200-1796666888",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579696s"
+  },
+  {
+   "ts": "2026-12-07T18:31:21Z",
+   "segment_id": "20261207T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It pointed straight to the day's front page, Miles. Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796668200-1796666888",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579707s"
+  },
+  {
+   "ts": "2026-12-07T18:31:38Z",
+   "segment_id": "20261207T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Choosing a bailout headline instead of a weather forecast probably hints at frustration with fragile banks, even if it also served as a date stamp. Either way, that brief note still sparks debate.",
+   "source_ids": [
+    "producer:omarchy-1796668200-1796666888",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579724s"
   }
  ]
 }
