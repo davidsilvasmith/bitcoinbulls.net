@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T09:30:44Z.
+Last updated 2026-12-07T09:40:18Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,26 @@ Last updated 2026-12-07T09:30:44Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 09:39Z — Event Call
+
+- [09:39:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547794s) **Miles:** The price just touched the bottom of the chart window at forty eight thousand two hundred forty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796636363, observed:window_low)_
+- [09:39:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547800s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796636363, observed:window_low)_
+- [09:39:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547803s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796636363, observed:window_low)_
+
+## 2026-12-07 09:33Z — Event Call
+
+- [09:33:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547442s) **Miles:** The price just touched the bottom of the chart window at forty eight thousand two hundred ninety dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796636010, observed:window_low)_
+- [09:33:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547447s) **Victor:** Buys are forty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796636010, observed:window_low)_
+- [09:33:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547451s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796636010, observed:window_low)_
+
 ## 2026-12-07 09:30Z — Bull vs Bear
 
 - [09:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547239s) **Victor:** If a silver mine forced its hoist bucket to shrink on a strict calendar, no matter how many crews showed up, what would that even accomplish? _(sources: producer:omarchy-1796635800-1796634500, evergreen.halving.1, evergreen.halving.2)_
 - [09:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547251s) **Rocky:** Maybe it stops anyone from flooding the market all at once, Victor! Then again, a rigid rule might feel unforgiving if conditions shift fast. _(sources: producer:omarchy-1796635800-1796634500, evergreen.halving.1, evergreen.halving.2)_
 - [09:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547267s) **Nova:** That shrinking bucket is a lot like Bitcoin issuance, both of you. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years. _(sources: producer:omarchy-1796635800-1796634500, evergreen.halving.1, evergreen.halving.2)_
+- [09:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547278s) **Max:** Cutting the payout on clockwork intervals keeps the pace predictable, Nova. Where did that reward start, and where does it sit now? _(sources: producer:omarchy-1796635800-1796634500, evergreen.halving.1, evergreen.halving.2)_
+- [09:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547291s) **Nova:** The numbers show quite a drop over time, Max. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four. _(sources: producer:omarchy-1796635800-1796634500, evergreen.halving.1, evergreen.halving.2)_
+- [09:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547302s) **Miles:** Seeing the calendar in advance could build trust compared to surprise rule changes. Still, whether tight supply helps or pinches may depend on your view. _(sources: producer:omarchy-1796635800-1796634500, evergreen.halving.1, evergreen.halving.2)_
 
 ## 2026-12-07 09:15Z — Beyond the Price
 

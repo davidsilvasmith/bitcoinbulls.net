@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T09:30:44Z",
+ "generated": "2026-12-07T09:40:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58276,6 +58276,117 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547267s"
+  },
+  {
+   "ts": "2026-12-07T09:30:52Z",
+   "segment_id": "20261207T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Cutting the payout on clockwork intervals keeps the pace predictable, Nova. Where did that reward start, and where does it sit now?",
+   "source_ids": [
+    "producer:omarchy-1796635800-1796634500",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547278s"
+  },
+  {
+   "ts": "2026-12-07T09:31:05Z",
+   "segment_id": "20261207T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The numbers show quite a drop over time, Max. The reward began at fifty bitcoin and was cut to three point one two five bitcoin in April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796635800-1796634500",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547291s"
+  },
+  {
+   "ts": "2026-12-07T09:31:16Z",
+   "segment_id": "20261207T093000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Seeing the calendar in advance could build trust compared to surprise rule changes. Still, whether tight supply helps or pinches may depend on your view.",
+   "source_ids": [
+    "producer:omarchy-1796635800-1796634500",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547302s"
+  },
+  {
+   "ts": "2026-12-07T09:33:36Z",
+   "segment_id": "20261207T093330Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at forty eight thousand two hundred ninety dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796636010",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547442s"
+  },
+  {
+   "ts": "2026-12-07T09:33:41Z",
+   "segment_id": "20261207T093330Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796636010",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547447s"
+  },
+  {
+   "ts": "2026-12-07T09:33:45Z",
+   "segment_id": "20261207T093330Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796636010",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547451s"
+  },
+  {
+   "ts": "2026-12-07T09:39:28Z",
+   "segment_id": "20261207T093923Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at forty eight thousand two hundred forty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796636363",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547794s"
+  },
+  {
+   "ts": "2026-12-07T09:39:34Z",
+   "segment_id": "20261207T093923Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty eight percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796636363",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547800s"
+  },
+  {
+   "ts": "2026-12-07T09:39:37Z",
+   "segment_id": "20261207T093923Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796636363",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=547803s"
   }
  ]
 }
