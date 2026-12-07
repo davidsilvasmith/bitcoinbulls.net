@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T20:01:08Z",
+ "generated": "2026-12-07T20:20:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -62527,6 +62527,97 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=585065s"
+  },
+  {
+   "ts": "2026-12-07T20:15:13Z",
+   "segment_id": "20261207T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Imagine two neighbors trading a massive granite millstone bolted to a village green without ever lifting a crowbar. Could an unmoving landmark really work as everyday money?",
+   "source_ids": [
+    "producer:omarchy-1796674500-1796674095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=585939s"
+  },
+  {
+   "ts": "2026-12-07T20:15:28Z",
+   "segment_id": "20261207T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That sounds risky unless the whole village keeps sharp track of who holds the claim, Miles. Without a clear tally, two people might argue over the same stone.",
+   "source_ids": [
+    "producer:omarchy-1796674500-1796674095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=585954s"
+  },
+  {
+   "ts": "2026-12-07T20:15:38Z",
+   "segment_id": "20261207T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Shared memory would have to replace the pocket wallet in that setup, Victor. Nova, where did a community actually run a system like that?",
+   "source_ids": [
+    "producer:omarchy-1796674500-1796674095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=585964s"
+  },
+  {
+   "ts": "2026-12-07T20:15:50Z",
+   "segment_id": "20261207T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "History gives a vivid example far from any village green, Max. On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796674500-1796674095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=585976s"
+  },
+  {
+   "ts": "2026-12-07T20:16:01Z",
+   "segment_id": "20261207T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Carved stone discs sound like the heaviest piggy bank ever built, Nova! How did anyone actually spend one without hiring a whole crew of movers?",
+   "source_ids": [
+    "producer:omarchy-1796674500-1796674095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=585987s"
+  },
+  {
+   "ts": "2026-12-07T20:16:13Z",
+   "segment_id": "20261207T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "They skipped the heavy lifting altogether, Rocky. Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796674500-1796674095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=585999s"
+  },
+  {
+   "ts": "2026-12-07T20:16:27Z",
+   "segment_id": "20261207T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Perhaps money has always lived more in shared agreement than in what fits inside a pocket. When everyone honors the record, even an unmoving stone can travel.",
+   "source_ids": [
+    "producer:omarchy-1796674500-1796674095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=586013s"
   }
  ]
 }
