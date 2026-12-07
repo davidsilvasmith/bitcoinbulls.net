@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T02:10:56Z",
+ "generated": "2026-12-07T02:20:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -55620,6 +55620,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=520337s"
+  },
+  {
+   "ts": "2026-12-07T02:15:09Z",
+   "segment_id": "20261207T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Think about a mason tucking a fresh morning newspaper inside a new building's cornerstone. Rocky, why would someone leave a date stamp like that inside software?",
+   "source_ids": [
+    "producer:omarchy-1796609700-1796609283",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=521135s"
+  },
+  {
+   "ts": "2026-12-07T02:15:21Z",
+   "segment_id": "20261207T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "It feels like planting a flag on day one, Max, so nobody can pretend the work started earlier. Still, it might also be a quiet wink at whatever was happening outside.",
+   "source_ids": [
+    "producer:omarchy-1796609700-1796609283",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=521147s"
+  },
+  {
+   "ts": "2026-12-07T02:15:32Z",
+   "segment_id": "20261207T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That day one marker sits right at the start of the ledger, Rocky. The first Bitcoin block was mined in January of two thousand nine.",
+   "source_ids": [
+    "producer:omarchy-1796609700-1796609283",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=521158s"
+  },
+  {
+   "ts": "2026-12-07T02:15:42Z",
+   "segment_id": "20261207T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Wait a minute, Nova, a date on a ledger is one thing, yet people always talk about an actual message tucked inside it. What did that note actually say?",
+   "source_ids": [
+    "producer:omarchy-1796609700-1796609283",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=521168s"
+  },
+  {
+   "ts": "2026-12-07T02:15:53Z",
+   "segment_id": "20261207T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It pointed straight at the front page of that morning's paper, Victor. Its coinbase message quotes a Times of London headline about a second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1796609700-1796609283",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=521179s"
+  },
+  {
+   "ts": "2026-12-07T02:16:05Z",
+   "segment_id": "20261207T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Putting that headline in stone may have been a way to record the mood of the moment without writing a speech. Perhaps a single clipped line says enough for future readers to wonder about.",
+   "source_ids": [
+    "producer:omarchy-1796609700-1796609283",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=521191s"
   }
  ]
 }
