@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T00:40:52Z",
+ "generated": "2026-12-07T00:50:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -54996,6 +54996,84 @@
     "evergreen.mempool_fees.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=514909s"
+  },
+  {
+   "ts": "2026-12-07T00:45:10Z",
+   "segment_id": "20261207T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Pure fiction for a moment, everyone. Imagine an imaginary courtyard scene where our crew stands beside a giant carved boulder too heavy for five people to budge.",
+   "source_ids": [
+    "producer:omarchy-1796604300-1796602083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515736s"
+  },
+  {
+   "ts": "2026-12-07T00:45:20Z",
+   "segment_id": "20261207T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Okay, Max, if I cannot lift this boulder into a wagon or slip it into a pocket, how could anyone spend it? Would we just point at the rock and shake hands?",
+   "source_ids": [
+    "producer:omarchy-1796604300-1796602083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515746s"
+  },
+  {
+   "ts": "2026-12-07T00:45:32Z",
+   "segment_id": "20261207T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That imaginary picture actually echoes a real history, Rocky. On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796604300-1796602083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515758s"
+  },
+  {
+   "ts": "2026-12-07T00:45:44Z",
+   "segment_id": "20261207T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hold on, Nova, my skeptical side wants to check the logistics. If nobody moved the carved stone across town, how did anyone know who owned it?",
+   "source_ids": [
+    "producer:omarchy-1796604300-1796602083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515770s"
+  },
+  {
+   "ts": "2026-12-07T00:45:55Z",
+   "segment_id": "20261207T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The whole community kept track together, Victor. Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796604300-1796602083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515781s"
+  },
+  {
+   "ts": "2026-12-07T00:46:08Z",
+   "segment_id": "20261207T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Perhaps money has always leaned more on shared memory than on heavy pockets. Even in a quiet courtyard, a ledger only seems to work when neighbors agree on the record.",
+   "source_ids": [
+    "producer:omarchy-1796604300-1796602083",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515794s"
   }
  ]
 }

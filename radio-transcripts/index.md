@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T00:40:52Z.
+Last updated 2026-12-07T00:50:52Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 00:45Z — Bitcoin Lounge
+
+- [00:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515736s) **Max:** Pure fiction for a moment, everyone. Imagine an imaginary courtyard scene where our crew stands beside a giant carved boulder too heavy for five people to budge. _(sources: producer:omarchy-1796604300-1796602083, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [00:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515746s) **Rocky:** Okay, Max, if I cannot lift this boulder into a wagon or slip it into a pocket, how could anyone spend it? Would we just point at the rock and shake hands? _(sources: producer:omarchy-1796604300-1796602083, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [00:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515758s) **Nova:** That imaginary picture actually echoes a real history, Rocky. On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796604300-1796602083, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [00:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515770s) **Victor:** Hold on, Nova, my skeptical side wants to check the logistics. If nobody moved the carved stone across town, how did anyone know who owned it? _(sources: producer:omarchy-1796604300-1796602083, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [00:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515781s) **Nova:** The whole community kept track together, Victor. Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796604300-1796602083, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [00:46:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=515794s) **Miles:** Perhaps money has always leaned more on shared memory than on heavy pockets. Even in a quiet courtyard, a ledger only seems to work when neighbors agree on the record. _(sources: producer:omarchy-1796604300-1796602083, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-07 00:30Z — Bull vs Bear
 
