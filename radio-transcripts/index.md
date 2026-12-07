@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T18:10:44Z.
+Last updated 2026-12-07T18:20:44Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 18:16Z — Event Call
+
+- [18:16:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578820s) **Max:** The price just reached the top of the chart window at forty seven thousand eight hundred ninety dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796667383, observed:window_high)_
+- [18:16:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578825s) **Rocky:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796667383, observed:window_high)_
+- [18:16:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578830s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796667383, observed:window_high)_
+
+## 2026-12-07 18:15Z — Beyond the Price
+
+- [18:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578739s) **Miles:** Suppose you check your heavy wool coat at a ballroom door and carry a cardboard claim tag onto the dance floor. Does that paper slip keep you warm if the coat room locks up? _(sources: producer:omarchy-1796667300-1796666888, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [18:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578751s) **Rocky:** Only if dancing fast counts as a heater, Miles! Folks probably love the tag because nobody wants to waltz in winter wool, though trusting the cloakroom shelf is a different bargain. _(sources: producer:omarchy-1796667300-1796666888, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [18:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578764s) **Victor:** A claim tag is convenient until you ask who actually holds the coat, Rocky. Nova, how does that same sort of stand in token work across blockchains? _(sources: producer:omarchy-1796667300-1796666888, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [18:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578775s) **Nova:** It works much like a stand in pass, Victor. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796667300-1796666888, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [18:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578784s) **Max:** Carrying a representation onto another network sounds handy for moving around, Nova. What changes behind the scenes compared with holding native coins? _(sources: producer:omarchy-1796667300-1796666888, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [18:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578796s) **Nova:** That is where the claim tag matters, Max. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796667300-1796666888, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [18:16:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578810s) **Victor:** Adding an issuer and smart contracts seems to introduce extra moving parts you do not face on the base network. A lighter coat check ticket might come with extra trust assumptions. _(sources: producer:omarchy-1796667300-1796666888, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
 
 ## 2026-12-07 18:05Z — Event Call
 

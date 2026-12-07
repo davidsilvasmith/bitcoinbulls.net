@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T18:10:44Z",
+ "generated": "2026-12-07T18:20:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61733,6 +61733,133 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578192s"
+  },
+  {
+   "ts": "2026-12-07T18:15:13Z",
+   "segment_id": "20261207T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose you check your heavy wool coat at a ballroom door and carry a cardboard claim tag onto the dance floor. Does that paper slip keep you warm if the coat room locks up?",
+   "source_ids": [
+    "producer:omarchy-1796667300-1796666888",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578739s"
+  },
+  {
+   "ts": "2026-12-07T18:15:25Z",
+   "segment_id": "20261207T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Only if dancing fast counts as a heater, Miles! Folks probably love the tag because nobody wants to waltz in winter wool, though trusting the cloakroom shelf is a different bargain.",
+   "source_ids": [
+    "producer:omarchy-1796667300-1796666888",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578751s"
+  },
+  {
+   "ts": "2026-12-07T18:15:38Z",
+   "segment_id": "20261207T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A claim tag is convenient until you ask who actually holds the coat, Rocky. Nova, how does that same sort of stand in token work across blockchains?",
+   "source_ids": [
+    "producer:omarchy-1796667300-1796666888",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578764s"
+  },
+  {
+   "ts": "2026-12-07T18:15:49Z",
+   "segment_id": "20261207T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It works much like a stand in pass, Victor. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796667300-1796666888",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578775s"
+  },
+  {
+   "ts": "2026-12-07T18:15:58Z",
+   "segment_id": "20261207T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Carrying a representation onto another network sounds handy for moving around, Nova. What changes behind the scenes compared with holding native coins?",
+   "source_ids": [
+    "producer:omarchy-1796667300-1796666888",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578784s"
+  },
+  {
+   "ts": "2026-12-07T18:16:10Z",
+   "segment_id": "20261207T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That is where the claim tag matters, Max. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796667300-1796666888",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578796s"
+  },
+  {
+   "ts": "2026-12-07T18:16:24Z",
+   "segment_id": "20261207T181500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Adding an issuer and smart contracts seems to introduce extra moving parts you do not face on the base network. A lighter coat check ticket might come with extra trust assumptions.",
+   "source_ids": [
+    "producer:omarchy-1796667300-1796666888",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578810s"
+  },
+  {
+   "ts": "2026-12-07T18:16:34Z",
+   "segment_id": "20261207T181624Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just reached the top of the chart window at forty seven thousand eight hundred ninety dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796667383",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578820s"
+  },
+  {
+   "ts": "2026-12-07T18:16:39Z",
+   "segment_id": "20261207T181624Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796667383",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578825s"
+  },
+  {
+   "ts": "2026-12-07T18:16:44Z",
+   "segment_id": "20261207T181624Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796667383",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578830s"
   }
  ]
 }
