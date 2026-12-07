@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T10:20:20Z",
+ "generated": "2026-12-07T10:30:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58670,6 +58670,32 @@
     "evergreen.yap_stones.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549994s"
+  },
+  {
+   "ts": "2026-12-07T10:30:15Z",
+   "segment_id": "20261207T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "If a clockmaker engraved a sharp political headline inside the very first pocket watch, would that be a date stamp or a protest? Why tuck commentary inside machinery?",
+   "source_ids": [
+    "producer:omarchy-1796639400-1796638083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550841s"
+  },
+  {
+   "ts": "2026-12-07T10:30:29Z",
+   "segment_id": "20261207T103000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "It could easily be both at the exact same time, Victor! Maybe the builder wanted to mark the hour while winking at why people might want a different timepiece.",
+   "source_ids": [
+    "producer:omarchy-1796639400-1796638083",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=550855s"
   }
  ]
 }
