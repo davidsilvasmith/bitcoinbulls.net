@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T08:20:16Z.
+Last updated 2026-12-07T08:30:22Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 08:30Z — Bull vs Bear
+
+- [08:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543638s) **Victor:** When someone tries to rethink money from scratch, why debut the plan on a quiet bulletin board instead of renting a stage? Would a small specialist room really test an idea better? _(sources: producer:omarchy-1796632200-1796630884, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
+## 2026-12-07 08:29Z — Event Call
+
+- [08:29:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543580s) **Miles:** The price just reached the top of the chart window at forty eight thousand two hundred thirty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796632148, observed:window_high)_
+- [08:29:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543585s) **Rocky:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796632148, observed:window_high)_
+- [08:29:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543589s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796632148, observed:window_high)_
 
 ## 2026-12-07 08:15Z — Beyond the Price
 

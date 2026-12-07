@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T08:20:16Z",
+ "generated": "2026-12-07T08:30:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -57804,6 +57804,55 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=542815s"
+  },
+  {
+   "ts": "2026-12-07T08:29:14Z",
+   "segment_id": "20261207T082908Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just reached the top of the chart window at forty eight thousand two hundred thirty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796632148",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543580s"
+  },
+  {
+   "ts": "2026-12-07T08:29:19Z",
+   "segment_id": "20261207T082908Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796632148",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543585s"
+  },
+  {
+   "ts": "2026-12-07T08:29:23Z",
+   "segment_id": "20261207T082908Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796632148",
+    "observed:window_high"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543589s"
+  },
+  {
+   "ts": "2026-12-07T08:30:12Z",
+   "segment_id": "20261207T083000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "When someone tries to rethink money from scratch, why debut the plan on a quiet bulletin board instead of renting a stage? Would a small specialist room really test an idea better?",
+   "source_ids": [
+    "producer:omarchy-1796632200-1796630884",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543638s"
   }
  ]
 }
