@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T15:30:46Z.
+Last updated 2026-12-07T15:40:52Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,24 @@ Last updated 2026-12-07T15:30:46Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 15:38Z — Event Call
+
+- [15:38:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569334s) **Max:** Alert from the desk. The price has jumped, up zero point nine three percent in the last five minutes, from forty seven thousand two hundred sixty dollars to forty seven thousand seven hundred dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796657899, observed:price_move)_
+- [15:38:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569343s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796657899, observed:price_move)_
+- [15:38:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569347s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796657899, observed:price_move)_
+
+## 2026-12-07 15:33Z — Event Call
+
+- [15:33:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569034s) **Max:** Alert from the desk. The price has jumped, up zero point six percent in the last five minutes, from forty seven thousand twenty dollars to forty seven thousand three hundred three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796657599, observed:price_move)_
+
 ## 2026-12-07 15:30Z — Bull vs Bear
 
 - [15:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568837s) **Rocky:** Suppose you held a stack of experimental club stamps that barely anyone accepted yet. Would you trade the whole stack just to get hot supper delivered? _(sources: producer:omarchy-1796657400-1796656095, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [15:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568853s) **Victor:** If nobody else took them, Rocky, turning untested numbers into an actual hot meal might look pretty smart in the moment. Hindsight is usually where the math gets painful. _(sources: producer:omarchy-1796657400-1796656095, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568875s) **Nova:** That exact tradeoff became one of Bitcoin's most famous early stories, Victor. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796657400-1796656095, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568887s) **Max:** Ten thousand coins for two pizzas certainly turns an ordinary supper into a headline, Nova. Why does that particular meal still come up so often? _(sources: producer:omarchy-1796657400-1796656095, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568901s) **Nova:** People revisit that order because it crossed a bridge from theory to real commerce, Max. It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796657400-1796656095, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [15:31:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568914s) **Miles:** Someone had to prove the network could pay for something real before anyone argued about future value. That first slice may have cost plenty, yet it probably taught the whole room a lesson. _(sources: producer:omarchy-1796657400-1796656095, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-07 15:28Z — Event Call
 

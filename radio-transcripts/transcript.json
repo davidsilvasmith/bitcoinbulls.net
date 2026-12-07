@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T15:30:46Z",
+ "generated": "2026-12-07T15:40:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -60614,6 +60614,106 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568853s"
+  },
+  {
+   "ts": "2026-12-07T15:30:49Z",
+   "segment_id": "20261207T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That exact tradeoff became one of Bitcoin's most famous early stories, Victor. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796657400-1796656095",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568875s"
+  },
+  {
+   "ts": "2026-12-07T15:31:01Z",
+   "segment_id": "20261207T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Ten thousand coins for two pizzas certainly turns an ordinary supper into a headline, Nova. Why does that particular meal still come up so often?",
+   "source_ids": [
+    "producer:omarchy-1796657400-1796656095",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568887s"
+  },
+  {
+   "ts": "2026-12-07T15:31:15Z",
+   "segment_id": "20261207T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "People revisit that order because it crossed a bridge from theory to real commerce, Max. It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796657400-1796656095",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568901s"
+  },
+  {
+   "ts": "2026-12-07T15:31:28Z",
+   "segment_id": "20261207T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Someone had to prove the network could pay for something real before anyone argued about future value. That first slice may have cost plenty, yet it probably taught the whole room a lesson.",
+   "source_ids": [
+    "producer:omarchy-1796657400-1796656095",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568914s"
+  },
+  {
+   "ts": "2026-12-07T15:33:28Z",
+   "segment_id": "20261207T153319Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point six percent in the last five minutes, from forty seven thousand twenty dollars to forty seven thousand three hundred three dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796657599",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569034s"
+  },
+  {
+   "ts": "2026-12-07T15:38:28Z",
+   "segment_id": "20261207T153820Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point nine three percent in the last five minutes, from forty seven thousand two hundred sixty dollars to forty seven thousand seven hundred dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796657899",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569334s"
+  },
+  {
+   "ts": "2026-12-07T15:38:37Z",
+   "segment_id": "20261207T153820Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796657899",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569343s"
+  },
+  {
+   "ts": "2026-12-07T15:38:41Z",
+   "segment_id": "20261207T153820Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796657899",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=569347s"
   }
  ]
 }
