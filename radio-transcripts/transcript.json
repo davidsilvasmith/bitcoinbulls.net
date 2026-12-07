@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T16:10:12Z",
+ "generated": "2026-12-07T16:21:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -60883,6 +60883,84 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796659200"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=570699s"
+  },
+  {
+   "ts": "2026-12-07T16:15:16Z",
+   "segment_id": "20261207T161501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Imagine walking into a spice shop and being told you must haul home an entire wooden crate just to season one pot of soup. Why do people still think digital coins only come in whole blocks?",
+   "source_ids": [
+    "producer:omarchy-1796660100-1796659699",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=571542s"
+  },
+  {
+   "ts": "2026-12-07T16:15:32Z",
+   "segment_id": "20261207T161501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "High sticker tags on a full coin probably scare folks off before they ever check the smaller math, Rocky. If a single unit sounds out of reach, maybe people assume the door is locked.",
+   "source_ids": [
+    "producer:omarchy-1796660100-1796659699",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=571558s"
+  },
+  {
+   "ts": "2026-12-07T16:15:46Z",
+   "segment_id": "20261207T161501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "You do not have to haul the whole crate, Victor. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796660100-1796659699",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=571572s"
+  },
+  {
+   "ts": "2026-12-07T16:15:56Z",
+   "segment_id": "20261207T161501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Breaking a coin down that finely sounds almost microscopic, Nova. Where did a name like satoshi come from?",
+   "source_ids": [
+    "producer:omarchy-1796660100-1796659699",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=571582s"
+  },
+  {
+   "ts": "2026-12-07T16:16:09Z",
+   "segment_id": "20261207T161501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That label honors the person behind the original design, Max. The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796660100-1796659699",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=571595s"
+  },
+  {
+   "ts": "2026-12-07T16:16:21Z",
+   "segment_id": "20261207T161501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Knowing a single coin breaks down that finely might make the math feel a little less intimidating. Sometimes small measures could matter more than round numbers.",
+   "source_ids": [
+    "producer:omarchy-1796660100-1796659699",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=571607s"
   }
  ]
 }
