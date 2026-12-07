@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T11:50:40Z",
+ "generated": "2026-12-07T12:00:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -59237,6 +59237,32 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=555629s"
+  },
+  {
+   "ts": "2026-12-07T12:00:11Z",
+   "segment_id": "20261207T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Let us pause and take a quick look at the live board. Where is the chart sitting right now, Rocky?",
+   "source_ids": [
+    "producer:omarchy-1796644800-1796641687",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556237s"
+  },
+  {
+   "ts": "2026-12-07T12:00:25Z",
+   "segment_id": "20261207T120000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Bitcoin on our chart is trading at about forty seven thousand six hundred eighty two dollars. That is the level as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796644800-1796641687",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556251s"
   }
  ]
 }
