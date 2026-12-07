@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T18:20:44Z",
+ "generated": "2026-12-07T18:30:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61860,6 +61860,32 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=578830s"
+  },
+  {
+   "ts": "2026-12-07T18:30:14Z",
+   "segment_id": "20261207T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Imagine a shipwright tucking a fresh morning newspaper into a hollow slot inside a new schooner's wooden keel before launching it. Was that meant as a practical calendar stamp or a cheeky protest?",
+   "source_ids": [
+    "producer:omarchy-1796668200-1796666888",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579640s"
+  },
+  {
+   "ts": "2026-12-07T18:30:29Z",
+   "segment_id": "20261207T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Could be both, Rocky, though a cynic might say a dated newspaper mostly proves the builder did not lay that timber weeks earlier. Proof of timing does not require a political speech.",
+   "source_ids": [
+    "producer:omarchy-1796668200-1796666888",
+    "evergreen.genesis_block.1",
+    "evergreen.genesis_block.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579655s"
   }
  ]
 }
