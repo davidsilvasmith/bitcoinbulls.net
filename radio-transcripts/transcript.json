@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T17:40:32Z",
+ "generated": "2026-12-07T17:50:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61531,6 +61531,133 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576179s"
+  },
+  {
+   "ts": "2026-12-07T17:44:41Z",
+   "segment_id": "20261207T174431Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty seven thousand two hundred one dollars to forty seven thousand four hundred forty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796665470",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576907s"
+  },
+  {
+   "ts": "2026-12-07T17:44:51Z",
+   "segment_id": "20261207T174431Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796665470",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576917s"
+  },
+  {
+   "ts": "2026-12-07T17:44:57Z",
+   "segment_id": "20261207T174431Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796665470",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576923s"
+  },
+  {
+   "ts": "2026-12-07T17:45:18Z",
+   "segment_id": "20261207T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Imagine a crowded mountain cable car platform where only one cabin arrives every so often. If fifty hikers are waiting for six seats, does standing in line first actually guarantee you board next?",
+   "source_ids": [
+    "producer:omarchy-1796665500-1796663283",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576944s"
+  },
+  {
+   "ts": "2026-12-07T17:45:35Z",
+   "segment_id": "20261207T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In polite life you might expect a tidy queue, Victor, yet a scarce seat often turns a waiting room into an auction. When time matters, folks may start bidding for space rather than waiting by the clock.",
+   "source_ids": [
+    "producer:omarchy-1796665500-1796663283",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576961s"
+  },
+  {
+   "ts": "2026-12-07T17:45:48Z",
+   "segment_id": "20261207T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That shift from waiting in line to bidding for cabin space sounds a lot like how network traffic clears, Miles. Nova, where do pending Bitcoin transfers actually wait?",
+   "source_ids": [
+    "producer:omarchy-1796665500-1796663283",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576974s"
+  },
+  {
+   "ts": "2026-12-07T17:45:57Z",
+   "segment_id": "20261207T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796665500-1796663283",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576983s"
+  },
+  {
+   "ts": "2026-12-07T17:46:08Z",
+   "segment_id": "20261207T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "So everyone hangs out in that digital waiting lounge together, Nova! How does the cable car operator decide which transactions climb aboard the next block first?",
+   "source_ids": [
+    "producer:omarchy-1796665500-1796663283",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576994s"
+  },
+  {
+   "ts": "2026-12-07T17:46:18Z",
+   "segment_id": "20261207T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It comes down to the fare per unit of room, Rocky. Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796665500-1796663283",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=577004s"
+  },
+  {
+   "ts": "2026-12-07T17:46:31Z",
+   "segment_id": "20261207T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Charging by the footprint makes sense when cabin capacity is capped. Nobody gets a free ride based on arrival time alone, which probably rewards folks who pack light or bid carefully when the platform gets busy.",
+   "source_ids": [
+    "producer:omarchy-1796665500-1796663283",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=577017s"
   }
  ]
 }

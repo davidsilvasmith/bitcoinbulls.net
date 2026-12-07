@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T17:40:32Z.
+Last updated 2026-12-07T17:50:45Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 17:45Z — Bitcoin Lounge
+
+- [17:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576944s) **Victor:** Imagine a crowded mountain cable car platform where only one cabin arrives every so often. If fifty hikers are waiting for six seats, does standing in line first actually guarantee you board next? _(sources: producer:omarchy-1796665500-1796663283, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [17:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576961s) **Miles:** In polite life you might expect a tidy queue, Victor, yet a scarce seat often turns a waiting room into an auction. When time matters, folks may start bidding for space rather than waiting by the clock. _(sources: producer:omarchy-1796665500-1796663283, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [17:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576974s) **Max:** That shift from waiting in line to bidding for cabin space sounds a lot like how network traffic clears, Miles. Nova, where do pending Bitcoin transfers actually wait? _(sources: producer:omarchy-1796665500-1796663283, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [17:45:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576983s) **Nova:** Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block. _(sources: producer:omarchy-1796665500-1796663283, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [17:46:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576994s) **Rocky:** So everyone hangs out in that digital waiting lounge together, Nova! How does the cable car operator decide which transactions climb aboard the next block first? _(sources: producer:omarchy-1796665500-1796663283, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [17:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=577004s) **Nova:** It comes down to the fare per unit of room, Rocky. Miners generally favor transactions that pay a higher fee for the space they take up. _(sources: producer:omarchy-1796665500-1796663283, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+- [17:46:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=577017s) **Victor:** Charging by the footprint makes sense when cabin capacity is capped. Nobody gets a free ride based on arrival time alone, which probably rewards folks who pack light or bid carefully when the platform gets busy. _(sources: producer:omarchy-1796665500-1796663283, evergreen.mempool_fees.1, evergreen.mempool_fees.2)_
+
+## 2026-12-07 17:44Z — Event Call
+
+- [17:44:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576907s) **Max:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty seven thousand two hundred one dollars to forty seven thousand four hundred forty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796665470, observed:price_move)_
+- [17:44:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576917s) **Rocky:** Buys are fifty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796665470, observed:price_move)_
+- [17:44:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576923s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796665470, observed:price_move)_
 
 ## 2026-12-07 17:32Z — Event Call
 
