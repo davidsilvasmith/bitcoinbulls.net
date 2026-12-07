@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T15:10:46Z.
+Last updated 2026-12-07T15:21:01Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 15:15Z — Beyond the Price
+
+- [15:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=567940s) **Max:** Imagine trading a grand piano wedged up four flights of stairs without moving it an inch. Would you trust a simple handshake to prove who owns it? _(sources: producer:omarchy-1796656500-1796656095, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [15:15:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=567956s) **Victor:** Only if every neighbor in the building saw the deal and remembered it, Max. A silent promise nobody else witnessed could invite a noisy dispute later. _(sources: producer:omarchy-1796656500-1796656095, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [15:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=567973s) **Nova:** History actually tested that idea long before modern ledgers existed. On the island of Yap in the Pacific, large carved stone discs called rai were used as money. _(sources: producer:omarchy-1796656500-1796656095, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [15:16:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=567987s) **Rocky:** Carrying stone boulders around for daily errands sounds exhausting, Nova! How did folks actually spend one without renting a whole crew? _(sources: producer:omarchy-1796656500-1796656095, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [15:16:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568001s) **Nova:** They solved that problem through shared memory instead of muscle, Rocky. Ownership changed by agreement among islanders even when a stone was too heavy to move. _(sources: producer:omarchy-1796656500-1796656095, evergreen.yap_stones.1, evergreen.yap_stones.2)_
+- [15:16:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568017s) **Miles:** It suggests money may depend less on what fits in a pocket and more on shared records. When a community agrees on who holds what, weight might not matter at all. _(sources: producer:omarchy-1796656500-1796656095, evergreen.yap_stones.1, evergreen.yap_stones.2)_
 
 ## 2026-12-07 15:00Z — Market Pulse
 

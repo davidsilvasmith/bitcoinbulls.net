@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T15:10:46Z",
+ "generated": "2026-12-07T15:21:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -60474,6 +60474,84 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=567077s"
+  },
+  {
+   "ts": "2026-12-07T15:15:14Z",
+   "segment_id": "20261207T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Imagine trading a grand piano wedged up four flights of stairs without moving it an inch. Would you trust a simple handshake to prove who owns it?",
+   "source_ids": [
+    "producer:omarchy-1796656500-1796656095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=567940s"
+  },
+  {
+   "ts": "2026-12-07T15:15:30Z",
+   "segment_id": "20261207T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Only if every neighbor in the building saw the deal and remembered it, Max. A silent promise nobody else witnessed could invite a noisy dispute later.",
+   "source_ids": [
+    "producer:omarchy-1796656500-1796656095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=567956s"
+  },
+  {
+   "ts": "2026-12-07T15:15:47Z",
+   "segment_id": "20261207T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "History actually tested that idea long before modern ledgers existed. On the island of Yap in the Pacific, large carved stone discs called rai were used as money.",
+   "source_ids": [
+    "producer:omarchy-1796656500-1796656095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=567973s"
+  },
+  {
+   "ts": "2026-12-07T15:16:01Z",
+   "segment_id": "20261207T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Carrying stone boulders around for daily errands sounds exhausting, Nova! How did folks actually spend one without renting a whole crew?",
+   "source_ids": [
+    "producer:omarchy-1796656500-1796656095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=567987s"
+  },
+  {
+   "ts": "2026-12-07T15:16:15Z",
+   "segment_id": "20261207T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "They solved that problem through shared memory instead of muscle, Rocky. Ownership changed by agreement among islanders even when a stone was too heavy to move.",
+   "source_ids": [
+    "producer:omarchy-1796656500-1796656095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568001s"
+  },
+  {
+   "ts": "2026-12-07T15:16:31Z",
+   "segment_id": "20261207T151500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "It suggests money may depend less on what fits in a pocket and more on shared records. When a community agrees on who holds what, weight might not matter at all.",
+   "source_ids": [
+    "producer:omarchy-1796656500-1796656095",
+    "evergreen.yap_stones.1",
+    "evergreen.yap_stones.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=568017s"
   }
  ]
 }
