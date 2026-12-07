@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T13:40:22Z",
+ "generated": "2026-12-07T13:51:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -59914,6 +59914,84 @@
     "evergreen.halving.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=561719s"
+  },
+  {
+   "ts": "2026-12-07T13:45:11Z",
+   "segment_id": "20261207T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Imagine dozens of river barges lined up outside a narrow canal lock that only fits a few boats per cycle. Should the lockkeeper pick by arrival time or by who pays extra for priority?",
+   "source_ids": [
+    "producer:omarchy-1796651100-1796648891",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=562537s"
+  },
+  {
+   "ts": "2026-12-07T13:45:28Z",
+   "segment_id": "20261207T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "First come, first served sounds polite, Max, until urgent cargo gets stuck behind empty skiffs. An open fee auction might seem blunt, yet it may help sort who truly needs the next opening.",
+   "source_ids": [
+    "producer:omarchy-1796651100-1796648891",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=562554s"
+  },
+  {
+   "ts": "2026-12-07T13:45:44Z",
+   "segment_id": "20261207T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "On the network, every pending transfer enters a shared holding area first. Unconfirmed bitcoin transactions wait in a pool of pending transactions until a miner includes them in a block.",
+   "source_ids": [
+    "producer:omarchy-1796651100-1796648891",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=562570s"
+  },
+  {
+   "ts": "2026-12-07T13:45:58Z",
+   "segment_id": "20261207T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Holding area makes it sound so calm, Nova, like a quiet lobby with magazines! When space in the next block gets tight, how do miners choose which transfers board first?",
+   "source_ids": [
+    "producer:omarchy-1796651100-1796648891",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=562584s"
+  },
+  {
+   "ts": "2026-12-07T13:46:12Z",
+   "segment_id": "20261207T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "There is no numbered ticket dispenser, Rocky, just economic sorting. Miners generally favor transactions that pay a higher fee for the space they take up.",
+   "source_ids": [
+    "producer:omarchy-1796651100-1796648891",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=562598s"
+  },
+  {
+   "ts": "2026-12-07T13:46:27Z",
+   "segment_id": "20261207T134500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That design may reward patience when the river is calm and urgency when traffic swells. If your transfer can wait till midnight, perhaps sitting back in the queue costs far less than rushing the gate.",
+   "source_ids": [
+    "producer:omarchy-1796651100-1796648891",
+    "evergreen.mempool_fees.1",
+    "evergreen.mempool_fees.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=562613s"
   }
  ]
 }
