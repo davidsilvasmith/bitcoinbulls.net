@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T07:11:04Z",
+ "generated": "2026-12-07T07:20:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -57365,6 +57365,120 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=538589s"
+  },
+  {
+   "ts": "2026-12-07T07:15:13Z",
+   "segment_id": "20261207T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose you hand your winter coat to a crowded theater coatroom so your arms stay free during the show. How much trust sits on that tiny paper claim ticket if the doors bolt shut?",
+   "source_ids": [
+    "producer:omarchy-1796627700-1796627296",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539139s"
+  },
+  {
+   "ts": "2026-12-07T07:15:24Z",
+   "segment_id": "20261207T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That ticket only helps while the building stays open, Miles. Nova, what early Bitcoin collapse turned that exact custody question into a lasting warning?",
+   "source_ids": [
+    "producer:omarchy-1796627700-1796627296",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539150s"
+  },
+  {
+   "ts": "2026-12-07T07:15:36Z",
+   "segment_id": "20261207T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It traces back to a major venue from the early days, Max. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796627700-1796627296",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539162s"
+  },
+  {
+   "ts": "2026-12-07T07:15:47Z",
+   "segment_id": "20261207T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Whoa, leaving coins on a shared shelf sounds effortless until the lights go out! Did that shockwave push folks toward guarding their own wallets, Nova?",
+   "source_ids": [
+    "producer:omarchy-1796627700-1796627296",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539173s"
+  },
+  {
+   "ts": "2026-12-07T07:15:57Z",
+   "segment_id": "20261207T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Many observers point right back to that moment, Rocky. Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796627700-1796627296",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539183s"
+  },
+  {
+   "ts": "2026-12-07T07:16:11Z",
+   "segment_id": "20261207T071500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Holding your own keys may cut out a middleman, though it could also shift every mistake onto your own desk. Perhaps the real trade is choosing which risk feels easier to carry.",
+   "source_ids": [
+    "producer:omarchy-1796627700-1796627296",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539197s"
+  },
+  {
+   "ts": "2026-12-07T07:18:15Z",
+   "segment_id": "20261207T071809Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at forty seven thousand nine hundred eighty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796627889",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539321s"
+  },
+  {
+   "ts": "2026-12-07T07:18:21Z",
+   "segment_id": "20261207T071809Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796627889",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539327s"
+  },
+  {
+   "ts": "2026-12-07T07:18:25Z",
+   "segment_id": "20261207T071809Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796627889",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539331s"
   }
  ]
 }

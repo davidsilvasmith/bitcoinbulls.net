@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T07:11:04Z.
+Last updated 2026-12-07T07:20:40Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 07:18Z — Event Call
+
+- [07:18:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539321s) **Miles:** The price just touched the bottom of the chart window at forty seven thousand nine hundred eighty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796627889, observed:window_low)_
+- [07:18:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539327s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796627889, observed:window_low)_
+- [07:18:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539331s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796627889, observed:window_low)_
+
+## 2026-12-07 07:15Z — Beyond the Price
+
+- [07:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539139s) **Miles:** Suppose you hand your winter coat to a crowded theater coatroom so your arms stay free during the show. How much trust sits on that tiny paper claim ticket if the doors bolt shut? _(sources: producer:omarchy-1796627700-1796627296, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539150s) **Max:** That ticket only helps while the building stays open, Miles. Nova, what early Bitcoin collapse turned that exact custody question into a lasting warning? _(sources: producer:omarchy-1796627700-1796627296, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539162s) **Nova:** It traces back to a major venue from the early days, Max. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796627700-1796627296, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539173s) **Rocky:** Whoa, leaving coins on a shared shelf sounds effortless until the lights go out! Did that shockwave push folks toward guarding their own wallets, Nova? _(sources: producer:omarchy-1796627700-1796627296, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539183s) **Nova:** Many observers point right back to that moment, Rocky. Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796627700-1796627296, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [07:16:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=539197s) **Victor:** Holding your own keys may cut out a middleman, though it could also shift every mistake onto your own desk. Perhaps the real trade is choosing which risk feels easier to carry. _(sources: producer:omarchy-1796627700-1796627296, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-07 07:05Z — Event Call
 
