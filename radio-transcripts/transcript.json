@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T00:10:42Z",
+ "generated": "2026-12-07T00:20:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -54804,6 +54804,84 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513584s"
+  },
+  {
+   "ts": "2026-12-07T00:15:14Z",
+   "segment_id": "20261207T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Suppose an anonymous craftsperson leaves an unsigned boatbuilding sketch on a quiet guild table and walks away. Rocky, would a design like that ever catch on without a big speech?",
+   "source_ids": [
+    "producer:omarchy-1796602500-1796602083",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513940s"
+  },
+  {
+   "ts": "2026-12-07T00:15:27Z",
+   "segment_id": "20261207T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Honestly, Max, most folks ignore a plain packet unless someone bangs a drum first. Yet every once in a while, a sharp idea spreads just because builders start testing it.",
+   "source_ids": [
+    "producer:omarchy-1796602500-1796602083",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513953s"
+  },
+  {
+   "ts": "2026-12-07T00:15:39Z",
+   "segment_id": "20261207T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That quiet opening is right where Bitcoin starts, Rocky. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796602500-1796602083",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513965s"
+  },
+  {
+   "ts": "2026-12-07T00:15:50Z",
+   "segment_id": "20261207T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "An autumn release under a pen name certainly sounds understated, Nova. Where did that document first land, and what did it actually claim to build?",
+   "source_ids": [
+    "producer:omarchy-1796602500-1796602083",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513976s"
+  },
+  {
+   "ts": "2026-12-07T00:16:00Z",
+   "segment_id": "20261207T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It went straight to specialists who love checking math, Victor. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796602500-1796602083",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513986s"
+  },
+  {
+   "ts": "2026-12-07T00:16:11Z",
+   "segment_id": "20261207T001500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Maybe putting it before skeptical readers first was the real test. If the design could stand up on a quiet mailing list, perhaps it never needed loud fanfare.",
+   "source_ids": [
+    "producer:omarchy-1796602500-1796602083",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513997s"
   }
  ]
 }

@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T00:10:42Z.
+Last updated 2026-12-07T00:20:28Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 00:15Z — Beyond the Price
+
+- [00:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513940s) **Max:** Suppose an anonymous craftsperson leaves an unsigned boatbuilding sketch on a quiet guild table and walks away. Rocky, would a design like that ever catch on without a big speech? _(sources: producer:omarchy-1796602500-1796602083, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513953s) **Rocky:** Honestly, Max, most folks ignore a plain packet unless someone bangs a drum first. Yet every once in a while, a sharp idea spreads just because builders start testing it. _(sources: producer:omarchy-1796602500-1796602083, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513965s) **Nova:** That quiet opening is right where Bitcoin starts, Rocky. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796602500-1796602083, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513976s) **Victor:** An autumn release under a pen name certainly sounds understated, Nova. Where did that document first land, and what did it actually claim to build? _(sources: producer:omarchy-1796602500-1796602083, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513986s) **Nova:** It went straight to specialists who love checking math, Victor. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796602500-1796602083, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [00:16:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=513997s) **Miles:** Maybe putting it before skeptical readers first was the real test. If the design could stand up on a quiet mailing list, perhaps it never needed loud fanfare. _(sources: producer:omarchy-1796602500-1796602083, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-07 00:09Z — Event Call
 
