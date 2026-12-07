@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T18:51:04Z",
+ "generated": "2026-12-07T19:00:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -62042,6 +62042,58 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580619s"
+  },
+  {
+   "ts": "2026-12-07T19:00:13Z",
+   "segment_id": "20261207T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Let us step away from the playlist for a quick pulse check on the board. Rocky, where does the chart stand right now?",
+   "source_ids": [
+    "producer:omarchy-1796670000-1796666888",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=581439s"
+  },
+  {
+   "ts": "2026-12-07T19:00:23Z",
+   "segment_id": "20261207T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Bitcoin on our chart is trading at about forty seven thousand six hundred ninety six dollars. That price level holds as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796670000-1796666888",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=581449s"
+  },
+  {
+   "ts": "2026-12-07T19:00:36Z",
+   "segment_id": "20261207T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is up zero point four four percent. Those numbers reflect the board as of this moment.",
+   "source_ids": [
+    "producer:omarchy-1796670000-1796666888",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=581462s"
+  },
+  {
+   "ts": "2026-12-07T19:00:45Z",
+   "segment_id": "20261207T190000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Appreciate the crisp readout, folks. Let us spin right back to the music while the board keeps ticking.",
+   "source_ids": [
+    "producer:omarchy-1796670000-1796666888",
+    "market.change",
+    "market.price"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=581471s"
   }
  ]
 }
