@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T06:20:53Z",
+ "generated": "2026-12-07T06:30:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -57111,6 +57111,32 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=535687s"
+  },
+  {
+   "ts": "2026-12-07T06:30:14Z",
+   "segment_id": "20261207T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Think of a rowing crew whose river current surges or stalls from week to week. How do you hold a steady crossing pace without a coach yelling from the bank?",
+   "source_ids": [
+    "producer:omarchy-1796625000-1796623695",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536440s"
+  },
+  {
+   "ts": "2026-12-07T06:30:24Z",
+   "segment_id": "20261207T063000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A steady pace setter sounds handy when more rowers pile in, Rocky. Nova, how often does the network actually recalibrate the effort?",
+   "source_ids": [
+    "producer:omarchy-1796625000-1796623695",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536450s"
   }
  ]
 }
