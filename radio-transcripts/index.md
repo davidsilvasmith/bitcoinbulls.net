@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T12:00:26Z.
+Last updated 2026-12-07T12:10:22Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,18 @@ Last updated 2026-12-07T12:00:26Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 12:03Z — Event Call
+
+- [12:03:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556418s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty seven thousand six hundred fourteen dollars to forty seven thousand three hundred seventy five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796644981, observed:price_move)_
+- [12:03:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556429s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796644981, observed:price_move)_
+- [12:03:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556432s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796644981, observed:price_move)_
+
 ## 2026-12-07 12:00Z — Market Pulse
 
 - [12:00:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556237s) **Max:** Let us pause and take a quick look at the live board. Where is the chart sitting right now, Rocky? _(sources: producer:omarchy-1796644800-1796641687, market.change, market.price)_
 - [12:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556251s) **Rocky:** Bitcoin on our chart is trading at about forty seven thousand six hundred eighty two dollars. That is the level as of this moment. _(sources: producer:omarchy-1796644800-1796641687, market.change, market.price)_
+- [12:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556265s) **Victor:** Across the displayed window the rate is down zero point five nine percent. That reading is also as of this moment. _(sources: producer:omarchy-1796644800-1796641687, market.change, market.price)_
+- [12:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=556273s) **Miles:** Clean and simple, thank you both. We will check back in on the board later on. _(sources: producer:omarchy-1796644800-1796641687, market.change, market.price)_
 
 ## 2026-12-07 11:49Z — Event Call
 
