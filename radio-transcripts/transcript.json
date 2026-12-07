@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T16:30:20Z",
+ "generated": "2026-12-07T16:40:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61010,6 +61010,107 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572444s"
+  },
+  {
+   "ts": "2026-12-07T16:30:35Z",
+   "segment_id": "20261207T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Maybe a loud launch gets eyeballs faster, Victor, yet a solid blueprint might travel farther by word of mouth. If the gears actually mesh, curious builders could spread it on their own.",
+   "source_ids": [
+    "producer:omarchy-1796661000-1796659699",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572461s"
+  },
+  {
+   "ts": "2026-12-07T16:30:49Z",
+   "segment_id": "20261207T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "History offers a quiet test of that debate. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796661000-1796659699",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572475s"
+  },
+  {
+   "ts": "2026-12-07T16:30:58Z",
+   "segment_id": "20261207T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Sharing an unsigned paper under a pseudonym seems like a risky bet for trust, Nova. How did that document reach its very first readers?",
+   "source_ids": [
+    "producer:omarchy-1796661000-1796659699",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572484s"
+  },
+  {
+   "ts": "2026-12-07T16:31:12Z",
+   "segment_id": "20261207T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It went straight to a niche technical crowd, Max. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system.",
+   "source_ids": [
+    "producer:omarchy-1796661000-1796659699",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572498s"
+  },
+  {
+   "ts": "2026-12-07T16:31:26Z",
+   "segment_id": "20261207T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Perhaps starting in a small skeptical circle helped test the math before any spotlight arrived. Quiet scrutiny may build sturdier ideas than a crowded stage ever could.",
+   "source_ids": [
+    "producer:omarchy-1796661000-1796659699",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572512s"
+  },
+  {
+   "ts": "2026-12-07T16:36:21Z",
+   "segment_id": "20261207T163616Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty seven thousand three hundred fifty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796661376",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572807s"
+  },
+  {
+   "ts": "2026-12-07T16:36:26Z",
+   "segment_id": "20261207T163616Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796661376",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572812s"
+  },
+  {
+   "ts": "2026-12-07T16:36:30Z",
+   "segment_id": "20261207T163616Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796661376",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572816s"
   }
  ]
 }

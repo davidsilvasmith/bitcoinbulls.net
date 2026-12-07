@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T16:30:20Z.
+Last updated 2026-12-07T16:40:14Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,20 @@ Last updated 2026-12-07T16:30:20Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 16:36Z — Event Call
+
+- [16:36:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572807s) **Max:** The price just touched the bottom of the chart window at forty seven thousand three hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796661376, observed:window_low)_
+- [16:36:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572812s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796661376, observed:window_low)_
+- [16:36:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572816s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796661376, observed:window_low)_
+
 ## 2026-12-07 16:30Z — Bull vs Bear
 
 - [16:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572444s) **Victor:** Suppose an engineer slides an unsigned blueprint under a quiet workshop door instead of renting a billboard on main street. Would anyone outside that room ever take the sketch seriously? _(sources: producer:omarchy-1796661000-1796659699, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572461s) **Rocky:** Maybe a loud launch gets eyeballs faster, Victor, yet a solid blueprint might travel farther by word of mouth. If the gears actually mesh, curious builders could spread it on their own. _(sources: producer:omarchy-1796661000-1796659699, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:30:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572475s) **Nova:** History offers a quiet test of that debate. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796661000-1796659699, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572484s) **Max:** Sharing an unsigned paper under a pseudonym seems like a risky bet for trust, Nova. How did that document reach its very first readers? _(sources: producer:omarchy-1796661000-1796659699, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:31:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572498s) **Nova:** It went straight to a niche technical crowd, Max. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796661000-1796659699, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [16:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572512s) **Miles:** Perhaps starting in a small skeptical circle helped test the math before any spotlight arrived. Quiet scrutiny may build sturdier ideas than a crowded stage ever could. _(sources: producer:omarchy-1796661000-1796659699, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-07 16:28Z — Event Call
 
