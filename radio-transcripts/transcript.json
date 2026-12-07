@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T13:20:19Z",
+ "generated": "2026-12-07T13:30:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -59836,6 +59836,32 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560834s"
+  },
+  {
+   "ts": "2026-12-07T13:30:14Z",
+   "segment_id": "20261207T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Picture coastal salt pans where the town charter cuts the permitted scoop size in half every fourth summer. Would knowing that schedule in advance change how you plan your winter?",
+   "source_ids": [
+    "producer:omarchy-1796650200-1796648891",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=561640s"
+  },
+  {
+   "ts": "2026-12-07T13:30:27Z",
+   "segment_id": "20261207T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "It sounds stressful at first, Miles, though I might love knowing nobody can suddenly double the scoop behind my back! Still, I am never totally sure how a strict rule feels in a lean year.",
+   "source_ids": [
+    "producer:omarchy-1796650200-1796648891",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=561653s"
   }
  ]
 }
