@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T06:30:36Z.
+Last updated 2026-12-07T06:40:42Z.
 
 ## Sources and Credits
 
@@ -16,10 +16,18 @@ Last updated 2026-12-07T06:30:36Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 06:31Z — Event Call
+
+- [06:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536497s) **Miles:** The price just reached the top of the chart window at forty eight thousand two hundred forty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796625056, observed:window_high)_
+- [06:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536502s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796625056, observed:window_high)_
+- [06:31:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536506s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796625056, observed:window_high)_
+
 ## 2026-12-07 06:30Z — Bull vs Bear
 
 - [06:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536440s) **Rocky:** Think of a rowing crew whose river current surges or stalls from week to week. How do you hold a steady crossing pace without a coach yelling from the bank? _(sources: producer:omarchy-1796625000-1796623695, evergreen.difficulty.1, evergreen.difficulty.2)_
 - [06:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536450s) **Max:** A steady pace setter sounds handy when more rowers pile in, Rocky. Nova, how often does the network actually recalibrate the effort? _(sources: producer:omarchy-1796625000-1796623695, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [06:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536467s) **Nova:** The code checks the clock on a regular beat, Max. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796625000-1796623695, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [06:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=536483s) **Victor:** Adjusting regularly gives miners time to react, Nova, yet hardware rushes in and drops out. What target pace is that reset actually chasing? _(sources: producer:omarchy-1796625000-1796623695, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-07 06:17Z — Event Call
 
