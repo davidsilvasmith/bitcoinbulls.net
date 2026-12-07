@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T16:21:00Z.
+Last updated 2026-12-07T16:30:20Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 16:30Z — Bull vs Bear
+
+- [16:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572444s) **Victor:** Suppose an engineer slides an unsigned blueprint under a quiet workshop door instead of renting a billboard on main street. Would anyone outside that room ever take the sketch seriously? _(sources: producer:omarchy-1796661000-1796659699, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+
+## 2026-12-07 16:28Z — Event Call
+
+- [16:28:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572332s) **Max:** Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty seven thousand seven hundred twenty seven dollars to forty seven thousand four hundred eighty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796660897, observed:price_move)_
+- [16:28:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572343s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796660897, observed:price_move)_
+- [16:28:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572348s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796660897, observed:price_move)_
 
 ## 2026-12-07 16:15Z — Beyond the Price
 

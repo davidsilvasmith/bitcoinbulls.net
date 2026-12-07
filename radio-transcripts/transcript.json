@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T16:21:00Z",
+ "generated": "2026-12-07T16:30:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -60961,6 +60961,55 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=571607s"
+  },
+  {
+   "ts": "2026-12-07T16:28:26Z",
+   "segment_id": "20261207T162817Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five percent in the last five minutes, from forty seven thousand seven hundred twenty seven dollars to forty seven thousand four hundred eighty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796660897",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572332s"
+  },
+  {
+   "ts": "2026-12-07T16:28:37Z",
+   "segment_id": "20261207T162817Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796660897",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572343s"
+  },
+  {
+   "ts": "2026-12-07T16:28:42Z",
+   "segment_id": "20261207T162817Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796660897",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572348s"
+  },
+  {
+   "ts": "2026-12-07T16:30:18Z",
+   "segment_id": "20261207T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Suppose an engineer slides an unsigned blueprint under a quiet workshop door instead of renting a billboard on main street. Would anyone outside that room ever take the sketch seriously?",
+   "source_ids": [
+    "producer:omarchy-1796661000-1796659699",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=572444s"
   }
  ]
 }
