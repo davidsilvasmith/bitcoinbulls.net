@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T21:40:13Z",
+ "generated": "2026-12-07T21:50:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63072,6 +63072,50 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796678999"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590486s"
+  },
+  {
+   "ts": "2026-12-07T21:45:04Z",
+   "segment_id": "20261207T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Coming up, Bitcoin Lounge.",
+   "source_ids": [
+    "trivia:t_halving"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=591330s"
+  },
+  {
+   "ts": "2026-12-07T21:45:08Z",
+   "segment_id": "20261207T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Trivia time. How many blocks pass between each halving?",
+   "source_ids": [
+    "trivia:t_halving"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=591334s"
+  },
+  {
+   "ts": "2026-12-07T21:45:28Z",
+   "segment_id": "20261207T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The answer: Two hundred ten thousand, about four years.",
+   "source_ids": [
+    "trivia:t_halving"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=591354s"
+  },
+  {
+   "ts": "2026-12-07T21:45:32Z",
+   "segment_id": "20261207T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Keep that one in your back pocket.",
+   "source_ids": [
+    "trivia:t_halving"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=591358s"
   }
  ]
 }
