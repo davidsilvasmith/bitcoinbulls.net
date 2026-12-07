@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T18:40:20Z",
+ "generated": "2026-12-07T18:51:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61951,6 +61951,97 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=579724s"
+  },
+  {
+   "ts": "2026-12-07T18:45:16Z",
+   "segment_id": "20261207T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Suppose an independent mapmaker commits to printing one strictly finite edition of numbered atlases, yet schedules the final pages to leave the press over a century later. What might that promise change?",
+   "source_ids": [
+    "producer:omarchy-1796669100-1796666888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580542s"
+  },
+  {
+   "ts": "2026-12-07T18:45:35Z",
+   "segment_id": "20261207T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "It might reassure collectors that nobody will quietly print a surprise reprint next Tuesday, Miles. Yet a rigid ceiling also means the press could never add copies even if new readers show up.",
+   "source_ids": [
+    "producer:omarchy-1796669100-1796666888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580561s"
+  },
+  {
+   "ts": "2026-12-07T18:45:49Z",
+   "segment_id": "20261207T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Predictability on one side and zero wiggle room on the other, Victor. Nova, what exact ceiling and timeline are written into Bitcoin's rules?",
+   "source_ids": [
+    "producer:omarchy-1796669100-1796666888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580575s"
+  },
+  {
+   "ts": "2026-12-07T18:45:59Z",
+   "segment_id": "20261207T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The ceiling sits right in the shared rules, Max. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796669100-1796666888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580585s"
+  },
+  {
+   "ts": "2026-12-07T18:46:12Z",
+   "segment_id": "20261207T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A hard ceiling is bold enough on its own, Nova! How long does that printing press keep trickling out the remaining pages before the ink finally dries?",
+   "source_ids": [
+    "producer:omarchy-1796669100-1796666888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580598s"
+  },
+  {
+   "ts": "2026-12-07T18:46:21Z",
+   "segment_id": "20261207T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It stretches across generations, Rocky. The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796669100-1796666888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580607s"
+  },
+  {
+   "ts": "2026-12-07T18:46:33Z",
+   "segment_id": "20261207T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Waiting past the next century makes my weekend plans look pretty short, though knowing the finish line ahead of time might steady expectations. Still, scarcity alone may never settle what anything is worth.",
+   "source_ids": [
+    "producer:omarchy-1796669100-1796666888",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580619s"
   }
  ]
 }

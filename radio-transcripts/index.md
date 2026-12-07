@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T18:40:20Z.
+Last updated 2026-12-07T18:51:04Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 18:45Z — Bitcoin Lounge
+
+- [18:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580542s) **Miles:** Suppose an independent mapmaker commits to printing one strictly finite edition of numbered atlases, yet schedules the final pages to leave the press over a century later. What might that promise change? _(sources: producer:omarchy-1796669100-1796666888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580561s) **Victor:** It might reassure collectors that nobody will quietly print a surprise reprint next Tuesday, Miles. Yet a rigid ceiling also means the press could never add copies even if new readers show up. _(sources: producer:omarchy-1796669100-1796666888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580575s) **Max:** Predictability on one side and zero wiggle room on the other, Victor. Nova, what exact ceiling and timeline are written into Bitcoin's rules? _(sources: producer:omarchy-1796669100-1796666888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580585s) **Nova:** The ceiling sits right in the shared rules, Max. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796669100-1796666888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580598s) **Rocky:** A hard ceiling is bold enough on its own, Nova! How long does that printing press keep trickling out the remaining pages before the ink finally dries? _(sources: producer:omarchy-1796669100-1796666888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:46:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580607s) **Nova:** It stretches across generations, Rocky. The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796669100-1796666888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [18:46:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=580619s) **Rocky:** Waiting past the next century makes my weekend plans look pretty short, though knowing the finish line ahead of time might steady expectations. Still, scarcity alone may never settle what anything is worth. _(sources: producer:omarchy-1796669100-1796666888, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-07 18:30Z — Bull vs Bear
 
