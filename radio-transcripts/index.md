@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T14:10:35Z.
+Last updated 2026-12-07T14:20:32Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 14:20Z — Event Call
+
+- [14:20:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564636s) **Max:** The price just touched the bottom of the chart window at forty six thousand four hundred ninety dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796653203, observed:window_low)_
+- [14:20:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564642s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796653203, observed:window_low)_
+- [14:20:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564646s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796653203, observed:window_low)_
+
+## 2026-12-07 14:15Z — Beyond the Price
+
+- [14:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564337s) **Victor:** Suppose city engineers need to reinforce an old stone bridge without closing a single lane to daily traffic. Wouldn't you half expect a detour or a wobble mid-build? _(sources: producer:omarchy-1796652900-1796652501, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564351s) **Rocky:** Knowing my luck with roadwork, Victor, I would brace for orange cones until next winter! Still, pulling off a stealth upgrade sounds thrilling if nothing cracks. _(sources: producer:omarchy-1796652900-1796652501, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564363s) **Nova:** That careful step-by-step approach shows up in Bitcoin's own upgrade history. Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796652900-1796652501, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564373s) **Max:** Moving from one milestone to the next takes years of testing, Nova. Did the network stop there, or did another major change follow down the road? _(sources: producer:omarchy-1796652900-1796652501, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564383s) **Nova:** It did not stop there, Max, because a second major change followed later on. The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796652900-1796652501, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [14:16:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=564399s) **Miles:** Quiet changes on a live network may look modest from the outside, yet they can reshape what happens under the hood. Perhaps the strongest bridges are rebuilt one stone at a time. _(sources: producer:omarchy-1796652900-1796652501, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-07 14:00Z — Market Pulse
 
