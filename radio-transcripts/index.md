@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T23:00:54Z.
+Last updated 2026-12-07T23:20:43Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 23:17Z — Event Call
+
+- [23:17:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596884s) **Max:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty seven thousand seven hundred sixty three dollars to forty eight thousand five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796685449, observed:price_move)_
+- [23:17:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596893s) **Rocky:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796685449, observed:price_move)_
+- [23:17:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596897s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796685449, observed:price_move)_
+
+## 2026-12-07 23:15Z — Beyond the Price
+
+- [23:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596738s) **Max:** Suppose you leave your bicycle at a bustling corner luggage depot because hauling it indoors feels like a chore. What happens when that depot suddenly locks its gate? _(sources: producer:omarchy-1796685300-1796684899, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596749s) **Nova:** The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796685300-1796684899, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596765s) **Rocky:** Ouch, trusting a single counter with everyone's belongings sounds convenient right up until the doors shut! I love easy apps, though I am not sure convenience ever outweighs a sudden freeze. _(sources: producer:omarchy-1796685300-1796684899, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596776s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796685300-1796684899, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596788s) **Victor:** Holding your own keys probably cuts out that middleman risk, Rocky, yet it trades one headache for another. If someone misplaces their own backup, there may be nobody left to call. _(sources: producer:omarchy-1796685300-1796684899, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [23:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=596802s) **Miles:** Maybe that is why the episode still lingers in memory. Learning to carry your own key feels heavier at first, though it perhaps teaches people to ask who truly holds custody. _(sources: producer:omarchy-1796685300-1796684899, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-07 23:00Z — Market Pulse
 
