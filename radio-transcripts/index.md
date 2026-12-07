@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T03:20:26Z.
+Last updated 2026-12-07T03:30:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 03:30Z — Bull vs Bear
+
+- [03:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525640s) **Miles:** Picture trading a bright wooden token at a county fair because the booth promised a real silver coin sits inside its cashbox. What are you actually trusting when you hold that wooden token, Victor? _(sources: producer:omarchy-1796614200-1796612892, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525654s) **Victor:** You are trusting the booth keeper and the lock on that wooden box, Miles, not just the silver inside. Why does that fairground bargain remind me of certain digital tokens? _(sources: producer:omarchy-1796614200-1796612892, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525665s) **Nova:** You spotted the exact parallel, Victor. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796614200-1796612892, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [03:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525674s) **Rocky:** Moving onto another track sounds handy if you want different tools, Nova. Still, does that wrapper carry the exact same guarantees as holding the original coin? _(sources: producer:omarchy-1796614200-1796612892, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+
+## 2026-12-07 03:28Z — Event Call
+
+- [03:28:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525506s) **Max:** Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty seven thousand twenty nine dollars to forty six thousand seven hundred eighty four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796614071, observed:price_move)_
+- [03:28:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525516s) **Victor:** Buys are forty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796614071, observed:price_move)_
+- [03:28:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525520s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796614071, observed:price_move)_
 
 ## 2026-12-07 03:15Z — Beyond the Price
 

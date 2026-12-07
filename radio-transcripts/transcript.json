@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T03:20:26Z",
+ "generated": "2026-12-07T03:30:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -55984,6 +55984,94 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524791s"
+  },
+  {
+   "ts": "2026-12-07T03:28:00Z",
+   "segment_id": "20261207T032751Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five two percent in the last five minutes, from forty seven thousand twenty nine dollars to forty six thousand seven hundred eighty four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796614071",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525506s"
+  },
+  {
+   "ts": "2026-12-07T03:28:10Z",
+   "segment_id": "20261207T032751Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty nine percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796614071",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525516s"
+  },
+  {
+   "ts": "2026-12-07T03:28:14Z",
+   "segment_id": "20261207T032751Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796614071",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525520s"
+  },
+  {
+   "ts": "2026-12-07T03:30:14Z",
+   "segment_id": "20261207T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Picture trading a bright wooden token at a county fair because the booth promised a real silver coin sits inside its cashbox. What are you actually trusting when you hold that wooden token, Victor?",
+   "source_ids": [
+    "producer:omarchy-1796614200-1796612892",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525640s"
+  },
+  {
+   "ts": "2026-12-07T03:30:28Z",
+   "segment_id": "20261207T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "You are trusting the booth keeper and the lock on that wooden box, Miles, not just the silver inside. Why does that fairground bargain remind me of certain digital tokens?",
+   "source_ids": [
+    "producer:omarchy-1796614200-1796612892",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525654s"
+  },
+  {
+   "ts": "2026-12-07T03:30:39Z",
+   "segment_id": "20261207T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "You spotted the exact parallel, Victor. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796614200-1796612892",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525665s"
+  },
+  {
+   "ts": "2026-12-07T03:30:48Z",
+   "segment_id": "20261207T033000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Moving onto another track sounds handy if you want different tools, Nova. Still, does that wrapper carry the exact same guarantees as holding the original coin?",
+   "source_ids": [
+    "producer:omarchy-1796614200-1796612892",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525674s"
   }
  ]
 }
