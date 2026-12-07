@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T10:50:28Z",
+ "generated": "2026-12-07T11:01:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58862,6 +58862,51 @@
     "evergreen.supply_cap.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551800s"
+  },
+  {
+   "ts": "2026-12-07T11:00:08Z",
+   "segment_id": "20261207T110000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin Bulls Radio. Market Pulse.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796641200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=552634s"
+  },
+  {
+   "ts": "2026-12-07T11:00:21Z",
+   "segment_id": "20261207T110000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin on our chart is trading at forty seven thousand five hundred eighty seven dollars. Over the past sixty minutes the range is forty seven thousand four hundred ninety nine dollars to forty eight thousand one hundred seventeen dollars, and we're down one percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796641200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=552647s"
+  },
+  {
+   "ts": "2026-12-07T11:00:38Z",
+   "segment_id": "20261207T110000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Okay, here's what I'm watching. Compared with our last quarter hour, when it was at forty seven thousand six hundred thirty three dollars, it's down zero point one percent. Buy side is forty four percent of recent swap volume, compared with about fifty one percent on average since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796641200"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=552664s"
+  },
+  {
+   "ts": "2026-12-07T11:00:57Z",
+   "segment_id": "20261207T110051Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty seven thousand four hundred sixty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796641250",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=552683s"
   }
  ]
 }
