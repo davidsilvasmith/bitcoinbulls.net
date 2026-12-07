@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T19:41:02Z",
+ "generated": "2026-12-07T19:50:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -62312,6 +62312,133 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583324s"
+  },
+  {
+   "ts": "2026-12-07T19:42:46Z",
+   "segment_id": "20261207T194236Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty seven thousand five hundred thirty three dollars to forty seven thousand seven hundred seventy four dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796672556",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583992s"
+  },
+  {
+   "ts": "2026-12-07T19:42:57Z",
+   "segment_id": "20261207T194236Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796672556",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584003s"
+  },
+  {
+   "ts": "2026-12-07T19:43:00Z",
+   "segment_id": "20261207T194236Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796672556",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584006s"
+  },
+  {
+   "ts": "2026-12-07T19:45:12Z",
+   "segment_id": "20261207T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Picture a river ferry trying to hit the dock on a steady beat even as autumn currents speed up or slow down. How could the boat stay on schedule without a human dispatcher?",
+   "source_ids": [
+    "producer:omarchy-1796672700-1796670486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584138s"
+  },
+  {
+   "ts": "2026-12-07T19:45:28Z",
+   "segment_id": "20261207T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The engine would likely have to check recent crossing times and throttle itself up or down on a fixed rule, Miles. Otherwise, faster currents might bunch every arrival together.",
+   "source_ids": [
+    "producer:omarchy-1796672700-1796670486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584154s"
+  },
+  {
+   "ts": "2026-12-07T19:45:40Z",
+   "segment_id": "20261207T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Checking the recent pace and resetting the bar sounds clean, Victor. Nova, how often does Bitcoin retune its own mining puzzle like that?",
+   "source_ids": [
+    "producer:omarchy-1796672700-1796670486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584166s"
+  },
+  {
+   "ts": "2026-12-07T19:45:51Z",
+   "segment_id": "20261207T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The network checks its own pace on a strict schedule, Max. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796672700-1796670486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584177s"
+  },
+  {
+   "ts": "2026-12-07T19:46:01Z",
+   "segment_id": "20261207T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "So every couple of weeks the puzzle either gets tougher or eases up depending on how fast miners ran, Nova! What target pace is the system aiming for?",
+   "source_ids": [
+    "producer:omarchy-1796672700-1796670486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584187s"
+  },
+  {
+   "ts": "2026-12-07T19:46:12Z",
+   "segment_id": "20261207T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It keeps its eye on one steady rhythm, Rocky. The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796672700-1796670486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584198s"
+  },
+  {
+   "ts": "2026-12-07T19:46:25Z",
+   "segment_id": "20261207T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Even with that guardrail, random luck still stretches some blocks and hurries others. Keeping the average near ten minutes may be the closest a global clock can get.",
+   "source_ids": [
+    "producer:omarchy-1796672700-1796670486",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584211s"
   }
  ]
 }

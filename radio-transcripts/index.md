@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T19:41:02Z.
+Last updated 2026-12-07T19:50:20Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 19:45Z — Bitcoin Lounge
+
+- [19:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584138s) **Miles:** Picture a river ferry trying to hit the dock on a steady beat even as autumn currents speed up or slow down. How could the boat stay on schedule without a human dispatcher? _(sources: producer:omarchy-1796672700-1796670486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584154s) **Victor:** The engine would likely have to check recent crossing times and throttle itself up or down on a fixed rule, Miles. Otherwise, faster currents might bunch every arrival together. _(sources: producer:omarchy-1796672700-1796670486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584166s) **Max:** Checking the recent pace and resetting the bar sounds clean, Victor. Nova, how often does Bitcoin retune its own mining puzzle like that? _(sources: producer:omarchy-1796672700-1796670486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584177s) **Nova:** The network checks its own pace on a strict schedule, Max. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796672700-1796670486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584187s) **Rocky:** So every couple of weeks the puzzle either gets tougher or eases up depending on how fast miners ran, Nova! What target pace is the system aiming for? _(sources: producer:omarchy-1796672700-1796670486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584198s) **Nova:** It keeps its eye on one steady rhythm, Rocky. The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796672700-1796670486, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [19:46:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584211s) **Victor:** Even with that guardrail, random luck still stretches some blocks and hurries others. Keeping the average near ten minutes may be the closest a global clock can get. _(sources: producer:omarchy-1796672700-1796670486, evergreen.difficulty.1, evergreen.difficulty.2)_
+
+## 2026-12-07 19:42Z — Event Call
+
+- [19:42:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=583992s) **Max:** Alert from the desk. The price has jumped, up zero point five one percent in the last five minutes, from forty seven thousand five hundred thirty three dollars to forty seven thousand seven hundred seventy four dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796672556, observed:price_move)_
+- [19:42:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584003s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796672556, observed:price_move)_
+- [19:43:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=584006s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796672556, observed:price_move)_
 
 ## 2026-12-07 19:30Z — Bull vs Bear
 
