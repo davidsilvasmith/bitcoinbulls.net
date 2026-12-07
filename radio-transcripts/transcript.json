@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T21:30:15Z",
+ "generated": "2026-12-07T21:40:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63028,6 +63028,50 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796678999"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590435s"
+  },
+  {
+   "ts": "2026-12-07T21:30:24Z",
+   "segment_id": "20261207T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Bitcoin on our chart is trading at forty seven thousand six hundred fifteen dollars. Over the past sixty minutes the range is forty seven thousand three hundred fifteen dollars to forty seven thousand seven hundred seventy two dollars, and we're down zero point one one percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796678999"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590450s"
+  },
+  {
+   "ts": "2026-12-07T21:30:38Z",
+   "segment_id": "20261207T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Let me add some color. Compared with our last quarter hour, when it was at forty seven thousand five hundred forty five dollars, it's up zero point one five percent. Buy side is fifty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796678999"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590464s"
+  },
+  {
+   "ts": "2026-12-07T21:30:50Z",
+   "segment_id": "20261207T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796678999"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590476s"
+  },
+  {
+   "ts": "2026-12-07T21:31:00Z",
+   "segment_id": "20261207T213000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Stay with us.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796678999"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=590486s"
   }
  ]
 }
