@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T03:10:31Z.
+Last updated 2026-12-07T03:20:26Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 03:15Z — Beyond the Price
+
+- [03:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524737s) **Rocky:** Imagine walking up to a jeweler and being told you can only buy a whole gold ingot or nothing at all. Why do people still think digital money works that way, Max? _(sources: producer:omarchy-1796613300-1796612892, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524748s) **Max:** People hear the word coin and picture a solid metal disc you cannot split in half, Rocky. Nova, how small does Bitcoin actually let someone divide a single unit? _(sources: producer:omarchy-1796613300-1796612892, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524759s) **Nova:** It splits down far finer than pocket change, Max. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin. _(sources: producer:omarchy-1796613300-1796612892, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524769s) **Victor:** Fair enough, Nova, tiny pieces solve the sticker shock problem on a jeweler's scale. Still, where did a name like satoshi come from in the first place? _(sources: producer:omarchy-1796613300-1796612892, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524779s) **Nova:** It is a nod right back to the very beginning, Victor. The unit is named after the pseudonymous creator of Bitcoin. _(sources: producer:omarchy-1796613300-1796612892, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
+- [03:16:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524791s) **Miles:** Giving the smallest crumb its own name may quietly change how newcomers approach the whole system. Perhaps thinking in tiny pieces makes the hurdle feel far less intimidating. _(sources: producer:omarchy-1796613300-1796612892, evergreen.satoshi_unit.1, evergreen.satoshi_unit.2)_
 
 ## 2026-12-07 03:06Z — Event Call
 

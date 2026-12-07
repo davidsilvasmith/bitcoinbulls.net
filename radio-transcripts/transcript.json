@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T03:10:31Z",
+ "generated": "2026-12-07T03:20:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -55906,6 +55906,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524223s"
+  },
+  {
+   "ts": "2026-12-07T03:15:11Z",
+   "segment_id": "20261207T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Imagine walking up to a jeweler and being told you can only buy a whole gold ingot or nothing at all. Why do people still think digital money works that way, Max?",
+   "source_ids": [
+    "producer:omarchy-1796613300-1796612892",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524737s"
+  },
+  {
+   "ts": "2026-12-07T03:15:22Z",
+   "segment_id": "20261207T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "People hear the word coin and picture a solid metal disc you cannot split in half, Rocky. Nova, how small does Bitcoin actually let someone divide a single unit?",
+   "source_ids": [
+    "producer:omarchy-1796613300-1796612892",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524748s"
+  },
+  {
+   "ts": "2026-12-07T03:15:33Z",
+   "segment_id": "20261207T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It splits down far finer than pocket change, Max. A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796613300-1796612892",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524759s"
+  },
+  {
+   "ts": "2026-12-07T03:15:43Z",
+   "segment_id": "20261207T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Fair enough, Nova, tiny pieces solve the sticker shock problem on a jeweler's scale. Still, where did a name like satoshi come from in the first place?",
+   "source_ids": [
+    "producer:omarchy-1796613300-1796612892",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524769s"
+  },
+  {
+   "ts": "2026-12-07T03:15:53Z",
+   "segment_id": "20261207T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "It is a nod right back to the very beginning, Victor. The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796613300-1796612892",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524779s"
+  },
+  {
+   "ts": "2026-12-07T03:16:05Z",
+   "segment_id": "20261207T031500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Giving the smallest crumb its own name may quietly change how newcomers approach the whole system. Perhaps thinking in tiny pieces makes the hurdle feel far less intimidating.",
+   "source_ids": [
+    "producer:omarchy-1796613300-1796612892",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=524791s"
   }
  ]
 }
