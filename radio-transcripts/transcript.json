@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T10:40:18Z",
+ "generated": "2026-12-07T10:50:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58784,6 +58784,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551070s"
+  },
+  {
+   "ts": "2026-12-07T10:45:13Z",
+   "segment_id": "20261207T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Suppose a coastal town writes a charter capping its harbor mooring permits forever, no matter how many sailboats arrive. Does a strict limit make a port steadier or too rigid?",
+   "source_ids": [
+    "producer:omarchy-1796640300-1796638083",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551739s"
+  },
+  {
+   "ts": "2026-12-07T10:45:26Z",
+   "segment_id": "20261207T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "It might keep permits from losing value overnight, Miles, though tight caps can pinch when demand surges. I tend to wonder how a network handles a firm ceiling.",
+   "source_ids": [
+    "producer:omarchy-1796640300-1796638083",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551752s"
+  },
+  {
+   "ts": "2026-12-07T10:45:40Z",
+   "segment_id": "20261207T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin builds that kind of boundary straight into its rules, Victor. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796640300-1796638083",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551766s"
+  },
+  {
+   "ts": "2026-12-07T10:45:51Z",
+   "segment_id": "20261207T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That fixed limit sounds huge until you think about a whole globe sharing it, Nova! How long does it actually take before the ledger reaches that final wall?",
+   "source_ids": [
+    "producer:omarchy-1796640300-1796638083",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551777s"
+  },
+  {
+   "ts": "2026-12-07T10:46:03Z",
+   "segment_id": "20261207T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The schedule stretches out across generations rather than years, Rocky. The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796640300-1796638083",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551789s"
+  },
+  {
+   "ts": "2026-12-07T10:46:14Z",
+   "segment_id": "20261207T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Knowing the ceiling generations ahead could change how people weigh scarcity today. Whether that rigidity helps or frustrates may always remain open to debate.",
+   "source_ids": [
+    "producer:omarchy-1796640300-1796638083",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=551800s"
   }
  ]
 }
