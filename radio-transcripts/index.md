@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T03:40:56Z.
+Last updated 2026-12-07T03:50:35Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 03:45Z — Bitcoin Lounge
+
+- [03:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526542s) **Rocky:** Before anyone starts counting value, imagine having a fresh idea on your computer and wondering if it can actually buy dinner. Miles, would you trade a pile of experimental coins just to prove the trick works? _(sources: producer:omarchy-1796615100-1796612892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526554s) **Miles:** Someone had to make the very first leap from numbers on a screen to something warm on a table, Rocky. Without a bold early trade, the whole idea might have stayed a parlor game. _(sources: producer:omarchy-1796615100-1796612892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526565s) **Nova:** One early builder stepped right up to test it, Miles. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796615100-1796612892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526576s) **Victor:** All that hassle for supper, and it still took another person willing to step in and deliver the boxes. Why does everyone keep telling that particular story years later? _(sources: producer:omarchy-1796615100-1796612892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526587s) **Nova:** Because it marked a real turning point from code to commerce, Victor. It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796615100-1796612892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [03:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526597s) **Max:** Looking back, that dinner may have served as the spark that turned software curiosity into real exchange. Perhaps the most famous slices ever delivered were really a proof of concept with extra cheese. _(sources: producer:omarchy-1796615100-1796612892, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-07 03:30Z — Bull vs Bear
 

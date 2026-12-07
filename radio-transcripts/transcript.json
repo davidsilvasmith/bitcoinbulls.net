@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T03:40:56Z",
+ "generated": "2026-12-07T03:50:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -56098,6 +56098,84 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=525697s"
+  },
+  {
+   "ts": "2026-12-07T03:45:16Z",
+   "segment_id": "20261207T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Before anyone starts counting value, imagine having a fresh idea on your computer and wondering if it can actually buy dinner. Miles, would you trade a pile of experimental coins just to prove the trick works?",
+   "source_ids": [
+    "producer:omarchy-1796615100-1796612892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526542s"
+  },
+  {
+   "ts": "2026-12-07T03:45:28Z",
+   "segment_id": "20261207T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Someone had to make the very first leap from numbers on a screen to something warm on a table, Rocky. Without a bold early trade, the whole idea might have stayed a parlor game.",
+   "source_ids": [
+    "producer:omarchy-1796615100-1796612892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526554s"
+  },
+  {
+   "ts": "2026-12-07T03:45:39Z",
+   "segment_id": "20261207T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "One early builder stepped right up to test it, Miles. In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796615100-1796612892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526565s"
+  },
+  {
+   "ts": "2026-12-07T03:45:50Z",
+   "segment_id": "20261207T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "All that hassle for supper, and it still took another person willing to step in and deliver the boxes. Why does everyone keep telling that particular story years later?",
+   "source_ids": [
+    "producer:omarchy-1796615100-1796612892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526576s"
+  },
+  {
+   "ts": "2026-12-07T03:46:01Z",
+   "segment_id": "20261207T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Because it marked a real turning point from code to commerce, Victor. It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796615100-1796612892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526587s"
+  },
+  {
+   "ts": "2026-12-07T03:46:11Z",
+   "segment_id": "20261207T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Looking back, that dinner may have served as the spark that turned software curiosity into real exchange. Perhaps the most famous slices ever delivered were really a proof of concept with extra cheese.",
+   "source_ids": [
+    "producer:omarchy-1796615100-1796612892",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=526597s"
   }
  ]
 }
