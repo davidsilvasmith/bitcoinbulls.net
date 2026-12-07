@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T11:11:08Z.
+Last updated 2026-12-07T11:20:41Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 11:15Z — Beyond the Price
+
+- [11:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=553541s) **Victor:** Imagine riding a bicycle up a steep hill and then onto flat pavement. If you never touch the gears, how could your legs possibly keep the exact same pedaling rhythm? _(sources: producer:omarchy-1796642100-1796641687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=553552s) **Rocky:** My legs would give up by the first mailbox, Victor! You shift into a lighter gear when the climb gets rough and click higher when the road opens up. _(sources: producer:omarchy-1796642100-1796641687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=553563s) **Nova:** Bitcoin uses a built in gear shift of its own. Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks. _(sources: producer:omarchy-1796642100-1796641687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=553574s) **Max:** Hold on, Nova, why wait two thousand sixteen blocks to recalibrate? What target is that shifting mechanism actually trying to hold steady? _(sources: producer:omarchy-1796642100-1796641687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=553585s) **Nova:** It watches how fast miners are solving blocks and changes the puzzle target from there. The adjustment aims to keep the average time between blocks near ten minutes. _(sources: producer:omarchy-1796642100-1796641687, evergreen.difficulty.1, evergreen.difficulty.2)_
+- [11:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=553600s) **Miles:** Maybe that steady cadence is what keeps the ledger from rushing ahead when new machines join or stalling if some leave. Without a self correcting rhythm, the schedule might wobble wildly. _(sources: producer:omarchy-1796642100-1796641687, evergreen.difficulty.1, evergreen.difficulty.2)_
 
 ## 2026-12-07 11:00Z — Event Call
 
