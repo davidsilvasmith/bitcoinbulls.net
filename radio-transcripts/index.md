@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T01:30:15Z.
+Last updated 2026-12-07T01:40:28Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 01:30Z — Bull vs Bear
+
+- [01:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518454s) **Victor:** Imagine an old concert hall where the builder bolted down a fixed count of wooden seats and barred folding chairs from the aisles. Rocky, is that comforting discipline or needlessly rigid? _(sources: producer:omarchy-1796607000-1796605695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518469s) **Rocky:** I kind of like knowing nobody can quietly crowd the room later, Victor. Though when a huge crowd arrives at the door, a strict ceiling could leave folks competing for the same few seats. _(sources: producer:omarchy-1796607000-1796605695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518481s) **Nova:** That fixed hall is the core rule of Bitcoin's supply, both of you. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796607000-1796605695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518497s) **Miles:** Wait a minute, Nova, if the ceiling never budges, how long does it actually take to finish issuing all of those coins? Are we nearly at the end of the line? _(sources: producer:omarchy-1796607000-1796605695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:31:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518507s) **Nova:** Not even close, Miles, because the tail stretches out for generations. The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796607000-1796605695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [01:31:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518517s) **Max:** A fixed ceiling with such a long horizon certainly frames the whole debate. It seems the choice between flexible issuance and an unbending rule may never stop sparking arguments. _(sources: producer:omarchy-1796607000-1796605695, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-07 01:22Z — Event Call
 

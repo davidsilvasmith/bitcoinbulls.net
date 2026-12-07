@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T01:30:15Z",
+ "generated": "2026-12-07T01:40:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -55348,6 +55348,84 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518015s"
+  },
+  {
+   "ts": "2026-12-07T01:30:28Z",
+   "segment_id": "20261207T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Imagine an old concert hall where the builder bolted down a fixed count of wooden seats and barred folding chairs from the aisles. Rocky, is that comforting discipline or needlessly rigid?",
+   "source_ids": [
+    "producer:omarchy-1796607000-1796605695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518454s"
+  },
+  {
+   "ts": "2026-12-07T01:30:43Z",
+   "segment_id": "20261207T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I kind of like knowing nobody can quietly crowd the room later, Victor. Though when a huge crowd arrives at the door, a strict ceiling could leave folks competing for the same few seats.",
+   "source_ids": [
+    "producer:omarchy-1796607000-1796605695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518469s"
+  },
+  {
+   "ts": "2026-12-07T01:30:55Z",
+   "segment_id": "20261207T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "That fixed hall is the core rule of Bitcoin's supply, both of you. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796607000-1796605695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518481s"
+  },
+  {
+   "ts": "2026-12-07T01:31:11Z",
+   "segment_id": "20261207T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Wait a minute, Nova, if the ceiling never budges, how long does it actually take to finish issuing all of those coins? Are we nearly at the end of the line?",
+   "source_ids": [
+    "producer:omarchy-1796607000-1796605695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518497s"
+  },
+  {
+   "ts": "2026-12-07T01:31:21Z",
+   "segment_id": "20261207T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Not even close, Miles, because the tail stretches out for generations. The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796607000-1796605695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518507s"
+  },
+  {
+   "ts": "2026-12-07T01:31:31Z",
+   "segment_id": "20261207T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "A fixed ceiling with such a long horizon certainly frames the whole debate. It seems the choice between flexible issuance and an unbending rule may never stop sparking arguments.",
+   "source_ids": [
+    "producer:omarchy-1796607000-1796605695",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=518517s"
   }
  ]
 }
