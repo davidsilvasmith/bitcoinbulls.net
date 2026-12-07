@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T08:00:27Z",
+ "generated": "2026-12-07T08:10:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -57682,6 +57682,50 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796630399"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=541832s"
+  },
+  {
+   "ts": "2026-12-07T08:00:26Z",
+   "segment_id": "20261207T080000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Bitcoin on our chart is trading at forty seven thousand eight hundred forty six dollars. Over the past sixty minutes the range is forty seven thousand seven hundred thirty two dollars to forty eight thousand three hundred forty eight dollars, and we're down zero point five three percent across it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796630399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=541852s"
+  },
+  {
+   "ts": "2026-12-07T08:00:44Z",
+   "segment_id": "20261207T080000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Let me add some color. Compared with our last quarter hour, when it was at forty seven thousand seven hundred eighty four dollars, it's up zero point one three percent. Buy side is forty seven percent of recent swap volume, compared with about fifty four percent on average since we came on air.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796630399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=541870s"
+  },
+  {
+   "ts": "2026-12-07T08:01:00Z",
+   "segment_id": "20261207T080000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796630399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=541886s"
+  },
+  {
+   "ts": "2026-12-07T08:01:10Z",
+   "segment_id": "20261207T080000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "More ahead, with music in between.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796630399"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=541896s"
   }
  ]
 }
