@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T17:11:05Z.
+Last updated 2026-12-07T17:20:34Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 17:15Z — Beyond the Price
+
+- [17:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575141s) **Miles:** Suppose you leave your house keys with a busy hotel valet every night because walking around with metal in your pocket feels clumsy. What happens to your front door if the hotel suddenly locks its lobby? _(sources: producer:omarchy-1796663700-1796663283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575155s) **Rocky:** You might be sleeping on the welcome mat until morning, Miles! Convenience can feel effortless right up until the counter clerk vanishes, though maybe folks only notice that risk after something breaks. _(sources: producer:omarchy-1796663700-1796663283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575167s) **Victor:** That sounds like an expensive lesson in arithmetic, Rocky. Did early bitcoin users actually learn that custody lesson the hard way? _(sources: producer:omarchy-1796663700-1796663283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575177s) **Nova:** They faced a stark wake up call, Victor. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796663700-1796663283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575188s) **Max:** A huge venue filing for bankruptcy overnight would rattle anyone holding a balance there, Nova. How did that moment change how people think about storage? _(sources: producer:omarchy-1796663700-1796663283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:16:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575195s) **Nova:** Its failure is often cited as a reason people prefer to hold their own keys. _(sources: producer:omarchy-1796663700-1796663283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
+- [17:16:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575207s) **Miles:** Perhaps holding your own keys trades a little convenience for direct responsibility. Once people see a middleman can fail, keeping the key in your own pocket probably starts looking worth the trouble. _(sources: producer:omarchy-1796663700-1796663283, evergreen.mt_gox.1, evergreen.mt_gox.2)_
 
 ## 2026-12-07 17:00Z — Event Call
 

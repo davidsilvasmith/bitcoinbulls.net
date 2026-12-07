@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T17:11:05Z",
+ "generated": "2026-12-07T17:20:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61313,6 +61313,97 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=574300s"
+  },
+  {
+   "ts": "2026-12-07T17:15:15Z",
+   "segment_id": "20261207T171501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose you leave your house keys with a busy hotel valet every night because walking around with metal in your pocket feels clumsy. What happens to your front door if the hotel suddenly locks its lobby?",
+   "source_ids": [
+    "producer:omarchy-1796663700-1796663283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575141s"
+  },
+  {
+   "ts": "2026-12-07T17:15:29Z",
+   "segment_id": "20261207T171501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "You might be sleeping on the welcome mat until morning, Miles! Convenience can feel effortless right up until the counter clerk vanishes, though maybe folks only notice that risk after something breaks.",
+   "source_ids": [
+    "producer:omarchy-1796663700-1796663283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575155s"
+  },
+  {
+   "ts": "2026-12-07T17:15:41Z",
+   "segment_id": "20261207T171501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That sounds like an expensive lesson in arithmetic, Rocky. Did early bitcoin users actually learn that custody lesson the hard way?",
+   "source_ids": [
+    "producer:omarchy-1796663700-1796663283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575167s"
+  },
+  {
+   "ts": "2026-12-07T17:15:51Z",
+   "segment_id": "20261207T171501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "They faced a stark wake up call, Victor. The Mt Gox bitcoin exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796663700-1796663283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575177s"
+  },
+  {
+   "ts": "2026-12-07T17:16:02Z",
+   "segment_id": "20261207T171501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "A huge venue filing for bankruptcy overnight would rattle anyone holding a balance there, Nova. How did that moment change how people think about storage?",
+   "source_ids": [
+    "producer:omarchy-1796663700-1796663283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575188s"
+  },
+  {
+   "ts": "2026-12-07T17:16:09Z",
+   "segment_id": "20261207T171501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Its failure is often cited as a reason people prefer to hold their own keys.",
+   "source_ids": [
+    "producer:omarchy-1796663700-1796663283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575195s"
+  },
+  {
+   "ts": "2026-12-07T17:16:21Z",
+   "segment_id": "20261207T171501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Perhaps holding your own keys trades a little convenience for direct responsibility. Once people see a middleman can fail, keeping the key in your own pocket probably starts looking worth the trouble.",
+   "source_ids": [
+    "producer:omarchy-1796663700-1796663283",
+    "evergreen.mt_gox.1",
+    "evergreen.mt_gox.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575207s"
   }
  ]
 }
