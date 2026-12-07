@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T12:41:12Z.
+Last updated 2026-12-07T12:51:09Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 12:46Z — Event Call
+
+- [12:46:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=559024s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty seven thousand sixty eight dollars to forty six thousand eight hundred twenty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796647584, observed:price_move)_
+- [12:46:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=559035s) **Victor:** Buys are forty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796647584, observed:price_move)_
+- [12:46:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=559039s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796647584, observed:price_move)_
+
+## 2026-12-07 12:45Z — Bitcoin Lounge
+
+- [12:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558941s) **Max:** Imagine an imaginary snowy ferry terminal where our hosts sit on a wooden bench, because what follows is pure fiction. None of us were there, yet we are picturing the moment an empty network gets its very first real handoff. _(sources: producer:omarchy-1796647500-1796645288, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [12:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558955s) **Rocky:** I would probably spill my hot cocoa just waiting to see if the screen flickers, Max! It is hard to tell from the outside whether a brand new test will even go through. _(sources: producer:omarchy-1796647500-1796645288, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [12:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558970s) **Nova:** In the actual record, that first handoff happened between two early pioneers. In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney. _(sources: producer:omarchy-1796647500-1796645288, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [12:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558984s) **Victor:** Ten coins moving across an untested network sounds simple enough on paper, Nova. If someone wanted to verify that exact transfer years later, where does it live in the record? _(sources: producer:omarchy-1796647500-1796645288, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [12:46:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558996s) **Nova:** It is still sitting right where anyone running a node can inspect it. That transfer is recorded in block one hundred seventy. _(sources: producer:omarchy-1796647500-1796645288, evergreen.first_transaction.1, evergreen.first_transaction.2)_
+- [12:46:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=559009s) **Miles:** Picture how quiet a brand new ledger might seem when only two desks are testing the plumbing. Perhaps every sprawling network begins with a single modest check to see if the signal arrives. _(sources: producer:omarchy-1796647500-1796645288, evergreen.first_transaction.1, evergreen.first_transaction.2)_
 
 ## 2026-12-07 12:30Z — Bull vs Bear
 

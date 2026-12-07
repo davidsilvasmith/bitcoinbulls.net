@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T12:41:12Z",
+ "generated": "2026-12-07T12:51:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -59517,6 +59517,120 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558128s"
+  },
+  {
+   "ts": "2026-12-07T12:45:15Z",
+   "segment_id": "20261207T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Imagine an imaginary snowy ferry terminal where our hosts sit on a wooden bench, because what follows is pure fiction. None of us were there, yet we are picturing the moment an empty network gets its very first real handoff.",
+   "source_ids": [
+    "producer:omarchy-1796647500-1796645288",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558941s"
+  },
+  {
+   "ts": "2026-12-07T12:45:29Z",
+   "segment_id": "20261207T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I would probably spill my hot cocoa just waiting to see if the screen flickers, Max! It is hard to tell from the outside whether a brand new test will even go through.",
+   "source_ids": [
+    "producer:omarchy-1796647500-1796645288",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558955s"
+  },
+  {
+   "ts": "2026-12-07T12:45:44Z",
+   "segment_id": "20261207T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In the actual record, that first handoff happened between two early pioneers. In January of two thousand nine Satoshi Nakamoto sent ten bitcoin to the cryptographer Hal Finney.",
+   "source_ids": [
+    "producer:omarchy-1796647500-1796645288",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558970s"
+  },
+  {
+   "ts": "2026-12-07T12:45:58Z",
+   "segment_id": "20261207T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Ten coins moving across an untested network sounds simple enough on paper, Nova. If someone wanted to verify that exact transfer years later, where does it live in the record?",
+   "source_ids": [
+    "producer:omarchy-1796647500-1796645288",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558984s"
+  },
+  {
+   "ts": "2026-12-07T12:46:10Z",
+   "segment_id": "20261207T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "It is still sitting right where anyone running a node can inspect it. That transfer is recorded in block one hundred seventy.",
+   "source_ids": [
+    "producer:omarchy-1796647500-1796645288",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=558996s"
+  },
+  {
+   "ts": "2026-12-07T12:46:23Z",
+   "segment_id": "20261207T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Picture how quiet a brand new ledger might seem when only two desks are testing the plumbing. Perhaps every sprawling network begins with a single modest check to see if the signal arrives.",
+   "source_ids": [
+    "producer:omarchy-1796647500-1796645288",
+    "evergreen.first_transaction.1",
+    "evergreen.first_transaction.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=559009s"
+  },
+  {
+   "ts": "2026-12-07T12:46:38Z",
+   "segment_id": "20261207T124624Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty seven thousand sixty eight dollars to forty six thousand eight hundred twenty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796647584",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=559024s"
+  },
+  {
+   "ts": "2026-12-07T12:46:49Z",
+   "segment_id": "20261207T124624Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796647584",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=559035s"
+  },
+  {
+   "ts": "2026-12-07T12:46:53Z",
+   "segment_id": "20261207T124624Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796647584",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=559039s"
   }
  ]
 }
