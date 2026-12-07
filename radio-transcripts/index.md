@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T23:40:36Z.
+Last updated 2026-12-07T23:50:46Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 23:45Z — Bitcoin Lounge
+
+- [23:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598537s) **Rocky:** Picture a small coastal island where the shoreline sets a hard boundary on total land parcels, no matter how crowded the ferry gets. Could a money system actually live by a strict ceiling like that? _(sources: producer:omarchy-1796687100-1796684899, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598548s) **Nova:** Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1796687100-1796684899, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598561s) **Victor:** A rigid cap might stop surprise dilution, Rocky, yet it leaves no wiggle room if commerce grows fast. Perhaps users just split units smaller instead of minting new ones. _(sources: producer:omarchy-1796687100-1796684899, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598572s) **Nova:** The last coins are expected to be mined around the year twenty one forty. _(sources: producer:omarchy-1796687100-1796684899, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598580s) **Max:** That distant timeline gives the network generations to adapt. Still, nobody around today can be sure how future participants will handle fees once fresh issuance winds down. _(sources: producer:omarchy-1796687100-1796684899, evergreen.supply_cap.1, evergreen.supply_cap.2)_
+- [23:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598595s) **Miles:** Maybe that distant horizon is the quiet point of the design. By locking the boundary early, the rules arguably shift debate away from how much exists toward how people value what is already there. _(sources: producer:omarchy-1796687100-1796684899, evergreen.supply_cap.1, evergreen.supply_cap.2)_
 
 ## 2026-12-07 23:30Z — Bull vs Bear
 

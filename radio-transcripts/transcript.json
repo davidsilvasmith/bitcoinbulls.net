@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T23:40:36Z",
+ "generated": "2026-12-07T23:50:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63757,6 +63757,84 @@
     "evergreen.genesis_block.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=597690s"
+  },
+  {
+   "ts": "2026-12-07T23:45:11Z",
+   "segment_id": "20261207T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Picture a small coastal island where the shoreline sets a hard boundary on total land parcels, no matter how crowded the ferry gets. Could a money system actually live by a strict ceiling like that?",
+   "source_ids": [
+    "producer:omarchy-1796687100-1796684899",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598537s"
+  },
+  {
+   "ts": "2026-12-07T23:45:22Z",
+   "segment_id": "20261207T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796687100-1796684899",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598548s"
+  },
+  {
+   "ts": "2026-12-07T23:45:35Z",
+   "segment_id": "20261207T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A rigid cap might stop surprise dilution, Rocky, yet it leaves no wiggle room if commerce grows fast. Perhaps users just split units smaller instead of minting new ones.",
+   "source_ids": [
+    "producer:omarchy-1796687100-1796684899",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598561s"
+  },
+  {
+   "ts": "2026-12-07T23:45:46Z",
+   "segment_id": "20261207T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The last coins are expected to be mined around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1796687100-1796684899",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598572s"
+  },
+  {
+   "ts": "2026-12-07T23:45:54Z",
+   "segment_id": "20261207T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That distant timeline gives the network generations to adapt. Still, nobody around today can be sure how future participants will handle fees once fresh issuance winds down.",
+   "source_ids": [
+    "producer:omarchy-1796687100-1796684899",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598580s"
+  },
+  {
+   "ts": "2026-12-07T23:46:09Z",
+   "segment_id": "20261207T234500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Maybe that distant horizon is the quiet point of the design. By locking the boundary early, the rules arguably shift debate away from how much exists toward how people value what is already there.",
+   "source_ids": [
+    "producer:omarchy-1796687100-1796684899",
+    "evergreen.supply_cap.1",
+    "evergreen.supply_cap.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=598595s"
   }
  ]
 }
