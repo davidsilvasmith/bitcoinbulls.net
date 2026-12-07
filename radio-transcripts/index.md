@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T08:30:22Z.
+Last updated 2026-12-07T08:41:03Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,20 @@ Last updated 2026-12-07T08:30:22Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-07 08:34Z — Event Call
+
+- [08:34:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543883s) **Miles:** Alert from the desk. The price has jumped, up zero point five eight percent in the last five minutes, from forty eight thousand one hundred eighty seven dollars to forty eight thousand four hundred sixty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796632448, observed:price_move)_
+- [08:34:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543896s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796632448, observed:price_move)_
+- [08:34:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543899s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796632448, observed:price_move)_
+
 ## 2026-12-07 08:30Z — Bull vs Bear
 
 - [08:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543638s) **Victor:** When someone tries to rethink money from scratch, why debut the plan on a quiet bulletin board instead of renting a stage? Would a small specialist room really test an idea better? _(sources: producer:omarchy-1796632200-1796630884, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [08:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543658s) **Rocky:** A big stage draws headlines, Victor, though maybe a quiet room keeps folks focused on the math instead of the hype. Still, it is hard to say whether silence helped or just kept it obscure early on. _(sources: producer:omarchy-1796632200-1796630884, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [08:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543672s) **Nova:** The real debut stayed remarkably low key, both of you. The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796632200-1796630884, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [08:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543682s) **Max:** Choosing a small technical crowd on that autumn date seems deliberate, Nova. Where was that document posted, and what exactly did it propose? _(sources: producer:omarchy-1796632200-1796630884, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [08:31:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543694s) **Nova:** It went straight to readers who spent their time breaking protocols, Max. It was shared on a cryptography mailing list and describes a peer to peer electronic cash system. _(sources: producer:omarchy-1796632200-1796630884, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [08:31:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=543707s) **Miles:** Skeptics on a mailing list might pick apart weak assumptions faster than a cheering crowd ever could. Perhaps starting small gave the design room to face tough questions before the wider world noticed. _(sources: producer:omarchy-1796632200-1796630884, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-07 08:29Z — Event Call
 
