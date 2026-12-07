@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T10:00:58Z",
+ "generated": "2026-12-07T10:10:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -58534,6 +58534,64 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796637599"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549070s"
+  },
+  {
+   "ts": "2026-12-07T10:01:01Z",
+   "segment_id": "20261207T100000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796637599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549087s"
+  },
+  {
+   "ts": "2026-12-07T10:01:10Z",
+   "segment_id": "20261207T100000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "We'll be back at the next quarter hour.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796637599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549096s"
+  },
+  {
+   "ts": "2026-12-07T10:02:14Z",
+   "segment_id": "20261207T100208Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "The price just touched the bottom of the chart window at forty eight thousand forty five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796637728",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549160s"
+  },
+  {
+   "ts": "2026-12-07T10:02:21Z",
+   "segment_id": "20261207T100208Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796637728",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549167s"
+  },
+  {
+   "ts": "2026-12-07T10:02:25Z",
+   "segment_id": "20261207T100208Z-event_call",
+   "segment": "event_call",
+   "host": "miles",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796637728",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=549171s"
   }
  ]
 }
