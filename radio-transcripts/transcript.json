@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T17:20:34Z",
+ "generated": "2026-12-07T17:30:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -61404,6 +61404,32 @@
     "evergreen.mt_gox.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=575207s"
+  },
+  {
+   "ts": "2026-12-07T17:30:14Z",
+   "segment_id": "20261207T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Picture a mountain maple grove whose sap spigot cuts its pour in half every four winters, even if twice as many pancake lovers show up with jugs. Why would anyone design a supply tap that shrinks on a timer?",
+   "source_ids": [
+    "producer:omarchy-1796664600-1796663283",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576040s"
+  },
+  {
+   "ts": "2026-12-07T17:30:27Z",
+   "segment_id": "20261207T173000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Maybe because promises are cheap when someone can widen the pipe whenever the crowd complains, Rocky. Locking the spigot onto a rigid calendar might be a way to keep new supply predictable.",
+   "source_ids": [
+    "producer:omarchy-1796664600-1796663283",
+    "evergreen.halving.1",
+    "evergreen.halving.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=576053s"
   }
  ]
 }
