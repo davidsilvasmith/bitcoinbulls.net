@@ -8,13 +8,34 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T13:11:03Z.
+Last updated 2026-12-07T13:20:19Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-07 13:16Z — Event Call
+
+- [13:16:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560817s) **Max:** Alert from the desk. The price has dropped, down zero point seven percent in the last five minutes, from forty six thousand seven hundred fifty one dollars to forty six thousand four hundred twenty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796649376, observed:price_move)_
+- [13:16:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560828s) **Victor:** Buys are forty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796649376, observed:price_move)_
+- [13:16:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560834s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796649376, observed:price_move)_
+
+## 2026-12-07 13:15Z — Beyond the Price
+
+- [13:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560739s) **Victor:** Suppose a boardwalk arcade gives you brass tokens stamped to match the silver coins you left at the ticket booth. How sure are you that the booth stays open till closing time? _(sources: producer:omarchy-1796649300-1796648891, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [13:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560750s) **Rocky:** I usually spend those tokens on skeeball before worrying about the booth, Victor! Still, you might be onto something if the booth closes early and nobody else takes brass. _(sources: producer:omarchy-1796649300-1796648891, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [13:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560764s) **Nova:** That is a useful picture for how cross network representations work. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin. _(sources: producer:omarchy-1796649300-1796648891, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [13:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560773s) **Max:** If it lives on a different chain, Nova, what actually backs that promise? Does the original network guarantee the swap back? _(sources: producer:omarchy-1796649300-1796648891, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [13:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560785s) **Nova:** Not on its own, Max, because the rules sit elsewhere. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. _(sources: producer:omarchy-1796649300-1796648891, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+- [13:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560802s) **Miles:** Convenience on another network may open new doors, yet each extra bridge can add its own set of risks. Knowing who holds the booth key might matter just as much as the token in your pocket. _(sources: producer:omarchy-1796649300-1796648891, evergreen.wrapped_tokens.1, evergreen.wrapped_tokens.2)_
+
+## 2026-12-07 13:11Z — Event Call
+
+- [13:11:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560511s) **Max:** Alert from the desk. The price has dropped, down zero point five five percent in the last five minutes, from forty six thousand nine hundred thirty two dollars to forty six thousand six hundred seventy five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796649076, observed:price_move)_
+- [13:11:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560523s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796649076, observed:price_move)_
+- [13:11:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560526s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796649076, observed:price_move)_
 
 ## 2026-12-07 13:00Z — Market Pulse
 

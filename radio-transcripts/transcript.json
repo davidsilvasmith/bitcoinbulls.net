@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T13:11:03Z",
+ "generated": "2026-12-07T13:20:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -59686,6 +59686,156 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796648400"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=559888s"
+  },
+  {
+   "ts": "2026-12-07T13:11:25Z",
+   "segment_id": "20261207T131116Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five five percent in the last five minutes, from forty six thousand nine hundred thirty two dollars to forty six thousand six hundred seventy five dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796649076",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560511s"
+  },
+  {
+   "ts": "2026-12-07T13:11:37Z",
+   "segment_id": "20261207T131116Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796649076",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560523s"
+  },
+  {
+   "ts": "2026-12-07T13:11:40Z",
+   "segment_id": "20261207T131116Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796649076",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560526s"
+  },
+  {
+   "ts": "2026-12-07T13:15:13Z",
+   "segment_id": "20261207T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Suppose a boardwalk arcade gives you brass tokens stamped to match the silver coins you left at the ticket booth. How sure are you that the booth stays open till closing time?",
+   "source_ids": [
+    "producer:omarchy-1796649300-1796648891",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560739s"
+  },
+  {
+   "ts": "2026-12-07T13:15:24Z",
+   "segment_id": "20261207T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "I usually spend those tokens on skeeball before worrying about the booth, Victor! Still, you might be onto something if the booth closes early and nobody else takes brass.",
+   "source_ids": [
+    "producer:omarchy-1796649300-1796648891",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560750s"
+  },
+  {
+   "ts": "2026-12-07T13:15:38Z",
+   "segment_id": "20261207T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That is a useful picture for how cross network representations work. A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796649300-1796648891",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560764s"
+  },
+  {
+   "ts": "2026-12-07T13:15:47Z",
+   "segment_id": "20261207T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "If it lives on a different chain, Nova, what actually backs that promise? Does the original network guarantee the swap back?",
+   "source_ids": [
+    "producer:omarchy-1796649300-1796648891",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560773s"
+  },
+  {
+   "ts": "2026-12-07T13:15:59Z",
+   "segment_id": "20261207T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Not on its own, Max, because the rules sit elsewhere. Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796649300-1796648891",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560785s"
+  },
+  {
+   "ts": "2026-12-07T13:16:16Z",
+   "segment_id": "20261207T131500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Convenience on another network may open new doors, yet each extra bridge can add its own set of risks. Knowing who holds the booth key might matter just as much as the token in your pocket.",
+   "source_ids": [
+    "producer:omarchy-1796649300-1796648891",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560802s"
+  },
+  {
+   "ts": "2026-12-07T13:16:31Z",
+   "segment_id": "20261207T131617Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point seven percent in the last five minutes, from forty six thousand seven hundred fifty one dollars to forty six thousand four hundred twenty six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796649376",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560817s"
+  },
+  {
+   "ts": "2026-12-07T13:16:42Z",
+   "segment_id": "20261207T131617Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty one percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796649376",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560828s"
+  },
+  {
+   "ts": "2026-12-07T13:16:48Z",
+   "segment_id": "20261207T131617Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796649376",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=560834s"
   }
  ]
 }
