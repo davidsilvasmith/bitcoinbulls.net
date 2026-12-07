@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-07T22:00:56Z.
+Last updated 2026-12-07T22:10:29Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,7 @@ Last updated 2026-12-07T22:00:56Z.
 - [22:00:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=592246s) **Max:** Bitcoin on our chart is trading at forty seven thousand six hundred sixty seven dollars. Over the past sixty minutes the range is forty seven thousand three hundred fifteen dollars to forty seven thousand eight hundred twenty seven dollars, and we're little changed across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796680799)_
 - [22:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=592263s) **Rocky:** Let me add some color. Compared with our last quarter hour, when it was at forty seven thousand five hundred dollars, it's up zero point three five percent. Buy side is fifty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796680799)_
 - [22:00:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=592277s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796680799)_
+- [22:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=592286s) **Max:** Stay with us. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796680799)_
 
 ## 2026-12-07 21:52Z — Event Call
 
