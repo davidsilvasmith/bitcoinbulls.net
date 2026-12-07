@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-07T19:10:56Z",
+ "generated": "2026-12-07T19:21:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -62130,6 +62130,97 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=581761s"
+  },
+  {
+   "ts": "2026-12-07T19:15:17Z",
+   "segment_id": "20261207T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Suppose a busy post train has to carry more parcels without ever widening its iron rails. Would changing how the luggage tags are tucked inside the mailbag help?",
+   "source_ids": [
+    "producer:omarchy-1796670900-1796670486",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=582343s"
+  },
+  {
+   "ts": "2026-12-07T19:15:33Z",
+   "segment_id": "20261207T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Moving bulky tags out of the main aisle might free up room for extra crates, Miles. Still, any new packing rule could break older station gear if folks are not careful.",
+   "source_ids": [
+    "producer:omarchy-1796670900-1796670486",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=582359s"
+  },
+  {
+   "ts": "2026-12-07T19:15:44Z",
+   "segment_id": "20261207T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Packing extra room without breaking old tracks is a tricky balance, Victor. Nova, when did Bitcoin pull off its own quiet upgrades like that?",
+   "source_ids": [
+    "producer:omarchy-1796670900-1796670486",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=582370s"
+  },
+  {
+   "ts": "2026-12-07T19:15:55Z",
+   "segment_id": "20261207T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The first big shift reshaped how signature data sits in a block, Max. Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796670900-1796670486",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=582381s"
+  },
+  {
+   "ts": "2026-12-07T19:16:07Z",
+   "segment_id": "20261207T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Tidying up the signatures sounds like clearing clutter from a crowded workbench, Nova! Did the network stop there, or did another upgrade follow later?",
+   "source_ids": [
+    "producer:omarchy-1796670900-1796670486",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=582393s"
+  },
+  {
+   "ts": "2026-12-07T19:16:20Z",
+   "segment_id": "20261207T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A second round arrived later to refine how spending rules appear, Rocky. The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796670900-1796670486",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=582406s"
+  },
+  {
+   "ts": "2026-12-07T19:16:34Z",
+   "segment_id": "20261207T191500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Both changes seemed to land quietly because older software could still follow along. Careful carpentry often matters more than loud applause when everyone shares one track.",
+   "source_ids": [
+    "producer:omarchy-1796670900-1796670486",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=582420s"
   }
  ]
 }
