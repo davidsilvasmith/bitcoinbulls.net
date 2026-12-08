@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T03:40:12Z",
+ "generated": "2026-12-08T04:51:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65298,6 +65298,149 @@
     "topic:5fc2de95aedb"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612149s"
+  },
+  {
+   "ts": "2026-12-08T04:45:07Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Did Wall Street wrapping bitcoin into regulated funds make the network sturdier, or did it just sand down everything that made bitcoin different?",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616533s"
+  },
+  {
+   "ts": "2026-12-08T04:45:15Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The first United States spot bitcoin exchange traded funds began trading in January of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616541s"
+  },
+  {
+   "ts": "2026-12-08T04:45:26Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I said earlier that shifting buyer demographics change the old supply story, Max. In my view, regulated funds bring patient savers and real legitimacy. Still, I could be wrong if fund buyers bail as fast as stock traders.",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616552s"
+  },
+  {
+   "ts": "2026-12-08T04:45:40Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Patient savers in a brokerage wrapper miss the whole point, Rocky. Trading self custody for fund shares hands control right back to custodians and clearing rules. Maybe those holders prove steadier than I think, yet convenience usually folds first.",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616566s"
+  },
+  {
+   "ts": "2026-12-08T04:45:55Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "You both flatter the average buyer. Rocky pictures a lifelong convert, while Victor imagines someone aching to guard private keys in a safe. From my seat, plenty of people just want a tidy ticker next to their index funds without reading a manual.",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616581s"
+  },
+  {
+   "ts": "2026-12-08T04:46:10Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Miles, if people just want a tidy ticker, how do we even tell whether fund buyers are patient savers or flighty traders? We do not have any holder breakdown here, so is anyone actually measuring whether self custody shrank or grew?",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616596s"
+  },
+  {
+   "ts": "2026-12-08T04:46:25Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "That gap matters, Nova. Rocky argues fund access adds ballast, while Victor thinks wrapping it guts the point. What clear evidence would actually force each of you to change your mind?",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616611s"
+  },
+  {
+   "ts": "2026-12-08T04:46:38Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Victor changed my mind about the custody tradeoff, Max. Handing keys to big custodians really does forfeit self reliance, and I brushed that off too fast earlier. Still, I drop my sturdier case only if fund buyers stampede out during a broad stock slide.",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616624s"
+  },
+  {
+   "ts": "2026-12-08T04:46:53Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Admitting the custody cost still leaves my core doubt standing, Rocky. I switch sides only if fund holders stay steady through an ugly stock slump while everyday users keep moving coins to their own keys. Until data shows both, I assume convenience wins.",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616639s"
+  },
+  {
+   "ts": "2026-12-08T04:47:11Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Notice how both of you demand heroic behavior from a brokerage account. Rocky wants fund buyers to act like monks, and Victor wants them to pull coins into personal keys. What if the crowd just stays lazy, and bitcoin stays noisy anyway?",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616657s"
+  },
+  {
+   "ts": "2026-12-08T04:47:26Z",
+   "segment_id": "20261208T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Miles might be closest to the truth, and we still lack the holder data to settle it. Since that January launch, did spot funds give bitcoin a steadier floor, or just tie it tighter to Wall Street moods? Next time stock markets wobble, we will watch which side blinks first.",
+   "source_ids": [
+    "producer:omarchy-1796705100-1796702883",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616672s"
   }
  ]
 }
