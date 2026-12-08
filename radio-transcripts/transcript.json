@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T01:40:55Z",
+ "generated": "2026-12-08T01:50:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64457,6 +64457,84 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604902s"
+  },
+  {
+   "ts": "2026-12-08T01:45:10Z",
+   "segment_id": "20261208T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Imagine setting cruise control on a hilly highway where the engine keeps gaining or losing horsepower without warning. How does a network keep from racing ahead or stalling out?",
+   "source_ids": [
+    "producer:omarchy-1796694300-1796692092",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=605736s"
+  },
+  {
+   "ts": "2026-12-08T01:45:20Z",
+   "segment_id": "20261208T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Mining difficulty adjusts every two thousand sixteen blocks, about every two weeks.",
+   "source_ids": [
+    "producer:omarchy-1796694300-1796692092",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=605746s"
+  },
+  {
+   "ts": "2026-12-08T01:45:29Z",
+   "segment_id": "20261208T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "So the road itself might push back harder when too much power piles on, Victor. Does that checkpoint reset fast enough when things speed up?",
+   "source_ids": [
+    "producer:omarchy-1796694300-1796692092",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=605755s"
+  },
+  {
+   "ts": "2026-12-08T01:45:36Z",
+   "segment_id": "20261208T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The adjustment aims to keep the average time between blocks near ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1796694300-1796692092",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=605762s"
+  },
+  {
+   "ts": "2026-12-08T01:45:46Z",
+   "segment_id": "20261208T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Aiming for an average rather than a rigid stopwatch seems to leave room for natural bumps along the highway. Maybe that steady rhythm is what keeps the whole trip predictable.",
+   "source_ids": [
+    "producer:omarchy-1796694300-1796692092",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=605772s"
+  },
+  {
+   "ts": "2026-12-08T01:45:55Z",
+   "segment_id": "20261208T014500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Cleanly put, Miles. No traffic cop waving flags, just an automatic throttle check every couple of weeks to keep the cruise steady.",
+   "source_ids": [
+    "producer:omarchy-1796694300-1796692092",
+    "evergreen.difficulty.1",
+    "evergreen.difficulty.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=605781s"
   }
  ]
 }
