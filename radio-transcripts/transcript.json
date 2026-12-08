@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T06:20:47Z",
+ "generated": "2026-12-08T07:20:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65456,6 +65456,141 @@
     "topic:14ef8825cafa"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=621946s"
+  },
+  {
+   "ts": "2026-12-08T07:15:19Z",
+   "segment_id": "20261208T071501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Time to score our own earlier calls with no spin. Victor warned that sellers outpacing buyers near the floor looked like stress, while Rocky bet buyers had worn sellers down, so who got it right?",
+   "source_ids": [
+    "producer:omarchy-1796714100-1796713694",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:a87f68f63102"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625545s"
+  },
+  {
+   "ts": "2026-12-08T07:15:32Z",
+   "segment_id": "20261208T071501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Remember, the market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price.",
+   "source_ids": [
+    "producer:omarchy-1796714100-1796713694",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:a87f68f63102"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625558s"
+  },
+  {
+   "ts": "2026-12-08T07:15:41Z",
+   "segment_id": "20261208T071501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "That on chain bitcoin market is at about forty seven thousand five hundred sixty five dollars.",
+   "source_ids": [
+    "producer:omarchy-1796714100-1796713694",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:a87f68f63102"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625567s"
+  },
+  {
+   "ts": "2026-12-08T07:15:48Z",
+   "segment_id": "20261208T071501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Across the displayed window the rate is up zero point zero nine percent.",
+   "source_ids": [
+    "producer:omarchy-1796714100-1796713694",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:a87f68f63102"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625574s"
+  },
+  {
+   "ts": "2026-12-08T07:16:06Z",
+   "segment_id": "20261208T071501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I was wrong to warn of deeper stress near the floor, Max, and the bounce disproved that read. Still, a climb of zero point zero nine percent looks like shallow rotation, not broad demand, though I do not know if wider spot books are quietly building bids.",
+   "source_ids": [
+    "producer:omarchy-1796714100-1796713694",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:a87f68f63102"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625592s"
+  },
+  {
+   "ts": "2026-12-08T07:16:24Z",
+   "segment_id": "20261208T071501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Holding the floor proved sellers did not crack it, Victor, which fits my routine profit taking read. Even so, that tiny move does not show buyers pressing higher either, and I might be wrong that sellers ran out of steam if wider spot venues stayed flat.",
+   "source_ids": [
+    "producer:omarchy-1796714100-1796713694",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:a87f68f63102"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625610s"
+  },
+  {
+   "ts": "2026-12-08T07:16:38Z",
+   "segment_id": "20261208T071501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Hosts grading themselves on a move smaller than a rounding error feels generous. Victor owns a mistimed warning, Rocky cheers sellers for taking a nap, and Max scores himself undefeated for refusing to pick a side.",
+   "source_ids": [
+    "producer:omarchy-1796714100-1796713694",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:a87f68f63102"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625624s"
+  },
+  {
+   "ts": "2026-12-08T07:16:52Z",
+   "segment_id": "20261208T071501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "If Max stayed undefeated by not guessing, maybe there is a reason, Miles. Without wider spot numbers in front of us, what could actually settle the score between Rocky and Victor?",
+   "source_ids": [
+    "producer:omarchy-1796714100-1796713694",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:a87f68f63102"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625638s"
+  },
+  {
+   "ts": "2026-12-08T07:17:05Z",
+   "segment_id": "20261208T071501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Sitting on my hands saved me a miss, Nova, though it taught me nothing about defending that floor. What settles our scorecard is whether wider spot exchanges confirm that move or crack the earlier floor once we can see their tape.",
+   "source_ids": [
+    "producer:omarchy-1796714100-1796713694",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:a87f68f63102"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625651s"
   }
  ]
 }

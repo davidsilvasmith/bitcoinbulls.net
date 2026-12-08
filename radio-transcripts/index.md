@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T06:20:47Z.
+Last updated 2026-12-08T07:20:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-08 07:15Z — Bitcoin Lounge
+
+- [07:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625545s) **Max:** Time to score our own earlier calls with no spin. Victor warned that sellers outpacing buyers near the floor looked like stress, while Rocky bet buyers had worn sellers down, so who got it right? _(sources: producer:omarchy-1796714100-1796713694, market.change, market.identity, market.price, topic:a87f68f63102)_
+- [07:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625558s) **Nova:** Remember, the market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. _(sources: producer:omarchy-1796714100-1796713694, market.change, market.identity, market.price, topic:a87f68f63102)_
+- [07:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625567s) **Victor:** That on chain bitcoin market is at about forty seven thousand five hundred sixty five dollars. _(sources: producer:omarchy-1796714100-1796713694, market.change, market.identity, market.price, topic:a87f68f63102)_
+- [07:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625574s) **Nova:** Across the displayed window the rate is up zero point zero nine percent. _(sources: producer:omarchy-1796714100-1796713694, market.change, market.identity, market.price, topic:a87f68f63102)_
+- [07:16:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625592s) **Victor:** I was wrong to warn of deeper stress near the floor, Max, and the bounce disproved that read. Still, a climb of zero point zero nine percent looks like shallow rotation, not broad demand, though I do not know if wider spot books are quietly building bids. _(sources: producer:omarchy-1796714100-1796713694, market.change, market.identity, market.price, topic:a87f68f63102)_
+- [07:16:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625610s) **Rocky:** Holding the floor proved sellers did not crack it, Victor, which fits my routine profit taking read. Even so, that tiny move does not show buyers pressing higher either, and I might be wrong that sellers ran out of steam if wider spot venues stayed flat. _(sources: producer:omarchy-1796714100-1796713694, market.change, market.identity, market.price, topic:a87f68f63102)_
+- [07:16:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625624s) **Miles:** Hosts grading themselves on a move smaller than a rounding error feels generous. Victor owns a mistimed warning, Rocky cheers sellers for taking a nap, and Max scores himself undefeated for refusing to pick a side. _(sources: producer:omarchy-1796714100-1796713694, market.change, market.identity, market.price, topic:a87f68f63102)_
+- [07:16:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625638s) **Nova:** If Max stayed undefeated by not guessing, maybe there is a reason, Miles. Without wider spot numbers in front of us, what could actually settle the score between Rocky and Victor? _(sources: producer:omarchy-1796714100-1796713694, market.change, market.identity, market.price, topic:a87f68f63102)_
+- [07:17:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625651s) **Max:** Sitting on my hands saved me a miss, Nova, though it taught me nothing about defending that floor. What settles our scorecard is whether wider spot exchanges confirm that move or crack the earlier floor once we can see their tape. _(sources: producer:omarchy-1796714100-1796713694, market.change, market.identity, market.price, topic:a87f68f63102)_
 
 ## 2026-12-08 06:15Z — Market Pulse
 
