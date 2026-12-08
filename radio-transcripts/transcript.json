@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T18:50:18Z",
+ "generated": "2026-12-08T19:10:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65845,6 +65845,141 @@
     "topic:3f216dfe4728"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667105s"
+  },
+  {
+   "ts": "2026-12-08T19:00:24Z",
+   "segment_id": "20261208T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Here is a puzzle in the network numbers that sounds backward at first glance. How can mining power climb sharply over the past month while the next difficulty adjustment points lower and urgent block fees sit flat?",
+   "source_ids": [
+    "producer:omarchy-1796756400-1796753283",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667850s"
+  },
+  {
+   "ts": "2026-12-08T19:00:45Z",
+   "segment_id": "20261208T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Bitcoin's mining hash rate is about nine hundred eighty four exahashes per second, up nineteen point one percent over the past month. The next difficulty adjustment is estimated at a decrease of about six point four percent, with four hundred sixty three blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796756400-1796753283",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667871s"
+  },
+  {
+   "ts": "2026-12-08T19:01:03Z",
+   "segment_id": "20261208T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "The fee for the next block is about one satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796756400-1796753283",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667889s"
+  },
+  {
+   "ts": "2026-12-08T19:01:16Z",
+   "segment_id": "20261208T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The puzzle clears up once you separate the clocks, Nova. Difficulty reacts strictly to recent block spacing inside the current window, while that monthly hash rate climb tracks a wider stretch, and flat fees show little rush to pay up for the next block.",
+   "source_ids": [
+    "producer:omarchy-1796756400-1796753283",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667902s"
+  },
+  {
+   "ts": "2026-12-08T19:01:33Z",
+   "segment_id": "20261208T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Earlier I argued slower block pacing with cheap fees hints higher cost rigs may be shutting off to protect thin margins, and that still fits one possibility. Still, cheap power deals could keep them humming, and I admit I cannot see private miner balance sheets.",
+   "source_ids": [
+    "producer:omarchy-1796756400-1796753283",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667919s"
+  },
+  {
+   "ts": "2026-12-08T19:01:50Z",
+   "segment_id": "20261208T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "You focus on rig shutdowns, Victor, while everyday users enjoy dirt cheap transfers whether they pick the next block or an hour wait. Operators might just be shifting hardware or curtailing briefly rather than folding, though prolonged thin fees could still squeeze small miners if I am wrong.",
+   "source_ids": [
+    "producer:omarchy-1796756400-1796753283",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667936s"
+  },
+  {
+   "ts": "2026-12-08T19:02:06Z",
+   "segment_id": "20261208T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So miners get a moving math test, Victor worries over somebody else's electric bill, and Rocky celebrates cheap postage. What does any of this actually mean for a normal holder leaving coins untouched in cold storage?",
+   "source_ids": [
+    "producer:omarchy-1796756400-1796753283",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667952s"
+  },
+  {
+   "ts": "2026-12-08T19:02:20Z",
+   "segment_id": "20261208T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "It matters to a normal holder since difficulty adjusts automatically to keep block spacing reliable without anyone steering it, Miles. The remaining block window will show whether that moving estimate steadies or keeps sliding.",
+   "source_ids": [
+    "producer:omarchy-1796756400-1796753283",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667966s"
+  },
+  {
+   "ts": "2026-12-08T19:02:35Z",
+   "segment_id": "20261208T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "To be clear, we still do not know which miners are adjusting power or where that difficulty estimate finishes once the remaining blocks clear. For holders, settlement stays inexpensive while the protocol works through its own math.",
+   "source_ids": [
+    "producer:omarchy-1796756400-1796753283",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667981s"
   }
  ]
 }
