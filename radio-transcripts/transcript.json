@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T22:20:40Z",
+ "generated": "2026-12-08T23:50:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -66395,6 +66395,156 @@
     "topic:8b712579301f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=679660s"
+  },
+  {
+   "ts": "2026-12-08T23:45:11Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Here is a puzzle under the hood. When blocks arrive slowly enough to point toward a difficulty cut, you might expect senders to bid fees up in a hurry. Why aren't fees and difficulty moving together?",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=684937s"
+  },
+  {
+   "ts": "2026-12-08T23:45:23Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point one percent, with four hundred twenty nine blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=684949s"
+  },
+  {
+   "ts": "2026-12-08T23:45:34Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "They measure different sides of the machine, Nova. Difficulty reacts to block arrival pace across the current window, while fees respond to how many transactions are crowding into block space.",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=684960s"
+  },
+  {
+   "ts": "2026-12-08T23:45:45Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "The fee for the next block is about three satoshis per virtual byte and about three for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=684971s"
+  },
+  {
+   "ts": "2026-12-08T23:45:57Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Notice that flat fee from the next block to the next hour, Rocky. Earlier I argued slower pacing with cheap fees could hint higher cost rigs are shutting down to guard margins, though cheap power contracts could still keep them online.",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=684983s"
+  },
+  {
+   "ts": "2026-12-08T23:46:12Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin's mining hash rate is about nine hundred eighty seven exahashes per second, up nineteen point five percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=684998s"
+  },
+  {
+   "ts": "2026-12-08T23:46:26Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "That monthly climb makes a broad miner retreat hard to prove, Victor, and flat fees give everyday senders a real break. To me, miners may just be shifting gear temporarily, though I admit I cannot tell from public numbers if persistent thin fees squeeze small outfits.",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=685012s"
+  },
+  {
+   "ts": "2026-12-08T23:46:41Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Both of you argue over miner power bills while a normal holder only notices whether sending a transaction costs lunch money or a spare kidney. With next block and next hour fees sitting flat, does any of this difficulty drama change life for a regular user?",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=685027s"
+  },
+  {
+   "ts": "2026-12-08T23:46:57Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "On fees, a regular sender mostly feels calm congestion rather than difficulty swings, Miles. Still, we cannot see private miner power contracts from public data, and a jump in block pace or rising fees before that window closes would disprove my stress read.",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=685043s"
+  },
+  {
+   "ts": "2026-12-08T23:47:14Z",
+   "segment_id": "20261208T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "For holders, automatic difficulty adjustment keeps block pacing steady over time without anyone voting on it. Watch whether that moving estimate narrows or widens over the remaining block window, and whether flat fees hold if transaction demand wakes up.",
+   "source_ids": [
+    "producer:omarchy-1796773500-1796771287",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:51b7c68bd4f3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=685060s"
   }
  ]
 }
