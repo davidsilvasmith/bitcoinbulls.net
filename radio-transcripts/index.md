@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T02:10:20Z.
+Last updated 2026-12-08T02:21:03Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-08 02:15Z — Beyond the Price
+
+- [02:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607541s) **Miles:** Picture crews rebuilding lock gates on a busy stone canal while barges still glide through every hour. How do you modernize a working network without shutting the waterway down? _(sources: producer:omarchy-1796696100-1796695695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607552s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1796696100-1796695695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607562s) **Rocky:** Changing the rules midstream sounds nerve wracking, Nova! Still, upgrading without halting traffic might be what lets a busy system evolve peacefully. _(sources: producer:omarchy-1796696100-1796695695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607571s) **Nova:** The Taproot upgrade activated in November of two thousand twenty one. _(sources: producer:omarchy-1796696100-1796695695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607580s) **Victor:** Notice those milestones landed years apart, Rocky. Perhaps slow spacing gives folks plenty of time to check every lock gate before trusting the next barge. _(sources: producer:omarchy-1796696100-1796695695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
+- [02:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607590s) **Max:** Good comparison, Victor. When the canal never closes, steady hands and patient timing may matter just as much as the new blueprints. _(sources: producer:omarchy-1796696100-1796695695, evergreen.segwit_taproot.1, evergreen.segwit_taproot.2)_
 
 ## 2026-12-08 02:09Z — Event Call
 

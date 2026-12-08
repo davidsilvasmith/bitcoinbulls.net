@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T02:10:20Z",
+ "generated": "2026-12-08T02:21:03Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64623,6 +64623,84 @@
     "observed:window_high"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607185s"
+  },
+  {
+   "ts": "2026-12-08T02:15:15Z",
+   "segment_id": "20261208T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Picture crews rebuilding lock gates on a busy stone canal while barges still glide through every hour. How do you modernize a working network without shutting the waterway down?",
+   "source_ids": [
+    "producer:omarchy-1796696100-1796695695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607541s"
+  },
+  {
+   "ts": "2026-12-08T02:15:26Z",
+   "segment_id": "20261208T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1796696100-1796695695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607552s"
+  },
+  {
+   "ts": "2026-12-08T02:15:36Z",
+   "segment_id": "20261208T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Changing the rules midstream sounds nerve wracking, Nova! Still, upgrading without halting traffic might be what lets a busy system evolve peacefully.",
+   "source_ids": [
+    "producer:omarchy-1796696100-1796695695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607562s"
+  },
+  {
+   "ts": "2026-12-08T02:15:45Z",
+   "segment_id": "20261208T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796696100-1796695695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607571s"
+  },
+  {
+   "ts": "2026-12-08T02:15:54Z",
+   "segment_id": "20261208T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Notice those milestones landed years apart, Rocky. Perhaps slow spacing gives folks plenty of time to check every lock gate before trusting the next barge.",
+   "source_ids": [
+    "producer:omarchy-1796696100-1796695695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607580s"
+  },
+  {
+   "ts": "2026-12-08T02:16:04Z",
+   "segment_id": "20261208T021500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Good comparison, Victor. When the canal never closes, steady hands and patient timing may matter just as much as the new blueprints.",
+   "source_ids": [
+    "producer:omarchy-1796696100-1796695695",
+    "evergreen.segwit_taproot.1",
+    "evergreen.segwit_taproot.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607590s"
   }
  ]
 }
