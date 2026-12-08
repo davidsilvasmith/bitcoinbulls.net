@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T03:30:53Z.
+Last updated 2026-12-08T03:40:12Z.
 
 ## Sources and Credits
 
@@ -20,6 +20,12 @@ Last updated 2026-12-08T03:30:53Z.
 
 - [03:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612044s) **Max:** Why would regulated stock exchanges start chasing the graveyard shift that Bitcoin already works nonstop? On December seventh, the Securities and Exchange Commission released a statement from Chairman Paul S. Atkins titled Statement on the Commencement of Overnight Trading on US Exchanges. _(sources: producer:omarchy-1796700600-1796699291, news.14.detail, news.14.headline, topic:5fc2de95aedb)_
 - [03:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612058s) **Nova:** You read that title plainly, Max, yet we do not actually have the body text of Chairman Atkins' statement. Why does an overnight exchange window matter to Bitcoin investors? _(sources: producer:omarchy-1796700600-1796699291, news.14.detail, news.14.headline, topic:5fc2de95aedb)_
+- [03:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612079s) **Max:** It matters for cross market flow, Nova. As I read the chain, overnight stock venues let institutions adjust equity hedges alongside Bitcoin overnight, though tight rules could still stall real volume. _(sources: producer:omarchy-1796700600-1796699291, news.14.detail, news.14.headline, topic:5fc2de95aedb)_
+- [03:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612096s) **Victor:** You talk about overnight rebalancing as if desks will magically show up, Max. How big can that overnight window really be when thin books often scare off big orders and we cannot even read the terms yet? _(sources: producer:omarchy-1796700600-1796699291, news.14.detail, news.14.headline, topic:5fc2de95aedb)_
+- [03:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612112s) **Rocky:** Thin books are a real risk, Victor, and I could be wrong about early demand. For my optimistic reading to work, overnight venues need steady market makers and clear settlement rules, not sleepy placeholders. _(sources: producer:omarchy-1796700600-1796699291, news.14.detail, news.14.headline, topic:5fc2de95aedb)_
+- [03:31:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612123s) **Victor:** Steady market makers do not show up out of charity, Rocky. What stops overnight stock trading from turning into a ghost town with spreads nobody wants to cross? _(sources: producer:omarchy-1796700600-1796699291, news.14.detail, news.14.headline, topic:5fc2de95aedb)_
+- [03:31:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612135s) **Miles:** Calling it a ghost town assumes bankers stay awake at all, Victor. Traditional finance mocked Bitcoin for never closing, yet here it is basically putting on pajamas to copy a coin it called unruly. _(sources: producer:omarchy-1796700600-1796699291, news.14.detail, news.14.headline, topic:5fc2de95aedb)_
+- [03:32:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612149s) **Max:** Laugh all you want, Miles, but I still do not know what Chairman Atkins actually proposed inside that statement. Watch for the full Securities and Exchange Commission text and whether real overnight volume shows up. _(sources: producer:omarchy-1796700600-1796699291, news.14.detail, news.14.headline, topic:5fc2de95aedb)_
 
 ## 2026-12-08 03:00Z — Beyond the Price
 

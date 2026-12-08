@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T03:30:53Z",
+ "generated": "2026-12-08T03:40:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65214,6 +65214,90 @@
     "topic:5fc2de95aedb"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612058s"
+  },
+  {
+   "ts": "2026-12-08T03:30:53Z",
+   "segment_id": "20261208T033000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "It matters for cross market flow, Nova. As I read the chain, overnight stock venues let institutions adjust equity hedges alongside Bitcoin overnight, though tight rules could still stall real volume.",
+   "source_ids": [
+    "producer:omarchy-1796700600-1796699291",
+    "news.14.detail",
+    "news.14.headline",
+    "topic:5fc2de95aedb"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612079s"
+  },
+  {
+   "ts": "2026-12-08T03:31:10Z",
+   "segment_id": "20261208T033000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "You talk about overnight rebalancing as if desks will magically show up, Max. How big can that overnight window really be when thin books often scare off big orders and we cannot even read the terms yet?",
+   "source_ids": [
+    "producer:omarchy-1796700600-1796699291",
+    "news.14.detail",
+    "news.14.headline",
+    "topic:5fc2de95aedb"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612096s"
+  },
+  {
+   "ts": "2026-12-08T03:31:26Z",
+   "segment_id": "20261208T033000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Thin books are a real risk, Victor, and I could be wrong about early demand. For my optimistic reading to work, overnight venues need steady market makers and clear settlement rules, not sleepy placeholders.",
+   "source_ids": [
+    "producer:omarchy-1796700600-1796699291",
+    "news.14.detail",
+    "news.14.headline",
+    "topic:5fc2de95aedb"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612112s"
+  },
+  {
+   "ts": "2026-12-08T03:31:37Z",
+   "segment_id": "20261208T033000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Steady market makers do not show up out of charity, Rocky. What stops overnight stock trading from turning into a ghost town with spreads nobody wants to cross?",
+   "source_ids": [
+    "producer:omarchy-1796700600-1796699291",
+    "news.14.detail",
+    "news.14.headline",
+    "topic:5fc2de95aedb"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612123s"
+  },
+  {
+   "ts": "2026-12-08T03:31:49Z",
+   "segment_id": "20261208T033000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Calling it a ghost town assumes bankers stay awake at all, Victor. Traditional finance mocked Bitcoin for never closing, yet here it is basically putting on pajamas to copy a coin it called unruly.",
+   "source_ids": [
+    "producer:omarchy-1796700600-1796699291",
+    "news.14.detail",
+    "news.14.headline",
+    "topic:5fc2de95aedb"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612135s"
+  },
+  {
+   "ts": "2026-12-08T03:32:03Z",
+   "segment_id": "20261208T033000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Laugh all you want, Miles, but I still do not know what Chairman Atkins actually proposed inside that statement. Watch for the full Securities and Exchange Commission text and whether real overnight volume shows up.",
+   "source_ids": [
+    "producer:omarchy-1796700600-1796699291",
+    "news.14.detail",
+    "news.14.headline",
+    "topic:5fc2de95aedb"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612149s"
   }
  ]
 }
