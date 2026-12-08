@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T20:20:58Z.
+Last updated 2026-12-08T21:50:45Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-08 21:45Z — Bull vs Bear
+
+- [21:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677737s) **Max:** Not your keys, not your coins sounds heroic until someone misplaces their backup phrase forever. Is self custody still wise advice for ordinary people, or a costly slogan? _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677746s) **Nova:** The Mt Gox exchange filed for bankruptcy protection in February of two thousand fourteen. _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677756s) **Rocky:** Look at that history, Max. Every big exchange failure delivers the same lesson. Handing over your coins trades direct ownership for an IOU in bankruptcy court. _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677770s) **Victor:** You treat exchange risk as the whole ledger, Rocky, while ignoring human error. Most ordinary holders lose coins through botched backups, lost passwords, or bad key storage. _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677782s) **Nova:** The exchange FTX filed for bankruptcy in November of two thousand twenty two. _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:46:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677794s) **Miles:** You both assume people treat custody rationally. Folks who misplace their house keys suddenly turn into hardened security engineers for Rocky, or trust polished exchange founders with their savings for Victor. _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:46:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677807s) **Nova:** Step back from the jokes for a second. Do we even know how many coins vanish to user key mistakes compared with exchange collapses, or is that ratio mostly guesswork? _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:46:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677820s) **Victor:** Truthfully, Nova, nobody has an audited count of lost personal keys. When someone loses a backup quietly at home, no court docket announces it, so I cannot prove the exact ratio. _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:46:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677833s) **Max:** That missing count cuts through both arguments, Victor. So let us set clear tests. Rocky, what makes you soften that strict key rule, and Victor, what earns your trust in self custody? _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:47:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677846s) **Rocky:** Hearing Victor point out silent home losses changed my mind on that point, Max. A strict slogan without recovery tools sets beginners up to fail. Still, I only soften on custody if an institution proves full reserves and segregated client assets. _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:47:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677860s) **Victor:** And my test is simpler, Max. Show me key recovery tools where a single lost slip of paper does not wipe out a family's savings, and I will stop calling self custody a trap for ordinary users. _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [21:47:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677873s) **Max:** That leaves the real contest out in the open. Will safer key recovery tools reach ordinary households before regulated custodians prove they can survive another major crisis without locking up client coins? _(sources: producer:omarchy-1796766300-1796764099, question.custody.1, question.custody.2, topic:a0032ba38b41)_
 
 ## 2026-12-08 20:15Z — Market Pulse
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T20:20:58Z",
+ "generated": "2026-12-08T21:50:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -66099,6 +66099,174 @@
     "topic:194048f1a70c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672460s"
+  },
+  {
+   "ts": "2026-12-08T21:45:11Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Not your keys, not your coins sounds heroic until someone misplaces their backup phrase forever. Is self custody still wise advice for ordinary people, or a costly slogan?",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677737s"
+  },
+  {
+   "ts": "2026-12-08T21:45:20Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Mt Gox exchange filed for bankruptcy protection in February of two thousand fourteen.",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677746s"
+  },
+  {
+   "ts": "2026-12-08T21:45:30Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Look at that history, Max. Every big exchange failure delivers the same lesson. Handing over your coins trades direct ownership for an IOU in bankruptcy court.",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677756s"
+  },
+  {
+   "ts": "2026-12-08T21:45:44Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "You treat exchange risk as the whole ledger, Rocky, while ignoring human error. Most ordinary holders lose coins through botched backups, lost passwords, or bad key storage.",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677770s"
+  },
+  {
+   "ts": "2026-12-08T21:45:56Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The exchange FTX filed for bankruptcy in November of two thousand twenty two.",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677782s"
+  },
+  {
+   "ts": "2026-12-08T21:46:08Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "You both assume people treat custody rationally. Folks who misplace their house keys suddenly turn into hardened security engineers for Rocky, or trust polished exchange founders with their savings for Victor.",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677794s"
+  },
+  {
+   "ts": "2026-12-08T21:46:21Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Step back from the jokes for a second. Do we even know how many coins vanish to user key mistakes compared with exchange collapses, or is that ratio mostly guesswork?",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677807s"
+  },
+  {
+   "ts": "2026-12-08T21:46:34Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Truthfully, Nova, nobody has an audited count of lost personal keys. When someone loses a backup quietly at home, no court docket announces it, so I cannot prove the exact ratio.",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677820s"
+  },
+  {
+   "ts": "2026-12-08T21:46:47Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "That missing count cuts through both arguments, Victor. So let us set clear tests. Rocky, what makes you soften that strict key rule, and Victor, what earns your trust in self custody?",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677833s"
+  },
+  {
+   "ts": "2026-12-08T21:47:00Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Hearing Victor point out silent home losses changed my mind on that point, Max. A strict slogan without recovery tools sets beginners up to fail. Still, I only soften on custody if an institution proves full reserves and segregated client assets.",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677846s"
+  },
+  {
+   "ts": "2026-12-08T21:47:14Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "And my test is simpler, Max. Show me key recovery tools where a single lost slip of paper does not wipe out a family's savings, and I will stop calling self custody a trap for ordinary users.",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677860s"
+  },
+  {
+   "ts": "2026-12-08T21:47:27Z",
+   "segment_id": "20261208T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "That leaves the real contest out in the open. Will safer key recovery tools reach ordinary households before regulated custodians prove they can survive another major crisis without locking up client coins?",
+   "source_ids": [
+    "producer:omarchy-1796766300-1796764099",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=677873s"
   }
  ]
 }
