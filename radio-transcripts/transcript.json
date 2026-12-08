@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T01:30:56Z",
+ "generated": "2026-12-08T01:40:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64431,6 +64431,32 @@
     "evergreen.pizza_day.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604871s"
+  },
+  {
+   "ts": "2026-12-08T01:31:03Z",
+   "segment_id": "20261208T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hindsight makes the arithmetic sting, Rocky, yet a brand new ledger might have seemed worthless until it bought something real. Perhaps proving it worked mattered more than the price tag.",
+   "source_ids": [
+    "producer:omarchy-1796693400-1796692092",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604889s"
+  },
+  {
+   "ts": "2026-12-08T01:31:16Z",
+   "segment_id": "20261208T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "That could be why folks still tell the story. Before any network earns trust, someone may have to risk looking silly just to put two warm boxes on the table.",
+   "source_ids": [
+    "producer:omarchy-1796693400-1796692092",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604902s"
   }
  ]
 }

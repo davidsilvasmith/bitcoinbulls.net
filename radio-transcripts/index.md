@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T01:30:56Z.
+Last updated 2026-12-08T01:40:55Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,8 @@ Last updated 2026-12-08T01:30:56Z.
 - [01:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604853s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796693400-1796692092, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [01:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604864s) **Rocky:** Ten thousand coins for supper makes any normal takeout menu look tame! Still, someone had to test whether a stranger would actually deliver dinner. _(sources: producer:omarchy-1796693400-1796692092, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 - [01:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604871s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796693400-1796692092, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604889s) **Victor:** Hindsight makes the arithmetic sting, Rocky, yet a brand new ledger might have seemed worthless until it bought something real. Perhaps proving it worked mattered more than the price tag. _(sources: producer:omarchy-1796693400-1796692092, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604902s) **Max:** That could be why folks still tell the story. Before any network earns trust, someone may have to risk looking silly just to put two warm boxes on the table. _(sources: producer:omarchy-1796693400-1796692092, evergreen.pizza_day.1, evergreen.pizza_day.2)_
 
 ## 2026-12-08 01:24Z — Event Call
 
