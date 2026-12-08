@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T00:10:57Z",
+ "generated": "2026-12-08T00:20:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -63959,6 +63959,86 @@
     "market.price"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=599480s"
+  },
+  {
+   "ts": "2026-12-08T00:15:06Z",
+   "segment_id": "20261208T001501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Coming up, Beyond the Price.",
+   "source_ids": [
+    "evergreen:halving (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=600332s"
+  },
+  {
+   "ts": "2026-12-08T00:15:15Z",
+   "segment_id": "20261208T001501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "I'm Nova. Today's education item. The block reward halves every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "evergreen:halving (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=600341s"
+  },
+  {
+   "ts": "2026-12-08T00:15:26Z",
+   "segment_id": "20261208T001501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The fourth halving came in April two thousand twenty four, at block eight hundred forty thousand, and cut the reward to three point one two five bitcoin.",
+   "source_ids": [
+    "evergreen:halving (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=600352s"
+  },
+  {
+   "ts": "2026-12-08T00:15:36Z",
+   "segment_id": "20261208T001501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Supply issuance is scheduled in advance, and everyone can check it.",
+   "source_ids": [
+    "evergreen:halving (Bitcoin protocol rules)"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=600362s"
+  },
+  {
+   "ts": "2026-12-08T00:19:22Z",
+   "segment_id": "20261208T001917Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty seven thousand three hundred fifty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796689156",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=600588s"
+  },
+  {
+   "ts": "2026-12-08T00:19:27Z",
+   "segment_id": "20261208T001917Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796689156",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=600593s"
+  },
+  {
+   "ts": "2026-12-08T00:19:31Z",
+   "segment_id": "20261208T001917Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796689156",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=600597s"
   }
  ]
 }
