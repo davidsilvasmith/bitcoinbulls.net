@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T01:10:45Z",
+ "generated": "2026-12-08T01:20:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64265,6 +64265,84 @@
     "observed:window_low"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603170s"
+  },
+  {
+   "ts": "2026-12-08T01:15:12Z",
+   "segment_id": "20261208T011502Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "If someone hands you a grain silo paper receipt instead of a sack of wheat, what are you really holding? Does that slip carry the same promise as the grain itself?",
+   "source_ids": [
+    "producer:omarchy-1796692500-1796692092",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603938s"
+  },
+  {
+   "ts": "2026-12-08T01:15:21Z",
+   "segment_id": "20261208T011502Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796692500-1796692092",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603947s"
+  },
+  {
+   "ts": "2026-12-08T01:15:33Z",
+   "segment_id": "20261208T011502Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That sounds convenient until you check the fine print on that grain receipt. Maybe the slip only stays good if the keeper's books actually match what sits inside the bin.",
+   "source_ids": [
+    "producer:omarchy-1796692500-1796692092",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603959s"
+  },
+  {
+   "ts": "2026-12-08T01:15:44Z",
+   "segment_id": "20261208T011502Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone.",
+   "source_ids": [
+    "producer:omarchy-1796692500-1796692092",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603970s"
+  },
+  {
+   "ts": "2026-12-08T01:15:56Z",
+   "segment_id": "20261208T011502Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So the extra bridge adds moving parts, which might be worth checking before anyone treats both items as identical. Knowing who guards the barn could matter as much as the harvest.",
+   "source_ids": [
+    "producer:omarchy-1796692500-1796692092",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603982s"
+  },
+  {
+   "ts": "2026-12-08T01:16:07Z",
+   "segment_id": "20261208T011502Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Fair reminder, Miles. A stamped receipt can travel fast across town, yet it never hurts to read whose signature sits at the bottom.",
+   "source_ids": [
+    "producer:omarchy-1796692500-1796692092",
+    "evergreen.wrapped_tokens.1",
+    "evergreen.wrapped_tokens.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603993s"
   }
  ]
 }
