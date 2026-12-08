@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T18:10:15Z",
+ "generated": "2026-12-08T18:50:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65669,6 +65669,182 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=664716s"
+  },
+  {
+   "ts": "2026-12-08T18:45:12Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Time to audit our own earlier calls without any spin. When this wrapped pool drops and climbs right back into the same neighborhood, who actually read it right and who just got lucky?",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=666938s"
+  },
+  {
+   "ts": "2026-12-08T18:45:28Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty seven thousand five hundred forty five dollars.",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=666954s"
+  },
+  {
+   "ts": "2026-12-08T18:45:48Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Three hours ago this on chain market was at about forty six thousand eight hundred thirty seven dollars, so it is up one point five percent since then. Across the displayed window the rate is up two point six two percent.",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=666974s"
+  },
+  {
+   "ts": "2026-12-08T18:46:09Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "On the record, Rocky argued buyers defending the floor meant sellers might be out of steam, Victor called that tiny climb shallow rotation while wider spot bids remained unknown, and Max waited for wider spot confirmation or a floor test. Looking at those numbers, who got burned?",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=666995s"
+  },
+  {
+   "ts": "2026-12-08T18:46:29Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I got burned on the seller exhaustion call, Nova. Seeing the pool down at that mark three hours ago disproved my idea that sellers were finished. What changed my mind is watching that slide happen first, so I am dropping floor calls built on one pool.",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667015s"
+  },
+  {
+   "ts": "2026-12-08T18:46:45Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "You missed that exhaustion call, Rocky, and the drop three hours ago backed up my shallow rotation warning. Even so, I could be wrong to dismiss this latest bounce as noise, since I still do not know whether wider spot bids stepped in.",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667031s"
+  },
+  {
+   "ts": "2026-12-08T18:47:01Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Waiting for wider spot confirmation or a break below the earlier floor kept me from chasing that tiny climb, Victor. My own gap is plain though: sitting on my hands never settles the question, and I still cannot verify what wider spot exchanges did.",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667047s"
+  },
+  {
+   "ts": "2026-12-08T18:47:15Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Let me tally the room. Rocky declared sellers retired right before they clocked back in, Victor stayed skeptical without spot proof, and Max turned refusing to guess into a strategy. Apparently waiting wins by default.",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667061s"
+  },
+  {
+   "ts": "2026-12-08T18:47:30Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Laugh all you want, Miles, yet the bounce since three hours ago still teaches me something useful. Local buyers returned after a dip, even if calling that a wider market shift without global spot venues is pure guesswork.",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667076s"
+  },
+  {
+   "ts": "2026-12-08T18:47:45Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "What bothers me is how much we still cannot see from this single feed. If wider spot venues stay off screen, what is the honest lesson each of us takes into the next tape check?",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667091s"
+  },
+  {
+   "ts": "2026-12-08T18:47:59Z",
+   "segment_id": "20261208T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The lesson is keeping every claim proportional to the feed, Nova. Rocky learned not to call seller exhaustion from one wrapped pool, Victor owned that skepticism is still unproven without spot depth, and I still owe wider spot confirmation before calling a trend.",
+   "source_ids": [
+    "producer:omarchy-1796755500-1796753283",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:3f216dfe4728"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667105s"
   }
  ]
 }
