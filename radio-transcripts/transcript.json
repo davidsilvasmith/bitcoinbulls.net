@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T03:00:53Z",
+ "generated": "2026-12-08T03:11:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65051,6 +65051,141 @@
     "topic:b2c47431f8c0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610274s"
+  },
+  {
+   "ts": "2026-12-08T03:01:03Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Even if recent blocks dragged, that monthly surge shows real capital backing the chain. As I read it, big farms added capacity and are pausing, though a sudden jump in power costs could prove me wrong and idle rigs.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610289s"
+  },
+  {
+   "ts": "2026-12-08T03:01:16Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That pause story assumes farms are healthy, Rocky, and we cannot see their balance sheets here. If blocks stay slow while difficulty drops by that estimate, miners wait longer between paydays without fee relief.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610302s"
+  },
+  {
+   "ts": "2026-12-08T03:01:29Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Look at what users are actually paying to move coins. The fee for the next block is about two satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610315s"
+  },
+  {
+   "ts": "2026-12-08T03:01:42Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Low fees give ordinary senders cheap space, Victor, even if miners earn less from traffic. If difficulty drops by that estimate, weaker rigs get breathing room and block timing settles back down.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610328s"
+  },
+  {
+   "ts": "2026-12-08T03:01:55Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Breathing room only helps if hash power stops sliding, Rocky. Cheap fees leave miners leaning on block rewards alone, and I am wrong only if hash rate keeps climbing right through that next adjustment.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610341s"
+  },
+  {
+   "ts": "2026-12-08T03:02:08Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So miners sweat power bills and you both debate block clocks while senders pay pocket change. For someone sitting on cold coins who rarely moves them, why should a dip in that estimate matter?",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610354s"
+  },
+  {
+   "ts": "2026-12-08T03:02:20Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Because security is what backs those cold coins, Miles, and a falling estimate can mean either harmless timing noise or stressed miners unplugging.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610366s"
+  },
+  {
+   "ts": "2026-12-08T03:02:31Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "At least with fees that cheap, even a panicked holder can afford to send coins across the network without selling a kidney. Nobody is cheering low miner tips except the guy consolidating pocket change.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610377s"
+  },
+  {
+   "ts": "2026-12-08T03:02:43Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Watch whether hash rate holds its monthly climb over the next five hundred forty nine blocks. That difficulty estimate will move before it settles, and that finish will tell us if miners are thriving or trimming.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610389s"
   }
  ]
 }
