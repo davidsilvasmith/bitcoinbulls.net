@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T01:20:14Z",
+ "generated": "2026-12-08T01:30:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64343,6 +64343,94 @@
     "evergreen.wrapped_tokens.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603993s"
+  },
+  {
+   "ts": "2026-12-08T01:24:12Z",
+   "segment_id": "20261208T012404Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty seven thousand seven dollars to forty six thousand seven hundred sixty eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796693044",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604478s"
+  },
+  {
+   "ts": "2026-12-08T01:24:22Z",
+   "segment_id": "20261208T012404Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty seven percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796693044",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604488s"
+  },
+  {
+   "ts": "2026-12-08T01:24:26Z",
+   "segment_id": "20261208T012404Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796693044",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604492s"
+  },
+  {
+   "ts": "2026-12-08T01:30:14Z",
+   "segment_id": "20261208T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Suppose an inventor tries trading an untested digital scoreboard entry for two hot cheese pies just to see if anyone delivers. Would you call that reckless, or a bold proof of concept?",
+   "source_ids": [
+    "producer:omarchy-1796693400-1796692092",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604840s"
+  },
+  {
+   "ts": "2026-12-08T01:30:27Z",
+   "segment_id": "20261208T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas.",
+   "source_ids": [
+    "producer:omarchy-1796693400-1796692092",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604853s"
+  },
+  {
+   "ts": "2026-12-08T01:30:38Z",
+   "segment_id": "20261208T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Ten thousand coins for supper makes any normal takeout menu look tame! Still, someone had to test whether a stranger would actually deliver dinner.",
+   "source_ids": [
+    "producer:omarchy-1796693400-1796692092",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604864s"
+  },
+  {
+   "ts": "2026-12-08T01:30:45Z",
+   "segment_id": "20261208T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "It is widely remembered as one of the first documented purchases of a physical good with bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796693400-1796692092",
+    "evergreen.pizza_day.1",
+    "evergreen.pizza_day.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604871s"
   }
  ]
 }

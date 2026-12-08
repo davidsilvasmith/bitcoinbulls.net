@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T01:20:14Z.
+Last updated 2026-12-08T01:30:56Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-08 01:30Z — Bull vs Bear
+
+- [01:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604840s) **Miles:** Suppose an inventor tries trading an untested digital scoreboard entry for two hot cheese pies just to see if anyone delivers. Would you call that reckless, or a bold proof of concept? _(sources: producer:omarchy-1796693400-1796692092, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604853s) **Nova:** In May of two thousand ten a programmer named Laszlo Hanyecz paid ten thousand bitcoin for two pizzas. _(sources: producer:omarchy-1796693400-1796692092, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604864s) **Rocky:** Ten thousand coins for supper makes any normal takeout menu look tame! Still, someone had to test whether a stranger would actually deliver dinner. _(sources: producer:omarchy-1796693400-1796692092, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+- [01:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604871s) **Nova:** It is widely remembered as one of the first documented purchases of a physical good with bitcoin. _(sources: producer:omarchy-1796693400-1796692092, evergreen.pizza_day.1, evergreen.pizza_day.2)_
+
+## 2026-12-08 01:24Z — Event Call
+
+- [01:24:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604478s) **Max:** Alert from the desk. The price has dropped, down zero point five one percent in the last five minutes, from forty seven thousand seven dollars to forty six thousand seven hundred sixty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796693044, observed:price_move)_
+- [01:24:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604488s) **Victor:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796693044, observed:price_move)_
+- [01:24:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=604492s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796693044, observed:price_move)_
 
 ## 2026-12-08 01:15Z — Beyond the Price
 
