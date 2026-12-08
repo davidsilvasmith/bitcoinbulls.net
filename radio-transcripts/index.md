@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T00:30:52Z.
+Last updated 2026-12-08T00:41:06Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,8 @@ Last updated 2026-12-08T00:30:52Z.
 - [00:30:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=601232s) **Max:** Coming up, Market Watch. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796689799)_
 - [00:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=601245s) **Max:** Bitcoin on our chart is trading at forty seven thousand one hundred thirty eight dollars. Over the past sixty minutes the range is forty seven thousand one hundred eleven dollars to forty eight thousand thirty five dollars, and we're down one point eight percent across it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796689799)_
 - [00:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=601262s) **Rocky:** Okay, here's what I'm watching. Compared with our last quarter hour, when it was at forty seven thousand five hundred sixteen dollars, it's down zero point seven nine percent. Buy side is forty percent of recent swap volume, compared with about fifty two percent on average since we came on air. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796689799)_
+- [00:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=601279s) **Victor:** Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796689799)_
+- [00:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=601289s) **Max:** More ahead, with music in between. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796689799)_
 
 ## 2026-12-08 00:24Z — Event Call
 
