@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T02:30:30Z",
+ "generated": "2026-12-08T02:40:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64750,6 +64750,91 @@
     "evergreen.whitepaper.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608439s"
+  },
+  {
+   "ts": "2026-12-08T02:30:29Z",
+   "segment_id": "20261208T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1796697000-1796695695",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608455s"
+  },
+  {
+   "ts": "2026-12-08T02:30:45Z",
+   "segment_id": "20261208T023029Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from forty six thousand nine hundred sixty four dollars to forty seven thousand three hundred seventeen dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796697028",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608471s"
+  },
+  {
+   "ts": "2026-12-08T02:30:56Z",
+   "segment_id": "20261208T023029Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty four percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796697028",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608482s"
+  },
+  {
+   "ts": "2026-12-08T02:31:01Z",
+   "segment_id": "20261208T023029Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796697028",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608487s"
+  },
+  {
+   "ts": "2026-12-08T02:35:22Z",
+   "segment_id": "20261208T023513Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from forty seven thousand one hundred thirty seven dollars to forty seven thousand three hundred eighty nine dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796697313",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608748s"
+  },
+  {
+   "ts": "2026-12-08T02:35:34Z",
+   "segment_id": "20261208T023513Z-event_call",
+   "segment": "event_call",
+   "host": "rocky",
+   "text": "Buys are fifty six percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796697313",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608760s"
+  },
+  {
+   "ts": "2026-12-08T02:35:37Z",
+   "segment_id": "20261208T023513Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "We'll keep an eye on it.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796697313",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608763s"
   }
  ]
 }

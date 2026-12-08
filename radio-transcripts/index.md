@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T02:30:30Z.
+Last updated 2026-12-08T02:40:51Z.
 
 ## Sources and Credits
 
@@ -16,9 +16,22 @@ Last updated 2026-12-08T02:30:30Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-08 02:35Z — Event Call
+
+- [02:35:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608748s) **Max:** Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from forty seven thousand one hundred thirty seven dollars to forty seven thousand three hundred eighty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796697313, observed:price_move)_
+- [02:35:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608760s) **Rocky:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796697313, observed:price_move)_
+- [02:35:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608763s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796697313, observed:price_move)_
+
+## 2026-12-08 02:30Z — Event Call
+
+- [02:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608471s) **Max:** Alert from the desk. The price has jumped, up zero point five three percent in the last five minutes, from forty six thousand nine hundred sixty four dollars to forty seven thousand three hundred seventeen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796697028, observed:price_move)_
+- [02:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608482s) **Rocky:** Buys are fifty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796697028, observed:price_move)_
+- [02:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608487s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796697028, observed:price_move)_
+
 ## 2026-12-08 02:30Z — Bull vs Bear
 
 - [02:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608439s) **Rocky:** If you wanted to introduce a bold new money idea, would you rent a brass band on main street or slip a dry memo onto a specialist reading table? _(sources: producer:omarchy-1796697000-1796695695, evergreen.whitepaper.1, evergreen.whitepaper.2)_
+- [02:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608455s) **Nova:** The Bitcoin white paper was published by Satoshi Nakamoto on the last day of October in two thousand eight. _(sources: producer:omarchy-1796697000-1796695695, evergreen.whitepaper.1, evergreen.whitepaper.2)_
 
 ## 2026-12-08 02:23Z — Event Call
 
