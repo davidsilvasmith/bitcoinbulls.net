@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T01:00:49Z",
+ "generated": "2026-12-08T01:10:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64207,6 +64207,64 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796691599"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603062s"
+  },
+  {
+   "ts": "2026-12-08T01:00:52Z",
+   "segment_id": "20261208T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Fair, but zoom out. Since we came on air the high is fifty seven thousand five hundred nine dollars and the low is thirty nine thousand one hundred fifty dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796691599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603078s"
+  },
+  {
+   "ts": "2026-12-08T01:01:01Z",
+   "segment_id": "20261208T010000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "More ahead, with music in between.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796691599"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603087s"
+  },
+  {
+   "ts": "2026-12-08T01:02:15Z",
+   "segment_id": "20261208T010210Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "The price just touched the bottom of the chart window at forty six thousand seven hundred ninety six dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796691729",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603161s"
+  },
+  {
+   "ts": "2026-12-08T01:02:20Z",
+   "segment_id": "20261208T010210Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty three percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796691729",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603166s"
+  },
+  {
+   "ts": "2026-12-08T01:02:24Z",
+   "segment_id": "20261208T010210Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796691729",
+    "observed:window_low"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=603170s"
   }
  ]
 }
