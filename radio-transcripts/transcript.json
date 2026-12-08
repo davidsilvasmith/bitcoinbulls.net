@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T02:50:59Z",
+ "generated": "2026-12-08T03:00:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64991,6 +64991,66 @@
     "evergreen.satoshi_unit.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609636s"
+  },
+  {
+   "ts": "2026-12-08T03:00:11Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Something in the network data looks backwards to me. If mining power climbed over the past month, why would the next adjustment cut difficulty instead of raising it?",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610237s"
+  },
+  {
+   "ts": "2026-12-08T03:00:22Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about nine hundred eighty eight exahashes per second, up nineteen point six percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610248s"
+  },
+  {
+   "ts": "2026-12-08T03:00:33Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "And yet the next difficulty adjustment is estimated at a decrease of about six point five percent, with five hundred forty nine blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610259s"
+  },
+  {
+   "ts": "2026-12-08T03:00:48Z",
+   "segment_id": "20261208T030000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Those figures track different stretches. A monthly climb reflects earlier machines coming online, while the difficulty target reacts to how quickly recent blocks are actually arriving. I do not know whether miners powered down recently or luck simply slowed blocks.",
+   "source_ids": [
+    "producer:omarchy-1796698800-1796698163",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b2c47431f8c0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610274s"
   }
  ]
 }
