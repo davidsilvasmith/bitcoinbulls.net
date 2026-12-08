@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T00:41:06Z",
+ "generated": "2026-12-08T00:50:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64130,6 +64130,50 @@
     "feed:publicnode_onchain_base_cbbtc_btc@1796689799"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=601289s"
+  },
+  {
+   "ts": "2026-12-08T00:45:05Z",
+   "segment_id": "20261208T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Coming up, Bitcoin Lounge.",
+   "source_ids": [
+    "trivia:t_period"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=602131s"
+  },
+  {
+   "ts": "2026-12-08T00:45:11Z",
+   "segment_id": "20261208T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Trivia time. After how many blocks does mining difficulty adjust?",
+   "source_ids": [
+    "trivia:t_period"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=602137s"
+  },
+  {
+   "ts": "2026-12-08T00:45:33Z",
+   "segment_id": "20261208T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The answer: Every two thousand sixteen blocks.",
+   "source_ids": [
+    "trivia:t_period"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=602159s"
+  },
+  {
+   "ts": "2026-12-08T00:45:38Z",
+   "segment_id": "20261208T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Keep that one in your back pocket.",
+   "source_ids": [
+    "trivia:t_period"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=602164s"
   }
  ]
 }
