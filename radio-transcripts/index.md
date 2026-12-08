@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T19:10:30Z.
+Last updated 2026-12-08T20:20:58Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-08 20:15Z — Market Pulse
+
+- [20:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672336s) **Max:** When a wrapped pool climbs back from a recent dip, does that prove buyers won or just flatter a narrow corner of the market? _(sources: producer:omarchy-1796760900-1796760499, market.change, market.drift3h, market.flow, market.identity, market.price, topic:194048f1a70c)_
+- [20:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672351s) **Nova:** Remember, the market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty seven thousand seven hundred sixty seven dollars. _(sources: producer:omarchy-1796760900-1796760499, market.change, market.drift3h, market.flow, market.identity, market.price, topic:194048f1a70c)_
+- [20:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672372s) **Rocky:** Three hours ago this on chain market was at about forty six thousand three hundred nineteen dollars, so it is up three point one percent since then. Earlier I admitted my seller exhaustion call on a single pool was guesswork, and I still do not know what wider spot books are doing. Even so, steady bids pulling clear of that slump look like genuine demand stepping up. _(sources: producer:omarchy-1796760900-1796760499, market.change, market.drift3h, market.flow, market.identity, market.price, topic:194048f1a70c)_
+- [20:16:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672404s) **Victor:** Across the displayed window the rate is up zero point four five percent, and buys are fifty four percent while sells are forty six percent of displayed swap volume. Genuine demand would show up with wider spot bids, Rocky, not a nearly even swap split. As I warned about shallow rotation, a wrapped pool bouncing tells us little, though sustained spot volume above these levels would prove me wrong. _(sources: producer:omarchy-1796760900-1796760499, market.change, market.drift3h, market.flow, market.identity, market.price, topic:194048f1a70c)_
+- [20:16:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672432s) **Nova:** Victor, you say wider spot bids are missing, and Rocky admits he cannot see those books either. From this wrapped feed alone, can either of you tell fresh money apart from arbitrage bots rebalancing the pool? _(sources: producer:omarchy-1796760900-1796760499, market.change, market.drift3h, market.flow, market.identity, market.price, topic:194048f1a70c)_
+- [20:16:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672445s) **Miles:** Reading a single wrapped pool to judge global demand is like judging dinner rush from a lonely drive through lane. Some cars might just be circling back for forgotten napkins. _(sources: producer:omarchy-1796760900-1796760499, market.change, market.drift3h, market.flow, market.identity, market.price, topic:194048f1a70c)_
+- [20:17:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672460s) **Max:** Waiting for wider spot confirmation kept us out of trouble, yet waiting leaves broader demand unverified. What changes the picture is seeing major spot exchanges match that climb with heavy volume instead of fading back. _(sources: producer:omarchy-1796760900-1796760499, market.change, market.drift3h, market.flow, market.identity, market.price, topic:194048f1a70c)_
 
 ## 2026-12-08 19:00Z — Beyond the Price
 

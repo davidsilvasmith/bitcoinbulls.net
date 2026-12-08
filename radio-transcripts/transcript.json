@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T19:10:30Z",
+ "generated": "2026-12-08T20:20:58Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65980,6 +65980,125 @@
     "topic:51b7c68bd4f3"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=667981s"
+  },
+  {
+   "ts": "2026-12-08T20:15:10Z",
+   "segment_id": "20261208T201500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "When a wrapped pool climbs back from a recent dip, does that prove buyers won or just flatter a narrow corner of the market?",
+   "source_ids": [
+    "producer:omarchy-1796760900-1796760499",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:194048f1a70c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672336s"
+  },
+  {
+   "ts": "2026-12-08T20:15:25Z",
+   "segment_id": "20261208T201500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Remember, the market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty seven thousand seven hundred sixty seven dollars.",
+   "source_ids": [
+    "producer:omarchy-1796760900-1796760499",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:194048f1a70c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672351s"
+  },
+  {
+   "ts": "2026-12-08T20:15:46Z",
+   "segment_id": "20261208T201500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Three hours ago this on chain market was at about forty six thousand three hundred nineteen dollars, so it is up three point one percent since then. Earlier I admitted my seller exhaustion call on a single pool was guesswork, and I still do not know what wider spot books are doing. Even so, steady bids pulling clear of that slump look like genuine demand stepping up.",
+   "source_ids": [
+    "producer:omarchy-1796760900-1796760499",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:194048f1a70c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672372s"
+  },
+  {
+   "ts": "2026-12-08T20:16:18Z",
+   "segment_id": "20261208T201500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is up zero point four five percent, and buys are fifty four percent while sells are forty six percent of displayed swap volume. Genuine demand would show up with wider spot bids, Rocky, not a nearly even swap split. As I warned about shallow rotation, a wrapped pool bouncing tells us little, though sustained spot volume above these levels would prove me wrong.",
+   "source_ids": [
+    "producer:omarchy-1796760900-1796760499",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:194048f1a70c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672404s"
+  },
+  {
+   "ts": "2026-12-08T20:16:46Z",
+   "segment_id": "20261208T201500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Victor, you say wider spot bids are missing, and Rocky admits he cannot see those books either. From this wrapped feed alone, can either of you tell fresh money apart from arbitrage bots rebalancing the pool?",
+   "source_ids": [
+    "producer:omarchy-1796760900-1796760499",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:194048f1a70c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672432s"
+  },
+  {
+   "ts": "2026-12-08T20:16:59Z",
+   "segment_id": "20261208T201500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Reading a single wrapped pool to judge global demand is like judging dinner rush from a lonely drive through lane. Some cars might just be circling back for forgotten napkins.",
+   "source_ids": [
+    "producer:omarchy-1796760900-1796760499",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:194048f1a70c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672445s"
+  },
+  {
+   "ts": "2026-12-08T20:17:14Z",
+   "segment_id": "20261208T201500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Waiting for wider spot confirmation kept us out of trouble, yet waiting leaves broader demand unverified. What changes the picture is seeing major spot exchanges match that climb with heavy volume instead of fading back.",
+   "source_ids": [
+    "producer:omarchy-1796760900-1796760499",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:194048f1a70c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=672460s"
   }
  ]
 }
