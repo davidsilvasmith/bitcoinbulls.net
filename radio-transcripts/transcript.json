@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T03:11:08Z",
+ "generated": "2026-12-08T03:30:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65186,6 +65186,34 @@
     "topic:b2c47431f8c0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=610389s"
+  },
+  {
+   "ts": "2026-12-08T03:30:18Z",
+   "segment_id": "20261208T033000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Why would regulated stock exchanges start chasing the graveyard shift that Bitcoin already works nonstop? On December seventh, the Securities and Exchange Commission released a statement from Chairman Paul S. Atkins titled Statement on the Commencement of Overnight Trading on US Exchanges.",
+   "source_ids": [
+    "producer:omarchy-1796700600-1796699291",
+    "news.14.detail",
+    "news.14.headline",
+    "topic:5fc2de95aedb"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612044s"
+  },
+  {
+   "ts": "2026-12-08T03:30:32Z",
+   "segment_id": "20261208T033000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "You read that title plainly, Max, yet we do not actually have the body text of Chairman Atkins' statement. Why does an overnight exchange window matter to Bitcoin investors?",
+   "source_ids": [
+    "producer:omarchy-1796700600-1796699291",
+    "news.14.detail",
+    "news.14.headline",
+    "topic:5fc2de95aedb"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=612058s"
   }
  ]
 }
