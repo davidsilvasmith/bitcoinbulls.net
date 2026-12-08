@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T02:21:03Z",
+ "generated": "2026-12-08T02:30:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64701,6 +64701,55 @@
     "evergreen.segwit_taproot.2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=607590s"
+  },
+  {
+   "ts": "2026-12-08T02:23:36Z",
+   "segment_id": "20261208T022329Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down zero point five four percent in the last five minutes, from forty seven thousand one hundred ninety five dollars to forty six thousand nine hundred forty one dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796696608",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608042s"
+  },
+  {
+   "ts": "2026-12-08T02:23:47Z",
+   "segment_id": "20261208T022329Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are fifty percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796696608",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608053s"
+  },
+  {
+   "ts": "2026-12-08T02:23:51Z",
+   "segment_id": "20261208T022329Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "More at the next segment.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796696608",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608057s"
+  },
+  {
+   "ts": "2026-12-08T02:30:13Z",
+   "segment_id": "20261208T023000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "If you wanted to introduce a bold new money idea, would you rent a brass band on main street or slip a dry memo onto a specialist reading table?",
+   "source_ids": [
+    "producer:omarchy-1796697000-1796695695",
+    "evergreen.whitepaper.1",
+    "evergreen.whitepaper.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608439s"
   }
  ]
 }
