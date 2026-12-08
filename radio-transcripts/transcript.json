@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T04:51:12Z",
+ "generated": "2026-12-08T06:20:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65441,6 +65441,21 @@
     "topic:5b4c1a79d1ae"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=616672s"
+  },
+  {
+   "ts": "2026-12-08T06:15:20Z",
+   "segment_id": "20261208T061500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Earlier, Victor warned that sellers outpacing buyers near the floor challenged Rocky's calm view. Did this rebound prove Rocky right, or are we squinting too hard at one corner?",
+   "source_ids": [
+    "producer:omarchy-1796710500-1796710093",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:14ef8825cafa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=621946s"
   }
  ]
 }
