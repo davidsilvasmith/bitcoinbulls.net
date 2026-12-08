@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T07:20:55Z",
+ "generated": "2026-12-08T09:50:24Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -65591,6 +65591,48 @@
     "topic:a87f68f63102"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=625651s"
+  },
+  {
+   "ts": "2026-12-08T09:45:10Z",
+   "segment_id": "20261208T094500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If you buy stock in a software firm or a carmaker, should your shares suddenly ride on bitcoin sitting in the company vault?",
+   "source_ids": [
+    "producer:omarchy-1796723100-1796720899",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=634536s"
+  },
+  {
+   "ts": "2026-12-08T09:45:18Z",
+   "segment_id": "20261208T094500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The software company Strategy first bought bitcoin for its treasury in August of two thousand twenty.",
+   "source_ids": [
+    "producer:omarchy-1796723100-1796720899",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=634544s"
+  },
+  {
+   "ts": "2026-12-08T09:45:30Z",
+   "segment_id": "20261208T094500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "If cash in the vault loses buying power, Max, holding a fixed supply asset looks rational to me. I read Strategy's move as a hedge against an unfixed currency, though executives could simply want attention.",
+   "source_ids": [
+    "producer:omarchy-1796723100-1796720899",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=634556s"
   }
  ]
 }

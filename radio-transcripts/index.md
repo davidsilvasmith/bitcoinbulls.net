@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-08T07:20:55Z.
+Last updated 2026-12-08T09:50:24Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-08 09:45Z — Bull vs Bear
+
+- [09:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=634536s) **Max:** If you buy stock in a software firm or a carmaker, should your shares suddenly ride on bitcoin sitting in the company vault? _(sources: producer:omarchy-1796723100-1796720899, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [09:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=634544s) **Nova:** The software company Strategy first bought bitcoin for its treasury in August of two thousand twenty. _(sources: producer:omarchy-1796723100-1796720899, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [09:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=634556s) **Rocky:** If cash in the vault loses buying power, Max, holding a fixed supply asset looks rational to me. I read Strategy's move as a hedge against an unfixed currency, though executives could simply want attention. _(sources: producer:omarchy-1796723100-1796720899, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
 
 ## 2026-12-08 07:15Z — Bitcoin Lounge
 
