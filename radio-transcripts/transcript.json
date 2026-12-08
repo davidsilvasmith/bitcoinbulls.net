@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-08T02:40:51Z",
+ "generated": "2026-12-08T02:50:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -64835,6 +64835,162 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=608763s"
+  },
+  {
+   "ts": "2026-12-08T02:45:09Z",
+   "segment_id": "20261208T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Suppose a tailor refused to sell less than an entire factory spool of silk ribbon whenever someone only needed a short bow. Why would any shopper put up with that?",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609335s"
+  },
+  {
+   "ts": "2026-12-08T02:45:18Z",
+   "segment_id": "20261208T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609344s"
+  },
+  {
+   "ts": "2026-12-08T02:45:26Z",
+   "segment_id": "20261208T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That cuts the ribbon awfully fine, Nova! It is nice knowing nobody has to haul home the whole giant spool just to tie a package.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609352s"
+  },
+  {
+   "ts": "2026-12-08T02:45:33Z",
+   "segment_id": "20261208T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609359s"
+  },
+  {
+   "ts": "2026-12-08T02:45:43Z",
+   "segment_id": "20261208T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Naming the tiniest piece after a mysterious founder feels like a quiet wink, Rocky. Breaking a whole unit down that far might help folks handle small amounts easily.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609369s"
+  },
+  {
+   "ts": "2026-12-08T02:45:53Z",
+   "segment_id": "20261208T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Simple arithmetic wins the day, Miles. Whether you measure in whole bolts or single inches, smaller pieces can make everyday math far friendlier.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609379s"
+  },
+  {
+   "ts": "2026-12-08T02:49:29Z",
+   "segment_id": "20261208T024921Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Suppose a tailor refused to sell less than an entire factory spool of silk ribbon whenever someone only needed a short bow. Why would any shopper put up with that?",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609595s"
+  },
+  {
+   "ts": "2026-12-08T02:49:38Z",
+   "segment_id": "20261208T024921Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A satoshi is the smallest unit of bitcoin, one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609604s"
+  },
+  {
+   "ts": "2026-12-08T02:49:45Z",
+   "segment_id": "20261208T024921Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That cuts the ribbon awfully fine, Nova! It is nice knowing nobody has to haul home the whole giant spool just to tie a package.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609611s"
+  },
+  {
+   "ts": "2026-12-08T02:49:52Z",
+   "segment_id": "20261208T024921Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The unit is named after the pseudonymous creator of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609618s"
+  },
+  {
+   "ts": "2026-12-08T02:49:59Z",
+   "segment_id": "20261208T024921Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Naming the tiniest piece after a mysterious founder feels like a quiet wink, Rocky. Breaking a whole unit down that far might help folks handle small amounts easily.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609625s"
+  },
+  {
+   "ts": "2026-12-08T02:50:10Z",
+   "segment_id": "20261208T024921Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Simple arithmetic wins the day, Miles. Whether you measure in whole bolts or single inches, smaller pieces can make everyday math far friendlier.",
+   "source_ids": [
+    "producer:omarchy-1796697900-1796695695",
+    "evergreen.satoshi_unit.1",
+    "evergreen.satoshi_unit.2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=609636s"
   }
  ]
 }
