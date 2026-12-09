@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T17:40:41Z",
+ "generated": "2026-12-09T18:01:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -68572,6 +68572,81 @@
     "topic:bd7a4a30e141"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=748977s"
+  },
+  {
+   "ts": "2026-12-09T18:00:13Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "If total mining power climbed over the past month while transaction fees stay cheap, why is Bitcoin's next difficulty adjustment pointing downward instead of up?",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750639s"
+  },
+  {
+   "ts": "2026-12-09T18:00:24Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Bitcoin's mining hash rate is about nine hundred seventy six exahashes per second, up eighteen point two percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750650s"
+  },
+  {
+   "ts": "2026-12-09T18:00:33Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point two percent, with three hundred thirty blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750659s"
+  },
+  {
+   "ts": "2026-12-09T18:00:42Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The fee for the next block is about four satoshis per virtual byte and about three for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750668s"
+  },
+  {
+   "ts": "2026-12-09T18:00:53Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That puzzle comes from separate clocks. Difficulty compares recent block speed inside the current adjustment window against the protocol's steady block pace, not against that monthly climb, so slower blocks lately pull that estimate down until the window closes.",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750679s"
   }
  ]
 }

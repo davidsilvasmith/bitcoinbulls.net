@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-09T17:40:41Z.
+Last updated 2026-12-09T18:01:10Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-09 18:00Z — Beyond the Price
+
+- [18:00:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750639s) **Nova:** If total mining power climbed over the past month while transaction fees stay cheap, why is Bitcoin's next difficulty adjustment pointing downward instead of up? _(sources: producer:omarchy-1796839200-1796836098, network.difficulty, network.fees, network.hashrate, topic:597f978e5d03)_
+- [18:00:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750650s) **Victor:** Bitcoin's mining hash rate is about nine hundred seventy six exahashes per second, up eighteen point two percent over the past month. _(sources: producer:omarchy-1796839200-1796836098, network.difficulty, network.fees, network.hashrate, topic:597f978e5d03)_
+- [18:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750659s) **Rocky:** The next difficulty adjustment is estimated at a decrease of about six point two percent, with three hundred thirty blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1796839200-1796836098, network.difficulty, network.fees, network.hashrate, topic:597f978e5d03)_
+- [18:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750668s) **Nova:** The fee for the next block is about four satoshis per virtual byte and about three for the next hour. _(sources: producer:omarchy-1796839200-1796836098, network.difficulty, network.fees, network.hashrate, topic:597f978e5d03)_
+- [18:00:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750679s) **Max:** That puzzle comes from separate clocks. Difficulty compares recent block speed inside the current adjustment window against the protocol's steady block pace, not against that monthly climb, so slower blocks lately pull that estimate down until the window closes. _(sources: producer:omarchy-1796839200-1796836098, network.difficulty, network.fees, network.hashrate, topic:597f978e5d03)_
 
 ## 2026-12-09 17:30Z — Bitcoin Lounge
 
