@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T22:20:19Z",
+ "generated": "2026-12-09T23:50:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -69405,6 +69405,171 @@
     "topic:eaed610e4624"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=766053s"
+  },
+  {
+   "ts": "2026-12-09T23:45:09Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "How can Bitcoin mining power climb over the past month while the network still lines up to cut difficulty and leave block space cheap?",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771335s"
+  },
+  {
+   "ts": "2026-12-09T23:45:17Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Bitcoin's mining hash rate is about nine hundred seventy nine exahashes per second, up eighteen point seven percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771343s"
+  },
+  {
+   "ts": "2026-12-09T23:45:27Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point four percent, with two hundred ninety nine blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771353s"
+  },
+  {
+   "ts": "2026-12-09T23:45:39Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Difficulty ignores the monthly climb and only measures block speed inside the current adjustment window. When blocks trail the target pace, the adjustment drops to restore steady timing. That estimate still shifts if hash rate accelerates before the reset.",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771365s"
+  },
+  {
+   "ts": "2026-12-09T23:45:52Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The fee for the next block is about four satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771378s"
+  },
+  {
+   "ts": "2026-12-09T23:45:59Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "I read that pairing as healthy for the network. Everyday users get cheap base layer settlement, and surviving miners could catch a break if that lower difficulty estimate holds.",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771385s"
+  },
+  {
+   "ts": "2026-12-09T23:46:14Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Cheap settlement cuts both ways, Rocky. Thin next hour fees leave miners leaning harder on block subsidies, and faster blocks before the reset could shrink that relief. Prove me wrong with rising fee demand that pays miners more without pricing out users.",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771400s"
+  },
+  {
+   "ts": "2026-12-09T23:46:31Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Your point on thin fee revenue makes me dial back calling this pure relief for miners. My hunch is efficient operators prefer steady user traffic over brief fee spikes, though without seeing private power contracts we are guessing at their margins.",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771417s"
+  },
+  {
+   "ts": "2026-12-09T23:46:44Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "You two worry over miner margins while the network basically puts transactions on clearance. For a normal holder just sending coins or sitting in cold storage, does a lower difficulty estimate weaken security, or only change how long a confirmation takes?",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771430s"
+  },
+  {
+   "ts": "2026-12-09T23:47:00Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A difficulty drop mostly tunes block timing rather than erasing overall hash power, though block luck can still stretch confirmation times. What we still do not know from mempool space data is whether slower blocks in this window came from weather shutoffs or plain variance.",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771446s"
+  },
+  {
+   "ts": "2026-12-09T23:47:17Z",
+   "segment_id": "20261209T234500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Watch the remaining blocks into the difficulty reset to see whether that estimated drop narrows or widens. Pair that with next hour fee demand to test Victor's warning on thin miner revenue against Rocky's case for steady cheap settlement.",
+   "source_ids": [
+    "producer:omarchy-1796859900-1796857683",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:79a443e05ba2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771463s"
   }
  ]
 }
