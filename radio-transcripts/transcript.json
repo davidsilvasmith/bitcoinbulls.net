@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T02:00:38Z",
+ "generated": "2026-12-09T02:10:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -66733,6 +66733,146 @@
     "topic:8788dba5aa49"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693053s"
+  },
+  {
+   "ts": "2026-12-09T02:00:49Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fees already surge whenever demand for block space spikes, Max. As more high value settlement competes for finite room in each block, users willingly bid up fees, letting transaction demand replace the shrinking block reward.",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693075s"
+  },
+  {
+   "ts": "2026-12-09T02:01:06Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Spikes during brief traffic jams are not a steady payroll, Rocky. Nobody has shown that routine transaction fees can fund mining security at anything close to the scale the block subsidy provides.",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693092s"
+  },
+  {
+   "ts": "2026-12-09T02:01:21Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Both of you are arguing over whether tips can replace a salary while dodging a pair of blind spots. Rocky assumes high fee payers never drift to cheaper rails, and Victor assumes security needs the same massive budget forever.",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693107s"
+  },
+  {
+   "ts": "2026-12-09T02:01:36Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Here is the outsider puzzle I cannot resolve from the protocol rules. If blocks stay cheap enough for ordinary people, miners earn thin fees, yet if fees jump high enough to pay miners, do everyday users just get priced out?",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693122s"
+  },
+  {
+   "ts": "2026-12-09T02:01:52Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Miles hit a nerve on cheaper rails, Nova. I have to admit I do not know how high base fees can climb before smaller users walk away. What changed my mind from pure optimism is realizing busy period spikes alone do not prove steady year round fee demand.",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693138s"
+  },
+  {
+   "ts": "2026-12-09T02:02:07Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky just owned the risk of fee spikes pushing users elsewhere, Victor. Before you declare the fee model broken, what measurable shift in mining or fee demand would actually change your mind?",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693153s"
+  },
+  {
+   "ts": "2026-12-09T02:02:20Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sustained fee revenue replacing a clear share of miner income across quiet months, not just brief rushes, would force me to rethink. Still, I admit nobody knows the minimum hash power needed to keep the network safe against a serious attack.",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693166s"
+  },
+  {
+   "ts": "2026-12-09T02:02:36Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "And Rocky, you already trimmed back your pure fee optimism. What concrete sign would convince you that fee demand cannot carry security after future halvings?",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693182s"
+  },
+  {
+   "ts": "2026-12-09T02:02:44Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "If future halvings leave fees flat across full cycles while hash power visibly retreats without major fee bids stepping in, I would concede the fee thesis is failing.",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693190s"
+  },
+  {
+   "ts": "2026-12-09T02:02:54Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Nothing in the code settles that bet ahead of time. The open question for every long term holder is whether sustained demand for base layer settlement arrives faster than the block subsidy shrinks.",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693200s"
   }
  ]
 }
