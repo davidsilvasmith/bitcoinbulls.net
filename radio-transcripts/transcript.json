@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T18:01:10Z",
+ "generated": "2026-12-09T18:11:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -68647,6 +68647,81 @@
     "topic:597f978e5d03"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750679s"
+  },
+  {
+   "ts": "2026-12-09T18:01:15Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Even with that monthly climb, a downward difficulty estimate hints some miners may be curtailing rigs over thinner margins or power costs. Still, private power contracts are hidden, so I could be wrong and operators might simply be rotating older machines.",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750701s"
+  },
+  {
+   "ts": "2026-12-09T18:01:32Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Rotating older machines fits better than distress, Victor. If that downward estimate holds, surviving miners earn slightly easier block odds while low next block and next hour fees let everyday users move coins cheaply without waiting in a crowded queue.",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750718s"
+  },
+  {
+   "ts": "2026-12-09T18:01:46Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Watching miners swap space heaters is thrilling, Rocky. Still, if a normal holder just keeps coins parked in cold storage, why should they care whether mining difficulty drops or fees sit near spare change?",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750732s"
+  },
+  {
+   "ts": "2026-12-09T18:02:02Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "A normal holder feels it when they actually move or consolidate coins, Miles. Low fees across the next block and next hour let holders tidy up wallet coins cheaply, though nobody knows whether block space demand wakes up after that adjustment lands.",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750748s"
+  },
+  {
+   "ts": "2026-12-09T18:02:18Z",
+   "segment_id": "20261209T180000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That is why these network metrics belong together. Over the remaining blocks, watch whether that moving difficulty estimate narrows while fees stay quiet, which tells normal holders whether hash power returns and cheap settlement lasts.",
+   "source_ids": [
+    "producer:omarchy-1796839200-1796836098",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:597f978e5d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750764s"
   }
  ]
 }
