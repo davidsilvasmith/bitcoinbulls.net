@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T05:50:54Z",
+ "generated": "2026-12-09T06:21:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -67150,6 +67150,23 @@
     "topic:945f5cd1442e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=706619s"
+  },
+  {
+   "ts": "2026-12-09T06:15:13Z",
+   "segment_id": "20261209T061500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Rocky, you admitted earlier that calling a wrapped pool bounce genuine demand missed the mark. Now that this pool climbed off that slide, did real buyers finally step up, or are we watching the same small crowd trade in circles?",
+   "source_ids": [
+    "producer:omarchy-1796796900-1796796495",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:446603933b6e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=708339s"
   }
  ]
 }
