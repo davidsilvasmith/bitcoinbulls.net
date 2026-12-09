@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T11:21:11Z",
+ "generated": "2026-12-09T11:31:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -67529,6 +67529,51 @@
     "topic:2e4ad68b0d38"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=726460s"
+  },
+  {
+   "ts": "2026-12-09T11:30:15Z",
+   "segment_id": "20261209T113000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Why did the estimated difficulty drop shrink slightly while network fees sank all the way down to rock bottom? If miners are bringing blocks in a bit faster again, why is nobody bidding up block space?",
+   "source_ids": [
+    "producer:omarchy-1796815800-1796814498",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:fdd68ef25656"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727241s"
+  },
+  {
+   "ts": "2026-12-09T11:30:34Z",
+   "segment_id": "20261209T113000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about nine hundred eighty one exahashes per second, up nineteen percent over the past month. The next difficulty adjustment is estimated at a decrease of about six point three percent, with three hundred sixty five blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796815800-1796814498",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:fdd68ef25656"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727260s"
+  },
+  {
+   "ts": "2026-12-09T11:30:49Z",
+   "segment_id": "20261209T113000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "The fee for the next block is about one satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796815800-1796814498",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:fdd68ef25656"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727275s"
   }
  ]
 }
