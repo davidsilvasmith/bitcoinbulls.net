@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T11:40:43Z",
+ "generated": "2026-12-09T12:00:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -67664,6 +67664,48 @@
     "topic:fdd68ef25656"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727383s"
+  },
+  {
+   "ts": "2026-12-09T12:00:12Z",
+   "segment_id": "20261209T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a future quantum machine ever breaks current locks, will bitcoin upgrade cleanly in time, or does leaderless money stall out?",
+   "source_ids": [
+    "producer:omarchy-1796817600-1796814498",
+    "question.quantum.1",
+    "question.quantum.2",
+    "topic:a38999edfcaa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=729038s"
+  },
+  {
+   "ts": "2026-12-09T12:00:18Z",
+   "segment_id": "20261209T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin uses elliptic curve digital signatures.",
+   "source_ids": [
+    "producer:omarchy-1796817600-1796814498",
+    "question.quantum.1",
+    "question.quantum.2",
+    "topic:a38999edfcaa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=729044s"
+  },
+  {
+   "ts": "2026-12-09T12:00:29Z",
+   "segment_id": "20261209T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Math gets replaced, Max. Bitcoin's rules have evolved before without shutting down the network, and any hardware leap big enough to threaten those signatures should leave wide warning to switch to safer keys.",
+   "source_ids": [
+    "producer:omarchy-1796817600-1796814498",
+    "question.quantum.1",
+    "question.quantum.2",
+    "topic:a38999edfcaa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=729055s"
   }
  ]
 }

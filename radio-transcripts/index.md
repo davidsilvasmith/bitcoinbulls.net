@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-09T11:40:43Z.
+Last updated 2026-12-09T12:00:41Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-09 12:00Z — Bull vs Bear
+
+- [12:00:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=729038s) **Max:** If a future quantum machine ever breaks current locks, will bitcoin upgrade cleanly in time, or does leaderless money stall out? _(sources: producer:omarchy-1796817600-1796814498, question.quantum.1, question.quantum.2, topic:a38999edfcaa)_
+- [12:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=729044s) **Nova:** Bitcoin uses elliptic curve digital signatures. _(sources: producer:omarchy-1796817600-1796814498, question.quantum.1, question.quantum.2, topic:a38999edfcaa)_
+- [12:00:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=729055s) **Rocky:** Math gets replaced, Max. Bitcoin's rules have evolved before without shutting down the network, and any hardware leap big enough to threaten those signatures should leave wide warning to switch to safer keys. _(sources: producer:omarchy-1796817600-1796814498, question.quantum.1, question.quantum.2, topic:a38999edfcaa)_
 
 ## 2026-12-09 11:30Z — Beyond the Price
 
