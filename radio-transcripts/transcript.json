@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T02:10:33Z",
+ "generated": "2026-12-09T03:20:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -66873,6 +66873,193 @@
     "topic:8788dba5aa49"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693200s"
+  },
+  {
+   "ts": "2026-12-09T03:15:12Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Earlier, Rocky thought a mild tilt toward sells on our wrapped pool might just be routine rebalancing. Now that the pool slipped lower again, does that calm read hold up or are sellers pressing an edge?",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697538s"
+  },
+  {
+   "ts": "2026-12-09T03:15:27Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty six thousand nine hundred ninety six dollars.",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697553s"
+  },
+  {
+   "ts": "2026-12-09T03:15:42Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Three hours ago this on chain market was at about forty seven thousand three hundred sixty two dollars, so it is down zero point eight percent since then.",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697568s"
+  },
+  {
+   "ts": "2026-12-09T03:15:55Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Calling that slide routine rebalancing stretches things, Max, and I missed earlier when I called a bounce genuine demand. Still, a modest slide in one wrapped pool does not prove global buyers vanished.",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697581s"
+  },
+  {
+   "ts": "2026-12-09T03:16:11Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Across the displayed window the rate is down one point three four percent. Buys are thirty eight percent and sells are sixty two percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697597s"
+  },
+  {
+   "ts": "2026-12-09T03:16:28Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "That lopsided sell share undercuts the harmless chop story, Rocky. Heavier selling alongside a slipping rate fits shallow rotation better than hidden demand, though wider spot order books remain unknown to me.",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697614s"
+  },
+  {
+   "ts": "2026-12-09T03:16:45Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Let us separate what we actually know from guesswork. This wrapped feed shows one decentralized pool tilting toward sells and slipping lower, yet neither of you can see global spot books or who placed those swaps, right?",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697631s"
+  },
+  {
+   "ts": "2026-12-09T03:16:59Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Nova is asking the question nobody wants to answer on a slow tape. Judging the whole bitcoin market from one wrapped swap pool is like checking a single corner coffee shop tip jar to forecast national espresso demand.",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697645s"
+  },
+  {
+   "ts": "2026-12-09T03:17:17Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Miles mocks the sample size, yet that thinness is my whole argument. I admit I cannot see major spot order books any better than Victor can, so one lopsided wrapped window reads to me like local pool positioning rather than a verdict on wider demand.",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697663s"
+  },
+  {
+   "ts": "2026-12-09T03:17:35Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Local positioning is easy to claim when a market slips, Rocky, yet buyers still did not step in to absorb that move. Until sustained buying shows up on major spot exchanges, calling it mere local positioning ignores the weak flow we actually see.",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697681s"
+  },
+  {
+   "ts": "2026-12-09T03:17:50Z",
+   "segment_id": "20261209T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "I missed earlier when I expected quick spot confirmation, and this wrapped pool alone still cannot settle your stalemate. What would change the picture is clear: either major spot exchange volume confirms this selloff or buyers reclaim it across wider books.",
+   "source_ids": [
+    "producer:omarchy-1796786100-1796785697",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "topic:de7f9dfde603"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697696s"
   }
  ]
 }
