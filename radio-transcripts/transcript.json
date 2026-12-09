@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T18:11:09Z",
+ "generated": "2026-12-09T18:20:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -68722,6 +68722,222 @@
     "topic:597f978e5d03"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=750764s"
+  },
+  {
+   "ts": "2026-12-09T18:15:14Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Victor owned he was flat wrong about local rotation cooling off, while Rocky backed steady wrapped pool buyers. Yet after a quieter stretch, is that buyer push stalling out?",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751540s"
+  },
+  {
+   "ts": "2026-12-09T18:15:24Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751550s"
+  },
+  {
+   "ts": "2026-12-09T18:15:32Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "That on chain bitcoin market is at about fifty thousand eight hundred seventy eight dollars.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751558s"
+  },
+  {
+   "ts": "2026-12-09T18:15:38Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "The displayed window runs from fifty thousand three hundred eighty three dollars to fifty one thousand seventy six dollars.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751564s"
+  },
+  {
+   "ts": "2026-12-09T18:15:46Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Three hours ago this on chain market was at about fifty thousand five hundred eighty five dollars, so it is up zero point six percent since then.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751572s"
+  },
+  {
+   "ts": "2026-12-09T18:15:54Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Across the displayed window the rate is up zero point zero nine percent.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751580s"
+  },
+  {
+   "ts": "2026-12-09T18:16:00Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Buys are fifty three percent and sells are forty seven percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751586s"
+  },
+  {
+   "ts": "2026-12-09T18:16:11Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Hosts arguing over a tiny sliver inside a single pool feels like judging ocean tides from a teacup. Nobody here knows if the wider market even noticed.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751597s"
+  },
+  {
+   "ts": "2026-12-09T18:16:22Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Mock the tiny window gain if you want, Miles, buyers still held most of the climb from three hours ago. Even so, that narrow buy edge forces me to concede momentum cooled, and major spot order books remain unknown.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751608s"
+  },
+  {
+   "ts": "2026-12-09T18:16:37Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Holding above an earlier mark is fine, Rocky, yet backing off the window top with nearly balanced swaps looks like sellers meeting bids to me. I could be wrong if broader buyers step in, since a single pool cannot settle global demand.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751623s"
+  },
+  {
+   "ts": "2026-12-09T18:16:52Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "So all we truly know is this wrapped pool sits inside its window range with a slim buy tilt. What real evidence would settle whether wider spot demand is building or fading, Max?",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751638s"
+  },
+  {
+   "ts": "2026-12-09T18:17:04Z",
+   "segment_id": "20261209T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Only sustained volume on major spot exchanges holding above that window ceiling or breaking under its floor would change the picture, Nova. Until wider books confirm a side, this stalemate stays open.",
+   "source_ids": [
+    "producer:omarchy-1796840100-1796839695",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:4461e0cede6f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=751650s"
   }
  ]
 }
