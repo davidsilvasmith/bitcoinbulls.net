@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T21:51:13Z",
+ "generated": "2026-12-09T22:20:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -69225,6 +69225,186 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=763873s"
+  },
+  {
+   "ts": "2026-12-09T22:15:10Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Rocky trusted buyers to defend the floor while Victor saw uncleared supply under the ceiling. With this wrapped feed stalling again, who actually blinked?",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=765936s"
+  },
+  {
+   "ts": "2026-12-09T22:15:24Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about fifty thousand one hundred twenty nine dollars.",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=765950s"
+  },
+  {
+   "ts": "2026-12-09T22:15:37Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Three hours ago this on chain market was at about forty nine thousand six hundred thirty seven dollars, so it is up one percent since then.",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=765963s"
+  },
+  {
+   "ts": "2026-12-09T22:15:49Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "The displayed window runs from forty nine thousand five hundred twenty seven dollars to fifty thousand three hundred fifty dollars. Across the displayed window the rate is down zero point zero two percent.",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=765975s"
+  },
+  {
+   "ts": "2026-12-09T22:16:01Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Holding above that floor and climbing from three hours ago backs my read that buyers stepped in to defend it. Still, stalling out flat across the window forces me to concede this is no breakout, and I do not know what wider spot books show.",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=765987s"
+  },
+  {
+   "ts": "2026-12-09T22:16:14Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Buys are fifty percent and sells are fifty percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=766000s"
+  },
+  {
+   "ts": "2026-12-09T22:16:26Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Even swaps below that ceiling fit my earlier claim that this wrapped pool still has not cleared supply, Rocky. Buyers did not push through. I could be wrong if outside spot buyers are quietly absorbing coins, though we cannot see that here.",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=766012s"
+  },
+  {
+   "ts": "2026-12-09T22:16:41Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "If outside spot books and the people behind these swaps are both unknown, what does a perfectly even wrapped pool actually tell us? Are buyers truly building strength, or is this just a quiet standoff?",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=766027s"
+  },
+  {
+   "ts": "2026-12-09T22:16:53Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "It tells us Rocky and Victor can turn a literal tie into a heated argument. Nobody is winning this move when swap traders split down the middle inside one small side pool while the main spot floor stays out of sight.",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=766039s"
+  },
+  {
+   "ts": "2026-12-09T22:17:07Z",
+   "segment_id": "20261209T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "A tie inside one wrapped pool leaves both Rocky and Victor waiting on proof. As I argued earlier, the stalemate holds until sustained volume on major spot exchanges clears that window ceiling or breaks under that floor.",
+   "source_ids": [
+    "producer:omarchy-1796854500-1796854083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:eaed610e4624"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=766053s"
   }
  ]
 }
