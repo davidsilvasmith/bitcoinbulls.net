@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-09T15:20:57Z.
+Last updated 2026-12-09T17:31:03Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-09 17:30Z — Bitcoin Lounge
+
+- [17:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=748845s) **Max:** Time to audit our own calls with zero spin. Victor bet earlier on local rotation cooling off while Rocky backed steady wrapped pool buyers, so whose read held up against the latest numbers? _(sources: producer:omarchy-1796837400-1796836098, market.change, market.drift3h, market.identity, market.price, topic:bd7a4a30e141)_
+- [17:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=748861s) **Nova:** The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about fifty thousand eight hundred twenty six dollars. _(sources: producer:omarchy-1796837400-1796836098, market.change, market.drift3h, market.identity, market.price, topic:bd7a4a30e141)_
+- [17:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=748877s) **Miles:** Three hours ago this on chain market was at about forty nine thousand seven hundred thirty four dollars, so it is up two point two percent since then. Across the displayed window the rate is up zero point four percent. _(sources: producer:omarchy-1796837400-1796836098, market.change, market.drift3h, market.identity, market.price, topic:bd7a4a30e141)_
 
 ## 2026-12-09 15:15Z — Market Pulse
 

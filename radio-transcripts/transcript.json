@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T15:20:57Z",
+ "generated": "2026-12-09T17:31:03Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -68428,6 +68428,54 @@
     "topic:8437aae2b89c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=740865s"
+  },
+  {
+   "ts": "2026-12-09T17:30:19Z",
+   "segment_id": "20261209T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Time to audit our own calls with zero spin. Victor bet earlier on local rotation cooling off while Rocky backed steady wrapped pool buyers, so whose read held up against the latest numbers?",
+   "source_ids": [
+    "producer:omarchy-1796837400-1796836098",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:bd7a4a30e141"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=748845s"
+  },
+  {
+   "ts": "2026-12-09T17:30:35Z",
+   "segment_id": "20261209T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about fifty thousand eight hundred twenty six dollars.",
+   "source_ids": [
+    "producer:omarchy-1796837400-1796836098",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:bd7a4a30e141"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=748861s"
+  },
+  {
+   "ts": "2026-12-09T17:30:51Z",
+   "segment_id": "20261209T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Three hours ago this on chain market was at about forty nine thousand seven hundred thirty four dollars, so it is up two point two percent since then. Across the displayed window the rate is up zero point four percent.",
+   "source_ids": [
+    "producer:omarchy-1796837400-1796836098",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:bd7a4a30e141"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=748877s"
   }
  ]
 }
