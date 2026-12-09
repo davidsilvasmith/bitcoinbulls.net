@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T01:20:23Z",
+ "generated": "2026-12-09T02:00:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -66705,6 +66705,34 @@
     "topic:693657edcc81"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=690475s"
+  },
+  {
+   "ts": "2026-12-09T02:00:12Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Counting on transaction fees alone to protect Bitcoin once the block subsidy fades is either sound protocol economics or wishful arithmetic.",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693038s"
+  },
+  {
+   "ts": "2026-12-09T02:00:27Z",
+   "segment_id": "20261209T020000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The reward for mining a block is now three point one two five bitcoin after the April two thousand twenty four halving. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1796781600-1796778495",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=693053s"
   }
  ]
 }
