@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T11:31:06Z",
+ "generated": "2026-12-09T11:40:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -67574,6 +67574,96 @@
     "topic:fdd68ef25656"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727275s"
+  },
+  {
+   "ts": "2026-12-09T11:31:09Z",
+   "segment_id": "20261209T113000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Those gears barely talk to each other, Nova. Block arrival pace shifts the moving difficulty estimate toward a smaller cut when machines run steadier, while fees track immediate competition for room in each block, so quiet demand leaves fees flat even as blocks speed up.",
+   "source_ids": [
+    "producer:omarchy-1796815800-1796814498",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:fdd68ef25656"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727295s"
+  },
+  {
+   "ts": "2026-12-09T11:31:27Z",
+   "segment_id": "20261209T113000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Separate gears still leave miner revenue thin when fees sit on the floor, Max. My hunch is higher cost miners might still idle rigs to guard margins, though private power contracts remain unknown and faster blocks could prove that suspicion wrong.",
+   "source_ids": [
+    "producer:omarchy-1796815800-1796814498",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:fdd68ef25656"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727313s"
+  },
+  {
+   "ts": "2026-12-09T11:31:48Z",
+   "segment_id": "20261209T113000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Idle rigs are hard to spot when monthly hash rate climbed, Victor, and cheap next hour fees let everyday senders move coins without paying a toll. Still, a remaining estimated difficulty cut keeps me questioning my earlier dismissal of strain, since some miners may be struggling.",
+   "source_ids": [
+    "producer:omarchy-1796815800-1796814498",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:fdd68ef25656"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727334s"
+  },
+  {
+   "ts": "2026-12-09T11:32:07Z",
+   "segment_id": "20261209T113000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Miners can wrestle with their electric bills all night, Rocky. For a normal person holding bitcoin in cold storage, does a cheaper fee floor and a wobbling difficulty estimate change safety at all, or are we just watching scoreboard trivia?",
+   "source_ids": [
+    "producer:omarchy-1796815800-1796814498",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:fdd68ef25656"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727353s"
+  },
+  {
+   "ts": "2026-12-09T11:32:22Z",
+   "segment_id": "20261209T113000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Security still rests on that massive monthly hash rate, Miles, while low fees simply mean cheap settlement for senders. Watching those remaining blocks settle and checking whether fee demand wakes up will tell us if miner strain is real or fading.",
+   "source_ids": [
+    "producer:omarchy-1796815800-1796814498",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:fdd68ef25656"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727368s"
+  },
+  {
+   "ts": "2026-12-09T11:32:37Z",
+   "segment_id": "20261209T113000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "So we can read the public scoreboard, Max, yet miner power bills and future fee demand remain off the screen. Until those remaining blocks close out, both the squeeze and the calm stay guesses.",
+   "source_ids": [
+    "producer:omarchy-1796815800-1796814498",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:fdd68ef25656"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=727383s"
   }
  ]
 }
