@@ -8,13 +8,33 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-09T13:20:20Z.
+Last updated 2026-12-09T14:50:36Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-09 14:45Z — Bitcoin Lounge
+
+- [14:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=738936s) **Nova:** If nobody sits on a Bitcoin board, who actually holds the final say when rival camps collide over its rules? _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:45:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=738949s) **Rocky:** Everyday users running their own software held the line, Nova. In the block size war, miners and big companies pushed hard, yet user nodes refused to yield. _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=738966s) **Nova:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. You say user nodes simply refused to yield, Rocky. Yet if everyday users truly controlled the rules, why did the standoff end with rival software breaking away? _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=738982s) **Rocky:** Some argue big firms wanted cheaper payments, though critics doubted that motive and suspected a grab for leverage. Either way, user nodes rejected the larger blocks and held firm. _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=738997s) **Miles:** Calling a messy divorce healthy governance is bold, Rocky. Praise that war for clear rules and you are basically applauding roommates who settled a lease dispute by building a drywall partition. _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:46:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=739014s) **Nova:** Bitcoin Cash split from Bitcoin in August of two thousand seventeen. Miles has a real sting there, Rocky. A long fight and a chain split hardly look like smooth governance, and do we even know how many silent holders actually ran software back then? _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:46:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=739030s) **Rocky:** I do not know how many quiet holders ran nodes versus keeping coins on platforms. Miles calling it a drywall partition changed my mind on calling it tidy governance. It was ugly gridlock, yet user veto power still held. _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:46:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=739043s) **Miles:** Even user veto power gives users too much credit, Rocky. Maybe nobody won that fight. Maybe the side advocating no change won simply since doing nothing takes far less coordination than shipping new rules. _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:47:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=739057s) **Nova:** If doing nothing always wins as Miles argues, Rocky, what happens when Bitcoin eventually faces a flaw where standing still becomes risky? _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:47:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=739069s) **Rocky:** That exposes my blind spot, Nova. Blocking an unwanted change is easier than rallying scattered users around a necessary fix, and I might be wrong that software holders could coordinate fast enough next time. _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [14:47:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=739082s) **Nova:** So that split proved everyday nodes can block an unwelcome rulebook, leaving wide open who can ever rally consensus when keeping the rules frozen stops working. _(sources: producer:omarchy-1796827500-1796825299, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+
+## 2026-12-09 14:42Z — Event Call
+
+- [14:42:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=738783s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty nine thousand six hundred twenty one dollars to fifty thousand one hundred twenty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796827345, observed:price_move)_
+- [14:42:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=738792s) **Rocky:** Buys are fifty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796827345, observed:price_move)_
+- [14:42:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=738795s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796827345, observed:price_move)_
 
 ## 2026-12-09 13:15Z — Market Pulse
 
