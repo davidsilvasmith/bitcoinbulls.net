@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T07:11:05Z",
+ "generated": "2026-12-09T10:21:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -67203,6 +67203,134 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=711559s"
+  },
+  {
+   "ts": "2026-12-09T10:15:14Z",
+   "segment_id": "20261209T101500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Scorecard check on our own calls. Rocky thought sellers in our wrapped pool might be tiring, Victor called it a shallow local pause, and I waited for major spot volume. Did this latest climb actually settle who was right?",
+   "source_ids": [
+    "producer:omarchy-1796811300-1796810891",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:2258a7a84979"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722740s"
+  },
+  {
+   "ts": "2026-12-09T10:15:29Z",
+   "segment_id": "20261209T101500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty eight thousand four hundred fifty three dollars.",
+   "source_ids": [
+    "producer:omarchy-1796811300-1796810891",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:2258a7a84979"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722755s"
+  },
+  {
+   "ts": "2026-12-09T10:15:43Z",
+   "segment_id": "20261209T101500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Three hours ago this on chain market was at about forty seven thousand eight hundred eleven dollars, so it is up one point three percent since then. Across the displayed window the rate is up zero point one two percent.",
+   "source_ids": [
+    "producer:omarchy-1796811300-1796810891",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:2258a7a84979"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722769s"
+  },
+  {
+   "ts": "2026-12-09T10:15:56Z",
+   "segment_id": "20261209T101500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I missed earlier when I called a bounce genuine demand, and I still cannot see major spot order books. Even so, Victor, this three hour climb shows sellers tiring in the wrapped pool held up better than your shallow pause.",
+   "source_ids": [
+    "producer:omarchy-1796811300-1796810891",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:2258a7a84979"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722782s"
+  },
+  {
+   "ts": "2026-12-09T10:16:10Z",
+   "segment_id": "20261209T101500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Calling it a mere pause looks wrong after that climb in the wrapped pool. Still, a single pool rising does not prove broad demand while wider spot order books remain unknown, and only sustained spot buying would settle my doubt.",
+   "source_ids": [
+    "producer:omarchy-1796811300-1796810891",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:2258a7a84979"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722796s"
+  },
+  {
+   "ts": "2026-12-09T10:16:24Z",
+   "segment_id": "20261209T101500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "You two are grading your own homework from a single wrapped pool while the real answer key sits in an unseen spot vault. Neither of you won this round, yet somehow both of you just wrote yourselves partial credit.",
+   "source_ids": [
+    "producer:omarchy-1796811300-1796810891",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:2258a7a84979"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722810s"
+  },
+  {
+   "ts": "2026-12-09T10:16:38Z",
+   "segment_id": "20261209T101500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "If neither of them gets credit without the spot answer key, Max, what about your own call? You admitted expecting quick spot confirmation earlier was wrong, so does this wrapped climb move you at all or leave us guessing?",
+   "source_ids": [
+    "producer:omarchy-1796811300-1796810891",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:2258a7a84979"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722824s"
+  },
+  {
+   "ts": "2026-12-09T10:16:51Z",
+   "segment_id": "20261209T101500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "It leaves me admitting we still do not know what broad spot markets are doing, Nova. Rocky was closer on this wrapped pool, and Victor was early on a pause, yet the real scorecard waits for sustained major spot volume extending or reversing this climb.",
+   "source_ids": [
+    "producer:omarchy-1796811300-1796810891",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:2258a7a84979"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722837s"
   }
  ]
 }

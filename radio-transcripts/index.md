@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-09T07:11:05Z.
+Last updated 2026-12-09T10:21:12Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-09 10:15Z — Bitcoin Lounge
+
+- [10:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722740s) **Max:** Scorecard check on our own calls. Rocky thought sellers in our wrapped pool might be tiring, Victor called it a shallow local pause, and I waited for major spot volume. Did this latest climb actually settle who was right? _(sources: producer:omarchy-1796811300-1796810891, market.change, market.drift3h, market.identity, market.price, topic:2258a7a84979)_
+- [10:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722755s) **Nova:** The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty eight thousand four hundred fifty three dollars. _(sources: producer:omarchy-1796811300-1796810891, market.change, market.drift3h, market.identity, market.price, topic:2258a7a84979)_
+- [10:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722769s) **Victor:** Three hours ago this on chain market was at about forty seven thousand eight hundred eleven dollars, so it is up one point three percent since then. Across the displayed window the rate is up zero point one two percent. _(sources: producer:omarchy-1796811300-1796810891, market.change, market.drift3h, market.identity, market.price, topic:2258a7a84979)_
+- [10:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722782s) **Rocky:** I missed earlier when I called a bounce genuine demand, and I still cannot see major spot order books. Even so, Victor, this three hour climb shows sellers tiring in the wrapped pool held up better than your shallow pause. _(sources: producer:omarchy-1796811300-1796810891, market.change, market.drift3h, market.identity, market.price, topic:2258a7a84979)_
+- [10:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722796s) **Victor:** Calling it a mere pause looks wrong after that climb in the wrapped pool. Still, a single pool rising does not prove broad demand while wider spot order books remain unknown, and only sustained spot buying would settle my doubt. _(sources: producer:omarchy-1796811300-1796810891, market.change, market.drift3h, market.identity, market.price, topic:2258a7a84979)_
+- [10:16:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722810s) **Miles:** You two are grading your own homework from a single wrapped pool while the real answer key sits in an unseen spot vault. Neither of you won this round, yet somehow both of you just wrote yourselves partial credit. _(sources: producer:omarchy-1796811300-1796810891, market.change, market.drift3h, market.identity, market.price, topic:2258a7a84979)_
+- [10:16:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722824s) **Nova:** If neither of them gets credit without the spot answer key, Max, what about your own call? You admitted expecting quick spot confirmation earlier was wrong, so does this wrapped climb move you at all or leave us guessing? _(sources: producer:omarchy-1796811300-1796810891, market.change, market.drift3h, market.identity, market.price, topic:2258a7a84979)_
+- [10:16:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=722837s) **Max:** It leaves me admitting we still do not know what broad spot markets are doing, Nova. Rocky was closer on this wrapped pool, and Victor was early on a pause, yet the real scorecard waits for sustained major spot volume extending or reversing this climb. _(sources: producer:omarchy-1796811300-1796810891, market.change, market.drift3h, market.identity, market.price, topic:2258a7a84979)_
 
 ## 2026-12-09 07:08Z — Event Call
 
