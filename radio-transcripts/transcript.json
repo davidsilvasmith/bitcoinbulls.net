@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T03:20:33Z",
+ "generated": "2026-12-09T05:50:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -67060,6 +67060,96 @@
     "topic:de7f9dfde603"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=697696s"
+  },
+  {
+   "ts": "2026-12-09T05:45:16Z",
+   "segment_id": "20261209T054500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "How can Bitcoin mining power look stronger over the past month while the network points toward a difficulty cut? Either rigs sprinted early and eased off, or those gauges are watching completely different clocks.",
+   "source_ids": [
+    "producer:omarchy-1796795100-1796792891",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:945f5cd1442e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=706542s"
+  },
+  {
+   "ts": "2026-12-09T05:45:29Z",
+   "segment_id": "20261209T054500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about nine hundred seventy three exahashes per second, up seventeen point nine percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1796795100-1796792891",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:945f5cd1442e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=706555s"
+  },
+  {
+   "ts": "2026-12-09T05:45:41Z",
+   "segment_id": "20261209T054500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "The next difficulty adjustment is estimated at a decrease of about seven percent, with four hundred ten blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796795100-1796792891",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:945f5cd1442e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=706567s"
+  },
+  {
+   "ts": "2026-12-09T05:45:58Z",
+   "segment_id": "20261209T054500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Different clocks, Nova. That monthly climb compares recent power against the prior month, while that difficulty estimate tracks block arrival pace against the current target. Earlier I maintained difficulty resets pacing automatically while that moving estimate shifts across the remaining blocks.",
+   "source_ids": [
+    "producer:omarchy-1796795100-1796792891",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:945f5cd1442e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=706584s"
+  },
+  {
+   "ts": "2026-12-09T05:46:14Z",
+   "segment_id": "20261209T054500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "The fee for the next block is about four satoshis per virtual byte and about three for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796795100-1796792891",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:945f5cd1442e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=706600s"
+  },
+  {
+   "ts": "2026-12-09T05:46:33Z",
+   "segment_id": "20261209T054500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Even with next-block fees sitting slightly above the next-hour level, block space stays cheap. Earlier I argued slower pacing alongside low fees could hint higher cost rigs are pausing to guard margins, though private power contracts remain unknown. Faster blocks or rising fees would prove me wrong.",
+   "source_ids": [
+    "producer:omarchy-1796795100-1796792891",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:945f5cd1442e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=706619s"
   }
  ]
 }
