@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T20:20:42Z",
+ "generated": "2026-12-09T20:51:05Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -69046,6 +69046,149 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=758599s"
+  },
+  {
+   "ts": "2026-12-09T20:45:10Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Calling bitcoin digital gold either nails its biggest strength or dresses up a volatile tech trade in vault language, so which is it?",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760536s"
+  },
+  {
+   "ts": "2026-12-09T20:45:20Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "After the April two thousand twenty four halving, bitcoin's new supply grows by less than one percent a year.",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760546s"
+  },
+  {
+   "ts": "2026-12-09T20:45:32Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That slow supply growth with no central issuer and global portability gives savers everything gold bugs claim to want. You can verify the rules yourself and move value across borders without begging a vault keeper.",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760558s"
+  },
+  {
+   "ts": "2026-12-09T20:45:50Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Portability does not cure panic, Rocky. Gold earned trust across generations of crises and sits in central bank reserves, while bitcoin often trades right alongside risky tech stocks when markets freeze.",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760576s"
+  },
+  {
+   "ts": "2026-12-09T20:46:07Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "You both assume investors even want digital gold. Nobody buys bitcoin hoping it sits there like a dull paperweight in a basement, and calling a wild ride gold feels like branding espresso as sleepy chamomile tea.",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760593s"
+  },
+  {
+   "ts": "2026-12-09T20:46:22Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "If scarce supply is only part of the story, here is what an outsider still cannot tell. Why does nobody know ahead of time whether a fresh market shock makes people treat bitcoin as shelter or as the quickest risky chip to sell?",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760608s"
+  },
+  {
+   "ts": "2026-12-09T20:46:35Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Nova put her finger on the real test. Rocky, what market behavior would make you drop the digital gold label, and Victor, what would prove to you that it actually fits?",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760621s"
+  },
+  {
+   "ts": "2026-12-09T20:46:48Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Miles got me thinking that plenty of buyers may still be chasing upside rather than quiet shelter, so I may have oversold how settled the label feels. If bitcoin keeps diving alongside tech shares during future equity panics, I will drop the gold comparison.",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760634s"
+  },
+  {
+   "ts": "2026-12-09T20:47:02Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I could be wrong if younger savers treat open ledger rules as more trustworthy than physical bars. If bitcoin ever holds flat or rallies right through a severe stock market selloff, I will admit digital gold is more than a slogan.",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760648s"
+  },
+  {
+   "ts": "2026-12-09T20:47:17Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "So your whole truce comes down to waiting for a stock crash so we can watch what breaks. That is a bleak way to settle a branding debate, though it beats arguing over shiny metal.",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760663s"
+  },
+  {
+   "ts": "2026-12-09T20:47:28Z",
+   "segment_id": "20261209T204500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "And that brings us back to the only test neither side controls. When the next broad stock market panic hits, does bitcoin finally decouple like shelter or sell off alongside tech shares?",
+   "source_ids": [
+    "producer:omarchy-1796849100-1796846903",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760674s"
   }
  ]
 }

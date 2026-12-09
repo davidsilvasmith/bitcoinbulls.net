@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-09T20:20:42Z.
+Last updated 2026-12-09T20:51:05Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-09 20:45Z — Bull vs Bear
+
+- [20:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760536s) **Max:** Calling bitcoin digital gold either nails its biggest strength or dresses up a volatile tech trade in vault language, so which is it? _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760546s) **Nova:** After the April two thousand twenty four halving, bitcoin's new supply grows by less than one percent a year. _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760558s) **Rocky:** That slow supply growth with no central issuer and global portability gives savers everything gold bugs claim to want. You can verify the rules yourself and move value across borders without begging a vault keeper. _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760576s) **Victor:** Portability does not cure panic, Rocky. Gold earned trust across generations of crises and sits in central bank reserves, while bitcoin often trades right alongside risky tech stocks when markets freeze. _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:46:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760593s) **Miles:** You both assume investors even want digital gold. Nobody buys bitcoin hoping it sits there like a dull paperweight in a basement, and calling a wild ride gold feels like branding espresso as sleepy chamomile tea. _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:46:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760608s) **Nova:** If scarce supply is only part of the story, here is what an outsider still cannot tell. Why does nobody know ahead of time whether a fresh market shock makes people treat bitcoin as shelter or as the quickest risky chip to sell? _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:46:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760621s) **Max:** Nova put her finger on the real test. Rocky, what market behavior would make you drop the digital gold label, and Victor, what would prove to you that it actually fits? _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:46:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760634s) **Rocky:** Miles got me thinking that plenty of buyers may still be chasing upside rather than quiet shelter, so I may have oversold how settled the label feels. If bitcoin keeps diving alongside tech shares during future equity panics, I will drop the gold comparison. _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:47:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760648s) **Victor:** I could be wrong if younger savers treat open ledger rules as more trustworthy than physical bars. If bitcoin ever holds flat or rallies right through a severe stock market selloff, I will admit digital gold is more than a slogan. _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:47:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760663s) **Miles:** So your whole truce comes down to waiting for a stock crash so we can watch what breaks. That is a bleak way to settle a branding debate, though it beats arguing over shiny metal. _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
+- [20:47:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=760674s) **Max:** And that brings us back to the only test neither side controls. When the next broad stock market panic hits, does bitcoin finally decouple like shelter or sell off alongside tech shares? _(sources: producer:omarchy-1796849100-1796846903, question.digital_gold.1, topic:113d2eaf3926)_
 
 ## 2026-12-09 20:12Z — Event Call
 
