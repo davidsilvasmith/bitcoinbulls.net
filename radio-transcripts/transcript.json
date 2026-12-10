@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T07:20:40Z",
+ "generated": "2026-12-10T08:50:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -70781,6 +70781,149 @@
     "topic:f2bc386c3396"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798420s"
+  },
+  {
+   "ts": "2026-12-10T08:45:09Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Are dollar stablecoins bringing fresh believers to bitcoin, or bringing bank style permission right back to crypto?",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803735s"
+  },
+  {
+   "ts": "2026-12-10T08:45:19Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "They bring dollars on chain and bring newcomers into the whole ecosystem, Max. Once someone sets up a wallet for digital dollars, buying bitcoin takes a quick tap instead of dealing with a slow bank wire.",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803745s"
+  },
+  {
+   "ts": "2026-12-10T08:45:33Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That quick tap pitch assumes newcomers ever want to leave stable dollars, Rocky. Dollar stablecoins are controlled, censorable money issued by private companies, which is the exact setup bitcoin was built to escape.",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803759s"
+  },
+  {
+   "ts": "2026-12-10T08:45:45Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The GENIUS Act, a United States federal law on payment stablecoins, was signed in July of two thousand twenty five.",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803771s"
+  },
+  {
+   "ts": "2026-12-10T08:46:00Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "You both debate as if ordinary savers wake up craving monetary philosophy. People mostly want digital dollars to split a dinner check without calling a branch manager, so treating a payment token as either bitcoin training wheels or an ideological trap gives it way too much credit.",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803786s"
+  },
+  {
+   "ts": "2026-12-10T08:46:17Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "If federal rules under that law make payment stablecoins feel as dependable as a bank app, why would an ordinary saver ever stomach bitcoin volatility? Nobody can read future wallet habits from the outside, so we genuinely do not know which side wins.",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803803s"
+  },
+  {
+   "ts": "2026-12-10T08:46:33Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Rocky, Nova just challenged the core of your onboarding pitch. If regulated digital dollars feel safe and effortless, what evidence would force you to admit they hold savers back from buying bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803819s"
+  },
+  {
+   "ts": "2026-12-10T08:46:46Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Pairing Victor's freeze risk point with Nova's question about federal rules actually changed my mind on that quick tap assumption, Max. If compliance makes digital dollars effortless, newcomers lose urgency to hold volatile bitcoin, and I would drop my bull case if self custody wallet use stalls.",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803832s"
+  },
+  {
+   "ts": "2026-12-10T08:47:03Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Victor, you argue regulated stablecoins keep users stuck inside controlled rails. What observable shift in user behavior would prove your skeptic view wrong?",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803849s"
+  },
+  {
+   "ts": "2026-12-10T08:47:19Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "If holders consistently trade regulated stablecoins for self custodied bitcoin whenever issuers freeze accounts, I would concede stablecoins served as a genuine entry point. I read the GENIUS Act as an effort to keep dollar rails central, though lawmakers' motives are opaque and I could be wrong.",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803865s"
+  },
+  {
+   "ts": "2026-12-10T08:47:38Z",
+   "segment_id": "20261210T084500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So the open test after the GENIUS Act comes down to user behavior under new federal rules: will stablecoin wallets feed genuine adoption of self custodied bitcoin, or satisfy demand for digital dollars without ever touching bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1796892300-1796890097",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803884s"
   }
  ]
 }
