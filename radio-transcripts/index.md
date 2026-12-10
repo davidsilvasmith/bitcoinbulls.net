@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-10T15:00:56Z.
+Last updated 2026-12-10T15:10:36Z.
 
 ## Sources and Credits
 
@@ -16,11 +16,26 @@ Last updated 2026-12-10T15:00:56Z.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
 
+## 2026-12-10 15:03Z — Event Call
+
+- [15:03:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826430s) **Max:** Alert from the desk. The price has dropped, down one point one percent in the last five minutes, from forty eight thousand one hundred eighteen dollars to forty seven thousand six hundred eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796914989, observed:price_move)_
+- [15:03:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826440s) **Victor:** Buys are forty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796914989, observed:price_move)_
+- [15:03:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826445s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796914989, observed:price_move)_
+
 ## 2026-12-10 15:00Z — Beyond the Price
 
 - [15:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826241s) **Nova:** Why would the network line up a steep drop in mining difficulty when monthly hash power barely slipped and rushing into the next block costs no more than waiting an hour? _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
 - [15:00:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826253s) **Max:** Bitcoin's mining hash rate is about nine hundred sixty one exahashes per second, down two point four percent over the past month. _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
 - [15:00:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826270s) **Nova:** The next difficulty adjustment is estimated at a decrease of about six point seven percent, with two hundred twenty one blocks to go. It is an estimate and will move. The fee for the next block is about one satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
+- [15:01:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826292s) **Max:** Nova, that puzzle shows slower block arrival inside this single retarget window, not just the smoother monthly trend. Random luck or brief machine curtailments can widen block spacing, while flat fees tell us nobody is fighting for immediate block space. _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
+- [15:01:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826306s) **Rocky:** For users, flat fees are a gift if you want to move coins cheaply. I suspect an easier difficulty target helps tight operators survive and invites sidelined rigs with cheap power back, though public charts never show private power contracts. _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
+- [15:01:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826323s) **Victor:** That easier reset only masks the squeeze while fees sit at rock bottom, Rocky. In my view, lean fee revenue keeps miners leaning heavily on the block subsidy, though I admit I cannot tell which operators are already hedged against slow revenue. _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
+- [15:01:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826339s) **Rocky:** You warned earlier that hash power clustered in permissive grids leaves blocks exposed to local politics, Victor. Yet if an easier reset lowers the bar for smaller rigs elsewhere, could that pressure actually spread mining out instead? _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
+- [15:02:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826358s) **Victor:** Small rigs do not automatically flee friendly grids if local energy stays cheaper there, Rocky. Until fees climb consistently or public pool data proves wider geographic spread, I am skeptical that one downward reset decentralizes anything. _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
+- [15:02:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826374s) **Miles:** You two are worrying about industrial power bills, while a normal holder just sees cheap transfers and slightly sluggish blocks. Does slower block timing actually hurt someone sending savings to cold storage, or just test their patience? _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
+- [15:02:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826390s) **Max:** For an everyday holder, Miles, slow blocks mostly mean waiting a few extra minutes for confirmation, not lost funds. The catch is that if traffic surges before the reset finishes, empty space can fill fast. _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
+- [15:02:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826403s) **Nova:** And we still have blocks remaining before the reset locks in, so weather shifts or machine restarts could swing that estimate either way. Nobody here knows where the final adjustment settles. _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
+- [15:03:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826417s) **Miles:** So miners get a harder math test waived for showing up late, holders get bargain transfers, and our only real risk is staring at a spinning confirmation icon a little longer. _(sources: producer:omarchy-1796914800-1796911700, network.difficulty, network.fees, network.hashrate, topic:4ee9399bd898)_
 
 ## 2026-12-10 14:15Z — Bitcoin Lounge
 

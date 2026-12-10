@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T15:00:56Z",
+ "generated": "2026-12-10T15:10:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -71796,6 +71796,177 @@
     "topic:4ee9399bd898"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826270s"
+  },
+  {
+   "ts": "2026-12-10T15:01:06Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Nova, that puzzle shows slower block arrival inside this single retarget window, not just the smoother monthly trend. Random luck or brief machine curtailments can widen block spacing, while flat fees tell us nobody is fighting for immediate block space.",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826292s"
+  },
+  {
+   "ts": "2026-12-10T15:01:20Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "For users, flat fees are a gift if you want to move coins cheaply. I suspect an easier difficulty target helps tight operators survive and invites sidelined rigs with cheap power back, though public charts never show private power contracts.",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826306s"
+  },
+  {
+   "ts": "2026-12-10T15:01:37Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That easier reset only masks the squeeze while fees sit at rock bottom, Rocky. In my view, lean fee revenue keeps miners leaning heavily on the block subsidy, though I admit I cannot tell which operators are already hedged against slow revenue.",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826323s"
+  },
+  {
+   "ts": "2026-12-10T15:01:53Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "You warned earlier that hash power clustered in permissive grids leaves blocks exposed to local politics, Victor. Yet if an easier reset lowers the bar for smaller rigs elsewhere, could that pressure actually spread mining out instead?",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826339s"
+  },
+  {
+   "ts": "2026-12-10T15:02:12Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Small rigs do not automatically flee friendly grids if local energy stays cheaper there, Rocky. Until fees climb consistently or public pool data proves wider geographic spread, I am skeptical that one downward reset decentralizes anything.",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826358s"
+  },
+  {
+   "ts": "2026-12-10T15:02:28Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "You two are worrying about industrial power bills, while a normal holder just sees cheap transfers and slightly sluggish blocks. Does slower block timing actually hurt someone sending savings to cold storage, or just test their patience?",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826374s"
+  },
+  {
+   "ts": "2026-12-10T15:02:44Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "For an everyday holder, Miles, slow blocks mostly mean waiting a few extra minutes for confirmation, not lost funds. The catch is that if traffic surges before the reset finishes, empty space can fill fast.",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826390s"
+  },
+  {
+   "ts": "2026-12-10T15:02:57Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "And we still have blocks remaining before the reset locks in, so weather shifts or machine restarts could swing that estimate either way. Nobody here knows where the final adjustment settles.",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826403s"
+  },
+  {
+   "ts": "2026-12-10T15:03:11Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So miners get a harder math test waived for showing up late, holders get bargain transfers, and our only real risk is staring at a spinning confirmation icon a little longer.",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826417s"
+  },
+  {
+   "ts": "2026-12-10T15:03:24Z",
+   "segment_id": "20261210T150311Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Alert from the desk. The price has dropped, down one point one percent in the last five minutes, from forty eight thousand one hundred eighteen dollars to forty seven thousand six hundred eight dollars.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796914989",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826430s"
+  },
+  {
+   "ts": "2026-12-10T15:03:34Z",
+   "segment_id": "20261210T150311Z-event_call",
+   "segment": "event_call",
+   "host": "victor",
+   "text": "Buys are forty two percent of recent swap volume.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796914989",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826440s"
+  },
+  {
+   "ts": "2026-12-10T15:03:39Z",
+   "segment_id": "20261210T150311Z-event_call",
+   "segment": "event_call",
+   "host": "max",
+   "text": "Back to the music, we'll update if it keeps moving.",
+   "source_ids": [
+    "feed:publicnode_onchain_base_cbbtc_btc@1796914989",
+    "observed:price_move"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826445s"
   }
  ]
 }
