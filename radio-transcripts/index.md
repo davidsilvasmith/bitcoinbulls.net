@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-10T04:21:03Z.
+Last updated 2026-12-10T05:10:46Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-10 05:00Z — Bitcoin Lounge
+
+- [05:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790245s) **Nova:** When a major government orders mining rigs unplugged overnight, how does a physical machine network keep ticking? _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:00:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790254s) **Victor:** In the middle of two thousand twenty one China cracked down on bitcoin mining and the network's hash rate fell sharply before recovering. _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790262s) **Nova:** Did that recovery settle the debate over whether state bans can break Bitcoin, Victor, or prove something narrower? _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790273s) **Victor:** Before that crackdown, I worried losing so much mining power overnight would snarl blocks for weeks. Watching the network keep clearing transactions while hash rate returned proved no capital holds an off switch for the ledger. _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:01:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790287s) **Nova:** If no capital holds an off switch, Victor, why do you still hesitate to call that outcome total decentralization? _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:01:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790299s) **Victor:** Survival is not immunity, Nova. Shipping machines to a handful of friendly jurisdictions still leaves hash power concentrated, only with different flags over the power plants and different regulators watching the meters. _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:01:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790312s) **Miles:** Turns out borderless digital money still needs concrete pads, transformers, and an energy minister in a good mood. You can route packets around a censor, Victor, but nobody has figured out how to smuggle a hydroelectric dam in luggage. _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:01:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790327s) **Nova:** So if rigs always chase cheap power and friendly permits, Victor, did the crackdown just swap domestic clustering for a fresh cluster abroad? _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:01:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790340s) **Victor:** It spread rigs across welcoming grids rather than ending clusters, though private miner locations stay unknown and I could be wrong about smaller operators. Seeing difficulty adjust smoothly changed my mind on protocol resilience, even if hardware stays exposed. _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:02:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790355s) **Miles:** And that leaves an awkward contrast, Nova. The software passed its stress test, while the hardware still has to ask local utilities for permission to plug in. _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
+- [05:02:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790368s) **Nova:** Which leaves the question sharper than ever: if hash power stays clustered in friendly jurisdictions, did that crackdown prove Bitcoin beats any hostile state, or only that miners always need somewhere else to plug in? _(sources: producer:omarchy-1796878800-1796875699, question.mining_china.1, topic:9b88a22f8835)_
 
 ## 2026-12-10 04:15Z — Beyond the Price
 

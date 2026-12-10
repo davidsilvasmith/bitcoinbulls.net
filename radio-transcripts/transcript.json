@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T04:21:03Z",
+ "generated": "2026-12-10T05:10:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -70353,6 +70353,149 @@
     "topic:7dbce5db6117"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787631s"
+  },
+  {
+   "ts": "2026-12-10T05:00:19Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "When a major government orders mining rigs unplugged overnight, how does a physical machine network keep ticking?",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790245s"
+  },
+  {
+   "ts": "2026-12-10T05:00:28Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the middle of two thousand twenty one China cracked down on bitcoin mining and the network's hash rate fell sharply before recovering.",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790254s"
+  },
+  {
+   "ts": "2026-12-10T05:00:36Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Did that recovery settle the debate over whether state bans can break Bitcoin, Victor, or prove something narrower?",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790262s"
+  },
+  {
+   "ts": "2026-12-10T05:00:47Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Before that crackdown, I worried losing so much mining power overnight would snarl blocks for weeks. Watching the network keep clearing transactions while hash rate returned proved no capital holds an off switch for the ledger.",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790273s"
+  },
+  {
+   "ts": "2026-12-10T05:01:01Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "If no capital holds an off switch, Victor, why do you still hesitate to call that outcome total decentralization?",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790287s"
+  },
+  {
+   "ts": "2026-12-10T05:01:13Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Survival is not immunity, Nova. Shipping machines to a handful of friendly jurisdictions still leaves hash power concentrated, only with different flags over the power plants and different regulators watching the meters.",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790299s"
+  },
+  {
+   "ts": "2026-12-10T05:01:26Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Turns out borderless digital money still needs concrete pads, transformers, and an energy minister in a good mood. You can route packets around a censor, Victor, but nobody has figured out how to smuggle a hydroelectric dam in luggage.",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790312s"
+  },
+  {
+   "ts": "2026-12-10T05:01:41Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So if rigs always chase cheap power and friendly permits, Victor, did the crackdown just swap domestic clustering for a fresh cluster abroad?",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790327s"
+  },
+  {
+   "ts": "2026-12-10T05:01:54Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "It spread rigs across welcoming grids rather than ending clusters, though private miner locations stay unknown and I could be wrong about smaller operators. Seeing difficulty adjust smoothly changed my mind on protocol resilience, even if hardware stays exposed.",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790340s"
+  },
+  {
+   "ts": "2026-12-10T05:02:09Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And that leaves an awkward contrast, Nova. The software passed its stress test, while the hardware still has to ask local utilities for permission to plug in.",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790355s"
+  },
+  {
+   "ts": "2026-12-10T05:02:22Z",
+   "segment_id": "20261210T050000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Which leaves the question sharper than ever: if hash power stays clustered in friendly jurisdictions, did that crackdown prove Bitcoin beats any hostile state, or only that miners always need somewhere else to plug in?",
+   "source_ids": [
+    "producer:omarchy-1796878800-1796875699",
+    "question.mining_china.1",
+    "topic:9b88a22f8835"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=790368s"
   }
  ]
 }
