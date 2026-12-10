@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T00:40:46Z",
+ "generated": "2026-12-10T01:20:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -69840,6 +69840,168 @@
     "topic:7a1b177d7038"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774154s"
+  },
+  {
+   "ts": "2026-12-10T01:15:13Z",
+   "segment_id": "20261210T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Victor saw uncleared supply and Miles saw a dead heat, while Rocky already backed off his bounce call. Did sellers inside this wrapped pool finally break the stalemate?",
+   "source_ids": [
+    "producer:omarchy-1796865300-1796864895",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:66c130addc7d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=776739s"
+  },
+  {
+   "ts": "2026-12-10T01:15:25Z",
+   "segment_id": "20261210T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty nine thousand seven hundred thirty six dollars.",
+   "source_ids": [
+    "producer:omarchy-1796865300-1796864895",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:66c130addc7d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=776751s"
+  },
+  {
+   "ts": "2026-12-10T01:15:40Z",
+   "segment_id": "20261210T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Three hours ago this on chain market was at about fifty thousand one hundred thirty seven dollars, so it is down zero point eight percent since then. Buys are forty two percent and sells are fifty eight percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796865300-1796864895",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:66c130addc7d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=776766s"
+  },
+  {
+   "ts": "2026-12-10T01:15:55Z",
+   "segment_id": "20261210T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Miles, that swap split and slide tilt toward my uncleared supply read, not a dead heat. Sellers leaned on the pool and pushed it down. Still, I could be wrong if outside spot buyers are quietly absorbing coins.",
+   "source_ids": [
+    "producer:omarchy-1796865300-1796864895",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:66c130addc7d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=776781s"
+  },
+  {
+   "ts": "2026-12-10T01:16:10Z",
+   "segment_id": "20261210T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "The displayed window runs from forty nine thousand six hundred fifty one dollars to fifty thousand two hundred eighty four dollars. Across the displayed window the rate is down zero point eight nine percent.",
+   "source_ids": [
+    "producer:omarchy-1796865300-1796864895",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:66c130addc7d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=776796s"
+  },
+  {
+   "ts": "2026-12-10T01:16:23Z",
+   "segment_id": "20261210T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Victor reads this slide as pure supply, yet buyers have not folded near the bottom of that window. Seeing sellers press this close to the low weakens my earlier floor defense view too. Still, holding above that floor keeps hope alive, though major spot books stay unknown.",
+   "source_ids": [
+    "producer:omarchy-1796865300-1796864895",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:66c130addc7d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=776809s"
+  },
+  {
+   "ts": "2026-12-10T01:16:39Z",
+   "segment_id": "20261210T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Rocky points to support near the low and Victor sees uncleared supply, yet what is actually known from this wrapped pool? We see local swap flow and that move, while global spot depth and who is trading here remain completely unknown.",
+   "source_ids": [
+    "producer:omarchy-1796865300-1796864895",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:66c130addc7d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=776825s"
+  },
+  {
+   "ts": "2026-12-10T01:16:55Z",
+   "segment_id": "20261210T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "If we do not know who is trading, my even split call is clearly wrong after sellers took the heavier side of swaps here. Still, drawing a global Bitcoin verdict from this wrapped pool is like forecasting ocean tides by staring into a puddle.",
+   "source_ids": [
+    "producer:omarchy-1796865300-1796864895",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:66c130addc7d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=776841s"
+  },
+  {
+   "ts": "2026-12-10T01:17:10Z",
+   "segment_id": "20261210T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Even a small puddle shows which way water is spilling, Miles. What changes the picture is whether this pool breaks under that window floor or reclaims the top of that window with stronger buy volume. Until major spot books confirm either move, we are watching a local clue.",
+   "source_ids": [
+    "producer:omarchy-1796865300-1796864895",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:66c130addc7d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=776856s"
   }
  ]
 }
