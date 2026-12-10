@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T05:20:27Z",
+ "generated": "2026-12-10T07:20:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -70676,6 +70676,111 @@
     "topic:41c780fec98b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=791276s"
+  },
+  {
+   "ts": "2026-12-10T07:15:12Z",
+   "segment_id": "20261210T071500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky, you called buyers stepping in after conceding your earlier floor failed, while Victor saw both sides merely pausing. Where does the scoreboard leave you both?",
+   "source_ids": [
+    "producer:omarchy-1796886900-1796886503",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:f2bc386c3396"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798338s"
+  },
+  {
+   "ts": "2026-12-10T07:15:23Z",
+   "segment_id": "20261210T071500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty eight thousand eight hundred thirty five dollars.",
+   "source_ids": [
+    "producer:omarchy-1796886900-1796886503",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:f2bc386c3396"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798349s"
+  },
+  {
+   "ts": "2026-12-10T07:15:37Z",
+   "segment_id": "20261210T071500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Across the displayed window the rate is up zero point one three percent. I have to own that earlier miss, Max. Assuming sellers were finished and calling buyers back in gave us barely a pulse, so I learned not to treat a pause in selling as upside conviction.",
+   "source_ids": [
+    "producer:omarchy-1796886900-1796886503",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:f2bc386c3396"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798363s"
+  },
+  {
+   "ts": "2026-12-10T07:15:52Z",
+   "segment_id": "20261210T071500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A flat wiggle backs my pause view over cleared supply, Rocky, yet I am not taking a victory lap. Without seeing major spot order books, unseen buyers could still be absorbing coins and prove me wrong.",
+   "source_ids": [
+    "producer:omarchy-1796886900-1796886503",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:f2bc386c3396"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798378s"
+  },
+  {
+   "ts": "2026-12-10T07:16:07Z",
+   "segment_id": "20261210T071500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "You two are grading a photo finish where nobody even crossed the starting line. Calling a tiny fractional uptick inside one wrapped pool a verdict misses that we still do not know who owns either side of the trade.",
+   "source_ids": [
+    "producer:omarchy-1796886900-1796886503",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:f2bc386c3396"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798393s"
+  },
+  {
+   "ts": "2026-12-10T07:16:21Z",
+   "segment_id": "20261210T071500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Even if Miles doubts one pool can judge the wider market, global spot exchange depth and who trades here still remain unknown. What signal across wider spot books would actually settle whether supply cleared?",
+   "source_ids": [
+    "producer:omarchy-1796886900-1796886503",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:f2bc386c3396"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798407s"
+  },
+  {
+   "ts": "2026-12-10T07:16:34Z",
+   "segment_id": "20261210T071500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Watch whether sustained volume on major spot exchanges breaks above or below this flat stretch. Until wider books speak up, Victor's pause call holds the edge while Rocky owes the desk patience.",
+   "source_ids": [
+    "producer:omarchy-1796886900-1796886503",
+    "market.change",
+    "market.identity",
+    "market.price",
+    "topic:f2bc386c3396"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798420s"
   }
  ]
 }

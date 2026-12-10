@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-10T05:20:27Z.
+Last updated 2026-12-10T07:20:40Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-10 07:15Z — Bitcoin Lounge
+
+- [07:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798338s) **Max:** Rocky, you called buyers stepping in after conceding your earlier floor failed, while Victor saw both sides merely pausing. Where does the scoreboard leave you both? _(sources: producer:omarchy-1796886900-1796886503, market.change, market.identity, market.price, topic:f2bc386c3396)_
+- [07:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798349s) **Nova:** The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty eight thousand eight hundred thirty five dollars. _(sources: producer:omarchy-1796886900-1796886503, market.change, market.identity, market.price, topic:f2bc386c3396)_
+- [07:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798363s) **Rocky:** Across the displayed window the rate is up zero point one three percent. I have to own that earlier miss, Max. Assuming sellers were finished and calling buyers back in gave us barely a pulse, so I learned not to treat a pause in selling as upside conviction. _(sources: producer:omarchy-1796886900-1796886503, market.change, market.identity, market.price, topic:f2bc386c3396)_
+- [07:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798378s) **Victor:** A flat wiggle backs my pause view over cleared supply, Rocky, yet I am not taking a victory lap. Without seeing major spot order books, unseen buyers could still be absorbing coins and prove me wrong. _(sources: producer:omarchy-1796886900-1796886503, market.change, market.identity, market.price, topic:f2bc386c3396)_
+- [07:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798393s) **Miles:** You two are grading a photo finish where nobody even crossed the starting line. Calling a tiny fractional uptick inside one wrapped pool a verdict misses that we still do not know who owns either side of the trade. _(sources: producer:omarchy-1796886900-1796886503, market.change, market.identity, market.price, topic:f2bc386c3396)_
+- [07:16:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798407s) **Nova:** Even if Miles doubts one pool can judge the wider market, global spot exchange depth and who trades here still remain unknown. What signal across wider spot books would actually settle whether supply cleared? _(sources: producer:omarchy-1796886900-1796886503, market.change, market.identity, market.price, topic:f2bc386c3396)_
+- [07:16:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=798420s) **Max:** Watch whether sustained volume on major spot exchanges breaks above or below this flat stretch. Until wider books speak up, Victor's pause call holds the edge while Rocky owes the desk patience. _(sources: producer:omarchy-1796886900-1796886503, market.change, market.identity, market.price, topic:f2bc386c3396)_
 
 ## 2026-12-10 05:15Z — Market Pulse
 
