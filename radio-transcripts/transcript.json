@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T00:20:22Z",
+ "generated": "2026-12-10T00:30:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -69714,6 +69714,20 @@
     "topic:0ff9757d9089"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773239s"
+  },
+  {
+   "ts": "2026-12-10T00:30:19Z",
+   "segment_id": "20261210T003000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Rocky, if a small nation wants to skip slow correspondent banks with neutral money, why did that pitch collide so hard with buying morning groceries? El Salvador made bitcoin legal tender in September of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1796862600-1796861299",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774045s"
   }
  ]
 }
