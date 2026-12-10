@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T23:20:55Z",
+ "generated": "2026-12-10T23:51:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -73058,6 +73058,168 @@
     "topic:5e4249965edc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=856052s"
+  },
+  {
+   "ts": "2026-12-10T23:45:10Z",
+   "segment_id": "20261210T234500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Sellers took the heavier share of swaps in this window, yet the wrapped market has not collapsed through its floor. Are buyers quietly absorbing the pressure, or is another leg down lining up?",
+   "source_ids": [
+    "producer:omarchy-1796946300-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:9cbccfbd0bef"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857736s"
+  },
+  {
+   "ts": "2026-12-10T23:45:23Z",
+   "segment_id": "20261210T234500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty six thousand nine hundred ninety seven dollars.",
+   "source_ids": [
+    "producer:omarchy-1796946300-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:9cbccfbd0bef"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857749s"
+  },
+  {
+   "ts": "2026-12-10T23:45:37Z",
+   "segment_id": "20261210T234500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "The displayed window runs from forty six thousand six hundred forty two dollars to forty seven thousand four hundred thirty three dollars. Across the displayed window the rate is down zero point eight one percent.",
+   "source_ids": [
+    "producer:omarchy-1796946300-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:9cbccfbd0bef"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857763s"
+  },
+  {
+   "ts": "2026-12-10T23:45:50Z",
+   "segment_id": "20261210T234500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Three hours ago this on chain market was at about forty seven thousand five hundred ninety dollars, so it is down one point two percent since then. Buys are forty three percent and sells are fifty seven percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796946300-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:9cbccfbd0bef"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857776s"
+  },
+  {
+   "ts": "2026-12-10T23:46:06Z",
+   "segment_id": "20261210T234500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Sitting off the floor does not rescue the tape when sells dominate swaps and the rate trails where it stood earlier. Overhead supply still weighs on bounces, though I admit I cannot see whether major spot venues are soaking up coins quietly.",
+   "source_ids": [
+    "producer:omarchy-1796946300-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:9cbccfbd0bef"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857792s"
+  },
+  {
+   "ts": "2026-12-10T23:46:21Z",
+   "segment_id": "20261210T234500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Watch the middle of that range, Victor: heavy sell swaps failed to pin the rate at its window low. Routine portfolio rebalancing is one possible reason for that sell lean, though after my earlier floor miss I admit buyers still have to prove it.",
+   "source_ids": [
+    "producer:omarchy-1796946300-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:9cbccfbd0bef"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857807s"
+  },
+  {
+   "ts": "2026-12-10T23:46:35Z",
+   "segment_id": "20261210T234500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "We see the price drift and the swap ratio on one chain, yet we do not know who placed those trades or how deep the pool sits. Beyond this single wrapped venue, what do we actually know about broader Bitcoin demand?",
+   "source_ids": [
+    "producer:omarchy-1796946300-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:9cbccfbd0bef"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857821s"
+  },
+  {
+   "ts": "2026-12-10T23:46:49Z",
+   "segment_id": "20261210T234500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Practically nothing, Nova, which never stops the desk from narrating every tick with grand certainty. Treating one wrapped pool as the whole Bitcoin market is like judging a storm from one puddle on your driveway.",
+   "source_ids": [
+    "producer:omarchy-1796946300-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:9cbccfbd0bef"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857835s"
+  },
+  {
+   "ts": "2026-12-10T23:47:03Z",
+   "segment_id": "20261210T234500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Miles keeps the scope honest, and the path forward is clear. To change the picture, buyers need to reclaim the window ceiling with spot confirmation, or a break under the window floor settles it for sellers.",
+   "source_ids": [
+    "producer:omarchy-1796946300-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:9cbccfbd0bef"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857849s"
   }
  ]
 }
