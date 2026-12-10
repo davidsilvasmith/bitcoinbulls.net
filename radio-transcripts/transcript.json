@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T20:51:01Z",
+ "generated": "2026-12-10T21:30:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -72734,6 +72734,24 @@
     "topic:0958773fbe63"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847149s"
+  },
+  {
+   "ts": "2026-12-10T21:30:14Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "The pool just slid back toward the bottom of its window after Rocky thought resting bids had stalled the drop. Are sellers taking over, or is this just noise inside one narrow slice?",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849640s"
   }
  ]
 }
