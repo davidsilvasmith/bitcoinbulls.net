@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-09T23:50:41Z",
+ "generated": "2026-12-10T00:20:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -69570,6 +69570,150 @@
     "topic:79a443e05ba2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=771463s"
+  },
+  {
+   "ts": "2026-12-10T00:15:09Z",
+   "segment_id": "20261210T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky called a floor defense and Victor saw uncleared supply, while Miles called it a dead heat. After another flat stretch, whose call actually held up?",
+   "source_ids": [
+    "producer:omarchy-1796861700-1796861299",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0ff9757d9089"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773135s"
+  },
+  {
+   "ts": "2026-12-10T00:15:24Z",
+   "segment_id": "20261210T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about fifty thousand two hundred one dollars. Across the displayed window the rate is down zero point one six percent.",
+   "source_ids": [
+    "producer:omarchy-1796861700-1796861299",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0ff9757d9089"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773150s"
+  },
+  {
+   "ts": "2026-12-10T00:15:42Z",
+   "segment_id": "20261210T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Three hours ago this on chain market was at about fifty thousand one hundred forty one dollars, so it is up zero point one percent since then.",
+   "source_ids": [
+    "producer:omarchy-1796861700-1796861299",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0ff9757d9089"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773168s"
+  },
+  {
+   "ts": "2026-12-10T00:15:50Z",
+   "segment_id": "20261210T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I was wrong to lean on that earlier bounce as a sign of real momentum. The window slipped slightly red and that mild climb nearly vanished, so my constructive read stalled out.",
+   "source_ids": [
+    "producer:omarchy-1796861700-1796861299",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0ff9757d9089"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773176s"
+  },
+  {
+   "ts": "2026-12-10T00:16:01Z",
+   "segment_id": "20261210T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "That stall fits my call that this wrapped pool still has not cleared overhead supply, Rocky. Still, I could be wrong if outside spot buyers are quietly absorbing coins away from this feed.",
+   "source_ids": [
+    "producer:omarchy-1796861700-1796861299",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0ff9757d9089"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773187s"
+  },
+  {
+   "ts": "2026-12-10T00:16:15Z",
+   "segment_id": "20261210T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "I claimed neither bull nor bear is winning inside a small wrapped pool, and the tape responded with a fierce move smaller than a rounding error. Calling either side victorious here is like awarding a marathon trophy after someone ties their shoes.",
+   "source_ids": [
+    "producer:omarchy-1796861700-1796861299",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0ff9757d9089"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773201s"
+  },
+  {
+   "ts": "2026-12-10T00:16:30Z",
+   "segment_id": "20261210T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miles, if this pool barely budged, what do we actually know beyond it? We still have no view into major spot exchange books, so could one real bid elsewhere flip both of your reads?",
+   "source_ids": [
+    "producer:omarchy-1796861700-1796861299",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0ff9757d9089"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773216s"
+  },
+  {
+   "ts": "2026-12-10T00:16:42Z",
+   "segment_id": "20261210T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "It could, Nova, and here is what changed my mind: tiny moves inside a wrapped pool do not settle a debate that depends on wider spot demand. I learned not to grade a breakout on local noise.",
+   "source_ids": [
+    "producer:omarchy-1796861700-1796861299",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0ff9757d9089"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773228s"
+  },
+  {
+   "ts": "2026-12-10T00:16:53Z",
+   "segment_id": "20261210T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "So Miles owns the stalemate call, Victor holds the edge on stalled supply, and Rocky owned his overreach. Until sustained volume on major spot exchanges breaks this range, we are watching noise and waiting for real proof.",
+   "source_ids": [
+    "producer:omarchy-1796861700-1796861299",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0ff9757d9089"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773239s"
   }
  ]
 }

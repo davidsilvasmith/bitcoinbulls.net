@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-09T23:50:41Z.
+Last updated 2026-12-10T00:20:22Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-10 00:15Z — Bitcoin Lounge
+
+- [00:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773135s) **Max:** Rocky called a floor defense and Victor saw uncleared supply, while Miles called it a dead heat. After another flat stretch, whose call actually held up? _(sources: producer:omarchy-1796861700-1796861299, market.change, market.drift3h, market.identity, market.price, topic:0ff9757d9089)_
+- [00:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773150s) **Nova:** The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about fifty thousand two hundred one dollars. Across the displayed window the rate is down zero point one six percent. _(sources: producer:omarchy-1796861700-1796861299, market.change, market.drift3h, market.identity, market.price, topic:0ff9757d9089)_
+- [00:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773168s) **Max:** Three hours ago this on chain market was at about fifty thousand one hundred forty one dollars, so it is up zero point one percent since then. _(sources: producer:omarchy-1796861700-1796861299, market.change, market.drift3h, market.identity, market.price, topic:0ff9757d9089)_
+- [00:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773176s) **Rocky:** I was wrong to lean on that earlier bounce as a sign of real momentum. The window slipped slightly red and that mild climb nearly vanished, so my constructive read stalled out. _(sources: producer:omarchy-1796861700-1796861299, market.change, market.drift3h, market.identity, market.price, topic:0ff9757d9089)_
+- [00:16:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773187s) **Victor:** That stall fits my call that this wrapped pool still has not cleared overhead supply, Rocky. Still, I could be wrong if outside spot buyers are quietly absorbing coins away from this feed. _(sources: producer:omarchy-1796861700-1796861299, market.change, market.drift3h, market.identity, market.price, topic:0ff9757d9089)_
+- [00:16:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773201s) **Miles:** I claimed neither bull nor bear is winning inside a small wrapped pool, and the tape responded with a fierce move smaller than a rounding error. Calling either side victorious here is like awarding a marathon trophy after someone ties their shoes. _(sources: producer:omarchy-1796861700-1796861299, market.change, market.drift3h, market.identity, market.price, topic:0ff9757d9089)_
+- [00:16:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773216s) **Nova:** Miles, if this pool barely budged, what do we actually know beyond it? We still have no view into major spot exchange books, so could one real bid elsewhere flip both of your reads? _(sources: producer:omarchy-1796861700-1796861299, market.change, market.drift3h, market.identity, market.price, topic:0ff9757d9089)_
+- [00:16:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773228s) **Rocky:** It could, Nova, and here is what changed my mind: tiny moves inside a wrapped pool do not settle a debate that depends on wider spot demand. I learned not to grade a breakout on local noise. _(sources: producer:omarchy-1796861700-1796861299, market.change, market.drift3h, market.identity, market.price, topic:0ff9757d9089)_
+- [00:16:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=773239s) **Max:** So Miles owns the stalemate call, Victor holds the edge on stalled supply, and Rocky owned his overreach. Until sustained volume on major spot exchanges breaks this range, we are watching noise and waiting for real proof. _(sources: producer:omarchy-1796861700-1796861299, market.change, market.drift3h, market.identity, market.price, topic:0ff9757d9089)_
 
 ## 2026-12-09 23:45Z — Beyond the Price
 
