@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T13:40:49Z",
+ "generated": "2026-12-10T13:50:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -71467,6 +71467,146 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=820925s"
+  },
+  {
+   "ts": "2026-12-10T13:45:11Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If someone pays the fee to etch a cartoon onto Bitcoin forever, is that network freedom or vandalism on everyone's hard drive?",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821737s"
+  },
+  {
+   "ts": "2026-12-10T13:45:24Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Calling paid block space vandalism misses the point, Max. A valid transaction that pays the miner fee helps fund security, and nobody gets to veto what data someone buys space for.",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821750s"
+  },
+  {
+   "ts": "2026-12-10T13:45:40Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "You skip the ledger math, Rocky. A miner collects that fee once, while every full node operator stores that image on disk, and non-payment data can crowd out ordinary transfers.",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821766s"
+  },
+  {
+   "ts": "2026-12-10T13:46:07Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "The Taproot upgrade activated in November of two thousand twenty one. Ordinals inscriptions, which embed arbitrary data in bitcoin transactions, launched in January of two thousand twenty three. If Taproot enabled the mechanics for pictures and tokens, how could developers block them without deciding which payments count as worthy? Nobody even knows how many node runners would run a filter.",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821793s"
+  },
+  {
+   "ts": "2026-12-10T13:46:31Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "You both treat Bitcoin as either a sacred payment church or an open art wall. Plenty of buyers paying to etch cartoon rocks probably think they bought prestige when most wallets do not even render them.",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821817s"
+  },
+  {
+   "ts": "2026-12-10T13:46:44Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Nova raises the gatekeeper problem and Miles questions the whole craze. Rocky, what breaks your open-market case, and Victor, what proves your crowding-out fear wrong?",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821830s"
+  },
+  {
+   "ts": "2026-12-10T13:46:56Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Victor's point about upfront fees versus ongoing storage forced me to rethink my blanket defense. If pruning nodes cannot shed that data and node counts shrink, my fee optimism fails.",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821842s"
+  },
+  {
+   "ts": "2026-12-10T13:47:11Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I still doubt token hype is durable miner revenue, though I admit nobody knows future storage costs or how fast pruning improves. I would concede if fee demand stays healthy while payment users barely notice congestion.",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821857s"
+  },
+  {
+   "ts": "2026-12-10T13:47:26Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "So our anti-spam purist waits for painless congestion, while our free-market bull worries about free riders on disk space. Maybe the real test is whether anyone remembers these tokens after a fee spike.",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821872s"
+  },
+  {
+   "ts": "2026-12-10T13:47:39Z",
+   "segment_id": "20261210T134500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Then the debate turns on node survival and fee pressure rather than taste. When the next wave of payment demand hits, will non-payment data get priced out naturally, or will protocol filters come back onto the table?",
+   "source_ids": [
+    "producer:omarchy-1796910300-1796908091",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=821885s"
   }
  ]
 }
