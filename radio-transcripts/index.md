@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-10T17:20:25Z.
+Last updated 2026-12-10T17:50:57Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-10 17:45Z — Bitcoin Lounge
+
+- [17:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836139s) **Nova:** Miles, why did a typo from a panicked forum post become the closest thing Bitcoin has to a creed? _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836153s) **Miles:** Investors love pretending a stumble was actually a yoga pose, Nova. Nobody admits they typed badly during a crash when they can claim they invented a timeless discipline. _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836165s) **Nova:** In December of two thousand thirteen a forum user posted a message titled I am hodling, a misspelling of holding, in a thread about a price crash. _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836178s) **Miles:** Notice the setting, Nova: a thread about a crash, not a victory lap. Holding sounds like pure genius when you look back at a survivor, yet nobody frames the posters who rode failed bets straight into the dirt. _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836192s) **Nova:** You call it survivor worship, yet plenty of people watched brutal drops and kept holding. Surely a joke does not survive crashes just on clever branding? _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836203s) **Miles:** The slogan sticks as emotional cover. Calling stubbornness a philosophy lets someone feel disciplined for simply refusing to look at the sell button. _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:46:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836214s) **Rocky:** Doing nothing is harder than it sounds, Miles. Sitting through ugly drawdowns without flinching is the whole game, and plenty of clever traders talk themselves into selling right at the bottom. _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:46:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836226s) **Miles:** You caught where my mockery falls short, Rocky. Watching active traders panic sell into crashes changed my mind about pure inactivity, even if I still distrust the slogan. _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:46:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836239s) **Nova:** That is a real shift, Miles. If sitting still beats panic trading, then where does your complaint about survivor bias still bite? _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:47:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836252s) **Miles:** It bites when the slogan stops people from checking whether their original reason to hold still makes sense. I honestly do not know how anyone separates patient conviction from plain denial before the outcome arrives. _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:47:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836265s) **Rocky:** Nobody knows that in advance, Miles, and that uncertainty is why simple rules exist. If you wait for comfort before holding through a crash, you always sell too late. _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:47:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836277s) **Nova:** Rocky admits nobody knows beforehand whether patience is wisdom or denial. Miles, if you cannot tell them apart in the middle of a crash, why mock the rule? _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:47:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836289s) **Miles:** Mocking a typo keeps people honest about what the rule actually is, Nova. Holding is not magic protection; it is just a bet that your thesis outlives your panic. _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
+- [17:47:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836301s) **Nova:** So a misspelled plea survived as advice that rewards patience when the thesis holds, and punishes anyone who mistakes stubbornness for proof. Is that wisdom, or just the story winners tell? _(sources: producer:omarchy-1796924700-1796922486, question.hodl_origin.1, topic:1868d9fc065f)_
 
 ## 2026-12-10 17:15Z — Market Pulse
 

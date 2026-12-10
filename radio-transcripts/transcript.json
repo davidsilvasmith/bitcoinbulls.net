@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T17:20:25Z",
+ "generated": "2026-12-10T17:50:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -72147,6 +72147,188 @@
     "topic:fac7fa08140c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=834489s"
+  },
+  {
+   "ts": "2026-12-10T17:45:13Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miles, why did a typo from a panicked forum post become the closest thing Bitcoin has to a creed?",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836139s"
+  },
+  {
+   "ts": "2026-12-10T17:45:27Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Investors love pretending a stumble was actually a yoga pose, Nova. Nobody admits they typed badly during a crash when they can claim they invented a timeless discipline.",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836153s"
+  },
+  {
+   "ts": "2026-12-10T17:45:39Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In December of two thousand thirteen a forum user posted a message titled I am hodling, a misspelling of holding, in a thread about a price crash.",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836165s"
+  },
+  {
+   "ts": "2026-12-10T17:45:52Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Notice the setting, Nova: a thread about a crash, not a victory lap. Holding sounds like pure genius when you look back at a survivor, yet nobody frames the posters who rode failed bets straight into the dirt.",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836178s"
+  },
+  {
+   "ts": "2026-12-10T17:46:06Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "You call it survivor worship, yet plenty of people watched brutal drops and kept holding. Surely a joke does not survive crashes just on clever branding?",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836192s"
+  },
+  {
+   "ts": "2026-12-10T17:46:17Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The slogan sticks as emotional cover. Calling stubbornness a philosophy lets someone feel disciplined for simply refusing to look at the sell button.",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836203s"
+  },
+  {
+   "ts": "2026-12-10T17:46:28Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Doing nothing is harder than it sounds, Miles. Sitting through ugly drawdowns without flinching is the whole game, and plenty of clever traders talk themselves into selling right at the bottom.",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836214s"
+  },
+  {
+   "ts": "2026-12-10T17:46:40Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "You caught where my mockery falls short, Rocky. Watching active traders panic sell into crashes changed my mind about pure inactivity, even if I still distrust the slogan.",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836226s"
+  },
+  {
+   "ts": "2026-12-10T17:46:53Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That is a real shift, Miles. If sitting still beats panic trading, then where does your complaint about survivor bias still bite?",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836239s"
+  },
+  {
+   "ts": "2026-12-10T17:47:06Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It bites when the slogan stops people from checking whether their original reason to hold still makes sense. I honestly do not know how anyone separates patient conviction from plain denial before the outcome arrives.",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836252s"
+  },
+  {
+   "ts": "2026-12-10T17:47:19Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Nobody knows that in advance, Miles, and that uncertainty is why simple rules exist. If you wait for comfort before holding through a crash, you always sell too late.",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836265s"
+  },
+  {
+   "ts": "2026-12-10T17:47:31Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Rocky admits nobody knows beforehand whether patience is wisdom or denial. Miles, if you cannot tell them apart in the middle of a crash, why mock the rule?",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836277s"
+  },
+  {
+   "ts": "2026-12-10T17:47:43Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Mocking a typo keeps people honest about what the rule actually is, Nova. Holding is not magic protection; it is just a bet that your thesis outlives your panic.",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836289s"
+  },
+  {
+   "ts": "2026-12-10T17:47:55Z",
+   "segment_id": "20261210T174500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So a misspelled plea survived as advice that rewards patience when the thesis holds, and punishes anyone who mistakes stubbornness for proof. Is that wisdom, or just the story winners tell?",
+   "source_ids": [
+    "producer:omarchy-1796924700-1796922486",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836301s"
   }
  ]
 }
