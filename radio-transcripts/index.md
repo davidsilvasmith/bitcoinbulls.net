@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-10T21:40:40Z.
+Last updated 2026-12-10T23:20:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-10 23:15Z — Bitcoin Lounge
+
+- [23:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855936s) **Max:** Rocky, earlier you argued that resting bids near the floor were absorbing sellers. With this wrapped pool slipping lower again, did the tape just grade that call? _(sources: producer:omarchy-1796944500-1796944083, market.change, market.drift3h, market.identity, market.price, topic:5e4249965edc)_
+- [23:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855954s) **Nova:** The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty six thousand nine hundred ninety seven dollars. Across the displayed window the rate is down zero point eight one percent. _(sources: producer:omarchy-1796944500-1796944083, market.change, market.drift3h, market.identity, market.price, topic:5e4249965edc)_
+- [23:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855973s) **Victor:** Three hours ago this on chain market was at about forty seven thousand five hundred ninety dollars, so it is down one point two percent since then. _(sources: producer:omarchy-1796944500-1796944083, market.change, market.drift3h, market.identity, market.price, topic:5e4249965edc)_
+- [23:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855983s) **Rocky:** I missed that call, Max. I thought floor bids were holding, and instead sellers pushed right through that pocket. What I learned is not to mistake one brief pause for a bottom when major spot order books remain unseen. _(sources: producer:omarchy-1796944500-1796944083, market.change, market.drift3h, market.identity, market.price, topic:5e4249965edc)_
+- [23:16:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855998s) **Victor:** You caught the trap, Rocky: a brief pause never cleared overhead supply. My steady pressure call held up so far, though I could be wrong if supply is nearly spent and unseen spot buyers are soaking it up. _(sources: producer:omarchy-1796944500-1796944083, market.change, market.drift3h, market.identity, market.price, topic:5e4249965edc)_
+- [23:16:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=856013s) **Miles:** Notice how fast patient conviction gets tested when the pool drifts lower. Earlier Rocky wondered how anyone tells patience apart from denial before the outcome lands, and the market just sent a polite invoice. _(sources: producer:omarchy-1796944500-1796944083, market.change, market.drift3h, market.identity, market.price, topic:5e4249965edc)_
+- [23:16:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=856027s) **Nova:** Miles jokes about the invoice, yet we still only watch one wrapped pool on a single chain. How can anyone claim a true verdict on global demand when major spot exchanges are completely dark to this feed? _(sources: producer:omarchy-1796944500-1796944083, market.change, market.drift3h, market.identity, market.price, topic:5e4249965edc)_
+- [23:16:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=856040s) **Rocky:** That blind spot cuts both ways, Nova. I do not know whether large spot books are holding steady or sliding too, and I will stay skeptical of any rebound until this wrapped pool reclaims that earlier level. _(sources: producer:omarchy-1796944500-1796944083, market.change, market.drift3h, market.identity, market.price, topic:5e4249965edc)_
+- [23:17:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=856052s) **Max:** So the scorecard is plain: Victor read the persistent pressure while Rocky owned another premature floor call. Next we watch whether this wrapped market stabilizes here or slides further before major spot confirmation shows up. _(sources: producer:omarchy-1796944500-1796944083, market.change, market.drift3h, market.identity, market.price, topic:5e4249965edc)_
 
 ## 2026-12-10 21:30Z — Market Pulse
 

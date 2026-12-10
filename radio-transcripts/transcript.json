@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T21:40:40Z",
+ "generated": "2026-12-10T23:20:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -72914,6 +72914,150 @@
     "topic:db5e7889847c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849775s"
+  },
+  {
+   "ts": "2026-12-10T23:15:10Z",
+   "segment_id": "20261210T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky, earlier you argued that resting bids near the floor were absorbing sellers. With this wrapped pool slipping lower again, did the tape just grade that call?",
+   "source_ids": [
+    "producer:omarchy-1796944500-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:5e4249965edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855936s"
+  },
+  {
+   "ts": "2026-12-10T23:15:28Z",
+   "segment_id": "20261210T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty six thousand nine hundred ninety seven dollars. Across the displayed window the rate is down zero point eight one percent.",
+   "source_ids": [
+    "producer:omarchy-1796944500-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:5e4249965edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855954s"
+  },
+  {
+   "ts": "2026-12-10T23:15:47Z",
+   "segment_id": "20261210T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Three hours ago this on chain market was at about forty seven thousand five hundred ninety dollars, so it is down one point two percent since then.",
+   "source_ids": [
+    "producer:omarchy-1796944500-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:5e4249965edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855973s"
+  },
+  {
+   "ts": "2026-12-10T23:15:57Z",
+   "segment_id": "20261210T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I missed that call, Max. I thought floor bids were holding, and instead sellers pushed right through that pocket. What I learned is not to mistake one brief pause for a bottom when major spot order books remain unseen.",
+   "source_ids": [
+    "producer:omarchy-1796944500-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:5e4249965edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855983s"
+  },
+  {
+   "ts": "2026-12-10T23:16:12Z",
+   "segment_id": "20261210T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "You caught the trap, Rocky: a brief pause never cleared overhead supply. My steady pressure call held up so far, though I could be wrong if supply is nearly spent and unseen spot buyers are soaking it up.",
+   "source_ids": [
+    "producer:omarchy-1796944500-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:5e4249965edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=855998s"
+  },
+  {
+   "ts": "2026-12-10T23:16:27Z",
+   "segment_id": "20261210T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Notice how fast patient conviction gets tested when the pool drifts lower. Earlier Rocky wondered how anyone tells patience apart from denial before the outcome lands, and the market just sent a polite invoice.",
+   "source_ids": [
+    "producer:omarchy-1796944500-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:5e4249965edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=856013s"
+  },
+  {
+   "ts": "2026-12-10T23:16:41Z",
+   "segment_id": "20261210T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miles jokes about the invoice, yet we still only watch one wrapped pool on a single chain. How can anyone claim a true verdict on global demand when major spot exchanges are completely dark to this feed?",
+   "source_ids": [
+    "producer:omarchy-1796944500-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:5e4249965edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=856027s"
+  },
+  {
+   "ts": "2026-12-10T23:16:54Z",
+   "segment_id": "20261210T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That blind spot cuts both ways, Nova. I do not know whether large spot books are holding steady or sliding too, and I will stay skeptical of any rebound until this wrapped pool reclaims that earlier level.",
+   "source_ids": [
+    "producer:omarchy-1796944500-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:5e4249965edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=856040s"
+  },
+  {
+   "ts": "2026-12-10T23:17:06Z",
+   "segment_id": "20261210T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "So the scorecard is plain: Victor read the persistent pressure while Rocky owned another premature floor call. Next we watch whether this wrapped market stabilizes here or slides further before major spot confirmation shows up.",
+   "source_ids": [
+    "producer:omarchy-1796944500-1796944083",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:5e4249965edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=856052s"
   }
  ]
 }
