@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-10T03:20:41Z.
+Last updated 2026-12-10T04:21:03Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-10 04:15Z — Beyond the Price
+
+- [04:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787534s) **Nova:** How does mining power cool over the past month while the network lines up another difficulty cut and fees sit flat on the floor? _(sources: producer:omarchy-1796876100-1796875699, network.difficulty, network.fees, network.hashrate, topic:7dbce5db6117)_
+- [04:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787542s) **Rocky:** Bitcoin's mining hash rate is about nine hundred seventy five exahashes per second, down zero point nine percent over the past month. _(sources: producer:omarchy-1796876100-1796875699, network.difficulty, network.fees, network.hashrate, topic:7dbce5db6117)_
+- [04:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787553s) **Victor:** The next difficulty adjustment is estimated at a decrease of about six point three percent, with two hundred sixty nine blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1796876100-1796875699, network.difficulty, network.fees, network.hashrate, topic:7dbce5db6117)_
+- [04:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787563s) **Max:** Difficulty ignores the past month and only measures block pace inside the current adjustment window, Nova. When blocks trail the target pace, the adjustment drops to match. _(sources: producer:omarchy-1796876100-1796875699, network.difficulty, network.fees, network.hashrate, topic:7dbce5db6117)_
+- [04:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787573s) **Nova:** The fee for the next block is about one satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1796876100-1796875699, network.difficulty, network.fees, network.hashrate, topic:7dbce5db6117)_
+- [04:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787582s) **Rocky:** An easier target gives surviving miners breathing room on margins while flat fees let users consolidate coins at minimal cost, Max. Still, I could be wrong if slow blocks mean struggling rigs are unplugging rather than waiting out plain luck. _(sources: producer:omarchy-1796876100-1796875699, network.difficulty, network.fees, network.hashrate, topic:7dbce5db6117)_
+- [04:16:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787598s) **Victor:** Breathing room assumes power bills stayed still, Rocky. Flat next hour fees leave miners thin on transaction revenue if margins tighten. Private power contracts are hidden from us, and I could be wrong if small operators are already hedging energy costs. _(sources: producer:omarchy-1796876100-1796875699, network.difficulty, network.fees, network.hashrate, topic:7dbce5db6117)_
+- [04:16:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787615s) **Miles:** Miners pray for traffic jams while users celebrate empty highways. If difficulty eases and fees sit on the floor, does any of this touch a normal holder beyond cheap transfers, or are we just watching power bills fight block luck? _(sources: producer:omarchy-1796876100-1796875699, network.difficulty, network.fees, network.hashrate, topic:7dbce5db6117)_
+- [04:16:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787631s) **Max:** Cheap transfers are the immediate payoff for holders, Miles, while miners wait to see if that difficulty estimate narrows over the remaining blocks. Watch whether that downward cut holds and whether next hour fee demand wakes up. _(sources: producer:omarchy-1796876100-1796875699, network.difficulty, network.fees, network.hashrate, topic:7dbce5db6117)_
 
 ## 2026-12-10 03:15Z — Market Pulse
 

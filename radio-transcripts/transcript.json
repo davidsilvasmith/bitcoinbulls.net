@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T03:20:41Z",
+ "generated": "2026-12-10T04:21:03Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -70218,6 +70218,141 @@
     "topic:24f784e7fea5"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=784057s"
+  },
+  {
+   "ts": "2026-12-10T04:15:08Z",
+   "segment_id": "20261210T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "How does mining power cool over the past month while the network lines up another difficulty cut and fees sit flat on the floor?",
+   "source_ids": [
+    "producer:omarchy-1796876100-1796875699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:7dbce5db6117"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787534s"
+  },
+  {
+   "ts": "2026-12-10T04:15:16Z",
+   "segment_id": "20261210T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Bitcoin's mining hash rate is about nine hundred seventy five exahashes per second, down zero point nine percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1796876100-1796875699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:7dbce5db6117"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787542s"
+  },
+  {
+   "ts": "2026-12-10T04:15:27Z",
+   "segment_id": "20261210T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point three percent, with two hundred sixty nine blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796876100-1796875699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:7dbce5db6117"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787553s"
+  },
+  {
+   "ts": "2026-12-10T04:15:37Z",
+   "segment_id": "20261210T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Difficulty ignores the past month and only measures block pace inside the current adjustment window, Nova. When blocks trail the target pace, the adjustment drops to match.",
+   "source_ids": [
+    "producer:omarchy-1796876100-1796875699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:7dbce5db6117"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787563s"
+  },
+  {
+   "ts": "2026-12-10T04:15:47Z",
+   "segment_id": "20261210T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The fee for the next block is about one satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796876100-1796875699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:7dbce5db6117"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787573s"
+  },
+  {
+   "ts": "2026-12-10T04:15:56Z",
+   "segment_id": "20261210T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "An easier target gives surviving miners breathing room on margins while flat fees let users consolidate coins at minimal cost, Max. Still, I could be wrong if slow blocks mean struggling rigs are unplugging rather than waiting out plain luck.",
+   "source_ids": [
+    "producer:omarchy-1796876100-1796875699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:7dbce5db6117"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787582s"
+  },
+  {
+   "ts": "2026-12-10T04:16:12Z",
+   "segment_id": "20261210T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Breathing room assumes power bills stayed still, Rocky. Flat next hour fees leave miners thin on transaction revenue if margins tighten. Private power contracts are hidden from us, and I could be wrong if small operators are already hedging energy costs.",
+   "source_ids": [
+    "producer:omarchy-1796876100-1796875699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:7dbce5db6117"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787598s"
+  },
+  {
+   "ts": "2026-12-10T04:16:29Z",
+   "segment_id": "20261210T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Miners pray for traffic jams while users celebrate empty highways. If difficulty eases and fees sit on the floor, does any of this touch a normal holder beyond cheap transfers, or are we just watching power bills fight block luck?",
+   "source_ids": [
+    "producer:omarchy-1796876100-1796875699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:7dbce5db6117"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787615s"
+  },
+  {
+   "ts": "2026-12-10T04:16:45Z",
+   "segment_id": "20261210T041500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Cheap transfers are the immediate payoff for holders, Miles, while miners wait to see if that difficulty estimate narrows over the remaining blocks. Watch whether that downward cut holds and whether next hour fee demand wakes up.",
+   "source_ids": [
+    "producer:omarchy-1796876100-1796875699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:7dbce5db6117"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=787631s"
   }
  ]
 }
