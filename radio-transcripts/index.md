@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-10T13:50:49Z.
+Last updated 2026-12-10T14:20:32Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-10 14:15Z — Bitcoin Lounge
+
+- [14:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823538s) **Max:** Rocky called buyer resilience near the upper edge earlier, while Victor dismissed the earlier bounce as brief bargain hunting. Who actually got the wrapped pool call right? _(sources: producer:omarchy-1796912100-1796911700, market.change, market.drift3h, market.identity, market.price, topic:b4edac582dbb)_
+- [14:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823553s) **Nova:** The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty eight thousand two hundred seventy six dollars. _(sources: producer:omarchy-1796912100-1796911700, market.change, market.drift3h, market.identity, market.price, topic:b4edac582dbb)_
+- [14:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823567s) **Victor:** Three hours ago this on chain market was at about forty seven thousand eight hundred forty nine dollars, so it is up zero point nine percent since then. _(sources: producer:omarchy-1796912100-1796911700, market.change, market.drift3h, market.identity, market.price, topic:b4edac582dbb)_
+- [14:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823583s) **Rocky:** Across the displayed window the rate is down zero point three seven percent. Victor, that three hour recovery shows buyers did not vanish after your bargain hunting call. Still, I was wrong to treat resilience in one wrapped pool as clean momentum when the latest window slipped. _(sources: producer:omarchy-1796912100-1796911700, market.change, market.drift3h, market.identity, market.price, topic:b4edac582dbb)_
+- [14:16:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823601s) **Victor:** You caught my miss on that rebound, Rocky; buyers stepped back in faster than my bargain hunting label implied. Even so, that window slip shows why I will not concede while major spot exchanges stay unseen. _(sources: producer:omarchy-1796912100-1796911700, market.change, market.drift3h, market.identity, market.price, topic:b4edac582dbb)_
+- [14:16:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823614s) **Nova:** You both admit major spot order books are invisible here. How can either of you score your earlier resilience or skepticism calls without seeing that side? _(sources: producer:omarchy-1796912100-1796911700, market.change, market.drift3h, market.identity, market.price, topic:b4edac582dbb)_
+- [14:16:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823626s) **Miles:** Scoring yourselves on one wrapped pool while major spot exchanges stay invisible is like checking your reflection in a spoon and bragging about your haircut. _(sources: producer:omarchy-1796912100-1796911700, market.change, market.drift3h, market.identity, market.price, topic:b4edac582dbb)_
+- [14:16:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823637s) **Max:** That blind spot matters, Miles, and nobody here knows whether major spot liquidity is backing these bids or fading them. Until we see wider confirmation, that scoreboard stays unsettled. _(sources: producer:omarchy-1796912100-1796911700, market.change, market.drift3h, market.identity, market.price, topic:b4edac582dbb)_
+- [14:17:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823652s) **Victor:** I will watch whether this pool holds above its recent bounce or rolls over again. If major spot exchanges eventually show sustained buying beyond that ceiling, I will drop my skepticism. _(sources: producer:omarchy-1796912100-1796911700, market.change, market.drift3h, market.identity, market.price, topic:b4edac582dbb)_
 
 ## 2026-12-10 13:45Z — Bull vs Bear
 
