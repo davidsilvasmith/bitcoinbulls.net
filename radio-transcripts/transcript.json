@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T21:30:35Z",
+ "generated": "2026-12-10T21:40:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -72752,6 +72752,168 @@
     "topic:db5e7889847c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849640s"
+  },
+  {
+   "ts": "2026-12-10T21:30:35Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty seven thousand three hundred thirty six dollars.",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849661s"
+  },
+  {
+   "ts": "2026-12-10T21:30:49Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "The displayed window runs from forty seven thousand two hundred twenty three dollars to forty seven thousand six hundred thirteen dollars. Across the displayed window the rate is down zero point five eight percent.",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849675s"
+  },
+  {
+   "ts": "2026-12-10T21:31:04Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Three hours ago this on chain market was at about forty seven thousand five hundred forty seven dollars, so it is down zero point four percent since then. Buys are forty two percent and sells are fifty eight percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849690s"
+  },
+  {
+   "ts": "2026-12-10T21:31:21Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Heavier sell volume alongside a steady slip from three hours ago fits my earlier call that sellers still press the pace. I could be wrong if supply is near exhaustion, though only sustained major spot buying above the window settles it.",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849707s"
+  },
+  {
+   "ts": "2026-12-10T21:31:35Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "I own that my earlier pause call gave way, Victor, yet trading near the bottom of that range without cracking through it shows bids are still absorbing supply. One possible reason for the skew is routine rebalancing, though major spot books stay unseen.",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849721s"
+  },
+  {
+   "ts": "2026-12-10T21:31:50Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Rocky, if you call that absorption and Victor calls it seller pressure, what does this wrapped pool actually tell us? We still do not know who swapped or what is happening on major spot exchanges.",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849736s"
+  },
+  {
+   "ts": "2026-12-10T21:32:02Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "It tells us wrapped bitcoin traders on one chain leaned toward the exit, Nova, and nothing more. Guessing global conviction from one swap split is like checking a single tollbooth to estimate cross country traffic.",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849748s"
+  },
+  {
+   "ts": "2026-12-10T21:32:15Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Miles is right about the narrow lens, which is why I refuse to treat one pool as global proof. Even if sellers led that swap split, nobody here knows whether deep resting demand sits unseen on larger spot venues.",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849761s"
+  },
+  {
+   "ts": "2026-12-10T21:32:29Z",
+   "segment_id": "20261210T213000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "That leaves one clear test for both views. Sustained buying on unseen major spot exchanges above the window ceiling would prove Victor wrong, while a clean break under the floor weakens Rocky's absorption case.",
+   "source_ids": [
+    "producer:omarchy-1796938200-1796936899",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:db5e7889847c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=849775s"
   }
  ]
 }
