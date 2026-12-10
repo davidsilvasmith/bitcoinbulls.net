@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T14:20:32Z",
+ "generated": "2026-12-10T15:00:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -71751,6 +71751,51 @@
     "topic:b4edac582dbb"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=823652s"
+  },
+  {
+   "ts": "2026-12-10T15:00:15Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Why would the network line up a steep drop in mining difficulty when monthly hash power barely slipped and rushing into the next block costs no more than waiting an hour?",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826241s"
+  },
+  {
+   "ts": "2026-12-10T15:00:27Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about nine hundred sixty one exahashes per second, down two point four percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826253s"
+  },
+  {
+   "ts": "2026-12-10T15:00:44Z",
+   "segment_id": "20261210T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point seven percent, with two hundred twenty one blocks to go. It is an estimate and will move. The fee for the next block is about one satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796914800-1796911700",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:4ee9399bd898"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=826270s"
   }
  ]
 }
