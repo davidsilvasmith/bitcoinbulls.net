@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T20:20:41Z",
+ "generated": "2026-12-10T20:51:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -72524,6 +72524,216 @@
     "topic:25d0299c8175"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845319s"
+  },
+  {
+   "ts": "2026-12-10T20:45:13Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Before Bitcoin ever launched, talented cryptographers built clever digital cash systems, yet every single one disappeared. Why did all of them fail?",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=846939s"
+  },
+  {
+   "ts": "2026-12-10T20:45:28Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "People credit the code too quickly, Nova. Maybe those early projects failed from bad timing and regulatory friction, while Bitcoin mostly got lucky by arriving when online commerce existed and nobody bothered stopping it early.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=846954s"
+  },
+  {
+   "ts": "2026-12-10T20:45:43Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "David Chaum's company DigiCash filed for bankruptcy in November of nineteen ninety eight.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=846969s"
+  },
+  {
+   "ts": "2026-12-10T20:45:54Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Look at what happened around that company, Nova. Online shopping barely existed, banks resisted licensing terms, and you cannot run a private payment startup when merchants see no reason to plug it in.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=846980s"
+  },
+  {
+   "ts": "2026-12-10T20:46:06Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wei Dai proposed a digital money called b money in nineteen ninety eight.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=846992s"
+  },
+  {
+   "ts": "2026-12-10T20:46:19Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That contrast wrecks the pure timing excuse, Victor. Both events landed in the same year, yet DigiCash had a headquarters that could go broke while b money pointed toward cash without a boss. Bitcoin solved double spending without a company in the middle.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847005s"
+  },
+  {
+   "ts": "2026-12-10T20:46:32Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Rocky hit a real nerve there, Victor. If timing alone sank early digital cash, why did dropping the corporate wrapper matter so much when Wei Dai sketched that idea in the very same era?",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847018s"
+  },
+  {
+   "ts": "2026-12-10T20:46:51Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Rocky shifts part of my view there, Nova. Running a company creates payroll burn and a single legal target to shut down, whereas Bitcoin survived quiet early years with no office bills to pay. Still, b money stayed an unbuilt sketch, and nobody knows how regulators would treat a startup-free coin if it launched big.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847037s"
+  },
+  {
+   "ts": "2026-12-10T20:47:12Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So removing the company removes the payroll clock and the central target. If Wei Dai already saw that, what kept b money on paper while Bitcoin actually ran?",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847058s"
+  },
+  {
+   "ts": "2026-12-10T20:47:26Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Solving double spending with working consensus without a referee turned theory into running software, and I admit calling that pure luck was too cheap. Even so, we still cannot prove whether an equally clever protocol launched earlier under strict encryption laws would have survived.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847072s"
+  },
+  {
+   "ts": "2026-12-10T20:47:43Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "So the real breakthrough in digital money was firing the chief executive before launch and paying the founder nothing under a fake name. Try pitching that business model to venture funds.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847089s"
+  },
+  {
+   "ts": "2026-12-10T20:47:54Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Rocky mocks the missing payroll, Victor, yet staying uninvestable and quiet might have been its own armor. Could a decentralized cash system even survive its opening months inside a crowded spotlight?",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847100s"
+  },
+  {
+   "ts": "2026-12-10T20:48:09Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "That is the hardest part of the puzzle, Nova. Without a quiet early stretch while banks and governments looked elsewhere, even sound consensus code might face coordinated pressure before enough independent nodes exist to defend it.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847115s"
+  },
+  {
+   "ts": "2026-12-10T20:48:25Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Then maybe early digital cash did not fail from a single flaw at all. Solving double spending without a company beats one trap, while launching into obscurity beats another, which leaves us wondering which piece mattered more.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847131s"
+  },
+  {
+   "ts": "2026-12-10T20:48:43Z",
+   "segment_id": "20261210T204500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "We can inspect Bitcoin's code and verify how it removed the middleman, Nova. What we can never rerun is that earlier decade with working consensus, or rerun Bitcoin under an instant spotlight, so the verdict between architecture and timing stays open.",
+   "source_ids": [
+    "producer:omarchy-1796935500-1796933295",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=847149s"
   }
  ]
 }
