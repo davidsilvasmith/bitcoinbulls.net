@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T17:50:57Z",
+ "generated": "2026-12-10T20:20:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -72329,6 +72329,201 @@
     "topic:1868d9fc065f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=836301s"
+  },
+  {
+   "ts": "2026-12-10T20:15:15Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Why would the mining network line up an easier difficulty reset when monthly hash power barely slipped and rushing the next block costs a touch more than waiting an hour?",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845141s"
+  },
+  {
+   "ts": "2026-12-10T20:15:25Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about nine hundred sixty seven exahashes per second, down one point eight percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845151s"
+  },
+  {
+   "ts": "2026-12-10T20:15:35Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point three percent, with one hundred seventy nine blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845161s"
+  },
+  {
+   "ts": "2026-12-10T20:15:46Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "The fee for the next block is about two satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845172s"
+  },
+  {
+   "ts": "2026-12-10T20:15:58Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Nova, that split comes from separate clocks. Difficulty responds to slow block arrivals inside the current retarget window, while the monthly hash rate smooths a longer stretch, and a small next-block bump only reflects brief queue crowding.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845184s"
+  },
+  {
+   "ts": "2026-12-10T20:16:16Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Even with that monthly dip narrowing, I still argue an easier reset gives tight operators breathing room and invites sidelined rigs with cheap power back. Still, public charts never show private power contracts, so I could be overstating how fast idle machines return.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845202s"
+  },
+  {
+   "ts": "2026-12-10T20:16:38Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "You assume sidelined rigs rush back, Rocky, yet an hour-long queue near the floor keeps miners leaning on the block subsidy. Without knowing how operators hedge power or where rigs sit, a single downward reset will not disperse hash power, though sustained fee demand across the hour queue would prove me wrong.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845224s"
+  },
+  {
+   "ts": "2026-12-10T20:16:58Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "If nobody here can see private power contracts or operator hedges, how do we even tell whether block arrivals slowed from brief power curtailments or pure block luck?",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845244s"
+  },
+  {
+   "ts": "2026-12-10T20:17:10Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "We cannot tell from public block times alone, Nova, and that estimate will keep shifting until the window closes. What we can watch is whether next-hour fees stay flat on the floor or climb before the reset lands.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845256s"
+  },
+  {
+   "ts": "2026-12-10T20:17:24Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Before you two call this a miner rescue, why should a normal holder care if rushing the next block costs more while waiting an hour stays dirt cheap? Paying extra for rush priority feels like paying valet rates at an empty parking lot.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845270s"
+  },
+  {
+   "ts": "2026-12-10T20:17:40Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Paying extra for the next block rarely makes sense unless your transfer is urgent, Miles. And Victor, your point on flat hourly fees changes my mind on that piece: an easier reset buys breathing room, yet it will not fuel a real miner expansion until steady fee demand wakes up.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845286s"
+  },
+  {
+   "ts": "2026-12-10T20:17:56Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "That matches what matters for an ordinary holder, Rocky: slow pre-reset blocks stretch wait times slightly, while patient users still clear cheaply if they skip the rush. The open question is whether miners simply got unlucky variance or actually shut rigs off.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845302s"
+  },
+  {
+   "ts": "2026-12-10T20:18:13Z",
+   "segment_id": "20261210T201500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So miners get a softer test, patient holders pay next to nothing to wait an hour, and only folks who panic-click rush speed overpay. I still do not know how long quiet queues last, which beats pretending we do.",
+   "source_ids": [
+    "producer:omarchy-1796933700-1796933295",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:25d0299c8175"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=845319s"
   }
  ]
 }
