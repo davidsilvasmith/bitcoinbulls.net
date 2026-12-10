@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T08:50:33Z",
+ "generated": "2026-12-10T09:50:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -70924,6 +70924,171 @@
     "topic:4113910a99e2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=803884s"
+  },
+  {
+   "ts": "2026-12-10T09:45:10Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Why would Bitcoin line up an easier mining adjustment while monthly hash power slipped only slightly and waiting an hour stays cheaper than the next block?",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807336s"
+  },
+  {
+   "ts": "2026-12-10T09:45:18Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Bitcoin's mining hash rate is about nine hundred sixty six exahashes per second, down one point nine percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807344s"
+  },
+  {
+   "ts": "2026-12-10T09:45:29Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point seven percent, with two hundred forty nine blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807355s"
+  },
+  {
+   "ts": "2026-12-10T09:45:41Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Nova, the protocol does not look at a rolling monthly chart at all. It only times how fast recent blocks arrived within this single adjustment cycle, like an automatic pace clock, and random luck in those remaining blocks can shift that estimate fast.",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807367s"
+  },
+  {
+   "ts": "2026-12-10T09:45:53Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The fee for the next block is about two satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807379s"
+  },
+  {
+   "ts": "2026-12-10T09:46:06Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "A slight bump for the next block while waiting an hour stays cheap looks healthy, Victor. If that difficulty estimate holds, active miners earn better block odds while users can consolidate coins cheaply. Yet nobody can tell from public charts whether rigs paused for power rates or retired.",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807392s"
+  },
+  {
+   "ts": "2026-12-10T09:46:24Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Cheap transfers help users, not miner revenue, Rocky. With next hour fees sitting near minimal levels, operators still depend on the block subsidy, and private power deals we cannot see decide who stays profitable. I will admit miner stress is fading if sustained fee demand builds past the next hour.",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807410s"
+  },
+  {
+   "ts": "2026-12-10T09:46:44Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "rocky",
+   "text": "Your revenue math changes my mind on calling the fee split healthy for miners, Victor. I read that next block premium as returning demand, yet a quiet hourly queue shows I overreached. Even so, I think you understate how quickly lower difficulty invites sidelined operators with cheaper energy back online.",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807430s"
+  },
+  {
+   "ts": "2026-12-10T09:47:02Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Paying extra for the next block when waiting an hour is nearly free shows people will pay a rush fee just to feel urgent. Earlier I questioned whether easier difficulty and low fees matter to normal holders beyond cheap transfers. When blocks slow before a reset, do holders lose anything besides extra delay?",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807448s"
+  },
+  {
+   "ts": "2026-12-10T09:47:22Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Extra delay is minor beside who still runs the active machines, Miles. As I warned in our crackdown debate, concentrating hash power in friendly jurisdictions leaves blocks exposed to local grid politics. Still, without private operator data, nobody knows how clustered this monthly drop actually is.",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807468s"
+  },
+  {
+   "ts": "2026-12-10T09:47:43Z",
+   "segment_id": "20261210T094500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That leaves a clear checklist over the remaining blocks before the difficulty reset. Watch whether that estimated adjustment widens or narrows as block pace shifts, and whether hourly fees lift off minimal levels. Until those move together, both the miner stress case and the quick rebound case stay unproven.",
+   "source_ids": [
+    "producer:omarchy-1796895900-1796893699",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:5a8ae6c8bfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=807489s"
   }
  ]
 }
