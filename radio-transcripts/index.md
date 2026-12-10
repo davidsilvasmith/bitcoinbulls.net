@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-10T00:30:28Z.
+Last updated 2026-12-10T00:40:46Z.
 
 ## Sources and Credits
 
@@ -19,6 +19,14 @@ Last updated 2026-12-10T00:30:28Z.
 ## 2026-12-10 00:30Z — Bitcoin Lounge
 
 - [00:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774045s) **Nova:** Rocky, if a small nation wants to skip slow correspondent banks with neutral money, why did that pitch collide so hard with buying morning groceries? El Salvador made bitcoin legal tender in September of two thousand twenty one. _(sources: producer:omarchy-1796862600-1796861299, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [00:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774059s) **Rocky:** Back then, I thought putting bitcoin into national law would force payment rails to catch up. For a small country tired of leaning on foreign banking gatekeepers, neutral settlement sounded like a clean shortcut. _(sources: producer:omarchy-1796862600-1796861299, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [00:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774071s) **Miles:** Writing a payment wish into law does not make the corner baker excited to price bread in an asset that swings before the oven cools. A statute is not a checkout counter, Rocky. _(sources: producer:omarchy-1796862600-1796861299, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [00:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774085s) **Nova:** In January of two thousand twenty five El Salvador amended its law so that accepting bitcoin became voluntary. Rocky, if merchants needed a legal rule to accept it and lawmakers later walked that back, what part of your original thesis actually broke? _(sources: producer:omarchy-1796862600-1796861299, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [00:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774102s) **Rocky:** Here is what changed my mind: legal compulsion cannot cure an accounting headache for small shopkeepers. I underestimated how badly everyday merchants need boring, steady unit pricing when rent is due. _(sources: producer:omarchy-1796862600-1796861299, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [00:31:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774114s) **Nova:** So if everyday retail did not stick, are you backing off the whole claim that a country can run on bitcoin? _(sources: producer:omarchy-1796862600-1796861299, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [00:31:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774125s) **Rocky:** Not on cross-border rails, Nova, though I admit we do not know how much real commerce still runs quietly over bitcoin versus traditional dollars. Lawmakers may have aimed at remittances or publicity, and either motive is easy to doubt without local ledger proof. _(sources: producer:omarchy-1796862600-1796861299, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [00:31:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774139s) **Miles:** Notice how the goalposts moved from buying coffee everywhere to maybe settling something unseen across a border. Calling a country run on bitcoin when accepting it is optional is like calling my kitchen a restaurant when nobody has to eat there. _(sources: producer:omarchy-1796862600-1796861299, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [00:32:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=774154s) **Nova:** That leaves the real question sharper than when we started: can a nation ever run daily life on volatile money, or is optional settlement on the side the ceiling? _(sources: producer:omarchy-1796862600-1796861299, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
 
 ## 2026-12-10 00:15Z — Bitcoin Lounge
 
