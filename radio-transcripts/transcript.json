@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-11T05:20:17Z",
+ "generated": "2026-12-11T07:50:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -74226,6 +74226,160 @@
     "topic:de893fa61330"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=877686s"
+  },
+  {
+   "ts": "2026-12-11T07:45:07Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Calling a wrapped token or a fund share bitcoin hides a real divide between owning coins and holding a promise.",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886533s"
+  },
+  {
+   "ts": "2026-12-11T07:45:14Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "A wrapped bitcoin token is a token on another blockchain that is designed to represent bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886540s"
+  },
+  {
+   "ts": "2026-12-11T07:45:25Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That layer is practical access, Max. I think funds and wrapped tokens make bitcoin usable for people who would never run a wallet or guard seed words. Most savers want exposure and fast apps without managing raw keys.",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886551s"
+  },
+  {
+   "ts": "2026-12-11T07:45:37Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "You call that practical access, Rocky, yet I think every claim adds a counterparty between you and the coins. When you depend on an issuer or custodian, you inherit their rules, bugs, and solvency risk.",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886563s"
+  },
+  {
+   "ts": "2026-12-11T07:45:55Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Holders of a wrapped token rely on the design of its issuer and its smart contracts, not on the Bitcoin network alone. If holders depend on both an issuer and code, how can an ordinary buyer tell which promises actually hold full coins? We cannot see live reserve controls or legal terms from token names alone.",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886581s"
+  },
+  {
+   "ts": "2026-12-11T07:46:16Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Both of you assume buyers want real coins and settle for wrappers. Plenty of investors treat wrappers like coat check tickets. They never want to carry the heavy coat around the party, even if the clerk could lose it.",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886602s"
+  },
+  {
+   "ts": "2026-12-11T07:46:29Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Miles points straight at user habits, yet trust still has a breaking point. Rocky, what would make you stop defending wrappers, and Victor, what evidence would make you trust a wrapped claim?",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886615s"
+  },
+  {
+   "ts": "2026-12-11T07:46:42Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Seeing how issuer rules and contract bugs stack together shifts my view on calling wrappers harmless. I used to treat them as pure convenience, yet opaque reserves change that. An unexpected freeze on redemptions would lose my support.",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886628s"
+  },
+  {
+   "ts": "2026-12-11T07:46:56Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "To change my mind, I would need transparent proof of reserves paired with code that lets any holder redeem directly without permission. I admit I do not know how many current buyers even read those terms before buying in.",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886642s"
+  },
+  {
+   "ts": "2026-12-11T07:47:10Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Notice that neither side knows whether buyers actually read the fine print. If nobody checks the terms until a withdrawal stalls, then convenience is doing all the work and trust is mostly guesswork.",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886656s"
+  },
+  {
+   "ts": "2026-12-11T07:47:23Z",
+   "segment_id": "20261211T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "So when trouble hits an issuer or a smart contract, will holders demand real keys, or just switch to the next wrapper with a smoother app?",
+   "source_ids": [
+    "producer:omarchy-1796975100-1796972900",
+    "question.paper_bitcoin.1",
+    "question.paper_bitcoin.2",
+    "topic:26f104fcb2ee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=886669s"
   }
  ]
 }
