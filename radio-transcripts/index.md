@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-11T11:40:56Z.
+Last updated 2026-12-11T12:10:19Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-11 12:00Z — Bull vs Bear
+
+- [12:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901849s) **Max:** Is bitcoin's four year cycle an iron law of issuance, or a comforting bedtime story traders tell each other? _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901859s) **Nova:** Bitcoin's rewards were halved in November of two thousand twelve, July of two thousand sixteen, May of two thousand twenty and April of two thousand twenty four. _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901872s) **Rocky:** In my view, each halving cuts new miner supply in half, which shrinks forced selling if miners must pay power bills in cash. That schedule gives the cycle real teeth, though I admit miner hedging and cash reserves are private. _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901886s) **Victor:** Four halvings is a tiny sample, Rocky, not a law of physics. Human brains love seeing tidy rhythms across four dates, even when macro liquidity, regulation, and fresh buyers shift wildly between each era. _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:01:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901903s) **Miles:** Both of you assume miners or charts run the show, when traders memorizing the same calendar can turn a rumor into a self fulfilling clock. It is like everyone setting an alarm for dawn and claiming the rooster obeys your watch. _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:01:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901917s) **Nova:** If the reward cut keeps shrinking as a share of total coins already mined, how much actual supply shock is even left after April of two thousand twenty four? _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:01:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901927s) **Max:** Answer Nova's math, Rocky, and tell us what evidence would make you drop the four year cycle thesis. Victor, what would prove to you the schedule still rules? _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:01:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901936s) **Rocky:** Nova's math on shrinking issuance actually shifts my view, since each halving matters less relative to existing coins. I still think miner stress matters around halvings, yet a cycle that skips its expected window entirely would make me drop it. _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:02:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901950s) **Victor:** I admit I cannot isolate issuance from outside buyer waves across only four episodes. If future halvings repeat the same timing across totally different interest rate regimes and buyer pools, that persistence would change my mind. _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:02:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901964s) **Miles:** Notice how both tests need years of waiting just to settle an argument people want answered on demand. Until then, anyone selling certainty on a four year calendar is charging rent on pure guesswork. _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [12:02:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=901978s) **Max:** We still do not know how much of past cycles came from issuance versus shifting buyer crowds. After the April of two thousand twenty four halving, does the old rhythm repeat again or finally break apart? _(sources: producer:omarchy-1796990400-1796987292, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
 
 ## 2026-12-11 11:30Z — Market Pulse
 
