@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-11T09:20:18Z.
+Last updated 2026-12-11T11:20:37Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-11 11:15Z — Bitcoin Lounge
+
+- [11:15:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=899135s) **Max:** Did patient buyers actually defend that bottom, or is this bounce just another head fake on our scorecard? _(sources: producer:omarchy-1796987700-1796987292, market.change, market.drift3h, market.identity, market.price, topic:4d7b04eadfaa)_
+- [11:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=899148s) **Nova:** The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty six thousand seven hundred seventy seven dollars. _(sources: producer:omarchy-1796987700-1796987292, market.change, market.drift3h, market.identity, market.price, topic:4d7b04eadfaa)_
+- [11:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=899163s) **Max:** Across the displayed window the rate is down zero point two three percent. Three hours ago this on chain market was at about forty six thousand three hundred sixty one dollars, so it is up zero point nine percent since then. _(sources: producer:omarchy-1796987700-1796987292, market.change, market.drift3h, market.identity, market.price, topic:4d7b04eadfaa)_
+- [11:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=899175s) **Rocky:** That bounce backs up my last call that patient buyers held the bottom after I owned missing my earlier floor call. Still, I have to admit one wrapped pool bounce cannot confirm wider spot demand yet. _(sources: producer:omarchy-1796987700-1796987292, market.change, market.drift3h, market.identity, market.price, topic:4d7b04eadfaa)_
+- [11:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=899188s) **Victor:** You call that a win, Rocky, yet the displayed window already slipped again. I argued earlier that overhead supply stalls these bounces, though I admit unseen major spot buying lifting past this stall would prove me wrong. _(sources: producer:omarchy-1796987700-1796987292, market.change, market.drift3h, market.identity, market.price, topic:4d7b04eadfaa)_
+- [11:16:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=899203s) **Miles:** Grading either of you on a wrapped pool move feels like scoring a boxing match through a keyhole. We still do not know who swapped or what major spot books absorbed, so calling conviction here is pure guesswork. _(sources: producer:omarchy-1796987700-1796987292, market.change, market.drift3h, market.identity, market.price, topic:4d7b04eadfaa)_
+- [11:16:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=899217s) **Rocky:** That keyhole line stings, Miles, and seeing the displayed window slip again cooled my urge to press this call. My earlier mistake was treating one pool floor as proof before wider spot confirms. _(sources: producer:omarchy-1796987700-1796987292, market.change, market.drift3h, market.identity, market.price, topic:4d7b04eadfaa)_
+- [11:16:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=899229s) **Max:** So Rocky earns a partial nod off that three hour bounce, while Victor's supply test stays alive on the window dip. Watch whether unseen major spot demand lifts the pool cleanly above this stall over the next window. _(sources: producer:omarchy-1796987700-1796987292, market.change, market.drift3h, market.identity, market.price, topic:4d7b04eadfaa)_
 
 ## 2026-12-11 09:15Z — Market Pulse
 
