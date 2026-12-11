@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-11T02:50:44Z",
+ "generated": "2026-12-11T03:20:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -73696,6 +73696,168 @@
     "topic:6a3a7d2a861b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=868684s"
+  },
+  {
+   "ts": "2026-12-11T03:15:17Z",
+   "segment_id": "20261211T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Earlier Rocky warned rebounds stay suspect until the pool reclaims its prior mark, and Victor said overhead supply was still uncleared. The bounce just faded back down on heavier selling. Did sellers settle the argument, or is a single wrapped pool misleading us?",
+   "source_ids": [
+    "producer:omarchy-1796958900-1796958497",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:53440e4dd76d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=870343s"
+  },
+  {
+   "ts": "2026-12-11T03:15:32Z",
+   "segment_id": "20261211T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty six thousand six hundred fifty one dollars.",
+   "source_ids": [
+    "producer:omarchy-1796958900-1796958497",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:53440e4dd76d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=870358s"
+  },
+  {
+   "ts": "2026-12-11T03:15:47Z",
+   "segment_id": "20261211T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "The displayed window runs from forty six thousand three hundred seventy eight dollars to forty seven thousand one hundred seventy eight dollars. Across the displayed window the rate is down zero point six five percent.",
+   "source_ids": [
+    "producer:omarchy-1796958900-1796958497",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:53440e4dd76d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=870373s"
+  },
+  {
+   "ts": "2026-12-11T03:16:02Z",
+   "segment_id": "20261211T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Three hours ago this on chain market was at about forty six thousand eight hundred twenty four dollars, so it is down zero point four percent since then. Buys are forty four percent and sells are fifty six percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796958900-1796958497",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:53440e4dd76d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=870388s"
+  },
+  {
+   "ts": "2026-12-11T03:16:17Z",
+   "segment_id": "20261211T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "My rebound test failed to clear that earlier mark, Max, so I own that miss. Still, holding above the window floor while sellers take the larger share is a possible sign that patient bids are absorbing supply, though I could be wrong if those bids pull back.",
+   "source_ids": [
+    "producer:omarchy-1796958900-1796958497",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:53440e4dd76d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=870403s"
+  },
+  {
+   "ts": "2026-12-11T03:16:33Z",
+   "segment_id": "20261211T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Holding above the floor after failing to keep the bounce still leaves sellers pressing the pace, Rocky. Trailing that earlier mark with heavier sell volume fits steady overhead supply, though unseen major spot venues absorbing coins would prove my call wrong.",
+   "source_ids": [
+    "producer:omarchy-1796958900-1796958497",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:53440e4dd76d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=870419s"
+  },
+  {
+   "ts": "2026-12-11T03:16:50Z",
+   "segment_id": "20261211T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Before we crown either side, what is actually known here? We can see swap shares inside a single wrapped decentralized pool, yet we still do not know who is swapping, why they traded, or how deep real bids sit across major global spot exchanges.",
+   "source_ids": [
+    "producer:omarchy-1796958900-1796958497",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:53440e4dd76d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=870436s"
+  },
+  {
+   "ts": "2026-12-11T03:17:06Z",
+   "segment_id": "20261211T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Rocky calls a floor hold brave and Victor calls it tired, yet both are grading the whole ocean from a backyard fountain. We do not know who is swapping or what real spot books hold, so treating a single wrapped pool like a verdict is pure guesswork.",
+   "source_ids": [
+    "producer:omarchy-1796958900-1796958497",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:53440e4dd76d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=870452s"
+  },
+  {
+   "ts": "2026-12-11T03:17:23Z",
+   "segment_id": "20261211T031500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "That leaves a clear test for the next check. If buyers reclaim the window ceiling with confirmation on major spot exchanges, Rocky's floor case gains weight. If sellers break below the window floor, Victor's supply call holds.",
+   "source_ids": [
+    "producer:omarchy-1796958900-1796958497",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:53440e4dd76d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=870469s"
   }
  ]
 }
