@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-11T08:51:05Z",
+ "generated": "2026-12-11T09:20:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -74530,6 +74530,186 @@
     "topic:7724ad9ede42"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=890268s"
+  },
+  {
+   "ts": "2026-12-11T09:15:13Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Rocky once argued sellers failed to crack the window floor before conceding one wrapped pool cannot prove patience alone, while Victor saw overhead supply. With the pool lower since those calls yet barely green across the latest window, are buyers stabilizing or just stalling?",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=891939s"
+  },
+  {
+   "ts": "2026-12-11T09:15:28Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty six thousand three hundred ninety dollars.",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=891954s"
+  },
+  {
+   "ts": "2026-12-11T09:15:42Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "The displayed window runs from forty six thousand two hundred sixty one dollars to forty six thousand eight hundred forty one dollars. Across the displayed window the rate is up zero point zero five percent.",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=891968s"
+  },
+  {
+   "ts": "2026-12-11T09:15:55Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Three hours ago this on chain market was at about forty six thousand five hundred sixty dollars, so it is down zero point four percent since then. Buys are forty nine percent and sells are fifty one percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=891981s"
+  },
+  {
+   "ts": "2026-12-11T09:16:11Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Sellers did crack my earlier floor, Max, so I own that miss. Still, holding the bottom of this new window with nearly even swap flow suggests sellers are losing punch. One possible reason is quiet bargain hunting, though I still cannot verify major spot books from one wrapped pool.",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=891997s"
+  },
+  {
+   "ts": "2026-12-11T09:16:28Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Rocky calls nearly even flow lost punch, yet sells still edge buys and the pool sits lower than three hours ago. A tiny green window inside a larger slide fits my earlier overhead supply call. What I do not know is major spot depth, and sustained spot buying lifting us past the window top would prove me wrong.",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=892014s"
+  },
+  {
+   "ts": "2026-12-11T09:16:50Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Both of you are reading intent into an almost even swap split, yet we do not know whether those swaps are fresh spot bets, arbitrage legs, or routine rebalancing. What can this single wrapped pool actually tell us beyond the raw swap ratio?",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=892036s"
+  },
+  {
+   "ts": "2026-12-11T09:17:06Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Nova, this pool mostly tells us neither camp has real conviction yet. Calling a tiny green window after sliding from three hours ago a bull turn is like bragging you won a marathon during a water break. Nobody here knows who placed those swaps, and real size may be sitting out.",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=892052s"
+  },
+  {
+   "ts": "2026-12-11T09:17:24Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Miles has me there on calling this a turn. Seeing sells stay ahead while the pool sits below three hours ago changed my mind on calling the current window absorption. I still think patient buyers defend the bottom, though only wider spot demand will prove it.",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=892070s"
+  },
+  {
+   "ts": "2026-12-11T09:17:38Z",
+   "segment_id": "20261211T091500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "That leaves the picture honest. One wrapped pool shows local swap balance, never the whole global order book. What would change things is major spot exchanges clearing the top of this window with buyers taking the larger share, or sellers breaking under the window floor.",
+   "source_ids": [
+    "producer:omarchy-1796980500-1796980084",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:d0630911e2de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=892084s"
   }
  ]
 }
