@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-11T11:30:51Z",
+ "generated": "2026-12-11T11:40:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -74892,6 +74892,114 @@
     "topic:bfff0eddc3fe"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=900062s"
+  },
+  {
+   "ts": "2026-12-11T11:30:56Z",
+   "segment_id": "20261211T113000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Buys are forty six percent and sells are fifty four percent of displayed swap volume. Three hours ago this on chain market was at about forty six thousand three hundred sixty one dollars, so it is up zero point nine percent since then.",
+   "source_ids": [
+    "producer:omarchy-1796988600-1796987292",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:bfff0eddc3fe"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=900082s"
+  },
+  {
+   "ts": "2026-12-11T11:31:12Z",
+   "segment_id": "20261211T113000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Sellers took the bigger share of displayed swaps, yet the pool sits well above its three hour mark. To me that hints bids absorbed those sells, though I might be wrong if this is just arbitrage rather than real spot demand.",
+   "source_ids": [
+    "producer:omarchy-1796988600-1796987292",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:bfff0eddc3fe"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=900098s"
+  },
+  {
+   "ts": "2026-12-11T11:31:26Z",
+   "segment_id": "20261211T113000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Absorbing sells at the top would look stronger if the window rate had not slipped red, Rocky. That mix matches my earlier claim that sells edging buys fits overhead supply, and only sustained buying clearing the window ceiling would prove me wrong.",
+   "source_ids": [
+    "producer:omarchy-1796988600-1796987292",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:bfff0eddc3fe"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=900112s"
+  },
+  {
+   "ts": "2026-12-11T11:31:41Z",
+   "segment_id": "20261211T113000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Calling a slight majority of sells a wall of supply is like judging rush hour from one side street, Victor. Wrapped swaps on one chain tell us nothing about global spot depth, and nobody here knows who sits behind either side.",
+   "source_ids": [
+    "producer:omarchy-1796988600-1796987292",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:bfff0eddc3fe"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=900127s"
+  },
+  {
+   "ts": "2026-12-11T11:31:55Z",
+   "segment_id": "20261211T113000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Let us pin down what is actually known here. Beyond this single wrapped pool's swap split and range, do we know anything at all about major spot order books or trader motives?",
+   "source_ids": [
+    "producer:omarchy-1796988600-1796987292",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:bfff0eddc3fe"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=900141s"
+  },
+  {
+   "ts": "2026-12-11T11:32:08Z",
+   "segment_id": "20261211T113000Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Nothing in this feed reveals major spot depth or trader motives, Nova, and I concede calling direction from one pool alone is risky. To change this picture, we need major spot volume breaking cleanly past the window ceiling or cracking the floor.",
+   "source_ids": [
+    "producer:omarchy-1796988600-1796987292",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:bfff0eddc3fe"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=900154s"
   }
  ]
 }
