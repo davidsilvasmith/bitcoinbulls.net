@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-10T23:51:04Z",
+ "generated": "2026-12-11T00:50:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -73220,6 +73220,188 @@
     "topic:9cbccfbd0bef"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=857849s"
+  },
+  {
+   "ts": "2026-12-11T00:45:09Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "If a market never closes, does it give investors true freedom, or does it just leave thin weekend books open to wild swings?",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861335s"
+  },
+  {
+   "ts": "2026-12-11T00:45:17Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Bitcoin trades around the clock every day of the year, while most stock exchanges close at night and on weekends.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861343s"
+  },
+  {
+   "ts": "2026-12-11T00:45:30Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Continuous trading means nobody waits behind a closing bell when trouble hits. In my view, anyone on any continent can exit or add at any hour without asking an exchange gatekeeper for permission.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861356s"
+  },
+  {
+   "ts": "2026-12-11T00:45:45Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "You call no closing bell freedom, Rocky, yet skipping the pause also removes the reset where orders pile up. On thin weekend and overnight books, small trades can push quotes around before deep liquidity returns.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861371s"
+  },
+  {
+   "ts": "2026-12-11T00:46:00Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Victor, you assume overnight books stay thin, and Rocky assumes everyone wants constant access. Do we even know how much real hedging happens on Sundays versus panic selling by people who cannot sleep?",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861386s"
+  },
+  {
+   "ts": "2026-12-11T00:46:15Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "You both assume nonstop access makes people wiser. Stock traders get weekends off to touch grass and forget bad ideas, while Bitcoin lets someone wake up at midnight, spot a chart, and make a terrible choice in pajamas.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861401s"
+  },
+  {
+   "ts": "2026-12-11T00:46:30Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Pajama trades happen, Miles, though a closing bell only delays the same panic until the opening auction. Still, I do not know how often weekend depth dries up across global spot venues versus calmer weekday hours.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861416s"
+  },
+  {
+   "ts": "2026-12-11T00:46:46Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Delaying panic into an opening auction lets market makers price risk together instead of getting picked off overnight. I could be wrong if automated desks already supply steady Sunday depth across major venues, which I cannot verify.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861432s"
+  },
+  {
+   "ts": "2026-12-11T00:47:00Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Let us pin down the test. Rocky, what evidence from weekend trading would make you admit continuous hours hurt price discovery? Victor, what shift in overnight books would make you drop the thin liquidity complaint?",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861446s"
+  },
+  {
+   "ts": "2026-12-11T00:47:15Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Victor actually changed my mind on one piece: an opening auction lets liquidity providers regroup instead of getting picked off alone. If weekend spreads consistently stay much wider than weekday spreads during calm periods, I would call that a real flaw.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861461s"
+  },
+  {
+   "ts": "2026-12-11T00:47:31Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That spread test is measurable, Rocky. If overnight order books consistently absorb large institutional blocks with tight spreads comparable to weekday afternoons, I would concede that round the clock trading works as advertised.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861477s"
+  },
+  {
+   "ts": "2026-12-11T00:47:47Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "nova",
+   "text": "Neither of you has the order book depth across every exchange on a Sunday night in front of us, though. That means we still do not know whether weekend moves reflect weak demand or just fewer market makers online.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861493s"
+  },
+  {
+   "ts": "2026-12-11T00:47:59Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Maybe the only winner of a market that never closes is the coffee industry. Traditional exchanges close so traders can go home, and Bitcoin stays open so nobody can blame a holiday when their thesis falls apart.",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861505s"
+  },
+  {
+   "ts": "2026-12-11T00:48:12Z",
+   "segment_id": "20261211T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "We cannot settle weekend book depth without watching how spreads behave when major stock exchanges are shut. When the next big shock hits on a Sunday, will nonstop access protect holders or just turn thin books into a trap?",
+   "source_ids": [
+    "producer:omarchy-1796949900-1796947688",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861518s"
   }
  ]
 }
