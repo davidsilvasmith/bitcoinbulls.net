@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-11T00:50:27Z",
+ "generated": "2026-12-11T01:20:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -73402,6 +73402,150 @@
     "topic:5d2bc19a9edc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=861518s"
+  },
+  {
+   "ts": "2026-12-11T01:15:21Z",
+   "segment_id": "20261211T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "Earlier Victor warned about overhead supply and Rocky said any rebound stays suspect until the pool reclaims its earlier level. Now swap activity tilted back toward buys, yet the bounce still stops short. What do we actually know from this feed, and what stays pure guesswork?",
+   "source_ids": [
+    "producer:omarchy-1796951700-1796951282",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:f04674e6cedf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=863147s"
+  },
+  {
+   "ts": "2026-12-11T01:15:40Z",
+   "segment_id": "20261211T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty seven thousand two hundred seventy nine dollars.",
+   "source_ids": [
+    "producer:omarchy-1796951700-1796951282",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:f04674e6cedf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=863166s"
+  },
+  {
+   "ts": "2026-12-11T01:15:52Z",
+   "segment_id": "20261211T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The displayed window runs from forty six thousand six hundred seventy six dollars to forty seven thousand three hundred ninety five dollars. Across the displayed window the rate is up zero point nine eight percent.",
+   "source_ids": [
+    "producer:omarchy-1796951700-1796951282",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:f04674e6cedf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=863178s"
+  },
+  {
+   "ts": "2026-12-11T01:16:05Z",
+   "segment_id": "20261211T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Three hours ago this on chain market was at about forty seven thousand three hundred eighty two dollars, so it is down zero point two percent since then. Buys are fifty seven percent and sells are forty three percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1796951700-1796951282",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:f04674e6cedf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=863191s"
+  },
+  {
+   "ts": "2026-12-11T01:16:22Z",
+   "segment_id": "20261211T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Nova, I give buyers credit for flipping the swap split back to net buying inside this window. Still, the pool remains shy of where it stood three hours ago, so overhead supply has not cleared yet in my book. I could be wrong if sellers are nearly spent and unseen major spot venues are already absorbing coins.",
+   "source_ids": [
+    "producer:omarchy-1796951700-1796951282",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:f04674e6cedf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=863208s"
+  },
+  {
+   "ts": "2026-12-11T01:16:40Z",
+   "segment_id": "20261211T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Victor, climbing back near the top of the window on majority buys is one possible sign of steady absorption, not just noise. Even so, I owned my missed floor call earlier, and this rebound stays suspect until it clears that earlier mark. I still cannot tell if unseen major spot books back this bounce.",
+   "source_ids": [
+    "producer:omarchy-1796951700-1796951282",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:f04674e6cedf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=863226s"
+  },
+  {
+   "ts": "2026-12-11T01:16:59Z",
+   "segment_id": "20261211T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "Rocky and Victor are dissecting a slim bounce like detectives, except both are locked inside a single chain pool. Nobody here knows who placed those swaps, or whether anyone outside it even noticed. Treating this swap split as a global verdict is like polling your own kitchen on national elections.",
+   "source_ids": [
+    "producer:omarchy-1796951700-1796951282",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:f04674e6cedf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=863245s"
+  },
+  {
+   "ts": "2026-12-11T01:17:19Z",
+   "segment_id": "20261211T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Miles points to the hard boundary: this feed shows a single wrapped pool, not global spot depth or trader motives. Buyers pushed back across the window, yet the broader stalemate holds. Reclaiming that earlier level with wider spot confirmation shifts the picture, while dropping toward the window floor breaks it.",
+   "source_ids": [
+    "producer:omarchy-1796951700-1796951282",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:f04674e6cedf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=863265s"
   }
  ]
 }
