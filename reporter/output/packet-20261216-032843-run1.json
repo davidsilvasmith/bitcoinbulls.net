@@ -1,0 +1,358 @@
+{
+  "packet_id": "20261216-032843-run1",
+  "generated_at_utc": "2026-12-16T03:28:49Z",
+  "run_number": 1,
+  "source_status": {
+    "sec_edgar": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 0
+    },
+    "sec_press_releases": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 25
+    },
+    "cftc": {
+      "checked": true,
+      "status": "error",
+      "items_found": 0,
+      "error_message": "HTTP 403: Forbidden"
+    },
+    "federal_reserve": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 20
+    },
+    "bitcoin_core": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 30
+    },
+    "lightning": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 90
+    },
+    "bips": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 30
+    },
+    "bitcoin_dev_list": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 0
+    },
+    "exchange_status": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 2
+    },
+    "mempool_space": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 1
+    }
+  },
+  "leads": [
+    {
+      "story_id": "fed:press-release:aeebe71ea46e",
+      "happened_at_utc": "2026-12-16T03:28:44Z",
+      "checked_at_utc": "2026-12-16T03:28:44Z",
+      "what_changed": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+      "why_it_matters": "Federal Reserve policy affects banking access for crypto businesses",
+      "verified": [
+        "Fed release: Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank"
+      ],
+      "uncertain": [
+        "Downstream effects on crypto banking require analysis"
+      ],
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+          "type": "primary",
+          "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+          "published_at_utc": "2026-12-16T03:28:44Z",
+          "org": "Federal Reserve"
+        }
+      ],
+      "on_screen": "Federal Reserve Board issues enforcement actions with former employee of BancFir",
+      "fair_question": "Does this change banking access for Bitcoin businesses?",
+      "category": "regulatory",
+      "priority": 3
+    },
+    {
+      "story_id": "fed:press-release:0bd17b545d1c",
+      "happened_at_utc": "2026-12-16T03:28:44Z",
+      "checked_at_utc": "2026-12-16T03:28:44Z",
+      "what_changed": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "why_it_matters": "Federal Reserve policy affects banking access for crypto businesses",
+      "verified": [
+        "Fed release: Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system"
+      ],
+      "uncertain": [
+        "Downstream effects on crypto banking require analysis"
+      ],
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+          "type": "primary",
+          "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+          "published_at_utc": "2026-12-16T03:28:44Z",
+          "org": "Federal Reserve"
+        }
+      ],
+      "on_screen": "Agencies issue final rules to modernize the regulatory capital framework and mai",
+      "fair_question": "Does this change banking access for Bitcoin businesses?",
+      "category": "regulatory",
+      "priority": 3
+    },
+    {
+      "story_id": "fed:press-release:98d07be83264",
+      "happened_at_utc": "2026-12-16T03:28:44Z",
+      "checked_at_utc": "2026-12-16T03:28:44Z",
+      "what_changed": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+      "why_it_matters": "Federal Reserve policy affects banking access for crypto businesses",
+      "verified": [
+        "Fed release: Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure"
+      ],
+      "uncertain": [
+        "Downstream effects on crypto banking require analysis"
+      ],
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "type": "primary",
+          "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow\u00ae Service, the Federal Reserve\u2019s instant payments infrastructure",
+          "published_at_utc": "2026-12-16T03:28:44Z",
+          "org": "Federal Reserve"
+        }
+      ],
+      "on_screen": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit union",
+      "fair_question": "Does this change banking access for Bitcoin businesses?",
+      "category": "regulatory",
+      "priority": 3
+    },
+    {
+      "story_id": "fed:press-release:00dc8d2bfc5c",
+      "happened_at_utc": "2026-12-16T03:28:44Z",
+      "checked_at_utc": "2026-12-16T03:28:44Z",
+      "what_changed": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+      "why_it_matters": "Federal Reserve policy affects banking access for crypto businesses",
+      "verified": [
+        "Fed release: Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances"
+      ],
+      "uncertain": [
+        "Downstream effects on crypto banking require analysis"
+      ],
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120a.htm",
+          "type": "primary",
+          "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
+          "published_at_utc": "2026-12-16T03:28:44Z",
+          "org": "Federal Reserve"
+        }
+      ],
+      "on_screen": "Federal Reserve Board releases results from survey of senior financial officers ",
+      "fair_question": "Does this change banking access for Bitcoin businesses?",
+      "category": "regulatory",
+      "priority": 3
+    },
+    {
+      "story_id": "fed:press-release:49b8937ba7e6",
+      "happened_at_utc": "2026-12-16T03:28:44Z",
+      "checked_at_utc": "2026-12-16T03:28:44Z",
+      "what_changed": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+      "why_it_matters": "Federal Reserve policy affects banking access for crypto businesses",
+      "verified": [
+        "Fed release: Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services"
+      ],
+      "uncertain": [
+        "Downstream effects on crypto banking require analysis"
+      ],
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+          "type": "primary",
+          "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
+          "published_at_utc": "2026-12-16T03:28:44Z",
+          "org": "Federal Reserve"
+        }
+      ],
+      "on_screen": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment ",
+      "fair_question": "Does this change banking access for Bitcoin businesses?",
+      "category": "regulatory",
+      "priority": 3
+    },
+    {
+      "story_id": "fed:press-release:fcfba34859a1",
+      "happened_at_utc": "2026-12-16T03:28:44Z",
+      "checked_at_utc": "2026-12-16T03:28:44Z",
+      "what_changed": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+      "why_it_matters": "Federal Reserve policy affects banking access for crypto businesses",
+      "verified": [
+        "Fed release: Federal Reserve Board issues enforcement action with former employee of United Community Bank"
+      ],
+      "uncertain": [
+        "Downstream effects on crypto banking require analysis"
+      ],
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261112a.htm",
+          "type": "primary",
+          "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
+          "published_at_utc": "2026-12-16T03:28:44Z",
+          "org": "Federal Reserve"
+        }
+      ],
+      "on_screen": "Federal Reserve Board issues enforcement action with former employee of United C",
+      "fair_question": "Does this change banking access for Bitcoin businesses?",
+      "category": "regulatory",
+      "priority": 3
+    },
+    {
+      "story_id": "fed:press-release:748d65e6091f",
+      "happened_at_utc": "2026-12-16T03:28:44Z",
+      "checked_at_utc": "2026-12-16T03:28:44Z",
+      "what_changed": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+      "why_it_matters": "Federal Reserve policy affects banking access for crypto businesses",
+      "verified": [
+        "Fed release: Federal Reserve Board announces approval of application by The Bank of Nova Scotia"
+      ],
+      "uncertain": [
+        "Downstream effects on crypto banking require analysis"
+      ],
+      "sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261029a.htm",
+          "type": "primary",
+          "title": "Federal Reserve Board announces approval of application by The Bank of Nova Scotia",
+          "published_at_utc": "2026-12-16T03:28:44Z",
+          "org": "Federal Reserve"
+        }
+      ],
+      "on_screen": "Federal Reserve Board announces approval of application by The Bank of Nova Scot",
+      "fair_question": "Does this change banking access for Bitcoin businesses?",
+      "category": "regulatory",
+      "priority": 3
+    },
+    {
+      "story_id": "lightning:core-lightning:50de53db6f4b",
+      "happened_at_utc": "2026-12-15T16:00:26Z",
+      "checked_at_utc": "2026-12-16T03:28:45Z",
+      "what_changed": "Core Lightning v26.06.11 released",
+      "why_it_matters": "Lightning Network implementations enable fast Bitcoin payments",
+      "verified": [
+        "Release tag: v26.06.11",
+        "Implementation: Core Lightning",
+        "Pre-release: False"
+      ],
+      "uncertain": [
+        "Network adoption of this version not yet measured"
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ElementsProject/lightning/releases/tag/v26.06.11",
+          "type": "primary",
+          "title": "Core Lightning v26.06.11",
+          "published_at_utc": "2026-12-15T16:00:26Z",
+          "org": "Core Lightning"
+        }
+      ],
+      "on_screen": "Core Lightning v26.06.11",
+      "fair_question": "Does this release improve Lightning's reliability or just add features?",
+      "category": "protocol",
+      "priority": 3
+    },
+    {
+      "story_id": "lightning:core-lightning:cb03200a92f8",
+      "happened_at_utc": "2026-12-15T15:50:57Z",
+      "checked_at_utc": "2026-12-16T03:28:45Z",
+      "what_changed": "Core Lightning v26.12 released",
+      "why_it_matters": "Lightning Network implementations enable fast Bitcoin payments",
+      "verified": [
+        "Release tag: v26.12",
+        "Implementation: Core Lightning",
+        "Pre-release: False"
+      ],
+      "uncertain": [
+        "Network adoption of this version not yet measured"
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ElementsProject/lightning/releases/tag/v26.12",
+          "type": "primary",
+          "title": "Core Lightning v26.12",
+          "published_at_utc": "2026-12-15T15:50:57Z",
+          "org": "Core Lightning"
+        }
+      ],
+      "on_screen": "Core Lightning v26.12",
+      "fair_question": "Does this release improve Lightning's reliability or just add features?",
+      "category": "protocol",
+      "priority": 3
+    },
+    {
+      "story_id": "lightning:eclair:054b7d7107a3",
+      "happened_at_utc": "2026-12-10T17:03:54Z",
+      "checked_at_utc": "2026-12-16T03:28:46Z",
+      "what_changed": "Eclair v0.14.9 released",
+      "why_it_matters": "Lightning Network implementations enable fast Bitcoin payments",
+      "verified": [
+        "Release tag: v0.14.9",
+        "Implementation: Eclair",
+        "Pre-release: False"
+      ],
+      "uncertain": [
+        "Network adoption of this version not yet measured"
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ACINQ/eclair/releases/tag/v0.14.9",
+          "type": "primary",
+          "title": "Eclair v0.14.9",
+          "published_at_utc": "2026-12-10T17:03:54Z",
+          "org": "Eclair"
+        }
+      ],
+      "on_screen": "Eclair v0.14.9",
+      "fair_question": "Does this release improve Lightning's reliability or just add features?",
+      "category": "protocol",
+      "priority": 3
+    },
+    {
+      "story_id": "bips:commit:2fe5e9a7d93c",
+      "happened_at_utc": "2026-12-09T15:20:17Z",
+      "checked_at_utc": "2026-12-16T03:28:46Z",
+      "what_changed": "BIP repository update: Merge pull request #2388 from JeremyRubin/revert-bip360-depth-zero-auto-success",
+      "why_it_matters": "BIPs define Bitcoin protocol improvements; changes signal development direction",
+      "verified": [
+        "Commit SHA: c1adae92",
+        "Commit message: Merge pull request #2388 from JeremyRubin/revert-bip360-depth-zero-auto-success"
+      ],
+      "uncertain": [
+        "Whether this BIP will be adopted by the network"
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/bitcoin/bips/commit/c1adae92e056679a24d0849d46a9909e5f3cbf93",
+          "type": "primary",
+          "title": "BIP commit c1adae92",
+          "published_at_utc": "2026-12-09T15:20:17Z",
+          "org": "Bitcoin BIPs"
+        }
+      ],
+      "on_screen": "BIP update: Merge pull request #2388 from JeremyRubin/revert-bip360-dept",
+      "fair_question": "Will this proposal gain enough support for activation?",
+      "category": "governance",
+      "priority": 4
+    }
+  ],
+  "dedupe_stats": {
+    "total_candidates": 11,
+    "filtered_as_duplicates": 0,
+    "new_leads": 11
+  }
+}

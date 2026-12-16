@@ -1,0 +1,14 @@
+# Bitcoin Bulls Off-Air Reporter - Cron Schedule
+# 
+# This file is DISABLED by default. To enable:
+# 1. Copy to /etc/cron.d/bitcoin-bulls-reporter
+# 2. Update the path to reporter.py
+# 3. Update the user (replace 'ubuntu')
+#
+# Runs every 2 hours, off-air news discovery
+# Minutes: 15 (avoid on-the-hour congestion)
+
+# Format: minute hour day month weekday user command
+
+# Every 2 hours at 15 minutes past
+15 */2 * * * ubuntu /usr/bin/python3 /path/to/reporter/reporter.py >> /var/log/bitcoin-bulls-reporter.log 2>&1
