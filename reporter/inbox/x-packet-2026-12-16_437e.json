@@ -1,0 +1,424 @@
+{
+  "packet_id": "bb-x-reporter-2026-12-16",
+  "generated_at_utc": "2026-12-16T03:55:11Z",
+  "window": {
+    "start_utc": "2026-12-14T03:47:00Z",
+    "end_utc": "2026-12-16T03:47:00Z",
+    "note": "about 48 hours"
+  },
+  "role": "off-air reporter packet for the producer; not host lines; not for direct broadcast",
+  "discovery_source": "X (posts, X news summaries), verified against primary sources",
+  "dedup": {
+    "prior_packets_checked": "No prior reporter packet files were found on the box (reporter/output/latest-packet.json not present). Deduplicated within this batch only.",
+    "known_prior_story_excluded": "Core Lightning v26.12/v26.06.11"
+  },
+  "market_context": {
+    "btc_usd_coinbase_spot": "about $44,755 at check time",
+    "coinbase_exchange_24h_low": "$43,628.88",
+    "note": "context only; no lead claims a headline caused a price move"
+  },
+  "sources_status": [
+    {
+      "source": "X searchNews 'bitcoin' (48h)",
+      "result": "worked; surfaced Strategy, ETF, Metaplanet, Trump Media, Ledger, BIP 363, Superplanet, OCC, Coinbase quantum stories"
+    },
+    {
+      "source": "X searchNews ETF/miners/exchange/Fed angles",
+      "result": "worked; no additional material bitcoin lead beyond those listed"
+    },
+    {
+      "source": "X posts: Strategy/Saylor",
+      "result": "worked; Dec 14 purchase post matches 8-K"
+    },
+    {
+      "source": "X posts: FarsideUK",
+      "result": "worked; Dec 15 IBIT flow not yet posted"
+    },
+    {
+      "source": "X posts: Coinbase accounts",
+      "result": "worked; quantum roadmap dates from Dec 10 (outside window), no new first-party migration post in window"
+    },
+    {
+      "source": "X posts: Metaplanet official",
+      "result": "no posts in window; last notices Dec 4 and Dec 10"
+    },
+    {
+      "source": "X posts: regulators (SEC, CFTC, OCC, Treasury) + crypto",
+      "result": "OCC stablecoin licensing posts found; SEC/CFTC posts not bitcoin-specific"
+    },
+    {
+      "source": "X posts: Core Lightning / Bitcoin Core",
+      "result": "Core Lightning v26.12 post found (already in another packet; no new detail). Bitcoin Core v32.2rc1 is a test release candidate with bug fixes, not material"
+    },
+    {
+      "source": "X posts: exchange incidents",
+      "result": "only a scheduled Kraken 15-minute maintenance; nothing material"
+    },
+    {
+      "source": "X posts: hacks/exploits",
+      "result": "Ledger follow-up coverage; other items non-bitcoin or unverified"
+    },
+    {
+      "source": "X posts: miners/difficulty",
+      "result": "difficulty -7.18% retarget was Dec 12 (outside window); no new miner lead"
+    },
+    {
+      "source": "SEC EDGAR (data.sec.gov, Archives)",
+      "result": "worked for Strategy, Superplanet, Trump Media"
+    },
+    {
+      "source": "Farside.co.uk table",
+      "result": "worked"
+    },
+    {
+      "source": "Blockstream.info API",
+      "result": "worked"
+    },
+    {
+      "source": "Metaplanet disclosures page",
+      "result": "worked"
+    },
+    {
+      "source": "Ledger report page",
+      "result": "worked"
+    },
+    {
+      "source": "bitcoin/bips GitHub API",
+      "result": "worked"
+    },
+    {
+      "source": "mempool.space API",
+      "result": "worked (difficulty and price context)"
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "item": "Core Lightning v26.12 / v26.06.11 security releases",
+      "reason": "already in another packet; X showed no new substantive detail"
+    },
+    {
+      "item": "Coinbase quantum cold-wallet migration (next phase scheduled Dec 16)",
+      "reason": "roadmap announced Dec 10, outside window; no new first-party announcement found in window"
+    },
+    {
+      "item": "OCC opens GENIUS Act stablecoin issuer applications (Dec 14)",
+      "reason": "stablecoin licensing, weak direct relevance to bitcoin viewers"
+    },
+    {
+      "item": "Bitcoin Core v32.2rc1",
+      "reason": "release candidate, bug fixes/performance, no security fix noted"
+    },
+    {
+      "item": "Dormant-wallet moves (1,000 BTC from 2011; 700 BTC from 2013; 50 BTC miner wallet)",
+      "reason": "ownership and motive unknown; not substantiated as material"
+    },
+    {
+      "item": "Mining difficulty",
+      "reason": "last retarget Dec 12, outside window; next estimated around Dec 25"
+    },
+    {
+      "item": "Strategy STRC dividend rate kept at 12.00% for January 2027",
+      "reason": "minor; noted only as related to lead 1"
+    }
+  ],
+  "lead_count": 7,
+  "leads": [
+    {
+      "rank": 1,
+      "story_id": "x:mstr-8k-20261214",
+      "happened_at_utc": "2026-12-14T13:00:18Z",
+      "happened_note": "8-K accepted by SEC 2026-12-14 13:00:18 UTC; Strategy's X post 13:02:34 UTC. Purchases cover Dec 7-13, 2026.",
+      "checked_at_utc": "2026-12-16T03:55:11Z",
+      "what_changed": "Strategy bought 500 BTC for $23.8M (avg $47,590) in Dec 7-13, lifting holdings to 853,500 BTC, while spending $307.2M of MSTR stock-sale proceeds to buy back STRC preferred.",
+      "why_it_matters": "Strategy is the largest corporate bitcoin holder; this filing shows how it is splitting new equity money between buying BTC and buying back its preferred stock during the drawdown.",
+      "verified": [
+        "BTC Update: 500 BTC purchased Dec 7-13, aggregate purchase price $23.8 million, average $47,590 per BTC (fees included).",
+        "Holdings as of Dec 13: 853,500 BTC, aggregate purchase price $64.35 billion, average $75,392 per BTC.",
+        "ATM: 5,548,373 MSTR shares sold for $364.9 million net. Footnote: $307.2M of that funded STRC repurchases, $23.8M funded bitcoin purchases, $33.9M went to USD Cash.",
+        "Repurchases Dec 7-13: 3,341,810 STRC shares for $307.2 million.",
+        "Board raised the digital credit securities repurchase authorization from $4.0B to $5.0B; $1.29B remained available as of Dec 13.",
+        "USD Reserve $3.68B and USD Cash $847.4M as of Dec 13 (sum $4.53B, matching the '$4.5B of USD Assets' in Strategy's X post). $15.7M of the USD Reserve paid preferred dividends in the week."
+      ],
+      "uncertain": [
+        "Whether Strategy bought or sold any BTC after Dec 13 (next weekly 8-K expected Monday Dec 21).",
+        "Saylor's 'Bitcoin is on sale' post (Dec 15 13:13 UTC) is commentary, not a disclosure."
+      ],
+      "sources": [
+        {
+          "type": "primary_filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+          "published_utc": "2026-12-14T13:00:18Z"
+        },
+        {
+          "type": "first_party_x",
+          "url": "https://x.com/Strategy/status/2132461243634008159",
+          "published_utc": "2026-12-14T13:02:34Z"
+        },
+        {
+          "type": "first_party_x",
+          "url": "https://x.com/saylor/status/2132461467370676389",
+          "published_utc": "2026-12-14T13:03:27Z"
+        }
+      ],
+      "on_screen": "The 8-K BTC Update table next to the ATM footnote showing $23.8M to bitcoin vs $307.2M to STRC buybacks.",
+      "fair_question": "With most of this week's MSTR stock-sale proceeds going to STRC buybacks rather than bitcoin, is Strategy protecting its credit structure or slowing its bitcoin accumulation?"
+    },
+    {
+      "rank": 2,
+      "story_id": "x:metaplanet-coinbase-prime-transfers-20261215",
+      "happened_at_utc": "2026-12-15",
+      "happened_note": "date-only. On-chain movements on the tracker-linked address ran 2026-12-14 20:04 UTC to 2026-12-15 19:16 UTC; Lookonchain posted the 8,410 BTC figure at 2026-12-16 01:08 UTC.",
+      "checked_at_utc": "2026-12-16T03:55:11Z",
+      "what_changed": "On-chain trackers say wallets they attribute to Metaplanet moved about 8,410 BTC to Coinbase Prime on Dec 15, and Metaplanet has disclosed no sale.",
+      "why_it_matters": "Metaplanet is one of the largest public bitcoin treasuries, and on Dec 4 it said it may sell about 15% of its holdings (about 6,600 BTC), so large transfers to an exchange-affiliated custodian draw attention.",
+      "verified": [
+        "Lookonchain (Dec 15 02:31 UTC) reported 1,575 BTC ($73.72M) deposited to Coinbase Prime; Lookonchain (Dec 16 01:08 UTC) reported another 8,410 BTC ($379M) 'over the past 18 hours'.",
+        "Address linked in Lookonchain's posts, 3ADQiouk...z2LW: received 9,985 BTC from external addresses between Dec 14 20:04 UTC and Dec 15 19:02 UTC, then forwarded most of it to 3MqUP6G1... which has about 124,500 transactions (consistent with a busy custodial/exchange wallet).",
+        "Part of the Dec 14 flow went back out: tx 0bedcead... at Dec 14 20:09 UTC sent 375 BTC to bc1qjnuz..., matching Kairos Research's note that 375 BTC came back.",
+        "Metaplanet's disclosures page lists no bitcoin sale notice. Its only Dec 15 disclosure is a change of auditor: Yamabuki Audit (under FSA administrative dispositions) replaced by Forvis Mazars Japan Audit as temporary accounting auditor.",
+        "Metaplanet's Dec 4 notice says transfers between wallets or custodians 'do not constitute a sale' and that sales will be disclosed."
+      ],
+      "uncertain": [
+        "Ownership: Metaplanet stopped publishing wallet addresses effective Dec 1, so the 'Metaplanet' and 'Coinbase Prime' labels rest on third-party trackers.",
+        "Whether any BTC was sold. A deposit is not a sale.",
+        "Tracker totals disagree: X posts cite net ~13,530 BTC since Dec 3 (32% of 41,900) and later ~21,900 BTC (52%). Not reconciled."
+      ],
+      "sources": [
+        {
+          "type": "x_tracker_tip",
+          "url": "https://x.com/lookonchain/status/2133006255308636617",
+          "published_utc": "2026-12-16T01:08:15Z"
+        },
+        {
+          "type": "x_tracker_tip",
+          "url": "https://x.com/lookonchain/status/2132664795371581853",
+          "published_utc": "2026-12-15T02:31:24Z"
+        },
+        {
+          "type": "x_tracker_tip",
+          "url": "https://x.com/Kairos_Res/status/2132917266723275212",
+          "published_utc": "2026-12-15T19:14:38Z"
+        },
+        {
+          "type": "onchain",
+          "url": "https://blockstream.info/address/3ADQiouk9hBzg6b92K63UU3bWx7vSjz2LW",
+          "published_utc": null
+        },
+        {
+          "type": "primary_company",
+          "url": "https://metaplanet.jp/en/disclosures",
+          "published_utc": null
+        },
+        {
+          "type": "primary_company",
+          "url": "https://metaplanet.jp/disclosure-pdf/140120261215597270.pdf",
+          "published_utc": "date-only 2026-12-15"
+        },
+        {
+          "type": "primary_company",
+          "url": "https://metaplanet.jp/disclosure-pdf/140120261204591923.pdf",
+          "published_utc": "date-only 2026-12-04 (context, before window)"
+        }
+      ],
+      "on_screen": "Blockstream page for 3ADQiouk... showing the Dec 15 18:38 UTC batch of incoming transfers, beside Metaplanet's Dec 4 line that transfers are not sales.",
+      "fair_question": "Should large transfers to Coinbase Prime from wallets labeled as Metaplanet be treated as a warning sign, or as routine custody moves until the company discloses a sale?"
+    },
+    {
+      "rank": 3,
+      "story_id": "x:spot-btc-etf-flows-20261214",
+      "happened_at_utc": "2026-12-14",
+      "happened_note": "date-only (US trading day Dec 14). Farside posted the Dec 14 total on X at 2026-12-15 05:02:16 UTC.",
+      "checked_at_utc": "2026-12-16T03:55:11Z",
+      "what_changed": "US spot bitcoin ETFs had a net outflow of $289.0 million on Dec 14, led by IBIT (-$153.9M) and FBTC (-$115.4M).",
+      "why_it_matters": "Spot ETF flows are one of the most-watched measures of institutional demand, and this was the second straight outflow day after Dec 11 (-$197.2M).",
+      "verified": [
+        "Farside table, Dec 14: IBIT -153.9, FBTC -115.4, BITB -3.3, ARKB '-', BTCO 0.0, EZBC 0.0, BRRR 0.0, HODL 0.0, BTCW 0.0, MSBT -5.6, GBTC -48.0, Grayscale Mini BTC +37.2; total -289.0 (US$ million).",
+        "Prior days on the same table: Dec 7 +214.0, Dec 8 +418.2, Dec 9 +177.1, Dec 10 -40.8, Dec 11 -197.2.",
+        "Dec 15 row is incomplete: IBIT, ARKB and BRRR still show '-'; partial total -110.1, of which FBTC -111.4 and HODL +1.3."
+      ],
+      "uncertain": [
+        "Final Dec 15 total (IBIT not yet reported when checked).",
+        "Flows are not shown to have caused price moves; BTC traded near $44.7K at check time, with a 24h low of $43,628.88 on Coinbase Exchange."
+      ],
+      "sources": [
+        {
+          "type": "data_provider",
+          "url": "https://farside.co.uk/btc/",
+          "published_utc": null
+        },
+        {
+          "type": "x_data_provider",
+          "url": "https://x.com/FarsideUK/status/2132702760973881693",
+          "published_utc": "2026-12-15T05:02:16Z"
+        },
+        {
+          "type": "x_data_provider",
+          "url": "https://x.com/FarsideUK/status/2133012632374219213",
+          "published_utc": "2026-12-16T01:33:35Z"
+        }
+      ],
+      "on_screen": "Farside's December daily flow table with the Dec 14 row (-289.0) highlighted.",
+      "fair_question": "Are two days of ETF outflows a sign that institutional demand is fading again, or normal noise after three inflow days on Dec 7-9?"
+    },
+    {
+      "rank": 4,
+      "story_id": "x:ledger-os-randomness-report-20261215",
+      "happened_at_utc": "2026-12-15T10:39:13Z",
+      "happened_note": "Ledger announced the technical report on X at 10:39 UTC; the report page is dated 12/15/2026. The underlying flaw was disclosed Dec 11.",
+      "checked_at_utc": "2026-12-16T03:55:11Z",
+      "what_changed": "Ledger published its full technical report on the Ledger OS randomness flaw that let attackers recover private keys from Bitcoin Taproot signatures made with Bitcoin app versions older than 2.6.0.",
+      "why_it_matters": "Self-custody viewers who used Ledger Taproot accounts need to know whether they are affected and what to do; the report adds the root cause and says affected addresses stay exposed even after updating.",
+      "verified": [
+        "Root cause per Ledger: cx_bn_rng() returned values whose six lowest bits were always 000001; apps using those values as Schnorr nonces leaked private-key information.",
+        "Affected: Bitcoin Taproot (app 2.5.1 and earlier, 2.2.9 on Nano S), Kaspa, Qtum, Acre, Babylon Vault, Core, Hashi, Solar. Secret Recovery Phrases and the hardware TRNG not affected.",
+        "Timeline per Ledger: reported via bug bounty Dec 10; fix released Dec 11; report Dec 15.",
+        "Ledger: 'Addresses that signed transactions before the update are still exposed', so affected users must move funds. Ordinals/inscriptions/Runes holders are told to move those first to a new seed with an Ordinals-aware wallet.",
+        "Ledger says it is working with on-chain investigators to track affected funds and will try to freeze them when feasible."
+      ],
+      "uncertain": [
+        "Total BTC lost: Ledger's report gives no figure; third-party tallies on X (e.g., 5.67 BTC) were not verified.",
+        "The flaw itself dates to Dec 11; the new item is the Dec 15 report."
+      ],
+      "sources": [
+        {
+          "type": "primary_company",
+          "url": "https://www.ledger.com/blog-os-randomness-signatures-technical-report",
+          "published_utc": "date-only 2026-12-15"
+        },
+        {
+          "type": "first_party_x",
+          "url": "https://x.com/Ledger/status/2132787556467036267",
+          "published_utc": "2026-12-15T10:39:13Z"
+        }
+      ],
+      "on_screen": "Ledger's report section 'What Users Should Do', including the Ordinals warning.",
+      "fair_question": "Does a hardware wallet that can be updated fix the trust problem here, or does a flaw in the device's own randomness argue for multisig across different vendors?"
+    },
+    {
+      "rank": 5,
+      "story_id": "x:trump-media-150btc-transfers-20261215",
+      "happened_at_utc": "2026-12-15T23:30:26Z",
+      "happened_note": "Block time of the latest 150 BTC transfer from the address cited by OnchainLens; an earlier one was at 2026-12-14 17:20:04 UTC.",
+      "checked_at_utc": "2026-12-16T03:55:11Z",
+      "what_changed": "An address cited by on-chain trackers as Trump Media's sent another 150 BTC at Dec 15 23:30 UTC to a deposit-style address, continuing a daily 150 BTC pattern.",
+      "why_it_matters": "Trump Media is a public company with a large bitcoin treasury and bitcoin-backed loans; repeated transfers to addresses trackers label as Binance raise questions about selling, though no sale is confirmed.",
+      "verified": [
+        "On-chain: 39ar1t39...G9Z sent exactly 150.0 BTC to 1LAVMSnp...Smp on Dec 4 21:18, Dec 11 20:54, Dec 12 16:07, Dec 13 17:51, Dec 14 17:20 and Dec 15 23:30 UTC (six transfers, 900 BTC). The Dec 14 and Dec 15 transfers (300 BTC) fall in the window.",
+        "1LAVMSnp... forwarded each 150 BTC (e.g., Dec 16 01:02 UTC) to bc1qhp7n..., which has about 40,000 transactions.",
+        "Lookonchain (Dec 16 01:15 UTC) and OnchainLens (Dec 16 01:22 UTC) report a running total of 750 BTC deposited to Binance.",
+        "Trump Media 8-K accepted Dec 14 22:04 UTC: stockholders approved the TAE Technologies merger share issuance (175,896,083 for, 1,723,744 against). It does not mention bitcoin."
+      ],
+      "uncertain": [
+        "Ownership of 39ar1t39... by Trump Media is a tracker attribution, not confirmed by the company.",
+        "The 'Binance' label on the destination is a tracker attribution.",
+        "Whether the BTC was sold, posted as loan collateral, or moved for custody.",
+        "Running totals differ across posts (600 vs 750 BTC) depending on the days counted."
+      ],
+      "sources": [
+        {
+          "type": "x_tracker_tip",
+          "url": "https://x.com/lookonchain/status/2133008096893263989",
+          "published_utc": "2026-12-16T01:15:34Z"
+        },
+        {
+          "type": "x_tracker_tip",
+          "url": "https://x.com/OnchainLens/status/2133009906320175371",
+          "published_utc": "2026-12-16T01:22:45Z"
+        },
+        {
+          "type": "onchain",
+          "url": "https://blockstream.info/tx/7dccd377bb2c96bf116ddcba731d572ec0c8019e26ff8a37227847265736e91d",
+          "published_utc": "2026-12-15T23:30:26Z"
+        },
+        {
+          "type": "onchain",
+          "url": "https://blockstream.info/address/39ar1t39jDKT8Rahf7q9ucNEmanVSRdG9Z",
+          "published_utc": null
+        },
+        {
+          "type": "primary_filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926039730/djt20261214_8k.htm",
+          "published_utc": "2026-12-14T22:04:40Z"
+        }
+      ],
+      "on_screen": "Blockstream transaction 7dccd377... showing the 150.0 BTC output and change back to the same address.",
+      "fair_question": "Do daily 150 BTC transfers from a wallet labeled as Trump Media point to selling, or could they be collateral or custody moves tied to its loans and merger?"
+    },
+    {
+      "rank": 6,
+      "story_id": "x:bip363-shrincs-assigned-20261215",
+      "happened_at_utc": "2026-12-15",
+      "happened_note": "date-only. BIP header says 'Assigned: 2026-12-15'; the assignment commit is 2026-12-15 17:19:37 UTC. Proposal opened Dec 10.",
+      "checked_at_utc": "2026-12-16T03:55:11Z",
+      "what_changed": "The SHRINCS post-quantum signature proposal was assigned number BIP 363 and remains a draft.",
+      "why_it_matters": "Quantum risk is a live debate among bitcoin viewers; a BIP number means the proposal is formally tracked, but it is not adopted and nothing changes for holders today.",
+      "verified": [
+        "bip-0363.md header: BIP 363, Layer: Applications, Status: Draft, Type: Specification, Assigned: 2026-12-15, Version 0.2.0.",
+        "bitcoin/bips PR #2407 by conduition, opened 2026-12-10 18:16 UTC, still open.",
+        "Reviewers on the PR raised concerns including wallet fingerprinting from distinguishable stateful/stateless signatures and state-reuse risk; Jeremy Rubin posted a 'concept NACK' on Dec 12."
+      ],
+      "uncertain": [
+        "No activation path or timeline; using it on-chain would need separate consensus changes.",
+        "'Layer: Applications' in the header; what that implies for deployment was not assessed."
+      ],
+      "sources": [
+        {
+          "type": "primary_repo",
+          "url": "https://github.com/bitcoin/bips/pull/2407",
+          "published_utc": "2026-12-10T18:16:33Z (opened); number assigned 2026-12-15"
+        },
+        {
+          "type": "primary_repo",
+          "url": "https://github.com/bitcoin/bips/commit/8a7141a3",
+          "published_utc": "2026-12-15T17:19:37Z"
+        },
+        {
+          "type": "x_tip",
+          "url": "https://x.com/TheBitcoinConf/status/2132904640664477844",
+          "published_utc": "2026-12-15T18:24:28Z"
+        }
+      ],
+      "on_screen": "The BIP 363 header showing 'Status: Draft' and 'Assigned: 2026-12-15'.",
+      "fair_question": "Is moving quickly on hash-based signatures like SHRINCS prudent preparation, or premature while the design still draws objections from reviewers?"
+    },
+    {
+      "rank": 7,
+      "story_id": "x:superplanet-chardan-210m-facility-20261214",
+      "happened_at_utc": "2026-12-14",
+      "happened_note": "date-only: agreement dated Dec 14, 2026. 8-K accepted 2026-12-15 02:56:20 UTC; Superplanet's X post 2026-12-15 14:57:43 UTC.",
+      "checked_at_utc": "2026-12-16T03:55:11Z",
+      "what_changed": "Superplanet, Metaplanet's US-listed subsidiary, signed a committed equity facility letting it sell up to $210 million of new shares to Chardan, which it says adds flexibility for its bitcoin treasury strategy.",
+      "why_it_matters": "It is a new equity funding route for bitcoin buying by a Metaplanet subsidiary, but it is optional and dilutive, and no purchase has been made under it.",
+      "verified": [
+        "8-K Items 1.01/3.02: up to the lesser of $210,000,000 and the Exchange Cap (9,774,703 shares, 19.99% of shares outstanding); company under no obligation to sell.",
+        "Price: VWAP less 3% for the first $100.0M and less 2% for the remaining $110.0M; off-hour purchases less 4%.",
+        "Commitment fee $375,000, paid in stages as proceeds are raised.",
+        "Sales can start only after a resale registration is effective. S-1 filed Dec 15 19:22 UTC registers resale by Chardan of up to 60,869,565 shares.",
+        "Separate 8-K accepted Dec 14 13:02 UTC: Superplanet bought 8 BTC Dec 9-11 at about $47,467.97 average."
+      ],
+      "uncertain": [
+        "When the resale registration becomes effective, and whether Superplanet will use the facility.",
+        "Metaplanet's 92.2% ownership comes from X posts, not checked in the filing."
+      ],
+      "sources": [
+        {
+          "type": "primary_filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926039771/slgg20261214_8k.htm",
+          "published_utc": "2026-12-15T02:56:20Z"
+        },
+        {
+          "type": "primary_filing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926039840/slgg20261212_s1.htm",
+          "published_utc": "2026-12-15T19:22:42Z"
+        },
+        {
+          "type": "first_party_x",
+          "url": "https://x.com/Superplanetinc/status/2132852610965102628",
+          "published_utc": "2026-12-15T14:57:43Z"
+        }
+      ],
+      "on_screen": "8-K excerpt with the $210,000,000 cap and the 3%/2% VWAP discount.",
+      "fair_question": "Is an optional facility to sell discounted shares a sensible way to fund bitcoin buys, or does it mainly dilute existing holders?"
+    }
+  ]
+}
