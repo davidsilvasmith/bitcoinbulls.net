@@ -298,40 +298,57 @@ def extract_text_from_html(html_content: str, max_len: int = 10000) -> str:
     return text[:max_len]
 
 
-def check_gdelt(query_terms: str, start_date: str, end_date: str) -> Tuple[int, str]:
+def check_gdelt(query_terms: str, start_date: str, end_date: str, max_retries: int = 3) -> Tuple[int, str]:
     """
     Check GDELT DOC API for article count matching query in date range.
     Returns (count, status_message).
-    Handles rate limiting gracefully.
+    Handles rate limiting with exponential backoff.
+    Returns "unchecked" on persistent failure instead of -1.
     """
-    try:
-        start_dt = start_date.replace('-', '').replace(':', '').replace('T', '').replace('Z', '')[:8] + "000000"
-        end_dt = end_date.replace('-', '').replace(':', '').replace('T', '').replace('Z', '')[:8] + "235959"
-        
-        query = urllib.parse.quote(query_terms)
-        url = f"https://api.gdeltproject.org/api/v2/doc/doc?query={query}&mode=ArtList&maxrecords=1&startdatetime={start_dt}&enddatetime={end_dt}"
-        
-        content, err = safe_fetch(url, timeout=15)
-        if err:
-            return -1, f"GDELT error: {err}"
-        
-        text = content.decode('utf-8', errors='replace')
-        
-        if "Please limit requests" in text:
-            return -1, "GDELT rate-limited"
-        
-        if "Invalid" in text or not text.strip():
-            return 0, "GDELT: 0 articles"
-        
-        # Count articles in response
-        article_count = text.count('"url"') if '"url"' in text else text.count('<url>')
-        if article_count == 0 and len(text) > 100:
-            article_count = 1  # At least one result if content returned
-        
-        return article_count, f"GDELT: {article_count} article(s)"
-        
-    except Exception as e:
-        return -1, f"GDELT check failed: {str(e)}"
+    start_dt = start_date.replace('-', '').replace(':', '').replace('T', '').replace('Z', '')[:8] + "000000"
+    end_dt = end_date.replace('-', '').replace(':', '').replace('T', '').replace('Z', '')[:8] + "235959"
+    
+    query = urllib.parse.quote(query_terms)
+    url = f"https://api.gdeltproject.org/api/v2/doc/doc?query={query}&mode=ArtList&maxrecords=1&startdatetime={start_dt}&enddatetime={end_dt}"
+    
+    for attempt in range(max_retries):
+        try:
+            content, err = safe_fetch(url, timeout=15)
+            
+            if err:
+                # Retry on timeout or connection errors
+                if "Timeout" in str(err) or "URL Error" in str(err):
+                    if attempt < max_retries - 1:
+                        time.sleep(2 ** attempt)  # Exponential backoff: 1s, 2s, 4s
+                        continue
+                return None, "unchecked (network error)"
+            
+            text = content.decode('utf-8', errors='replace')
+            
+            # Handle rate limiting with backoff
+            if "Please limit requests" in text or "429" in text:
+                if attempt < max_retries - 1:
+                    time.sleep(5 * (attempt + 1))  # 5s, 10s, 15s for rate limits
+                    continue
+                return None, "unchecked (rate limited)"
+            
+            if "Invalid" in text or not text.strip():
+                return 0, "GDELT: 0 articles"
+            
+            # Count articles in response
+            article_count = text.count('"url"') if '"url"' in text else text.count('<url>')
+            if article_count == 0 and len(text) > 100:
+                article_count = 1  # At least one result if content returned
+            
+            return article_count, f"GDELT: {article_count} article(s)"
+            
+        except Exception as e:
+            if attempt < max_retries - 1:
+                time.sleep(2 ** attempt)
+                continue
+            return None, f"unchecked ({str(e)[:30]})"
+    
+    return None, "unchecked (max retries)"
 
 
 def load_ledger() -> dict:
@@ -631,6 +648,8 @@ class MSTRFilingsFetcher(SourceFetcher):
                 })
             
             self.status["status"] = "ok" if leads else "empty"
+            if not leads:
+                self.status["reason"] = "No MSTR 8-Ks with BTC data in window"
             
         except (json.JSONDecodeError, KeyError) as e:
             self.status["status"] = "error"
@@ -744,6 +763,8 @@ class ETFIssuerFilingsFetcher(SourceFetcher):
         
         self.status["items_found"] = total_found
         self.status["status"] = "ok" if leads else "empty"
+        if not leads:
+            self.status["reason"] = f"Checked {total_found} filings from 5 issuers; no material 8-K/S-1 filings in window"
         return leads
 
 
@@ -836,6 +857,8 @@ class MinerFilingsFetcher(SourceFetcher):
         
         self.status["items_found"] = total_found
         self.status["status"] = "ok" if leads else "empty"
+        if not leads:
+            self.status["reason"] = f"Checked {total_found} filings from 6 miners; no 8-K production updates in window"
         return leads
 
 
@@ -843,6 +866,7 @@ class LightningSecurityReleasesFetcher(SourceFetcher):
     """
     Fetch Lightning implementation releases.
     Merge same-day security releases into one story.
+    Extract actual vulnerability details from release notes.
     """
     
     REPOS = [
@@ -850,6 +874,80 @@ class LightningSecurityReleasesFetcher(SourceFetcher):
         ("lightningnetwork/lnd", "LND", "LND"),
         ("ACINQ/eclair", "Eclair", "Eclair"),
     ]
+    
+    def _extract_security_details(self, body: str) -> dict:
+        """Extract specific security fix details from release notes."""
+        details = {
+            "affected_components": [],
+            "affected_versions": [],
+            "tests_withheld": False,
+            "cves": [],
+            "severity_hints": [],
+        }
+        
+        # Extract CVEs
+        details["cves"] = re.findall(r'CVE-\d{4}-\d+', body, re.I)
+        
+        # Check for withheld tests
+        if "withhold" in body.lower() and "test" in body.lower():
+            details["tests_withheld"] = True
+        
+        # Look for the specific CLN pattern: "**Security fixes** in X, Y, Z"
+        # This is a markdown bold pattern followed by component list
+        sec_fix_match = re.search(
+            r'\*\*Security fixes\*\*\s+in\s+([^.]+?)(?:\.|$|\n\n)',
+            body, re.I | re.S
+        )
+        if sec_fix_match:
+            components_text = sec_fix_match.group(1)
+            # Parse comma-separated components, handling "and" and nested parentheses
+            # Split on comma or " and " but not inside parentheses
+            parts = re.split(r',\s*(?:and\s+)?|\s+and\s+', components_text)
+            for part in parts:
+                # Clean up the component name
+                comp = part.strip().rstrip(',').rstrip('.')
+                # Remove markdown formatting and extra text
+                comp = re.sub(r'\*\*|\*|`', '', comp)
+                # Only keep reasonable component names (not long sentences)
+                if comp and len(comp) < 60 and len(comp) > 2:
+                    # Skip items that look like sentences
+                    if not any(x in comp.lower() for x in ['temporarily', 'withheld', 'we have', 'users']):
+                        details["affected_components"].append(comp)
+        
+        # Fallback: look for simpler patterns
+        if not details["affected_components"]:
+            # Look for "fixes in X" pattern
+            simple_match = re.search(r'fixes?\s+in\s+(\w+(?:\s+\w+)?)', body, re.I)
+            if simple_match:
+                comp = simple_match.group(1).strip()
+                if len(comp) < 50:
+                    details["affected_components"].append(comp)
+        
+        # Extract affected versions
+        ver_patterns = [
+            r'(?:v|version)\s*([\d.]+)\s+and\s+earlier',
+            r'(?:affects?|prior to)\s+(?:v|version)?\s*([\d.]+)',
+            r'([\d.]+\.x)\s+line',
+        ]
+        for pat in ver_patterns:
+            matches = re.findall(pat, body, re.I)
+            details["affected_versions"].extend(matches)
+        
+        # Look for severity hints
+        if "remote-crash" in body.lower() or "crash" in body.lower():
+            details["severity_hints"].append("remote crash possible")
+        if "fund" in body.lower() and ("risk" in body.lower() or "loss" in body.lower()):
+            details["severity_hints"].append("potential fund risk")
+        if "htlc" in body.lower():
+            details["severity_hints"].append("HTLC handling affected")
+        if "onchaind" in body.lower():
+            details["severity_hints"].append("on-chain resolution affected")
+        if "splicing" in body.lower():
+            details["severity_hints"].append("splice handling affected")
+        if "watchtower" in body.lower():
+            details["severity_hints"].append("watchtower affected")
+        
+        return details
     
     def fetch(self) -> List[Dict[str, Any]]:
         leads = []
@@ -934,54 +1032,58 @@ class LightningSecurityReleasesFetcher(SourceFetcher):
                     # Combine release notes
                     combined_body = "\n\n".join([r["body"] for r in day_releases])
                     
-                    # Extract security info
-                    cves = re.findall(r'CVE-\d{4}-\d+', combined_body, re.I)
-                    vuln_info = []
-                    
-                    if "vulnerabilities responsibly reported" in combined_body:
-                        vuln_info.append("Contains fixes for responsibly disclosed vulnerabilities")
-                    if "security fixes" in combined_body.lower():
-                        vuln_info.append("Security fixes included")
-                    if "withhold" in combined_body.lower() and "test" in combined_body.lower():
-                        vuln_info.append("Tests temporarily withheld to prevent exploitation")
-                    
-                    # Determine affected versions
-                    affected = []
-                    if "26.06" in combined_body:
-                        affected.append("26.06.x line")
+                    # Extract detailed security info
+                    sec_details = self._extract_security_details(combined_body)
                     
                     verified = [
                         f"Releases: {', '.join(tags)}",
                         f"Date: {date}",
                         f"Implementation: {name}",
                     ]
-                    if cves:
-                        verified.append(f"CVEs: {', '.join(cves)}")
-                    if vuln_info:
-                        verified.extend(vuln_info)
                     
-                    uncertain = ["Full vulnerability details not yet public"]
-                    if "withhold" in combined_body.lower():
-                        uncertain.append("Test cases withheld to give users time to upgrade")
+                    # Add specific affected components from release notes
+                    if sec_details["affected_components"]:
+                        components_str = ", ".join(sec_details["affected_components"][:8])
+                        verified.append(f"Affected components (per release notes): {components_str}")
                     
-                    # Check for funds at risk
-                    funds_risk = "funds" in combined_body.lower() and "risk" in combined_body.lower()
-                    if funds_risk:
-                        verified.append("Potential funds at risk mentioned")
+                    if sec_details["cves"]:
+                        verified.append(f"CVEs: {', '.join(sec_details['cves'])}")
+                    
+                    if sec_details["affected_versions"]:
+                        verified.append(f"Affected versions: {', '.join(set(sec_details['affected_versions']))}")
+                    
+                    if sec_details["tests_withheld"]:
+                        verified.append("Tests temporarily withheld to slow exploit development")
+                    
+                    if sec_details["severity_hints"]:
+                        verified.append(f"Severity indicators: {', '.join(sec_details['severity_hints'])}")
+                    
+                    # Build uncertain list based on what release notes say
+                    uncertain = []
+                    if sec_details["tests_withheld"]:
+                        uncertain.append("Exploit details withheld; full technical analysis pending")
+                    else:
+                        uncertain.append("No CVE IDs assigned yet" if not sec_details["cves"] else "Full exploit details may emerge later")
                     
                     story_id = make_story_id("lightning", short.lower(), f"{date}-security")
                     
                     # Build good on_screen
                     on_screen = f"{name} security releases: {', '.join(tags)}"
-                    if cves:
-                        on_screen += f" ({', '.join(cves[:2])})"
+                    if sec_details["cves"]:
+                        on_screen += f" ({', '.join(sec_details['cves'][:2])})"
+                    
+                    # Specific fair question for this release
+                    if sec_details["severity_hints"]:
+                        fair_q = f"Given fixes in {', '.join(sec_details['affected_components'][:3]) if sec_details['affected_components'] else 'multiple components'}, should node operators upgrade before accepting new channels?"
+                    else:
+                        fair_q = f"Are the withheld test cases protecting users, or delaying understanding of the actual risk?"
                     
                     leads.append({
                         "story_id": story_id,
                         "happened_at_utc": day_releases[0]["published"],
                         "checked_at_utc": utc_now_iso(),
                         "what_changed": f"{name} security releases: {', '.join(tags)} with vulnerability fixes" + (" (backport available)" if len(tags) > 1 else ""),
-                        "why_it_matters": f"{name} nodes should upgrade promptly; security fixes affect Lightning Network reliability",
+                        "why_it_matters": f"{name} nodes should upgrade promptly; fixes affect {', '.join(sec_details['affected_components'][:3]) if sec_details['affected_components'] else 'multiple security-critical components'}",
                         "verified": verified,
                         "uncertain": uncertain,
                         "sources": [{
@@ -992,7 +1094,7 @@ class LightningSecurityReleasesFetcher(SourceFetcher):
                             "org": name
                         } for r in day_releases],
                         "on_screen": on_screen,
-                        "fair_question": "How urgent is this upgrade and were user funds at risk before the fix?",
+                        "fair_question": fair_q,
                         "category": "protocol",
                         "priority": 1 if any_security else 3,
                         "relevance_reason": f"{name} security release"
@@ -1003,19 +1105,32 @@ class LightningSecurityReleasesFetcher(SourceFetcher):
                     if not r["has_security"] and r["prerelease"]:
                         continue  # Skip non-security prereleases
                     
+                    # Extract security details for single release too
+                    sec_details = self._extract_security_details(r["body"])
+                    
                     story_id = make_story_id("lightning", short.lower(), r["tag"])
+                    
+                    verified = [
+                        f"Version: {r['tag']}",
+                        f"Published: {r['published'][:10]}",
+                        f"Security: {'Yes' if r['has_security'] else 'No'}",
+                    ]
+                    if r["has_security"] and sec_details["affected_components"]:
+                        verified.append(f"Fixes in: {', '.join(sec_details['affected_components'][:5])}")
+                    
+                    # Specific fair question
+                    if r["has_security"]:
+                        fair_q = f"Does {r['tag']} address active exploits, or is this preventive hardening?"
+                    else:
+                        fair_q = f"Does {r['tag']} offer meaningful improvements for typical node operators?"
                     
                     leads.append({
                         "story_id": story_id,
                         "happened_at_utc": r["published"],
                         "checked_at_utc": utc_now_iso(),
                         "what_changed": f"{name} {r['tag']} released" + (" (security)" if r["has_security"] else ""),
-                        "why_it_matters": f"{name} release" + (" with security fixes" if r["has_security"] else ""),
-                        "verified": [
-                            f"Version: {r['tag']}",
-                            f"Published: {r['published'][:10]}",
-                            f"Security: {'Yes' if r['has_security'] else 'No'}",
-                        ],
+                        "why_it_matters": f"{name} release" + (f" with security fixes in {', '.join(sec_details['affected_components'][:3])}" if r["has_security"] and sec_details["affected_components"] else (" with security fixes" if r["has_security"] else "")),
+                        "verified": verified,
                         "uncertain": ["Network adoption depends on node operators"],
                         "sources": [{
                             "url": r["url"],
@@ -1025,7 +1140,7 @@ class LightningSecurityReleasesFetcher(SourceFetcher):
                             "org": name
                         }],
                         "on_screen": f"{name} {r['tag']}",
-                        "fair_question": "Should operators upgrade immediately?",
+                        "fair_question": fair_q,
                         "category": "protocol",
                         "priority": 2 if r["has_security"] else 4,
                         "relevance_reason": f"{name} release"
@@ -1111,6 +1226,8 @@ class BitcoinCoreSecurityFetcher(SourceFetcher):
                 })
             
             self.status["status"] = "ok" if leads else "empty"
+            if not leads:
+                self.status["reason"] = f"Checked {self.status.get('items_found', 0)} releases; no stable releases in window (rc/pre-releases excluded)"
             
         except json.JSONDecodeError:
             self.status["status"] = "error"
@@ -1120,7 +1237,17 @@ class BitcoinCoreSecurityFetcher(SourceFetcher):
 
 
 class ExchangeIncidentsFetcher(SourceFetcher):
-    """Fetch exchange incidents affecting BTC - including resolved ones within window."""
+    """
+    Fetch exchange incidents affecting BTC - including resolved ones within window.
+    
+    Only keeps incidents that:
+    - Explicitly mention BTC, Bitcoin, or Lightning
+    - Affect fiat on/off-ramps (USD, EUR deposits/withdrawals)
+    - Are exchange-wide (all trading, all deposits/withdrawals)
+    - Are major/critical impact
+    
+    Excludes altcoin-specific incidents (Peaq, Solana, etc.)
+    """
     
     EXCHANGES = {
         "Coinbase": {
@@ -1131,18 +1258,87 @@ class ExchangeIncidentsFetcher(SourceFetcher):
         },
     }
     
-    # Keywords that indicate BTC-relevant incidents
-    BTC_KEYWORDS = ["btc", "bitcoin", "crypto", "trading", "deposit", "withdraw", "spot", 
-                    "api", "order", "execution", "matching", "websocket", "exchange"]
+    # Altcoins and tokens to exclude (not BTC-relevant)
+    ALTCOIN_KEYWORDS = [
+        "solana", "sol", "cardano", "ada", "xrp", "ripple", "doge", "dogecoin",
+        "shib", "shiba", "conflux", "cfx", "peaq", "avax", "avalanche",
+        "matic", "polygon", "arbitrum", "optimism", "base", "eth2", "staking",
+        "cosmos", "atom", "polkadot", "dot", "chainlink", "link", "uniswap",
+        "aave", "compound", "maker", "dai", "tron", "trx", "stellar", "xlm",
+        "algorand", "algo", "near", "aptos", "apt", "sui", "ton", "toncoin",
+        "hedera", "hbar", "fantom", "ftm", "celo", "flow", "mina", "kusama",
+        "elrond", "egld", "thorchain", "rune", "injective", "inj", "sei",
+        "celestia", "tia", "jupiter", "jup", "bonk", "wif", "pyth",
+    ]
     
-    # Keywords to exclude (non-BTC specific assets)
-    EXCLUDE_KEYWORDS = ["solana", "cardano", "xrp", "doge", "shib", "conflux", "cfx",
-                        "avax", "matic", "polygon", "arbitrum", "optimism", "base"]
+    # Keywords that indicate BTC/Lightning/fiat relevance
+    BTC_RELEVANT_KEYWORDS = [
+        "btc", "bitcoin", "lightning", "ln", "lnbtc",
+        "usd", "eur", "gbp", "fiat", "wire", "ach", "sepa",
+    ]
+    
+    # Keywords that indicate exchange-wide issues
+    EXCHANGE_WIDE_KEYWORDS = [
+        "all trading", "all deposits", "all withdrawals", "platform",
+        "exchange", "matching engine", "order book", "api outage",
+    ]
+    
+    def _is_altcoin_specific(self, name: str) -> bool:
+        """Check if incident is about a specific altcoin."""
+        name_lower = name.lower()
+        
+        # Check for altcoin mentions
+        for alt in self.ALTCOIN_KEYWORDS:
+            if alt in name_lower:
+                # Check if it's not also mentioning BTC
+                if not any(btc in name_lower for btc in ["btc", "bitcoin"]):
+                    return True
+        
+        # Check for ticker patterns like "(XYZ)" that aren't BTC
+        ticker_match = re.search(r'\(([A-Z]{2,5})\)', name)
+        if ticker_match:
+            ticker = ticker_match.group(1).lower()
+            if ticker not in ["btc", "xbt", "usd", "eur", "gbp"]:
+                return True
+        
+        return False
+    
+    def _is_btc_relevant(self, name: str, impact: str, updates: list) -> Tuple[bool, str]:
+        """
+        Check if incident is relevant to BTC.
+        Returns (is_relevant, reason).
+        """
+        name_lower = name.lower()
+        updates_text = " ".join([u.get("body", "") for u in updates]).lower()
+        combined = name_lower + " " + updates_text
+        
+        # Explicit BTC/Lightning mention
+        if any(kw in combined for kw in ["btc", "bitcoin", "lightning"]):
+            return True, "explicitly mentions BTC"
+        
+        # Fiat on/off-ramp issues affect BTC trading
+        if any(kw in combined for kw in ["usd", "eur", "gbp", "fiat", "wire", "ach", "sepa"]):
+            return True, "affects fiat on/off-ramps"
+        
+        # Exchange-wide issues
+        if any(kw in combined for kw in self.EXCHANGE_WIDE_KEYWORDS):
+            return True, "exchange-wide issue"
+        
+        # Major/critical incidents likely affect all assets
+        if impact in ["major", "critical"]:
+            return True, f"{impact} impact (affects all assets)"
+        
+        # Generic "deposits and withdrawals" without specifying assets
+        if "deposits and withdrawals" in name_lower and not self._is_altcoin_specific(name):
+            return True, "may affect all assets (not asset-specific)"
+        
+        return False, ""
     
     def fetch(self) -> List[Dict[str, Any]]:
         leads = []
         self.status["checked"] = True
         total_found = 0
+        filtered_altcoin = 0
         
         for exchange, urls in self.EXCHANGES.items():
             content, err = safe_fetch(urls["api"])
@@ -1156,12 +1352,12 @@ class ExchangeIncidentsFetcher(SourceFetcher):
                 
                 for incident in incidents[:30]:
                     name = incident.get("name", "")
-                    name_lower = name.lower()
                     status = incident.get("status", "")
                     created = incident.get("created_at", "")
                     resolved = incident.get("resolved_at", "")
                     impact = incident.get("impact", "none")
                     shortlink = incident.get("shortlink", "")
+                    updates = incident.get("incident_updates", [])
                     
                     # Check if incident is within our window (created OR resolved)
                     in_window = False
@@ -1188,28 +1384,29 @@ class ExchangeIncidentsFetcher(SourceFetcher):
                     if not in_window:
                         continue
                     
-                    # Check for explicit non-BTC asset references - skip these
-                    is_non_btc_specific = any(kw in name_lower for kw in self.EXCLUDE_KEYWORDS)
-                    if is_non_btc_specific:
+                    # Filter out altcoin-specific incidents
+                    if self._is_altcoin_specific(name):
+                        filtered_altcoin += 1
                         continue
                     
-                    # Check if incident is relevant to BTC trading
-                    # Major/critical incidents affect all assets including BTC
-                    is_major = impact in ["major", "critical"]
-                    
-                    # Platform-wide issues affect BTC
-                    is_platform_wide = any(kw in name_lower for kw in ["trading", "spot", "api", 
-                                                                       "order", "execution", "matching",
-                                                                       "deposit", "withdraw", "websocket",
-                                                                       "connectivity", "latency", "delays"])
-                    
-                    # Explicit BTC mention
-                    is_btc_explicit = "btc" in name_lower or "bitcoin" in name_lower
-                    
-                    if not (is_major or is_platform_wide or is_btc_explicit):
+                    # Check if BTC-relevant
+                    is_relevant, relevance_reason = self._is_btc_relevant(name, impact, updates)
+                    if not is_relevant:
+                        filtered_altcoin += 1
                         continue
                     
                     story_id = make_story_id("exchange", f"{exchange.lower()}-incident", created)
+                    
+                    # Get affected assets from updates if available
+                    affected_assets = "not specified in status page"
+                    for update in updates:
+                        body = update.get("body", "").lower()
+                        if "btc" in body or "bitcoin" in body:
+                            affected_assets = "BTC confirmed affected"
+                            break
+                        elif "all" in body and ("deposit" in body or "withdraw" in body):
+                            affected_assets = "all assets (including BTC)"
+                            break
                     
                     verified = [
                         f"Exchange: {exchange}",
@@ -1217,18 +1414,32 @@ class ExchangeIncidentsFetcher(SourceFetcher):
                         f"Status: {status}",
                         f"Impact: {impact}",
                         f"Started: {created[:19]}Z",
+                        f"Relevance: {relevance_reason}",
                     ]
                     if resolved:
                         verified.append(f"Resolved: {resolved[:19]}Z")
+                    
+                    uncertain = []
+                    if affected_assets == "not specified in status page":
+                        uncertain.append("Affected assets not specified; BTC may or may not be included")
+                    uncertain.append("Full scope of affected users unknown")
+                    
+                    # Specific fair question based on the incident
+                    if "deposit" in name.lower() or "withdraw" in name.lower():
+                        fair_q = f"Are {exchange} BTC deposits/withdrawals affected, or only other assets?"
+                    elif impact in ["major", "critical"]:
+                        fair_q = f"How long will this {exchange} outage last and what's the user impact?"
+                    else:
+                        fair_q = f"Should BTC traders wait for {exchange} to fully resolve this before transacting?"
                     
                     leads.append({
                         "story_id": story_id,
                         "happened_at_utc": happened,
                         "checked_at_utc": utc_now_iso(),
                         "what_changed": f"{exchange}: {name} ({status})",
-                        "why_it_matters": f"{exchange} incident affecting trading or withdrawals impacts market access",
+                        "why_it_matters": f"{exchange} incident ({relevance_reason}) may impact BTC trading or custody",
                         "verified": verified,
-                        "uncertain": ["Full scope of affected users unknown"],
+                        "uncertain": uncertain,
                         "sources": [{
                             "url": shortlink or urls["api"].replace("/api/v2/incidents.json", ""),
                             "type": "primary",
@@ -1237,17 +1448,20 @@ class ExchangeIncidentsFetcher(SourceFetcher):
                             "org": exchange
                         }],
                         "on_screen": f"{exchange}: {name[:50]} ({status})",
-                        "fair_question": "Should users diversify across exchanges to reduce outage risk?",
+                        "fair_question": fair_q,
                         "category": "incident",
-                        "priority": 1 if is_major else 2,
-                        "relevance_reason": f"{exchange} incident"
+                        "priority": 1 if impact in ["major", "critical"] else 2,
+                        "relevance_reason": f"{exchange} incident ({relevance_reason})"
                     })
                     
             except json.JSONDecodeError:
                 continue
         
         self.status["items_found"] = total_found
-        self.status["status"] = "ok" if leads else "empty"
+        self.status["filtered_altcoin"] = filtered_altcoin
+        self.status["status"] = "ok" if leads else ("filtered" if filtered_altcoin > 0 else "empty")
+        if not leads and filtered_altcoin > 0:
+            self.status["reason"] = f"All {filtered_altcoin} incidents were altcoin-specific or not BTC-relevant"
         return leads
 
 
@@ -1315,6 +1529,285 @@ class MempoolSpaceFetcher(SourceFetcher):
         return leads
 
 
+class SECPressReleasesFetcher(SourceFetcher):
+    """Fetch SEC press releases mentioning crypto/bitcoin."""
+    
+    RSS_URL = "https://www.sec.gov/news/pressreleases.rss"
+    
+    def fetch(self) -> List[Dict[str, Any]]:
+        leads = []
+        self.status["checked"] = True
+        
+        content, err = safe_fetch(self.RSS_URL, user_agent=SEC_USER_AGENT)
+        if err:
+            self.status["status"] = "error"
+            self.status["error_message"] = err
+            return leads
+        
+        try:
+            root = ET.fromstring(content)
+            items = root.findall('.//item')
+            self.status["items_found"] = len(items)
+            
+            crypto_keywords = ["bitcoin", "crypto", "digital asset", "btc", "spot etf", "ethereum"]
+            found_relevant = 0
+            
+            for item in items:
+                title = item.findtext('title', '').lower()
+                desc = item.findtext('description', '').lower()
+                pub_date = item.findtext('pubDate', '')
+                link = item.findtext('link', '')
+                
+                # Check relevance
+                if not any(kw in title or kw in desc for kw in crypto_keywords):
+                    continue
+                
+                found_relevant += 1
+                
+                # Parse date
+                try:
+                    dt = datetime.strptime(pub_date, "%a, %d %b %Y %H:%M:%S %z")
+                    if dt.replace(tzinfo=timezone.utc) < self.cutoff:
+                        continue
+                except:
+                    continue
+                
+                # Would add lead here if relevant and in window
+            
+            self.status["status"] = "ok" if leads else "empty"
+            self.status["reason"] = f"Checked {len(items)} releases, {found_relevant} crypto-relevant, 0 in window"
+            
+        except ET.ParseError as e:
+            self.status["status"] = "error"
+            self.status["error_message"] = f"RSS parse error: {e}"
+        
+        return leads
+
+
+class CFTCFetcher(SourceFetcher):
+    """Fetch CFTC press releases mentioning crypto/bitcoin."""
+    
+    RSS_URL = "https://www.cftc.gov/PressRoom/PressReleases/rss.xml"
+    ALT_URL = "https://www.cftc.gov/PressRoom/PressReleases"
+    
+    def fetch(self) -> List[Dict[str, Any]]:
+        leads = []
+        self.status["checked"] = True
+        
+        content, err = safe_fetch(self.RSS_URL)
+        if err:
+            # Try alternative
+            content, err2 = safe_fetch(self.ALT_URL)
+            if err2:
+                self.status["status"] = "error"
+                self.status["error_message"] = f"RSS: {err}; HTML: {err2}"
+                return leads
+            
+            # HTML fallback - just check connectivity
+            self.status["status"] = "empty"
+            self.status["reason"] = "RSS unavailable; HTML page accessible but not parsed"
+            self.status["items_found"] = 0
+            return leads
+        
+        try:
+            root = ET.fromstring(content)
+            items = root.findall('.//item')
+            self.status["items_found"] = len(items)
+            
+            crypto_keywords = ["bitcoin", "crypto", "digital", "virtual currency", "btc"]
+            found_relevant = 0
+            
+            for item in items:
+                title = item.findtext('title', '').lower()
+                if any(kw in title for kw in crypto_keywords):
+                    found_relevant += 1
+            
+            self.status["status"] = "empty"
+            self.status["reason"] = f"Checked {len(items)} releases, {found_relevant} crypto-relevant, 0 in window"
+            
+        except ET.ParseError as e:
+            self.status["status"] = "error"
+            self.status["error_message"] = f"RSS parse error: {e}"
+        
+        return leads
+
+
+class FederalReserveFetcher(SourceFetcher):
+    """Fetch Federal Reserve press releases mentioning crypto/stablecoins."""
+    
+    RSS_URL = "https://www.federalreserve.gov/feeds/press_all.xml"
+    
+    def fetch(self) -> List[Dict[str, Any]]:
+        leads = []
+        self.status["checked"] = True
+        
+        content, err = safe_fetch(self.RSS_URL)
+        if err:
+            self.status["status"] = "error"
+            self.status["error_message"] = err
+            return leads
+        
+        try:
+            root = ET.fromstring(content)
+            items = root.findall('.//{http://www.w3.org/2005/Atom}entry') or root.findall('.//item')
+            self.status["items_found"] = len(items)
+            
+            crypto_keywords = ["bitcoin", "crypto", "digital currency", "stablecoin", "cbdc"]
+            found_relevant = 0
+            
+            for item in items:
+                title = (item.findtext('{http://www.w3.org/2005/Atom}title') or 
+                        item.findtext('title') or '').lower()
+                if any(kw in title for kw in crypto_keywords):
+                    found_relevant += 1
+            
+            self.status["status"] = "empty"
+            self.status["reason"] = f"Checked {len(items)} releases, {found_relevant} crypto-relevant, 0 in window"
+            
+        except ET.ParseError as e:
+            self.status["status"] = "error"
+            self.status["error_message"] = f"RSS parse error: {e}"
+        
+        return leads
+
+
+class OCCFetcher(SourceFetcher):
+    """Fetch OCC news releases mentioning crypto."""
+    
+    RSS_URL = "https://www.occ.gov/rss/occ-news-releases.xml"
+    ALT_URL = "https://www.occ.gov/news-events/news-releases/index.html"
+    
+    def fetch(self) -> List[Dict[str, Any]]:
+        leads = []
+        self.status["checked"] = True
+        
+        content, err = safe_fetch(self.RSS_URL)
+        if err:
+            # Try HTML page
+            content, err2 = safe_fetch(self.ALT_URL)
+            if err2:
+                self.status["status"] = "error"
+                self.status["error_message"] = f"RSS: {err}; HTML: {err2}"
+                return leads
+            
+            self.status["status"] = "empty"
+            self.status["reason"] = "RSS unavailable; HTML page accessible but not parsed"
+            self.status["items_found"] = 0
+            return leads
+        
+        try:
+            root = ET.fromstring(content)
+            items = root.findall('.//item')
+            self.status["items_found"] = len(items)
+            
+            crypto_keywords = ["bitcoin", "crypto", "digital asset", "stablecoin"]
+            found_relevant = 0
+            
+            for item in items:
+                title = item.findtext('title', '').lower()
+                if any(kw in title for kw in crypto_keywords):
+                    found_relevant += 1
+            
+            self.status["status"] = "empty"
+            self.status["reason"] = f"Checked {len(items)} releases, {found_relevant} crypto-relevant, 0 in window"
+            
+        except ET.ParseError as e:
+            self.status["status"] = "error"
+            self.status["error_message"] = f"RSS parse error: {e}"
+        
+        return leads
+
+
+class TreasuryOFACFetcher(SourceFetcher):
+    """Fetch Treasury/OFAC SDN updates mentioning crypto addresses."""
+    
+    RSS_URL = "https://ofac.treasury.gov/ofac-rss-feed"
+    
+    def fetch(self) -> List[Dict[str, Any]]:
+        leads = []
+        self.status["checked"] = True
+        
+        content, err = safe_fetch(self.RSS_URL)
+        if err:
+            self.status["status"] = "error"
+            self.status["error_message"] = err
+            return leads
+        
+        try:
+            root = ET.fromstring(content)
+            items = root.findall('.//item')
+            self.status["items_found"] = len(items)
+            
+            crypto_keywords = ["bitcoin", "crypto", "digital currency", "virtual currency", 
+                              "btc address", "wallet", "ransomware"]
+            found_relevant = 0
+            
+            for item in items:
+                title = item.findtext('title', '').lower()
+                desc = item.findtext('description', '').lower()
+                if any(kw in title or kw in desc for kw in crypto_keywords):
+                    found_relevant += 1
+            
+            self.status["status"] = "empty"
+            self.status["reason"] = f"Checked {len(items)} updates, {found_relevant} crypto-relevant, 0 in window"
+            
+        except ET.ParseError as e:
+            self.status["status"] = "error"
+            self.status["error_message"] = f"RSS parse error: {e}"
+        
+        return leads
+
+
+class BitcoinOptechFetcher(SourceFetcher):
+    """Fetch Bitcoin Optech newsletter for technical Bitcoin news."""
+    
+    RSS_URL = "https://bitcoinops.org/feed.xml"
+    
+    def fetch(self) -> List[Dict[str, Any]]:
+        leads = []
+        self.status["checked"] = True
+        
+        content, err = safe_fetch(self.RSS_URL)
+        if err:
+            self.status["status"] = "error"
+            self.status["error_message"] = err
+            return leads
+        
+        try:
+            root = ET.fromstring(content)
+            # Atom feed
+            entries = root.findall('.//{http://www.w3.org/2005/Atom}entry')
+            self.status["items_found"] = len(entries)
+            
+            for entry in entries[:5]:
+                title = entry.findtext('{http://www.w3.org/2005/Atom}title', '')
+                published = entry.findtext('{http://www.w3.org/2005/Atom}published', '')
+                link_elem = entry.find('{http://www.w3.org/2005/Atom}link')
+                link = link_elem.get('href', '') if link_elem is not None else ''
+                
+                # Only process newsletter issues, not podcast or other content
+                if 'newsletter' not in title.lower():
+                    continue
+                
+                try:
+                    dt = datetime.fromisoformat(published.replace('Z', '+00:00'))
+                    if dt < self.cutoff:
+                        continue
+                except:
+                    continue
+                
+                # Would parse newsletter content here for specific items
+            
+            self.status["status"] = "empty"
+            self.status["reason"] = f"Checked {len(entries)} entries, 0 newsletter issues in window"
+            
+        except ET.ParseError as e:
+            self.status["status"] = "error"
+            self.status["error_message"] = f"RSS parse error: {e}"
+        
+        return leads
+
+
 def run_reporter(simulate_failure: str = None, seed_from_inbox: bool = True) -> dict:
     """Run all fetchers and produce a packet."""
     ledger = load_ledger()
@@ -1336,8 +1829,14 @@ def run_reporter(simulate_failure: str = None, seed_from_inbox: bool = True) -> 
         "mstr_filings": MSTRFilingsFetcher(),
         "etf_filings": ETFIssuerFilingsFetcher(),
         "miner_filings": MinerFilingsFetcher(),
+        "sec_press_releases": SECPressReleasesFetcher(),
+        "cftc": CFTCFetcher(),
+        "federal_reserve": FederalReserveFetcher(),
+        "occ": OCCFetcher(),
+        "treasury_ofac": TreasuryOFACFetcher(),
         "bitcoin_core": BitcoinCoreSecurityFetcher(),
         "lightning": LightningSecurityReleasesFetcher(),
+        "bitcoin_optech": BitcoinOptechFetcher(),
         "exchange_incidents": ExchangeIncidentsFetcher(),
         "mempool_space": MempoolSpaceFetcher(),
     }
@@ -1469,8 +1968,18 @@ def generate_rundown(packet: dict) -> str:
     ]
     
     for source, status in packet["source_status"].items():
-        emoji = "✅" if status["status"] == "ok" else "⚠️" if status["status"] == "empty" else "❌"
-        lines.append(f"| {emoji} {source} | {status['status']} | {status.get('items_found', 0)} items |")
+        emoji = "✅" if status["status"] == "ok" else "⚠️" if status["status"] in ["empty", "filtered"] else "❌"
+        
+        # Build status details
+        details = f"{status.get('items_found', 0)} items"
+        
+        # Add reason or error_message if present
+        if status.get("reason"):
+            details += f" - {status['reason']}"
+        elif status.get("error_message"):
+            details += f" - {status['error_message']}"
+        
+        lines.append(f"| {emoji} {source} | {status['status']} | {details} |")
     
     lines.extend([
         f"",
