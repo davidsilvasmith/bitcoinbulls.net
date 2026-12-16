@@ -4,6 +4,44 @@ A news discovery system that finds material Bitcoin stories from primary sources
 
 **The reporter is NOT the host or the editor. It NEVER writes host lines and NEVER puts anything on air.**
 
+## Investigation: Why the Existing Feed Returned Little
+
+The existing Bitcoin Bulls editorial system uses GDELT Web News NGrams for news discovery. Analysis of `radio-transcripts/transcript.json` reveals:
+
+### Evidence from Transcript Analysis
+
+1. **Sparse GDELT coverage**: Only 3 unique GDELT ngram entries in the entire transcript:
+   - `gdelt:weblegacy-ngram:20261203154600:43`
+   - `gdelt:weblegacy-ngram:20261204130100:171`  
+   - `gdelt:weblegacy-ngram:20261204230100:328`
+
+2. **News drought**: Last news turn was **December 8, 2026** (source: `news.14.headline`). Zero news-related turns in the 8 days since.
+
+3. **Limited source types**: Only 13 unique news source IDs total, dominated by:
+   - `news.N.headline` / `news.N.detail` patterns
+   - A single SEC press release URL
+   - Three GDELT ngram references
+
+### Root Causes
+
+The existing system (documented in `radio-transcripts/index.md` line 10) relies on **GDELT Web News NGrams dataset** which:
+- Tracks mainstream news mention frequencies, not primary sources
+- Returns few Bitcoin-specific results (ngrams must trend to appear)
+- Cannot access direct regulatory filings, GitHub releases, or status pages
+- Provides headline-only coverage without verified facts
+
+The external producer system (referenced as `producer:omarchy-*` in source IDs) is not in this repository, so the actual code path cannot be traced here. However, the transcript data structure shows:
+- Market data (`market.*`, `network.*`) flows continuously
+- News items (`news.*`) are sparse and stopped appearing Dec 8
+- GDELT discovery (`gdelt:*`) had only 3 successful discoveries in 10+ days
+
+### What This Reporter Adds
+
+This reporter fetches directly from primary sources that GDELT doesn't index, providing:
+- Verified facts extracted from actual filings and release notes
+- Publication timestamps from the source, not discovery time
+- Deterministic story IDs for deduplication across runs
+
 ## What It Does
 
 Discovers genuinely new Bitcoin stories from primary sources:
@@ -126,19 +164,28 @@ The existing system uses GDELT Web News NGrams for news discovery, which returns
 | Source Type | Existing System | This Reporter |
 |-------------|-----------------|---------------|
 | General crypto headlines | GDELT (limited) | ❌ Not targeted |
-| SEC ETF issuer filings | ❌ | ✅ EDGAR API |
-| SEC press releases | Headline only | ✅ Full RSS |
-| CFTC releases | Limited | ✅ RSS feed |
-| Fed releases | Limited | ✅ RSS feed |
+| SEC ETF issuer filings (IBIT, FBTC, GBTC, etc.) | ❌ | ✅ EDGAR submissions API |
+| SEC press releases (crypto-relevant only) | Headline only | ✅ RSS + relevance filter |
+| CFTC releases | Limited | ✅ RSS/HTML scrape |
+| Fed releases (crypto/FOMC only) | Limited | ✅ RSS + relevance filter |
+| OCC releases | ❌ | ✅ RSS/HTML |
+| Treasury/OFAC SDN updates | ❌ | ✅ RSS |
 | Bitcoin Core releases | ❌ | ✅ GitHub API |
-| Lightning releases | ❌ | ✅ GitHub API |
-| BIP changes | ❌ | ✅ GitHub API |
-| Exchange incidents | ❌ | ✅ Status APIs |
-| Difficulty changes | mempool.space | ✅ mempool.space |
+| Lightning releases (LND, CLN, Eclair, LDK) | ❌ | ✅ GitHub API |
+| Bitcoin Optech newsletter | ❌ | ✅ RSS |
+| Exchange incidents | ❌ | ✅ Statuspage APIs |
 
-## X/Twitter Note
+### GDELT Comparison
 
-X/Twitter access is not included because free API access is not available from this VM. If Twitter API credentials become available, a fetcher could be added for first-party announcements and tips only (never anonymous rumors).
+Each lead includes a `gdelt_would_have_caught` field indicating whether GDELT ngrams would have discovered this story. GDELT doesn't index:
+- Direct government press releases (sec.gov, federalreserve.gov, etc.)
+- GitHub releases
+- Status pages
+- Technical newsletters
+
+## Missing Permission Blocker
+
+**X/Twitter**: Free API access is not available from this VM. The reporter functions without it, covering all other sources. If Twitter API credentials become available, a fetcher could be added for first-party announcements only (never anonymous rumors presented as facts).
 
 ## Hard Constraints
 

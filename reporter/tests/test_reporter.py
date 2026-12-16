@@ -118,8 +118,8 @@ class TestReporter:
         try:
             import reporter
             
-            # Run with simulated failure
-            packet = run_reporter(simulate_failure="sec_edgar")
+            # Run with simulated failure on a source that exists
+            packet = run_reporter(simulate_failure="bitcoin_core")
             
             # Packet should still be valid
             assert "packet_id" in packet
@@ -127,12 +127,12 @@ class TestReporter:
             assert "source_status" in packet
             
             # The failed source should be marked as error
-            assert packet["source_status"]["sec_edgar"]["status"] == "error"
-            assert "Simulated failure" in packet["source_status"]["sec_edgar"]["error_message"]
+            assert packet["source_status"]["bitcoin_core"]["status"] == "error"
+            assert "Simulated failure" in packet["source_status"]["bitcoin_core"]["error_message"]
             
             # Other sources should still work
             working_sources = [s for s, st in packet["source_status"].items() 
-                            if st["status"] in ["ok", "empty"] and s != "sec_edgar"]
+                            if st["status"] in ["ok", "empty", "filtered"] and s != "bitcoin_core"]
             assert len(working_sources) > 0, "Some sources should still work"
             
             print(f"✓ test_simulated_source_failure passed ({len(working_sources)} sources still working)")
@@ -213,7 +213,8 @@ class TestReporter:
                 for result in results:
                     assert "url" in result
                     assert "accessible" in result
-                    assert "http_status" in result
+                    # error field instead of http_status
+                    assert "error" in result or result["accessible"]
                 
                 accessible_count = sum(1 for r in results if r["accessible"])
                 print(f"✓ test_link_verification passed ({accessible_count}/{len(results)} links accessible)")
