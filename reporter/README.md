@@ -80,6 +80,69 @@ reporter/output/packet-YYYYMMDD-HHMMSS-runN.json
 reporter/output/rundown-YYYYMMDD-HHMMSS-runN.md
 ```
 
+## Inbox Import (External Packets)
+
+The reporter supports importing externally produced packets (e.g., X-sourced leads gathered
+off-VM, since this VM has no X access) via `reporter/inbox/`.
+
+### How It Works
+
+1. Place JSON packet files matching the schema in `reporter/inbox/`
+2. On the next run, the reporter:
+   - Validates each inbox packet
+   - Seeds the deduplication ledger with canonical event keys
+   - Cross-source deduplication prevents duplicate coverage
+     (e.g., an X-sourced MSTR 8-K dedupes against an EDGAR-sourced one)
+
+### Canonical Event Keys
+
+For cross-source deduplication, leads are mapped to canonical event keys:
+
+| Event Type | Canonical Key Format | Example |
+|------------|---------------------|---------|
+| MSTR 8-K filings | `mstr-8k:YYYY-MM-DD` | `mstr-8k:2026-12-14` |
+| ETF flows | `etf-flows:YYYY-MM-DD` | `etf-flows:2026-12-14` |
+| Metaplanet transfers | `metaplanet-transfers:YYYY-MM-DD` | `metaplanet-transfers:2026-12-15` |
+| Trump Media transfers | `trump-media-transfers:YYYY-MM-DD` | `trump-media-transfers:2026-12-15` |
+| Ledger security reports | `ledger-security:YYYY-MM-DD` | `ledger-security:2026-12-15` |
+| BIP assignments | `bip-NNN:assigned` | `bip-363:assigned` |
+| CLN releases | `cln-release:VERSION` | `cln-release:26.12` |
+| Bitcoin Core releases | `btc-core-release:VERSION` | `btc-core-release:28.0` |
+| Exchange incidents | `EXCHANGE-incident:YYYY-MM-DD` | `coinbase-incident:2026-12-15` |
+
+### CLI Options
+
+```bash
+# Seed from inbox only (no fetch)
+python3 reporter/reporter.py --seed-only
+
+# Run without inbox seeding
+python3 reporter/reporter.py --no-inbox
+
+# Show canonical keys in ledger
+python3 reporter/reporter.py --show-canonical-keys
+```
+
+### Example Inbox Packet
+
+```json
+{
+  "packet_id": "external-x-2026-12-16",
+  "generated_at_utc": "2026-12-16T03:55:11Z",
+  "leads": [
+    {
+      "story_id": "x:mstr-8k-20261214",
+      "happened_at_utc": "2026-12-14T13:00:18Z",
+      "what_changed": "Strategy bought 500 BTC for $23.8M...",
+      "why_it_matters": "...",
+      "verified": ["..."],
+      "uncertain": ["..."],
+      "sources": [{"url": "...", "type": "primary_filing"}]
+    }
+  ]
+}
+```
+
 ## Running Manually
 
 ```bash

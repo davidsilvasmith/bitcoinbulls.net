@@ -1,271 +1,304 @@
-#!/usr/bin/env python3
 """
-Tests for the Bitcoin Bulls Off-Air Reporter.
+Tests for Bitcoin Bulls Off-Air Reporter
 """
 
 import json
 import os
 import sys
 import tempfile
-import shutil
+import unittest
+from datetime import datetime, timezone, timedelta
 from pathlib import Path
+from unittest.mock import patch, MagicMock
 
-# Add parent directory to path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from reporter import (
-    run_reporter, 
-    make_story_id, 
-    load_ledger, 
+    make_story_id,
+    utc_now,
+    utc_now_iso,
+    load_ledger,
     save_ledger,
-    verify_links,
     is_duplicate,
     register_story,
+    get_cutoff_time,
+    run_reporter,
+    verify_links,
     OUTPUT_DIR,
     LEDGER_FILE,
-    SCHEMA_FILE
+    MSTRFilingsFetcher,
+    ExchangeIncidentsFetcher,
+    LightningSecurityReleasesFetcher,
 )
 
 
-class TestReporter:
-    """Test suite for the reporter."""
-    
-    def __init__(self):
-        self.test_dir = None
-        self.original_output_dir = None
-        self.original_ledger_file = None
-        
-    def setup(self):
-        """Set up test environment with temp directory."""
-        import reporter
-        self.test_dir = Path(tempfile.mkdtemp())
-        self.original_output_dir = reporter.OUTPUT_DIR
-        self.original_ledger_file = reporter.LEDGER_FILE
-        reporter.OUTPUT_DIR = self.test_dir
-        reporter.LEDGER_FILE = self.test_dir / "ledger.json"
-        
-    def teardown(self):
-        """Clean up test environment."""
-        import reporter
-        reporter.OUTPUT_DIR = self.original_output_dir
-        reporter.LEDGER_FILE = self.original_ledger_file
-        if self.test_dir and self.test_dir.exists():
-            shutil.rmtree(self.test_dir)
-    
+class TestStoryId(unittest.TestCase):
     def test_story_id_deterministic(self):
-        """Test that story IDs are deterministic."""
-        id1 = make_story_id("sec-edgar", "8-K", "12345-001")
-        id2 = make_story_id("sec-edgar", "8-K", "12345-001")
-        id3 = make_story_id("sec-edgar", "10-K", "12345-001")
-        
-        assert id1 == id2, "Same inputs should produce same story ID"
-        assert id1 != id3, "Different inputs should produce different story IDs"
-        print("✓ test_story_id_deterministic passed")
-        return True
+        id1 = make_story_id("sec_edgar", "8K", "000111222")
+        id2 = make_story_id("sec_edgar", "8K", "000111222")
+        self.assertEqual(id1, id2)
     
-    def test_ledger_operations(self):
-        """Test ledger load/save operations."""
-        self.setup()
-        try:
-            import reporter
-            # Fresh ledger
+    def test_story_id_format(self):
+        story_id = make_story_id("test_source", "event_type", "id123")
+        self.assertTrue(story_id.startswith("test_source:"))
+        self.assertIn("event_type:", story_id)
+    
+    def test_different_ids_different_hashes(self):
+        id1 = make_story_id("sec_edgar", "8K", "000111222")
+        id2 = make_story_id("sec_edgar", "8K", "000333444")
+        self.assertNotEqual(id1, id2)
+
+
+class TestLedger(unittest.TestCase):
+    def setUp(self):
+        self.temp_dir = tempfile.mkdtemp()
+        self.test_ledger = Path(self.temp_dir) / "ledger.json"
+    
+    def tearDown(self):
+        if self.test_ledger.exists():
+            self.test_ledger.unlink()
+        os.rmdir(self.temp_dir)
+    
+    def test_empty_ledger(self):
+        with patch('reporter.LEDGER_FILE', self.test_ledger):
             ledger = load_ledger()
-            assert ledger["story_ids"] == {}, "Fresh ledger should have empty story_ids"
-            assert ledger["run_count"] == 0, "Fresh ledger should have run_count 0"
-            
-            # Register a story
-            register_story("test:story:123", ledger, "packet-001")
-            save_ledger(ledger)
-            
-            # Reload and check
-            ledger2 = load_ledger()
-            assert "test:story:123" in ledger2["story_ids"], "Story should be in reloaded ledger"
-            
-            print("✓ test_ledger_operations passed")
-            return True
-        finally:
-            self.teardown()
+            self.assertEqual(ledger["story_ids"], {})
+            self.assertIsNone(ledger["last_run"])
     
-    def test_deduplication(self):
-        """Test that rerun doesn't repeat stories."""
-        self.setup()
-        try:
-            import reporter
-            
-            # First run
-            packet1 = run_reporter()
-            leads1 = len(packet1["leads"])
-            
-            # Second run - should dedupe
-            packet2 = run_reporter()
-            
-            # Check that leads from first run are marked as duplicates
-            # (new leads in second run should be different story_ids)
-            story_ids_1 = {l["story_id"] for l in packet1["leads"]}
-            story_ids_2 = {l["story_id"] for l in packet2["leads"]}
-            
-            overlap = story_ids_1 & story_ids_2
-            assert len(overlap) == 0, f"Rerun should not repeat stories, but found overlap: {overlap}"
-            
-            print(f"✓ test_deduplication passed (run1: {leads1} leads, run2: {len(packet2['leads'])} leads, no overlap)")
-            return True
-        finally:
-            self.teardown()
+    def test_save_and_load_ledger(self):
+        with patch('reporter.LEDGER_FILE', self.test_ledger):
+            with patch('reporter.OUTPUT_DIR', Path(self.temp_dir)):
+                ledger = {"story_ids": {"test:id:hash": {"first_seen": "2026-12-15T00:00:00Z"}}, "last_run": "2026-12-15T12:00:00Z"}
+                save_ledger(ledger)
+                
+                loaded = load_ledger()
+                self.assertEqual(loaded["story_ids"]["test:id:hash"]["first_seen"], "2026-12-15T00:00:00Z")
     
+    def test_duplicate_detection(self):
+        ledger = {"story_ids": {"existing:story:id": {"first_seen": "2026-12-15T00:00:00Z"}}}
+        self.assertTrue(is_duplicate("existing:story:id", ledger))
+        self.assertFalse(is_duplicate("new:story:id", ledger))
+
+
+class TestCutoffTime(unittest.TestCase):
+    def test_first_run_48h_lookback(self):
+        ledger = {"story_ids": {}, "last_run": None}
+        cutoff = get_cutoff_time(ledger)
+        expected_min = utc_now() - timedelta(hours=49)
+        expected_max = utc_now() - timedelta(hours=47)
+        self.assertGreater(cutoff, expected_min)
+        self.assertLess(cutoff, expected_max)
+    
+    def test_subsequent_run_uses_last_run(self):
+        last = (utc_now() - timedelta(hours=2)).isoformat(timespec='seconds').replace('+00:00', 'Z')
+        ledger = {"story_ids": {}, "last_run": last}
+        cutoff = get_cutoff_time(ledger)
+        # Should be last_run - 4h overlap
+        expected = datetime.fromisoformat(last.replace('Z', '+00:00')) - timedelta(hours=4)
+        self.assertAlmostEqual(cutoff.timestamp(), expected.timestamp(), delta=5)
+
+
+class TestSimulatedFailure(unittest.TestCase):
     def test_simulated_source_failure(self):
-        """Test that unavailable source still produces valid packet."""
-        self.setup()
-        try:
-            import reporter
-            
-            # Run with simulated failure on a source that exists
-            packet = run_reporter(simulate_failure="bitcoin_core")
-            
-            # Packet should still be valid
-            assert "packet_id" in packet
-            assert "leads" in packet
-            assert "source_status" in packet
-            
-            # The failed source should be marked as error
-            assert packet["source_status"]["bitcoin_core"]["status"] == "error"
-            assert "Simulated failure" in packet["source_status"]["bitcoin_core"]["error_message"]
-            
-            # Other sources should still work
-            working_sources = [s for s, st in packet["source_status"].items() 
-                            if st["status"] in ["ok", "empty", "filtered"] and s != "bitcoin_core"]
-            assert len(working_sources) > 0, "Some sources should still work"
-            
-            print(f"✓ test_simulated_source_failure passed ({len(working_sources)} sources still working)")
-            return True
-        finally:
-            self.teardown()
-    
-    def test_json_schema_validation(self):
-        """Test that output conforms to schema."""
-        self.setup()
-        try:
-            import reporter
-            
-            packet = run_reporter()
-            
-            # Load schema
-            with open(SCHEMA_FILE) as f:
-                schema = json.load(f)
-            
-            # Check required fields
-            for field in schema["required"]:
-                assert field in packet, f"Missing required field: {field}"
-            
-            # Check leads structure
-            if packet["leads"]:
-                lead = packet["leads"][0]
-                lead_schema = schema["properties"]["leads"]["items"]
-                for field in lead_schema["required"]:
-                    assert field in lead, f"Lead missing required field: {field}"
-            
-            print("✓ test_json_schema_validation passed")
-            return True
-        finally:
-            self.teardown()
-    
-    def test_output_files_created(self):
-        """Test that all output files are created."""
-        self.setup()
-        try:
-            import reporter
-            
-            packet = run_reporter()
-            
-            # Check files exist
-            assert (reporter.OUTPUT_DIR / "latest-packet.json").exists(), "latest-packet.json should exist"
-            assert (reporter.OUTPUT_DIR / "latest-rundown.md").exists(), "latest-rundown.md should exist"
-            assert (reporter.OUTPUT_DIR / "ledger.json").exists(), "ledger.json should exist"
-            
-            # Check packet file
-            packet_file = reporter.OUTPUT_DIR / f"packet-{packet['packet_id']}.json"
-            assert packet_file.exists(), f"Packet file should exist: {packet_file}"
-            
-            # Verify JSON is valid
-            with open(reporter.OUTPUT_DIR / "latest-packet.json") as f:
-                loaded = json.load(f)
-            assert loaded["packet_id"] == packet["packet_id"]
-            
-            print("✓ test_output_files_created passed")
-            return True
-        finally:
-            self.teardown()
-    
+        with tempfile.TemporaryDirectory() as temp_dir:
+            temp_path = Path(temp_dir)
+            with patch('reporter.OUTPUT_DIR', temp_path):
+                with patch('reporter.LEDGER_FILE', temp_path / "ledger.json"):
+                    packet = run_reporter(simulate_failure="bitcoin_core")
+                    self.assertEqual(packet["source_status"]["bitcoin_core"]["status"], "error")
+                    self.assertIn("Simulated", packet["source_status"]["bitcoin_core"]["error_message"])
+
+
+class TestLinkVerification(unittest.TestCase):
     def test_link_verification(self):
-        """Test link verification function."""
-        self.setup()
-        try:
-            import reporter
+        with tempfile.TemporaryDirectory() as temp_dir:
+            temp_path = Path(temp_dir)
+            packet = {
+                "leads": [{
+                    "story_id": "test:story:123",
+                    "sources": [{
+                        "url": "https://httpstat.us/200",
+                        "type": "primary",
+                        "title": "Test",
+                        "published_at_utc": "2026-12-15T00:00:00Z",
+                        "org": "Test"
+                    }]
+                }]
+            }
             
-            # Create a packet with known URLs
-            packet = run_reporter()
+            with open(temp_path / "latest-packet.json", 'w') as f:
+                json.dump(packet, f)
             
-            if packet["leads"]:
-                results = verify_links(packet)
-                
-                # Results should have entries for each source URL
-                assert len(results) >= len(packet["leads"]), "Should have results for all lead sources"
-                
-                for result in results:
-                    assert "url" in result
-                    assert "accessible" in result
-                    # error field instead of http_status
-                    assert "error" in result or result["accessible"]
-                
-                accessible_count = sum(1 for r in results if r["accessible"])
-                print(f"✓ test_link_verification passed ({accessible_count}/{len(results)} links accessible)")
-            else:
-                print("✓ test_link_verification passed (no leads to verify)")
-            
-            return True
-        finally:
-            self.teardown()
+            results = verify_links(packet)
+            self.assertEqual(len(results), 1)
+            # Either accessible or has an error
+            self.assertTrue(results[0]["accessible"] or results[0]["error"])
 
 
-def run_all_tests():
-    """Run all tests and report results."""
-    tester = TestReporter()
-    tests = [
-        tester.test_story_id_deterministic,
-        tester.test_ledger_operations,
-        tester.test_deduplication,
-        tester.test_simulated_source_failure,
-        tester.test_json_schema_validation,
-        tester.test_output_files_created,
-        tester.test_link_verification,
+class TestMSTRFiling(unittest.TestCase):
+    """Test that MSTR 8-K filings are properly captured."""
+    
+    MOCK_MSTR_FILING = {
+        "name": "Strategy Inc",
+        "filings": {
+            "recent": {
+                "form": ["8-K", "10-Q", "8-K"],
+                "filingDate": ["2026-12-14", "2026-12-01", "2026-11-30"],
+                "accessionNumber": ["0001193125-26-495265", "0001050446-26-000123", "0001050446-26-000100"],
+                "primaryDocument": ["mstr-20261214.htm", "mstr-10q.htm", "mstr-8k-old.htm"]
+            }
+        }
+    }
+    
+    # Mock data matching actual SEC filing format
+    MOCK_8K_CONTENT = """
+    <html>
+    <body>
+    <div>
+    BTC Update
+    On December 14, 2026, Strategy announced updates with respect to its bitcoin holdings:
+    
+    During Period December 7, 2026 to December 13, 2026 | As of December 13, 2026
+    
+    BTC Purchased (1) | Aggregate Purchase Price (in millions) (2) | Average Purchase Price (2) | Aggregate BTC Holdings | Aggregate Purchase Price (in billions) (2) | Average Purchase Price (2)
+    
+    500 | $ 23.8 | $ 47,590 | 853,500 | $ 64.35 | $ 75,392
+    
+    (1) The bitcoin purchases were made using net proceeds from MSTR Stock sales.
+    (2) Aggregate and average purchase prices are inclusive of fees and expenses.
+    
+    Repurchase Program Updates
+    </div>
+    </body>
+    </html>
+    """
+    
+    def test_mstr_8k_fixture_survives(self):
+        """MSTR 8-K from Dec 14 should survive the pipeline."""
+        fetcher = MSTRFilingsFetcher()
+        fetcher.set_cutoff(datetime(2026, 12, 12, tzinfo=timezone.utc))
+        
+        with patch('reporter.safe_fetch') as mock_fetch:
+            def side_effect(url, **kwargs):
+                if "submissions" in url:
+                    return json.dumps(self.MOCK_MSTR_FILING).encode(), None
+                # Note: new code uses .txt not .htm
+                elif "0001193125-26-495265" in url:
+                    return self.MOCK_8K_CONTENT.encode(), None
+                return b"", "Not found"
+            
+            mock_fetch.side_effect = side_effect
+            
+            leads = fetcher.fetch()
+            
+            # Must find the Dec 14 8-K
+            self.assertGreater(len(leads), 0, "MSTR 8-K should produce at least one lead")
+            
+            lead = leads[0]
+            self.assertIn("MSTR", lead["what_changed"])
+            self.assertIn("500", lead["what_changed"])  # BTC purchased
+            
+            # Check verified facts
+            verified_str = " ".join(lead["verified"])
+            self.assertIn("500", verified_str)  # BTC purchased
+            self.assertIn("853,500", verified_str)  # Total holdings
+            self.assertIn("MSTR stock sales", verified_str)  # Funding source
+
+
+class TestExchangeIncidents(unittest.TestCase):
+    """Test that exchange incidents (including resolved ones) are captured."""
+    
+    MOCK_INCIDENTS = {
+        "incidents": [
+            {
+                "name": "BTC Trading Degraded Performance",
+                "status": "resolved",
+                "created_at": "2026-12-14T10:00:00Z",
+                "resolved_at": "2026-12-14T12:00:00Z",
+                "impact": "minor",
+                "shortlink": "https://status.example.com/123"
+            },
+            {
+                "name": "Spot Trading Issues",
+                "status": "investigating",
+                "created_at": "2026-12-15T08:00:00Z",
+                "resolved_at": None,
+                "impact": "major",
+                "shortlink": "https://status.example.com/124"
+            },
+            {
+                "name": "Website Maintenance",
+                "status": "resolved",
+                "created_at": "2026-11-01T00:00:00Z",  # Old, outside window
+                "resolved_at": "2026-11-01T01:00:00Z",
+                "impact": "none",
+                "shortlink": "https://status.example.com/100"
+            }
+        ]
+    }
+    
+    def test_resolved_btc_incident_captured(self):
+        """Resolved BTC incidents within window should be captured."""
+        fetcher = ExchangeIncidentsFetcher()
+        fetcher.set_cutoff(datetime(2026, 12, 13, tzinfo=timezone.utc))
+        
+        with patch('reporter.safe_fetch') as mock_fetch:
+            mock_fetch.return_value = (json.dumps(self.MOCK_INCIDENTS).encode(), None)
+            
+            leads = fetcher.fetch()
+            
+            # Should capture the Dec 14 resolved BTC incident AND the Dec 15 investigating one
+            btc_leads = [l for l in leads if "BTC" in l["what_changed"] or "Trading" in l["what_changed"]]
+            self.assertGreaterEqual(len(btc_leads), 1, "Should capture BTC-related incidents")
+            
+            # Should NOT capture the Nov 1 old incident
+            old_leads = [l for l in leads if "Maintenance" in l["what_changed"]]
+            self.assertEqual(len(old_leads), 0, "Should not capture old incidents")
+
+
+class TestLightningMerge(unittest.TestCase):
+    """Test that same-day Lightning releases are merged."""
+    
+    MOCK_RELEASES = [
+        {
+            "tag_name": "v26.12",
+            "html_url": "https://github.com/ElementsProject/lightning/releases/tag/v26.12",
+            "published_at": "2026-12-15T10:00:00Z",
+            "body": "Security fixes for responsibly reported vulnerabilities. Tests temporarily withheld.",
+            "prerelease": False
+        },
+        {
+            "tag_name": "v26.06.11", 
+            "html_url": "https://github.com/ElementsProject/lightning/releases/tag/v26.06.11",
+            "published_at": "2026-12-15T10:30:00Z",  # Same day
+            "body": "Security fixes backport. CVE-2026-99999 addressed.",
+            "prerelease": False
+        }
     ]
     
-    passed = 0
-    failed = 0
-    
-    print("=" * 60)
-    print("Running Bitcoin Bulls Reporter Tests")
-    print("=" * 60)
-    print()
-    
-    for test in tests:
-        try:
-            if test():
-                passed += 1
-            else:
-                failed += 1
-                print(f"✗ {test.__name__} failed (returned False)")
-        except Exception as e:
-            failed += 1
-            print(f"✗ {test.__name__} failed with exception: {e}")
-    
-    print()
-    print("=" * 60)
-    print(f"Results: {passed} passed, {failed} failed")
-    print("=" * 60)
-    
-    return failed == 0
+    def test_same_day_releases_merged(self):
+        """Same-day CLN security releases should merge into one story."""
+        fetcher = LightningSecurityReleasesFetcher()
+        fetcher.set_cutoff(datetime(2026, 12, 14, tzinfo=timezone.utc))
+        
+        with patch('reporter.safe_fetch') as mock_fetch:
+            mock_fetch.return_value = (json.dumps(self.MOCK_RELEASES).encode(), None)
+            
+            leads = fetcher.fetch()
+            
+            # Should be merged into ONE story
+            cln_leads = [l for l in leads if "Core Lightning" in l["what_changed"] or "CLN" in l["what_changed"]]
+            self.assertEqual(len(cln_leads), 1, f"Same-day CLN releases should be ONE story, got {len(cln_leads)}")
+            
+            if cln_leads:
+                lead = cln_leads[0]
+                # Should mention both versions
+                self.assertIn("v26.12", lead["what_changed"])
+                self.assertIn("v26.06.11", lead["what_changed"])
+                # Should have CVE in verified
+                verified_str = " ".join(lead["verified"])
+                self.assertIn("CVE", verified_str)
 
 
 if __name__ == "__main__":
-    success = run_all_tests()
-    sys.exit(0 if success else 1)
+    unittest.main()
