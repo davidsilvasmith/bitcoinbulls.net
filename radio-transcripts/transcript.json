@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T21:31:19Z",
+ "generated": "2026-12-25T21:40:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -78681,6 +78681,195 @@
     "topic:5c11a9f4a9ed"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145702s"
+  },
+  {
+   "ts": "2026-12-25T21:31:26Z",
+   "segment_id": "20261225T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wax seals? You're losing your touch, Victor. It's international postal reply coupons. Even bulls read the fine print sometimes.",
+   "source_ids": [
+    "producer:omarchy-1798234200-1798232887",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "topic:5c11a9f4a9ed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145712s"
+  },
+  {
+   "ts": "2026-12-25T21:31:34Z",
+   "segment_id": "20261225T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "We're tied! In nineteen twenty, Charles Ponzi of Boston promised investors a fifty percent profit in forty five days. He said he was trading international postal reply coupons, buying them cheap overseas and cashing them in for more. In reality he was paying early investors with money from new ones.",
+   "source_ids": [
+    "producer:omarchy-1798234200-1798232887",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "topic:5c11a9f4a9ed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145720s"
+  },
+  {
+   "ts": "2026-12-25T21:31:50Z",
+   "segment_id": "20261225T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Postal reply coupons? What a ridiculous pitch. Fine, Rocky, we're tied, don't polish the trophy yet.",
+   "source_ids": [
+    "producer:omarchy-1798234200-1798232887",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "topic:5c11a9f4a9ed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145736s"
+  },
+  {
+   "ts": "2026-12-25T21:31:58Z",
+   "segment_id": "20261225T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Tiebreaker for the crown. Why did Bitcoin's creator hide a newspaper headline inside the genesis block? Name the exact newspaper Satoshi Nakamoto pulled that headline from.",
+   "source_ids": [
+    "producer:omarchy-1798234200-1798232887",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "topic:5c11a9f4a9ed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145744s"
+  },
+  {
+   "ts": "2026-12-25T21:32:14Z",
+   "segment_id": "20261225T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Obviously the Financial Gazette of London. A classic British paper for bankers crying over spreadsheets.",
+   "source_ids": [
+    "producer:omarchy-1798234200-1798232887",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "topic:5c11a9f4a9ed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145760s"
+  },
+  {
+   "ts": "2026-12-25T21:32:21Z",
+   "segment_id": "20261225T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Financial Gazette? Stop making up papers, Victor. It's the Times of London. Even a bull remembers the paper behind Bitcoin's genesis block.",
+   "source_ids": [
+    "producer:omarchy-1798234200-1798232887",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "topic:5c11a9f4a9ed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145767s"
+  },
+  {
+   "ts": "2026-12-25T21:32:29Z",
+   "segment_id": "20261225T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky wins! Satoshi Nakamoto mined the first Bitcoin block, called the genesis block, on January third, two thousand nine. It holds a line from that day's Times of London: Chancellor on brink of second bailout for banks. That headline works as a timestamp, proving the block was not created before that date.",
+   "source_ids": [
+    "producer:omarchy-1798234200-1798232887",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "topic:5c11a9f4a9ed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145775s"
+  },
+  {
+   "ts": "2026-12-25T21:32:47Z",
+   "segment_id": "20261225T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I demand a recount. Financial Gazette sounds far more dignified than the Times. Enjoy the comeback, Rocky, next time I'm bringing a lawyer.",
+   "source_ids": [
+    "producer:omarchy-1798234200-1798232887",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "topic:5c11a9f4a9ed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145793s"
+  },
+  {
+   "ts": "2026-12-25T21:32:56Z",
+   "segment_id": "20261225T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "No lawyers needed, Victor. Rocky completes the comeback over a very grumpy runner-up. Drop your own score in the live chat and tell us if you beat the bull!",
+   "source_ids": [
+    "producer:omarchy-1798234200-1798232887",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "topic:5c11a9f4a9ed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145802s"
   }
  ]
 }
