@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T19:51:14Z",
+ "generated": "2026-12-25T20:20:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -78016,6 +78016,176 @@
     "topic:d36208f65dbd"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139390s"
+  },
+  {
+   "ts": "2026-12-25T20:15:00Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Can a court decide who invented Bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141126s"
+  },
+  {
+   "ts": "2026-12-25T20:15:03Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold everything, Miles. People actually dragged a fight over Bitcoin's creator into a courtroom? Who even kicked that off?",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141129s"
+  },
+  {
+   "ts": "2026-12-25T20:15:11Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Australian computer scientist Craig Wright claimed for years to be Satoshi Nakamoto.",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141137s"
+  },
+  {
+   "ts": "2026-12-25T20:15:16Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Claimed for years? Bold move! Did folks just shrug it off, or did somebody finally step up and ask for the receipts?",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141142s"
+  },
+  {
+   "ts": "2026-12-25T20:15:24Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The Crypto Open Patent Alliance took him to the High Court in London to stop him using that claim against developers.",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141150s"
+  },
+  {
+   "ts": "2026-12-25T20:15:30Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "London High Court, developers on the line! Lay it on me, Miles, how did that end?",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141156s"
+  },
+  {
+   "ts": "2026-12-25T20:15:36Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In March two thousand twenty four, the judge ruled that Wright is not Satoshi and did not write the white paper.",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141162s"
+  },
+  {
+   "ts": "2026-12-25T20:15:42Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Not Satoshi, and didn't write the white paper! Ouch! Tell me it stops there.",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141168s"
+  },
+  {
+   "ts": "2026-12-25T20:15:48Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In the written judgment, the judge found that Wright had forged documents to support his claim.",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141174s"
+  },
+  {
+   "ts": "2026-12-25T20:15:53Z",
+   "segment_id": "20261225T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Forged documents! In my view, Miles, that's the best kind of comeback for Bitcoin developers. Nobody gets to bluff their way onto the throne, and builders can keep working without that claim hanging over them. Case dismissed, pen confiscated.",
+   "source_ids": [
+    "producer:omarchy-1798229700-1798229294",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141179s"
   }
  ]
 }

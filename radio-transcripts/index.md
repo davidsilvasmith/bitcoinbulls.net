@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T19:51:14Z.
+Last updated 2026-12-25T20:20:29Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 20:15Z — Bitcoin Lounge
+
+- [20:15:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141126s) **Miles:** Can a court decide who invented Bitcoin? _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
+- [20:15:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141129s) **Nova:** Hold everything, Miles. People actually dragged a fight over Bitcoin's creator into a courtroom? Who even kicked that off? _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
+- [20:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141137s) **Miles:** Australian computer scientist Craig Wright claimed for years to be Satoshi Nakamoto. _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
+- [20:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141142s) **Nova:** Claimed for years? Bold move! Did folks just shrug it off, or did somebody finally step up and ask for the receipts? _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
+- [20:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141150s) **Miles:** The Crypto Open Patent Alliance took him to the High Court in London to stop him using that claim against developers. _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
+- [20:15:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141156s) **Nova:** London High Court, developers on the line! Lay it on me, Miles, how did that end? _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
+- [20:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141162s) **Miles:** In March two thousand twenty four, the judge ruled that Wright is not Satoshi and did not write the white paper. _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
+- [20:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141168s) **Nova:** Not Satoshi, and didn't write the white paper! Ouch! Tell me it stops there. _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
+- [20:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141174s) **Miles:** In the written judgment, the judge found that Wright had forged documents to support his claim. _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
+- [20:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141179s) **Rocky:** Forged documents! In my view, Miles, that's the best kind of comeback for Bitcoin developers. Nobody gets to bluff their way onto the throne, and builders can keep working without that claim hanging over them. Case dismissed, pen confiscated. _(sources: producer:omarchy-1798229700-1798229294, story.craig_wright.0, story.craig_wright.1, story.craig_wright.2, story.craig_wright.3, story.craig_wright.4, topic:47c368c96ece)_
 
 ## 2026-12-25 19:45Z — Beyond the Price
 
