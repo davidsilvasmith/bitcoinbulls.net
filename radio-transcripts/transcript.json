@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T20:20:29Z",
+ "generated": "2026-12-25T20:30:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -78186,6 +78186,78 @@
     "topic:47c368c96ece"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2141179s"
+  },
+  {
+   "ts": "2026-12-25T20:30:00Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Would you trade a house for a flower that has not bloomed yet?",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142026s"
+  },
+  {
+   "ts": "2026-12-25T20:30:04Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Only if it pays rent, Victor. Wait, let me guess, a picky king banned bouquets and sparked a black market in daisies?",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142030s"
+  },
+  {
+   "ts": "2026-12-25T20:30:12Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the sixteen thirties, Dutch buyers bid wildly for rare tulip bulbs, often through contracts signed in taverns. At the peak, a few of the rarest bulbs were priced like a fine house in Amsterdam.",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142038s"
+  },
+  {
+   "ts": "2026-12-25T20:30:25Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Tavern contracts for house priced flowers? Honestly, I admire the hustle. Forget stuffy offices, real conviction happens next to a beer tap.",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142051s"
   }
  ]
 }
