@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T22:20:44Z",
+ "generated": "2026-12-25T22:31:05Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -79222,6 +79222,168 @@
     "topic:f913cc6c222f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148388s"
+  },
+  {
+   "ts": "2026-12-25T22:30:01Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How do you sell something you do not own, that everyone in the world can see?",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149227s"
+  },
+  {
+   "ts": "2026-12-25T22:30:06Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy, Victor. You toss a tarp over it, hang a fresh paint sign, and hope nobody checks the paperwork. Wait, are we talking about a bridge or a pyramid?",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149232s"
+  },
+  {
+   "ts": "2026-12-25T22:30:15Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In nineteen twenty five, a con man named Victor Lustig read that the Eiffel Tower was expensive to maintain.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149241s"
+  },
+  {
+   "ts": "2026-12-25T22:30:23Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Victor Lustig again! I am still laughing about you sharing a name with him, Victor. Honestly, I respect a guy who reads a repair bill and sees a payday.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149249s"
+  },
+  {
+   "ts": "2026-12-25T22:30:31Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "He posed as a French government official and invited scrap metal dealers to a secret meeting at a grand Paris hotel.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149257s"
+  },
+  {
+   "ts": "2026-12-25T22:30:39Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A grand Paris hotel? That has to be where somebody laughs him out of the lobby, demands his badge, and leaves him stuck with the coffee bill.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149265s"
+  },
+  {
+   "ts": "2026-12-25T22:30:48Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "One dealer paid him for the right to haul the tower away, and Lustig slipped out of the country with the money.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149274s"
+  },
+  {
+   "ts": "2026-12-25T22:30:55Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Paid him to haul off the Paris skyline? Outrageous! Not the scam, Victor, the buyer's timing. Who bids on a landmark without glancing out the window?",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149281s"
+  },
+  {
+   "ts": "2026-12-25T22:31:04Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The victim was reportedly too embarrassed to go to the police, so Lustig came back and tried to sell it again.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149290s"
   }
  ]
 }

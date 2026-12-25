@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T22:20:44Z.
+Last updated 2026-12-25T22:31:05Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 22:30Z — Bitcoin Lounge
+
+- [22:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149227s) **Victor:** How do you sell something you do not own, that everyone in the world can see? _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:30:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149232s) **Nova:** Easy, Victor. You toss a tarp over it, hang a fresh paint sign, and hope nobody checks the paperwork. Wait, are we talking about a bridge or a pyramid? _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149241s) **Victor:** In nineteen twenty five, a con man named Victor Lustig read that the Eiffel Tower was expensive to maintain. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:30:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149249s) **Rocky:** Victor Lustig again! I am still laughing about you sharing a name with him, Victor. Honestly, I respect a guy who reads a repair bill and sees a payday. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149257s) **Victor:** He posed as a French government official and invited scrap metal dealers to a secret meeting at a grand Paris hotel. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149265s) **Nova:** A grand Paris hotel? That has to be where somebody laughs him out of the lobby, demands his badge, and leaves him stuck with the coffee bill. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149274s) **Victor:** One dealer paid him for the right to haul the tower away, and Lustig slipped out of the country with the money. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149281s) **Rocky:** Paid him to haul off the Paris skyline? Outrageous! Not the scam, Victor, the buyer's timing. Who bids on a landmark without glancing out the window? _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149290s) **Victor:** The victim was reportedly too embarrassed to go to the police, so Lustig came back and tried to sell it again. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
 
 ## 2026-12-25 22:15Z — Bitcoin Lounge
 
