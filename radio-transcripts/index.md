@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T18:50:50Z.
+Last updated 2026-12-25T19:51:14Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 19:45Z — Beyond the Price
+
+- [19:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139327s) **Nova:** Hold on. How does Bitcoin lose a huge chunk of its mining muscle and still leave fees looking practically asleep? _(sources: producer:omarchy-1798227900-1798225680, network.difficulty, network.fees, network.hashrate, topic:d36208f65dbd)_
+- [19:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139333s) **Max:** Love a puzzle, Nova! Look at the board. Bitcoin's mining hash rate is about eight hundred fifty exahashes per second, down twenty point seven percent over the past month. _(sources: producer:omarchy-1798227900-1798225680, network.difficulty, network.fees, network.hashrate, topic:d36208f65dbd)_
+- [19:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139343s) **Nova:** That's the wild part, Max! The fee for the next block is about two satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798227900-1798225680, network.difficulty, network.fees, network.hashrate, topic:d36208f65dbd)_
+- [19:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139351s) **Miles:** Wait, satoshis like loose change? Somebody forgot to tell the fee board that mining muscle went missing, Max. _(sources: producer:omarchy-1798227900-1798225680, network.difficulty, network.fees, network.hashrate, topic:d36208f65dbd)_
+- [19:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139358s) **Max:** Oh, the network noticed, Miles. It adjusts itself. The next difficulty adjustment is estimated at a decrease of about six point seven percent, with two hundred four blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798227900-1798225680, network.difficulty, network.fees, network.hashrate, topic:d36208f65dbd)_
+- [19:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139370s) **Nova:** Slow down, Max. How does lower difficulty even keep things moving? Explain it in plain English before my brain taps out. _(sources: producer:omarchy-1798227900-1798225680, network.difficulty, network.fees, network.hashrate, topic:d36208f65dbd)_
+- [19:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139378s) **Max:** Picture a smart treadmill at the gym, Nova. When fewer runners hop on, it eases the incline so the crew keeps a steady stride. When mining power drops, Bitcoin makes the math puzzle easier, so blocks keep rolling at a smooth pace. _(sources: producer:omarchy-1798227900-1798225680, network.difficulty, network.fees, network.hashrate, topic:d36208f65dbd)_
+- [19:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139390s) **Miles:** So why should a normal holder care? In my view, cheap fees and steady blocks mean you can actually use the network instead of staring at a stuck screen. Still, Max, if my real treadmill eased up like that whenever I got tired, I might finally stop using it as a coat rack. _(sources: producer:omarchy-1798227900-1798225680, network.difficulty, network.fees, network.hashrate, topic:d36208f65dbd)_
 
 ## 2026-12-25 18:45Z — Bitcoin Lounge
 

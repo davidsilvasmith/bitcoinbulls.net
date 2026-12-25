@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T18:50:50Z",
+ "generated": "2026-12-25T19:51:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -77896,6 +77896,126 @@
     "topic:f7836e29b405"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135799s"
+  },
+  {
+   "ts": "2026-12-25T19:45:01Z",
+   "segment_id": "20261225T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hold on. How does Bitcoin lose a huge chunk of its mining muscle and still leave fees looking practically asleep?",
+   "source_ids": [
+    "producer:omarchy-1798227900-1798225680",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d36208f65dbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139327s"
+  },
+  {
+   "ts": "2026-12-25T19:45:07Z",
+   "segment_id": "20261225T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Love a puzzle, Nova! Look at the board. Bitcoin's mining hash rate is about eight hundred fifty exahashes per second, down twenty point seven percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798227900-1798225680",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d36208f65dbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139333s"
+  },
+  {
+   "ts": "2026-12-25T19:45:17Z",
+   "segment_id": "20261225T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "That's the wild part, Max! The fee for the next block is about two satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798227900-1798225680",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d36208f65dbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139343s"
+  },
+  {
+   "ts": "2026-12-25T19:45:25Z",
+   "segment_id": "20261225T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Wait, satoshis like loose change? Somebody forgot to tell the fee board that mining muscle went missing, Max.",
+   "source_ids": [
+    "producer:omarchy-1798227900-1798225680",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d36208f65dbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139351s"
+  },
+  {
+   "ts": "2026-12-25T19:45:32Z",
+   "segment_id": "20261225T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Oh, the network noticed, Miles. It adjusts itself. The next difficulty adjustment is estimated at a decrease of about six point seven percent, with two hundred four blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798227900-1798225680",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d36208f65dbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139358s"
+  },
+  {
+   "ts": "2026-12-25T19:45:44Z",
+   "segment_id": "20261225T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Slow down, Max. How does lower difficulty even keep things moving? Explain it in plain English before my brain taps out.",
+   "source_ids": [
+    "producer:omarchy-1798227900-1798225680",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d36208f65dbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139370s"
+  },
+  {
+   "ts": "2026-12-25T19:45:52Z",
+   "segment_id": "20261225T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Picture a smart treadmill at the gym, Nova. When fewer runners hop on, it eases the incline so the crew keeps a steady stride. When mining power drops, Bitcoin makes the math puzzle easier, so blocks keep rolling at a smooth pace.",
+   "source_ids": [
+    "producer:omarchy-1798227900-1798225680",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d36208f65dbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139378s"
+  },
+  {
+   "ts": "2026-12-25T19:46:04Z",
+   "segment_id": "20261225T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So why should a normal holder care? In my view, cheap fees and steady blocks mean you can actually use the network instead of staring at a stuck screen. Still, Max, if my real treadmill eased up like that whenever I got tired, I might finally stop using it as a coat rack.",
+   "source_ids": [
+    "producer:omarchy-1798227900-1798225680",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d36208f65dbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2139390s"
   }
  ]
 }
