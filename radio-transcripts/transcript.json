@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T14:11:12Z",
+ "generated": "2026-12-25T15:20:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -76977,6 +76977,96 @@
     "topic:924738271b73"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118749s"
+  },
+  {
+   "ts": "2026-12-25T15:15:06Z",
+   "segment_id": "20261225T151500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Already polishing that trophy, Victor, or does the scoreboard spoil the party?",
+   "source_ids": [
+    "producer:omarchy-1798211700-1798211291",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:891cb45e3d8e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123132s"
+  },
+  {
+   "ts": "2026-12-25T15:15:12Z",
+   "segment_id": "20261225T151500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Polishing it? Max, I already cleared shelf space.",
+   "source_ids": [
+    "producer:omarchy-1798211700-1798211291",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:891cb45e3d8e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123138s"
+  },
+  {
+   "ts": "2026-12-25T15:15:23Z",
+   "segment_id": "20261225T151500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin's on chain price is about forty nine thousand three hundred seventy seven dollars, down zero point seven nine percent over the chart window. Three hours ago it was about fifty thousand three hundred sixty two dollars, so it is down two percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798211700-1798211291",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:891cb45e3d8e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123149s"
+  },
+  {
+   "ts": "2026-12-25T15:15:36Z",
+   "segment_id": "20261225T151500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "A modest dip and Victor wants a parade? In my view, that barely counts as a bruise for Bitcoin, and I'm always rooting for a comeback story. Keep the dust rag close, Victor, in case buyers show up uninvited.",
+   "source_ids": [
+    "producer:omarchy-1798211700-1798211291",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:891cb45e3d8e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123162s"
+  },
+  {
+   "ts": "2026-12-25T15:15:50Z",
+   "segment_id": "20261225T151500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Cute speech, Rocky, except both comparisons stayed red. In my view, that still backs my earlier overhead supply call. Calling a dip a bruise doesn't turn red ink green, no matter how loud the cheering gets.",
+   "source_ids": [
+    "producer:omarchy-1798211700-1798211291",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:891cb45e3d8e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123176s"
+  },
+  {
+   "ts": "2026-12-25T15:16:05Z",
+   "segment_id": "20261225T151500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bragging rights go to Victor for this round, with his earlier overhead supply call holding the lead. Enjoy the shelf space, Victor. Scoreboards never stay still for long.",
+   "source_ids": [
+    "producer:omarchy-1798211700-1798211291",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:891cb45e3d8e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123191s"
   }
  ]
 }

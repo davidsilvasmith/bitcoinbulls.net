@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T14:11:12Z.
+Last updated 2026-12-25T15:20:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 15:15Z — Market Pulse
+
+- [15:15:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123132s) **Max:** Already polishing that trophy, Victor, or does the scoreboard spoil the party? _(sources: producer:omarchy-1798211700-1798211291, market.change, market.drift3h, market.price, topic:891cb45e3d8e)_
+- [15:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123138s) **Victor:** Polishing it? Max, I already cleared shelf space. _(sources: producer:omarchy-1798211700-1798211291, market.change, market.drift3h, market.price, topic:891cb45e3d8e)_
+- [15:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123149s) **Max:** Bitcoin's on chain price is about forty nine thousand three hundred seventy seven dollars, down zero point seven nine percent over the chart window. Three hours ago it was about fifty thousand three hundred sixty two dollars, so it is down two percent since then. _(sources: producer:omarchy-1798211700-1798211291, market.change, market.drift3h, market.price, topic:891cb45e3d8e)_
+- [15:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123162s) **Rocky:** A modest dip and Victor wants a parade? In my view, that barely counts as a bruise for Bitcoin, and I'm always rooting for a comeback story. Keep the dust rag close, Victor, in case buyers show up uninvited. _(sources: producer:omarchy-1798211700-1798211291, market.change, market.drift3h, market.price, topic:891cb45e3d8e)_
+- [15:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123176s) **Victor:** Cute speech, Rocky, except both comparisons stayed red. In my view, that still backs my earlier overhead supply call. Calling a dip a bruise doesn't turn red ink green, no matter how loud the cheering gets. _(sources: producer:omarchy-1798211700-1798211291, market.change, market.drift3h, market.price, topic:891cb45e3d8e)_
+- [15:16:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123191s) **Max:** Bragging rights go to Victor for this round, with his earlier overhead supply call holding the lead. Enjoy the shelf space, Victor. Scoreboards never stay still for long. _(sources: producer:omarchy-1798211700-1798211291, market.change, market.drift3h, market.price, topic:891cb45e3d8e)_
 
 ## 2026-12-25 14:00Z — Bitcoin Lounge
 
