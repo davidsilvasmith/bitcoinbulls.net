@@ -8,13 +8,217 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-11T13:20:56Z.
+Last updated 2026-12-25T13:37:04Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 13:01Z — Event Call
+
+- [13:01:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2115110s) **Max:** Alert from the desk. The price has dropped, down one point one percent in the last five minutes, from fifty thousand two hundred seventy three dollars to forty nine thousand seven hundred forty two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798203676, observed:price_move)_
+- [13:01:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2115121s) **Victor:** Buys are forty four percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798203676, observed:price_move)_
+- [13:01:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2115125s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798203676, observed:price_move)_
+
+## 2026-12-25 07:51Z — Event Call
+
+- [07:51:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2096500s) **Miles:** Alert from the desk. The price has jumped, up one point one percent in the last five minutes, from forty nine thousand six hundred two dollars to fifty thousand one hundred forty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798185064, observed:price_move)_
+- [07:51:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2096512s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798185064, observed:price_move)_
+- [07:51:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2096515s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798185064, observed:price_move)_
+
+## 2026-12-24 15:12Z — Event Call
+
+- [15:12:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2036572s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty nine thousand three hundred thirteen dollars to forty nine thousand eight hundred sixteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798125137, observed:price_move)_
+- [15:12:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2036581s) **Rocky:** Buys are sixty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798125137, observed:price_move)_
+- [15:12:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2036584s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798125137, observed:price_move)_
+
+## 2026-12-23 14:35Z — Event Call
+
+- [14:35:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1947951s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty six thousand seven hundred fourteen dollars to forty six thousand two hundred forty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798036513, observed:price_move)_
+- [14:35:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1947960s) **Victor:** Buys are forty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798036513, observed:price_move)_
+- [14:35:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1947964s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1798036513, observed:price_move)_
+
+## 2026-12-23 02:05Z — Event Call
+
+- [02:05:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1902955s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty seven thousand one hundred seventy eight dollars to forty six thousand seven hundred six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797991520, observed:price_move)_
+- [02:05:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1902964s) **Victor:** Buys are forty one percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797991520, observed:price_move)_
+- [02:05:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1902968s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797991520, observed:price_move)_
+
+## 2026-12-22 22:29Z — Event Call
+
+- [22:29:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1889994s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty nine thousand two hundred ninety six dollars to forty eight thousand seven hundred eighty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797978560, observed:price_move)_
+- [22:29:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1890004s) **Victor:** Buys are fifty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797978560, observed:price_move)_
+- [22:29:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1890008s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797978560, observed:price_move)_
+
+## 2026-12-22 21:55Z — Event Call
+
+- [21:55:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1887943s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty seven thousand six hundred seventy eight dollars to forty eight thousand one hundred sixty one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797976509, observed:price_move)_
+- [21:55:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1887952s) **Rocky:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797976509, observed:price_move)_
+- [21:55:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1887956s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797976509, observed:price_move)_
+
+## 2026-12-22 21:06Z — Event Call
+
+- [21:06:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1885007s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty six thousand eight hundred sixty six dollars to forty seven thousand three hundred thirty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797973572, observed:price_move)_
+- [21:06:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1885017s) **Rocky:** Buys are sixty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797973572, observed:price_move)_
+- [21:06:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1885020s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797973572, observed:price_move)_
+
+## 2026-12-22 20:26Z — Event Call
+
+- [20:26:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1882599s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty five thousand four hundred sixty nine dollars to forty five thousand nine hundred twenty six dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797971165, observed:price_move)_
+- [20:26:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1882609s) **Rocky:** Buys are sixty three percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797971165, observed:price_move)_
+- [20:26:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1882612s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797971165, observed:price_move)_
+
+## 2026-12-21 16:57Z — Event Call
+
+- [16:57:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1783686s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty five thousand four hundred three dollars to forty four thousand nine hundred twenty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797872253, observed:price_move)_
+- [16:57:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1783696s) **Victor:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797872253, observed:price_move)_
+- [16:57:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1783699s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797872253, observed:price_move)_
+
+## 2026-12-20 22:32Z — Event Call
+
+- [22:32:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1717403s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty six thousand three hundred seventy one dollars to forty five thousand eight hundred ninety nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797805971, observed:price_move)_
+- [22:33:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1717413s) **Victor:** Buys are thirty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797805971, observed:price_move)_
+- [22:33:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1717417s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797805971, observed:price_move)_
+
+## 2026-12-20 14:00Z — Event Call
+
+- [14:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1686651s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty seven thousand one hundred ninety seven dollars to forty six thousand seven hundred three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797775212, observed:price_move)_
+- [14:00:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1686661s) **Victor:** Buys are forty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797775212, observed:price_move)_
+- [14:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1686665s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797775212, observed:price_move)_
+
+## 2026-12-20 13:09Z — Event Call
+
+- [13:09:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1683621s) **Max:** Alert from the desk. The price has jumped, up one point one percent in the last five minutes, from forty six thousand five hundred thirty nine dollars to forty seven thousand forty dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797772187, observed:price_move)_
+- [13:10:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1683632s) **Rocky:** Buys are sixty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797772187, observed:price_move)_
+- [13:10:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1683637s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797772187, observed:price_move)_
+
+## 2026-12-19 01:29Z — Event Call
+
+- [01:29:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1555192s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty six thousand two hundred sixty six dollars to forty six thousand seven hundred forty nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797643758, observed:price_move)_
+- [01:29:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1555201s) **Rocky:** Buys are sixty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797643758, observed:price_move)_
+- [01:29:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1555204s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797643758, observed:price_move)_
+
+## 2026-12-19 00:34Z — Event Call
+
+- [00:34:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1551908s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty five thousand seven hundred sixty dollars to forty six thousand two hundred twenty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797640474, observed:price_move)_
+- [00:34:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1551917s) **Rocky:** Buys are fifty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797640474, observed:price_move)_
+- [00:34:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1551920s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797640474, observed:price_move)_
+
+## 2026-12-18 21:55Z — Event Call
+
+- [21:55:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1542333s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty five thousand six hundred twenty three dollars to forty six thousand ninety one dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797630896, observed:price_move)_
+- [21:55:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1542341s) **Rocky:** Buys are fifty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797630896, observed:price_move)_
+- [21:55:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1542345s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797630896, observed:price_move)_
+
+## 2026-12-18 16:28Z — Event Call
+
+- [16:28:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1522731s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty five thousand two hundred thirty five dollars to forty five thousand six hundred ninety two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797611294, observed:price_move)_
+- [16:28:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1522741s) **Rocky:** Buys are fifty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797611294, observed:price_move)_
+- [16:28:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1522744s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797611294, observed:price_move)_
+
+## 2026-12-18 14:44Z — Event Call
+
+- [14:44:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1516514s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty four thousand three hundred twenty five dollars to forty four thousand seven hundred seventy three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797605078, observed:price_move)_
+- [14:44:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1516524s) **Rocky:** Buys are sixty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797605078, observed:price_move)_
+- [14:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1516531s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797605078, observed:price_move)_
+
+## 2026-12-17 14:53Z — Event Call
+
+- [14:53:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1430652s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty five thousand two hundred sixty three dollars to forty five thousand seven hundred eighteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797519215, observed:price_move)_
+- [14:53:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1430662s) **Rocky:** Buys are fifty percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797519215, observed:price_move)_
+- [14:54:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1430667s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797519215, observed:price_move)_
+
+## 2026-12-17 00:31Z — Event Call
+
+- [00:31:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1378941s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty three thousand eight hundred thirty eight dollars to forty four thousand two hundred seventy eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797467508, observed:price_move)_
+- [00:32:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1378949s) **Rocky:** Buys are fifty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797467508, observed:price_move)_
+- [00:32:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1378953s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797467508, observed:price_move)_
+
+## 2026-12-16 09:18Z — Event Call
+
+- [09:18:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1324135s) **Miles:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty four thousand one hundred fifty four dollars to forty three thousand seven hundred twelve dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797412698, observed:price_move)_
+- [09:18:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1324147s) **Victor:** Buys are thirty six percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797412698, observed:price_move)_
+- [09:18:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1324150s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797412698, observed:price_move)_
+
+## 2026-12-15 23:22Z — Event Call
+
+- [23:22:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1288354s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty four thousand seven hundred forty seven dollars to forty four thousand two hundred ninety nine dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797376918, observed:price_move)_
+- [23:22:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1288364s) **Victor:** Buys are thirty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797376918, observed:price_move)_
+- [23:22:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1288368s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797376918, observed:price_move)_
+
+## 2026-12-15 18:06Z — Event Call
+
+- [18:06:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1269408s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty five thousand one hundred seven dollars to forty five thousand five hundred seventy eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797357972, observed:price_move)_
+- [18:06:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1269417s) **Rocky:** Buys are fifty eight percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797357972, observed:price_move)_
+- [18:06:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1269421s) **Max:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797357972, observed:price_move)_
+
+## 2026-12-15 14:14Z — Event Call
+
+- [14:14:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1255515s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty five thousand six hundred eighty eight dollars to forty five thousand two hundred twenty five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797344080, observed:price_move)_
+- [14:14:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1255524s) **Victor:** Buys are forty five percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797344080, observed:price_move)_
+- [14:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1255536s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797344080, observed:price_move)_
+
+## 2026-12-15 12:33Z — Event Call
+
+- [12:33:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1249449s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty five thousand five hundred fourteen dollars to forty five thousand nine hundred eighty three dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797338015, observed:price_move)_
+- [12:33:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1249458s) **Rocky:** Buys are fifty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797338015, observed:price_move)_
+- [12:33:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1249462s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797338015, observed:price_move)_
+
+## 2026-12-15 08:34Z — Event Call
+
+- [08:34:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1235068s) **Miles:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty three thousand eight hundred ninety three dollars to forty four thousand three hundred thirty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797323630, observed:price_move)_
+- [08:34:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1235079s) **Rocky:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797323630, observed:price_move)_
+- [08:34:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1235083s) **Miles:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797323630, observed:price_move)_
+
+## 2026-12-15 07:02Z — Event Call
+
+- [07:02:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1229586s) **Miles:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty three thousand six hundred fifty nine dollars to forty four thousand one hundred eleven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797318150, observed:price_move)_
+- [07:02:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1229597s) **Rocky:** Buys are forty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797318150, observed:price_move)_
+- [07:02:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1229600s) **Miles:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797318150, observed:price_move)_
+
+## 2026-12-15 04:07Z — Event Call
+
+- [04:07:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1219102s) **Max:** Alert from the desk. The price has dropped, down one point one percent in the last five minutes, from forty five thousand one hundred dollars to forty four thousand six hundred fourteen dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797307668, observed:price_move)_
+- [04:08:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1219112s) **Victor:** Buys are thirty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797307668, observed:price_move)_
+- [04:08:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1219116s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797307668, observed:price_move)_
+
+## 2026-12-14 22:33Z — Event Call
+
+- [22:33:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1199056s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty six thousand two hundred sixty six dollars to forty five thousand seven hundred ninety five dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797287622, observed:price_move)_
+- [22:34:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1199066s) **Victor:** Buys are thirty seven percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797287622, observed:price_move)_
+- [22:34:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1199070s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797287622, observed:price_move)_
+
+## 2026-12-13 05:01Z — Event Call
+
+- [05:01:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1049494s) **Miles:** Alert from the desk. The price has jumped, up one point one percent in the last five minutes, from forty eight thousand fifty nine dollars to forty eight thousand five hundred seventy two dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797138057, observed:price_move)_
+- [05:01:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1049506s) **Rocky:** Buys are sixty nine percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797138057, observed:price_move)_
+- [05:01:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=1049510s) **Miles:** Back to the music, we'll update if it keeps moving. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797138057, observed:price_move)_
+
+## 2026-12-11 15:54Z — Event Call
+
+- [15:54:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=915872s) **Max:** Alert from the desk. The price has jumped, up one percent in the last five minutes, from forty six thousand four hundred sixty two dollars to forty six thousand nine hundred twenty seven dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797004437, observed:price_move)_
+- [15:54:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=915881s) **Rocky:** Buys are sixty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797004437, observed:price_move)_
+- [15:54:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=915884s) **Max:** More at the next segment. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1797004437, observed:price_move)_
+
+## 2026-12-11 14:38Z — Event Call
+
+- [14:38:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=911349s) **Max:** Alert from the desk. The price has dropped, down one percent in the last five minutes, from forty six thousand four hundred ninety seven dollars to forty six thousand twenty eight dollars. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796999916, observed:price_move)_
+- [14:38:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=911358s) **Victor:** Buys are forty two percent of recent swap volume. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796999916, observed:price_move)_
+- [14:38:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=911363s) **Max:** We'll keep an eye on it. _(sources: feed:publicnode_onchain_base_cbbtc_btc@1796999916, observed:price_move)_
+
+## 2026-12-11 14:00Z — Beyond the Price
+
+- [14:00:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=909046s) **Nova:** If hash power barely dipped over the past month and urgent fees barely sit above patient ones, why is the network still pointing toward a sharp difficulty drop with the adjustment almost here? Bitcoin's mining hash rate is about nine hundred sixty four exahashes per second, down one point nine percent over the past month. _(sources: producer:omarchy-1796997600-1796994496, network.difficulty, network.fees, network.hashrate, topic:1be6bd9e2158)_
+- [14:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=909066s) **Max:** The next difficulty adjustment is estimated at a decrease of about six point six percent, with ninety one blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1796997600-1796994496, network.difficulty, network.fees, network.hashrate, topic:1be6bd9e2158)_
+- [14:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=909074s) **Nova:** The fee for the next block is about two satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1796997600-1796994496, network.difficulty, network.fees, network.hashrate, topic:1be6bd9e2158)_
+- [14:00:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=909084s) **Max:** Difficulty cares about cumulative block arrival time across the entire epoch, not a gentle monthly curve. Even if some machines came back late in the window, slow early blocks keep that estimated cut deep until the final blocks settle. _(sources: producer:omarchy-1796997600-1796994496, network.difficulty, network.fees, network.hashrate, topic:1be6bd9e2158)_
+- [14:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=909097s) **Rocky:** Slow early blocks or not, Max, a cut that size still hands squeezed miners breathing room and keeps transfers cheap for users. Still, you raise a real timing risk, and I would be wrong to call it lasting relief if idle rigs switch right back on. _(sources: producer:omarchy-1796997600-1796994496, network.difficulty, network.fees, network.hashrate, topic:1be6bd9e2158)_
+- [14:01:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=909111s) **Victor:** Temporary relief is thin comfort when fees barely pay miners for urgent block space, Rocky. I still expect margin pressure to bite, though I cannot see private power contracts and sustained fee growth lifting off the floor would prove me wrong. _(sources: producer:omarchy-1796997600-1796994496, network.difficulty, network.fees, network.hashrate, topic:1be6bd9e2158)_
+- [14:01:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=909126s) **Miles:** Miners sweating power bills and impatient senders paying extra for the next block sound like insiders arguing over thermostat settings. If I just hold my own keys and rarely move coins, why should I care whether difficulty drops or fees stay cheap? _(sources: producer:omarchy-1796997600-1796994496, network.difficulty, network.fees, network.hashrate, topic:1be6bd9e2158)_
+- [14:01:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=909142s) **Victor:** Cheap fees give quiet holders a clean window to consolidate small wallet outputs without paying up, Miles, while thin fee revenue tests miner staying power. Still, nobody here knows which operators hold cheap power deals or hedge books. _(sources: producer:omarchy-1796997600-1796994496, network.difficulty, network.fees, network.hashrate, topic:1be6bd9e2158)_
+- [14:02:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=909157s) **Max:** That is the practical trade for a patient holder. Watch whether that estimated difficulty cut shifts over the remaining blocks, and whether next hour fee demand wakes up once the new epoch begins. _(sources: producer:omarchy-1796997600-1796994496, network.difficulty, network.fees, network.hashrate, topic:1be6bd9e2158)_
 
 ## 2026-12-11 13:15Z — Market Pulse
 
