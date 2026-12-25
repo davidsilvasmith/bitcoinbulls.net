@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T17:51:14Z",
+ "generated": "2026-12-25T18:01:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -77563,6 +77563,111 @@
     "topic:9de6dcb98474"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2132202s"
+  },
+  {
+   "ts": "2026-12-25T18:00:01Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Think you know money history better than the scoreboard, guys? When Isaac Newton traded South Sea Company shares, which British institution did he run?",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133027s"
+  },
+  {
+   "ts": "2026-12-25T18:00:14Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy! The Royal Bakery. A genius like Newton obviously followed the dough.",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133040s"
+  },
+  {
+   "ts": "2026-12-25T18:00:19Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Try the Royal Mint, Rocky. You know, actual coins, not croissants.",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133045s"
+  },
+  {
+   "ts": "2026-12-25T18:00:25Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the early lead! Isaac Newton, who also ran the Royal Mint, owned shares, sold early, and made a handsome profit. Next up, tulips! Rare Dutch bulbs had flame like streaks everyone chased. What do we now know was making those prized patterns?",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133051s"
+  },
+  {
+   "ts": "2026-12-25T18:00:47Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Easy arithmetic. Careful crossbreeding and Dutch patience. Flowers do not just magically paint themselves, Max.",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133073s"
+  },
+  {
+   "ts": "2026-12-25T18:00:55Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wrong, professor! I say it was a virus, and honestly, a little tulip swagger.",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133081s"
+  },
+  {
+   "ts": "2026-12-25T18:01:00Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky nails it and we are tied up! The most prized petals had flame like streaks, and we now know a virus was making those patterns. Tiebreaker round! When Laszlo Hanyecz posted his pizza offer on the BitcoinTalk forum, which state did the buyer who took the deal live in?",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133086s"
   }
  ]
 }

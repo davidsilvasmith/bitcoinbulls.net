@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T17:51:14Z.
+Last updated 2026-12-25T18:01:07Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 18:00Z — Bitcoin Lounge
+
+- [18:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133027s) **Max:** Think you know money history better than the scoreboard, guys? When Isaac Newton traded South Sea Company shares, which British institution did he run? _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133040s) **Rocky:** Easy! The Royal Bakery. A genius like Newton obviously followed the dough. _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133045s) **Victor:** Try the Royal Mint, Rocky. You know, actual coins, not croissants. _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133051s) **Max:** Victor takes the early lead! Isaac Newton, who also ran the Royal Mint, owned shares, sold early, and made a handsome profit. Next up, tulips! Rare Dutch bulbs had flame like streaks everyone chased. What do we now know was making those prized patterns? _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133073s) **Victor:** Easy arithmetic. Careful crossbreeding and Dutch patience. Flowers do not just magically paint themselves, Max. _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133081s) **Rocky:** Wrong, professor! I say it was a virus, and honestly, a little tulip swagger. _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133086s) **Max:** Rocky nails it and we are tied up! The most prized petals had flame like streaks, and we now know a virus was making those patterns. Tiebreaker round! When Laszlo Hanyecz posted his pizza offer on the BitcoinTalk forum, which state did the buyer who took the deal live in? _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
 
 ## 2026-12-25 17:45Z — Bitcoin Lounge
 
