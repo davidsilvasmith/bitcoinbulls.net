@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T20:40:55Z.
+Last updated 2026-12-25T21:01:20Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 21:00Z — Bull vs Bear
+
+- [21:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143827s) **Miles:** Would a dragon hoard gold or bitcoin? Court is open, gentlemen, argue like your castle depends on it. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143833s) **Rocky:** Bitcoin, easy! Think about it, Victor. A knight sneaks into your cave, swings a sword, and tries to haul away your treasure. How is he stuffing bitcoin keys into a burlap sack? He rides home empty handed and embarrassed. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:00:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143846s) **Victor:** Bold theory, Rocky, except a dragon sleeps for ages. You cannot nap on a password! Try curling up on a cold sheet of stamped letters. Backache city. Give me a warm mattress of gold coins that jingle nicely under my wings. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143862s) **Rocky:** A warm mattress? Victor, dragons breathe fire! You snore wrong, your cozy gold mattress melts into a shiny puddle, and now you're glued to the cave floor. Try explaining that to the kingdom. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143873s) **Miles:** Order, order! New rule effective immediately: neither dragon may use excuses involving spine health or accidental floor welding. Also, any mention of a knight requires you to clarify how nice his horse is. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143886s) **Victor:** Fine, Miles, magnificent horse, terrible thief. Still, Rocky, a dragon with claws cannot tap a tiny passphrase on a little screen without smashing it. What is your fire lizard doing, squinting through reading glasses while the villagers laugh? _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:01:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143903s) **Rocky:** Sure, roaring turns passwords into smoke, so he keeps the vault invisible and travels light! Wait, better yet, he hires a royal scribe. A dragon flying across mountains lugging shiny soup bowls looks ridiculous. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
 
 ## 2026-12-25 20:30Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T20:40:55Z",
+ "generated": "2026-12-25T21:01:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -78402,6 +78402,90 @@
     "topic:1635c9192a66"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142118s"
+  },
+  {
+   "ts": "2026-12-25T21:00:01Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Would a dragon hoard gold or bitcoin? Court is open, gentlemen, argue like your castle depends on it.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143827s"
+  },
+  {
+   "ts": "2026-12-25T21:00:07Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Bitcoin, easy! Think about it, Victor. A knight sneaks into your cave, swings a sword, and tries to haul away your treasure. How is he stuffing bitcoin keys into a burlap sack? He rides home empty handed and embarrassed.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143833s"
+  },
+  {
+   "ts": "2026-12-25T21:00:20Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Bold theory, Rocky, except a dragon sleeps for ages. You cannot nap on a password! Try curling up on a cold sheet of stamped letters. Backache city. Give me a warm mattress of gold coins that jingle nicely under my wings.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143846s"
+  },
+  {
+   "ts": "2026-12-25T21:00:36Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A warm mattress? Victor, dragons breathe fire! You snore wrong, your cozy gold mattress melts into a shiny puddle, and now you're glued to the cave floor. Try explaining that to the kingdom.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143862s"
+  },
+  {
+   "ts": "2026-12-25T21:00:47Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order, order! New rule effective immediately: neither dragon may use excuses involving spine health or accidental floor welding. Also, any mention of a knight requires you to clarify how nice his horse is.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143873s"
+  },
+  {
+   "ts": "2026-12-25T21:01:00Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fine, Miles, magnificent horse, terrible thief. Still, Rocky, a dragon with claws cannot tap a tiny passphrase on a little screen without smashing it. What is your fire lizard doing, squinting through reading glasses while the villagers laugh?",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143886s"
+  },
+  {
+   "ts": "2026-12-25T21:01:17Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Sure, roaring turns passwords into smoke, so he keeps the vault invisible and travels light! Wait, better yet, he hires a royal scribe. A dragon flying across mountains lugging shiny soup bowls looks ridiculous.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143903s"
   }
  ]
 }
