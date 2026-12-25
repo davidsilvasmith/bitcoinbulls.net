@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T22:00:30Z",
+ "generated": "2026-12-25T22:10:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -78912,6 +78912,146 @@
     "topic:a0032ba38b41"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147449s"
+  },
+  {
+   "ts": "2026-12-25T22:00:37Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Tell that to the headlines, Victor. The Mt Gox exchange filed for bankruptcy protection in February of two thousand fourteen. The exchange FTX filed for bankruptcy in November of two thousand twenty two.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147463s"
+  },
+  {
+   "ts": "2026-12-25T22:00:48Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Loud headlines aren't a full scoreboard, Rocky. Losing a backup note in a laundry basket doesn't get a courtroom documentary. Ordinary folks shouldn't have to act like amateur vault guards.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147474s"
+  },
+  {
+   "ts": "2026-12-25T22:01:00Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Amateur vault guards? Come on, Victor, writing words on paper isn't rocket science. People guard car keys and passports every day. I'd rather trust my own kitchen drawer than a slick website promising safety.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147486s"
+  },
+  {
+   "ts": "2026-12-25T22:01:12Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Lose your car keys and a dealer cuts a spare, Rocky! Misplace a passport and an office prints a replacement. Lose your Bitcoin backup and nobody on earth picks up the phone to save you.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147498s"
+  },
+  {
+   "ts": "2026-12-25T22:01:24Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Pause the locksmith talk. Victor, you're acting like every person holding coins is clumsy. Rocky, you're acting like every exchange is a ticking trap. Rocky, what changes your mind?",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147510s"
+  },
+  {
+   "ts": "2026-12-25T22:01:35Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Show me an exchange with real proof of reserves that holds up cleanly through a panic, plus clear rules that protect customers instead of trapping them. Until then, self-custody stays my hill.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147521s"
+  },
+  {
+   "ts": "2026-12-25T22:01:46Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Clear bar from the bull. Victor, what makes you stop trusting the locksmith and start stuffing backups in a kitchen drawer?",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147532s"
+  },
+  {
+   "ts": "2026-12-25T22:01:53Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Simple. Wallets that let normal humans recover access safely without handing total power to a shady middleman, or proof that even big regulated exchanges keep failing faster than people mess up their own backups.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147539s"
+  },
+  {
+   "ts": "2026-12-25T22:02:08Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Careful, Victor, keep talking like that and you'll be hiding paper backups in your own sock drawer.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147554s"
+  },
+  {
+   "ts": "2026-12-25T22:02:14Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "My verdict: keep the slogan as a warning, not a guilt trip, until holding your own keys stops feeling like a high-wire act without a net.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147560s"
   }
  ]
 }
