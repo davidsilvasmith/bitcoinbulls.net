@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T20:30:28Z",
+ "generated": "2026-12-25T20:40:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -78258,6 +78258,150 @@
     "topic:1635c9192a66"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142051s"
+  },
+  {
+   "ts": "2026-12-25T20:30:34Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A fine house for dirt and petals! My bet is they opened a flower bank, slapped a wax seal on a vase, and everybody retired rich.",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142060s"
+  },
+  {
+   "ts": "2026-12-25T20:30:43Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In February sixteen thirty seven, buyers failed to show up at an auction in Haarlem, and the trade fell apart within days.",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142069s"
+  },
+  {
+   "ts": "2026-12-25T20:30:51Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Empty chairs wrecked the whole trade? That's outrageous! No shouting match, no meltdown, just folks skipping the auction? What made those petals so special anyway?",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142077s"
+  },
+  {
+   "ts": "2026-12-25T20:31:00Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The most prized petals had flame like streaks, and we now know a virus was making those patterns.",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142086s"
+  },
+  {
+   "ts": "2026-12-25T20:31:07Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A virus? People traded Amsterdam house prices for a sick plant! Please tell me the panic stories afterward were at least as wild as the buying.",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142093s"
+  },
+  {
+   "ts": "2026-12-25T20:31:16Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Modern historians say the famous tales of mass ruin were exaggerated by later writers.",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142102s"
+  },
+  {
+   "ts": "2026-12-25T20:31:22Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Exaggerated tales! To me, Victor, that's what reminds me of Bitcoin. Critics yell tulips every time people get excited, even when the legend gets way bigger than the facts.",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142108s"
+  },
+  {
+   "ts": "2026-12-25T20:31:32Z",
+   "segment_id": "20261225T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, Bitcoin beats a potted plant, yet crowds still chase shiny streaks before checking the math. Just stop signing tavern contracts.",
+   "source_ids": [
+    "producer:omarchy-1798230600-1798229294",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2142118s"
   }
  ]
 }
