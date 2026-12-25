@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T14:00:39Z",
+ "generated": "2026-12-25T14:11:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -76841,6 +76841,142 @@
     "topic:924738271b73"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118659s"
+  },
+  {
+   "ts": "2026-12-25T14:00:45Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, that whole fortune just vanished? Did the trail go completely cold after Bitfinex?",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118671s"
+  },
+  {
+   "ts": "2026-12-25T14:00:56Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "For a long stretch, it looked that way. In February two thousand twenty two, the Justice Department announced it had seized about ninety four thousand of those coins, then worth around three point six billion dollars.",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118682s"
+  },
+  {
+   "ts": "2026-12-25T14:01:11Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Seized by the Justice Department? Stop everything. Who was even sitting on a stash like that?",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118697s"
+  },
+  {
+   "ts": "2026-12-25T14:01:22Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Here's the twist you couldn't make up. A New York couple, Ilya Lichtenstein and Heather Morgan, were arrested, and Morgan had a side career as a rapper called Razzlekhan.",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118708s"
+  },
+  {
+   "ts": "2026-12-25T14:01:32Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Razzlekhan? Are you kidding me, Miles? The trail from Bitfinex ended at a New York couple and a rap stage name?",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118718s"
+  },
+  {
+   "ts": "2026-12-25T14:01:40Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Truth beat fiction flat. Both later pleaded guilty. Still wild that Razzlekhan shares a chapter with Bitfinex.",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118726s"
+  },
+  {
+   "ts": "2026-12-25T14:01:49Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Say what you want about that wild chapter, Nova, my take is it flips the old myth on its head. People claim stolen coins vanish forever, yet the Justice Department seized a huge chunk of them. To me, Bitcoin looks tougher for outlasting the mess.",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118735s"
+  },
+  {
+   "ts": "2026-12-25T14:02:03Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Only Rocky could hear Razzlekhan and Bitfinex in the same breath and call it progress. If that's Bitcoin's reputation repair plan, it sure has a strange soundtrack.",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118749s"
   }
  ]
 }
