@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T22:31:05Z.
+Last updated 2026-12-25T22:40:46Z.
 
 ## Sources and Credits
 
@@ -27,6 +27,10 @@ Last updated 2026-12-25T22:31:05Z.
 - [22:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149274s) **Victor:** One dealer paid him for the right to haul the tower away, and Lustig slipped out of the country with the money. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
 - [22:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149281s) **Rocky:** Paid him to haul off the Paris skyline? Outrageous! Not the scam, Victor, the buyer's timing. Who bids on a landmark without glancing out the window? _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
 - [22:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149290s) **Victor:** The victim was reportedly too embarrassed to go to the police, so Lustig came back and tried to sell it again. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:31:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149296s) **Nova:** He came back for another round? Let me guess: the scrap dealers teamed up, bought him a sash, and made him mayor of Paris. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:31:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149304s) **Victor:** He was later caught in America for counterfeiting and sent to Alcatraz. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:31:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149309s) **Rocky:** Funny thing, Victor. My opinion? That whole trick reminds me of fake promise peddlers in Bitcoin. Put on a serious title, whisper about a secret deal, and bet that embarrassment keeps victims quiet. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
+- [22:31:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149321s) **Victor:** Check the ledger before you pay for the brochure, Rocky. In my view, any secret deal asking you to skip verification is just a grand Paris hotel with worse coffee. _(sources: producer:omarchy-1798237800-1798236490, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, topic:5b5b9324d174)_
 
 ## 2026-12-25 22:15Z — Bitcoin Lounge
 

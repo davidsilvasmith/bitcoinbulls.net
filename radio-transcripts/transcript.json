@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T22:31:05Z",
+ "generated": "2026-12-25T22:40:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -79384,6 +79384,78 @@
     "topic:5b5b9324d174"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149290s"
+  },
+  {
+   "ts": "2026-12-25T22:31:10Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "He came back for another round? Let me guess: the scrap dealers teamed up, bought him a sash, and made him mayor of Paris.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149296s"
+  },
+  {
+   "ts": "2026-12-25T22:31:18Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "He was later caught in America for counterfeiting and sent to Alcatraz.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149304s"
+  },
+  {
+   "ts": "2026-12-25T22:31:23Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Funny thing, Victor. My opinion? That whole trick reminds me of fake promise peddlers in Bitcoin. Put on a serious title, whisper about a secret deal, and bet that embarrassment keeps victims quiet.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149309s"
+  },
+  {
+   "ts": "2026-12-25T22:31:35Z",
+   "segment_id": "20261225T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Check the ledger before you pay for the brochure, Rocky. In my view, any secret deal asking you to skip verification is just a grand Paris hotel with worse coffee.",
+   "source_ids": [
+    "producer:omarchy-1798237800-1798236490",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2149321s"
   }
  ]
 }
