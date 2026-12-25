@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T21:40:47Z.
+Last updated 2026-12-25T22:00:30Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 22:00Z — Bull vs Bear
+
+- [22:00:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147428s) **Max:** Not your keys, not your coins: still golden advice, or a bumper sticker that costs ordinary people everything? Rocky, defend the slogan. Victor, tear it apart. _(sources: producer:omarchy-1798236000-1798232887, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [22:00:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147438s) **Rocky:** It's still the only rule that matters, Max. Every big exchange failure repeats the exact same lesson. Hand your coins to a company and you're betting your savings on a stranger's honesty and spreadsheet. _(sources: producer:omarchy-1798236000-1798232887, question.custody.1, question.custody.2, topic:a0032ba38b41)_
+- [22:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147449s) **Victor:** A stranger's spreadsheet? Rocky, look in the mirror. My view is plenty of ordinary folks don't get wiped out by exchange collapses. They lock themselves out, lose a paper backup, or fall for a fake link. _(sources: producer:omarchy-1798236000-1798232887, question.custody.1, question.custody.2, topic:a0032ba38b41)_
 
 ## 2026-12-25 21:30Z — Bitcoin Lounge
 

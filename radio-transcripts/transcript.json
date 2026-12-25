@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T21:40:47Z",
+ "generated": "2026-12-25T22:00:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -78870,6 +78870,48 @@
     "topic:5c11a9f4a9ed"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2145802s"
+  },
+  {
+   "ts": "2026-12-25T22:00:02Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Not your keys, not your coins: still golden advice, or a bumper sticker that costs ordinary people everything? Rocky, defend the slogan. Victor, tear it apart.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147428s"
+  },
+  {
+   "ts": "2026-12-25T22:00:12Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "It's still the only rule that matters, Max. Every big exchange failure repeats the exact same lesson. Hand your coins to a company and you're betting your savings on a stranger's honesty and spreadsheet.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147438s"
+  },
+  {
+   "ts": "2026-12-25T22:00:23Z",
+   "segment_id": "20261225T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A stranger's spreadsheet? Rocky, look in the mirror. My view is plenty of ordinary folks don't get wiped out by exchange collapses. They lock themselves out, lose a paper backup, or fall for a fake link.",
+   "source_ids": [
+    "producer:omarchy-1798236000-1798232887",
+    "question.custody.1",
+    "question.custody.2",
+    "topic:a0032ba38b41"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147449s"
   }
  ]
 }
