@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T13:37:04Z",
+ "generated": "2026-12-25T13:51:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -76628,6 +76628,168 @@
     "observed:price_move"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2115125s"
+  },
+  {
+   "ts": "2026-12-25T13:45:10Z",
+   "segment_id": "20261225T134500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Before anyone calls a trend, notice the wrinkle: this pool sits well above the quotes from our earlier absorption and supply fight, yet sellers are leaning hard again. Are buyers fading, or is this just one loud pool?",
+   "source_ids": [
+    "producer:omarchy-1798206300-1798205803",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:736fdac98845"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117736s"
+  },
+  {
+   "ts": "2026-12-25T13:45:22Z",
+   "segment_id": "20261225T134500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The market we track is wrapped bitcoin trading on a decentralized exchange, not exchange spot Bitcoin or one global price. That on chain bitcoin market is at about forty nine thousand six hundred dollars.",
+   "source_ids": [
+    "producer:omarchy-1798206300-1798205803",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:736fdac98845"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117748s"
+  },
+  {
+   "ts": "2026-12-25T13:45:36Z",
+   "segment_id": "20261225T134500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Across the displayed window the rate is down one point five three percent. Three hours ago this on chain market was at about fifty thousand five hundred eighty four dollars, so it is down one point nine percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798206300-1798205803",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:736fdac98845"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117762s"
+  },
+  {
+   "ts": "2026-12-25T13:45:48Z",
+   "segment_id": "20261225T134500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "The displayed window runs from forty nine thousand three hundred ninety seven dollars to fifty thousand three hundred seventy three dollars. Buys are forty two percent and sells are fifty eight percent of displayed swap volume.",
+   "source_ids": [
+    "producer:omarchy-1798206300-1798205803",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:736fdac98845"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117774s"
+  },
+  {
+   "ts": "2026-12-25T13:46:01Z",
+   "segment_id": "20261225T134500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Earlier I owned missing my absorption call and wondered if patient bids stepped lower. Quotes sitting higher than those old marks kept me from writing off that read, though I still have no clue how much of this flow is arbitrage bots.",
+   "source_ids": [
+    "producer:omarchy-1798206300-1798205803",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:736fdac98845"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117787s"
+  },
+  {
+   "ts": "2026-12-25T13:46:14Z",
+   "segment_id": "20261225T134500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Heavier selling and both red comparisons still fit my overhead supply view, Rocky. The climb above my earlier quotes shook that call, and I cannot see major spot order books, so sustained spot buying clearing the window ceiling would prove me wrong.",
+   "source_ids": [
+    "producer:omarchy-1798206300-1798205803",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:736fdac98845"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117800s"
+  },
+  {
+   "ts": "2026-12-25T13:46:29Z",
+   "segment_id": "20261225T134500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "miles",
+   "text": "You two are arguing over swap labels when nobody here knows who placed those trades. Naming this overhead supply or patient bids is like scoring a marathon after watching one water table.",
+   "source_ids": [
+    "producer:omarchy-1798206300-1798205803",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:736fdac98845"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117815s"
+  },
+  {
+   "ts": "2026-12-25T13:46:42Z",
+   "segment_id": "20261225T134500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "nova",
+   "text": "So what is actually known from this? Only that this single wrapped pool slipped with heavier selling, while major spot books and swapper identities remain unknown.",
+   "source_ids": [
+    "producer:omarchy-1798206300-1798205803",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:736fdac98845"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117828s"
+  },
+  {
+   "ts": "2026-12-25T13:46:53Z",
+   "segment_id": "20261225T134500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "What changes the picture sits outside this pool: whether major spot venues confirm demand above the window ceiling or sellers crack the window floor. Until broader spot volume shows up, nobody earns a victory lap.",
+   "source_ids": [
+    "producer:omarchy-1798206300-1798205803",
+    "market.change",
+    "market.drift3h",
+    "market.flow",
+    "market.identity",
+    "market.price",
+    "market.range",
+    "topic:736fdac98845"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117839s"
   }
  ]
 }
