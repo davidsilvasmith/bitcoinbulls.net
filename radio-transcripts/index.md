@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T18:10:59Z.
+Last updated 2026-12-25T18:50:50Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 18:45Z — Bitcoin Lounge
+
+- [18:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135726s) **Miles:** What happens to Bitcoin when half the miners switch off at once? _(sources: producer:omarchy-1798224300-1798222095, story.china_ban.0, story.china_ban.1, story.china_ban.2, story.china_ban.3, story.china_ban.4, topic:f7836e29b405)_
+- [18:45:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135730s) **Nova:** Switch off that many machines together? Miles, wouldn't the whole network just slam shut and stall out? _(sources: producer:omarchy-1798224300-1798222095, story.china_ban.0, story.china_ban.1, story.china_ban.2, story.china_ban.3, story.china_ban.4, topic:f7836e29b405)_
+- [18:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135737s) **Miles:** In May two thousand twenty one, Chinese authorities announced a crackdown on Bitcoin mining. Within weeks, the network's estimated hash rate fell by roughly half as miners shut down or moved abroad. Talk about the world's loudest moving day. _(sources: producer:omarchy-1798224300-1798222095, story.china_ban.0, story.china_ban.1, story.china_ban.2, story.china_ban.3, story.china_ban.4, topic:f7836e29b405)_
+- [18:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135751s) **Nova:** Loudest moving day? Forget the noise, Miles. If mining drops that fast, did transactions just sit there frozen? _(sources: producer:omarchy-1798224300-1798222095, story.china_ban.0, story.china_ban.1, story.china_ban.2, story.china_ban.3, story.china_ban.4, topic:f7836e29b405)_
+- [18:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135759s) **Miles:** Not a chance, Nova. Blocks kept coming, and the difficulty adjustment brought block times back toward ten minutes. Nobody called an emergency meeting. Nobody begged a boss. The protocol simply shrugged and adjusted. _(sources: producer:omarchy-1798224300-1798222095, story.china_ban.0, story.china_ban.1, story.china_ban.2, story.china_ban.3, story.china_ban.4, topic:f7836e29b405)_
+- [18:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135772s) **Nova:** Wait, it actually adjusted all by itself? So where on earth did those unplugged miners even end up? _(sources: producer:omarchy-1798224300-1798222095, story.china_ban.0, story.china_ban.1, story.china_ban.2, story.china_ban.3, story.china_ban.4, topic:f7836e29b405)_
+- [18:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135778s) **Miles:** By estimates from Cambridge researchers, the United States then became the largest mining country. The crackdown pulled the plug, and the band just packed its amps and kept playing. _(sources: producer:omarchy-1798224300-1798222095, story.china_ban.0, story.china_ban.1, story.china_ban.2, story.china_ban.3, story.china_ban.4, topic:f7836e29b405)_
+- [18:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135788s) **Rocky:** Nova, that's why I love a comeback story! In my opinion, that says plenty about Bitcoin's grit. You can't knock out a network that just shrugs, moves countries, and keeps building the next block. _(sources: producer:omarchy-1798224300-1798222095, story.china_ban.0, story.china_ban.1, story.china_ban.2, story.china_ban.3, story.china_ban.4, topic:f7836e29b405)_
+- [18:46:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135799s) **Miles:** You hear that, Rocky? You can pull the plug on the miners, just don't count on pulling the plug on the math. _(sources: producer:omarchy-1798224300-1798222095, story.china_ban.0, story.china_ban.1, story.china_ban.2, story.china_ban.3, story.china_ban.4, topic:f7836e29b405)_
 
 ## 2026-12-25 18:00Z — Bitcoin Lounge
 

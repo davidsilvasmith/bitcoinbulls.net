@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T18:10:59Z",
+ "generated": "2026-12-25T18:50:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -77743,6 +77743,159 @@
     "topic:9f0787854238"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133139s"
+  },
+  {
+   "ts": "2026-12-25T18:45:00Z",
+   "segment_id": "20261225T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happens to Bitcoin when half the miners switch off at once?",
+   "source_ids": [
+    "producer:omarchy-1798224300-1798222095",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135726s"
+  },
+  {
+   "ts": "2026-12-25T18:45:04Z",
+   "segment_id": "20261225T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Switch off that many machines together? Miles, wouldn't the whole network just slam shut and stall out?",
+   "source_ids": [
+    "producer:omarchy-1798224300-1798222095",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135730s"
+  },
+  {
+   "ts": "2026-12-25T18:45:11Z",
+   "segment_id": "20261225T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In May two thousand twenty one, Chinese authorities announced a crackdown on Bitcoin mining. Within weeks, the network's estimated hash rate fell by roughly half as miners shut down or moved abroad. Talk about the world's loudest moving day.",
+   "source_ids": [
+    "producer:omarchy-1798224300-1798222095",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135737s"
+  },
+  {
+   "ts": "2026-12-25T18:45:25Z",
+   "segment_id": "20261225T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Loudest moving day? Forget the noise, Miles. If mining drops that fast, did transactions just sit there frozen?",
+   "source_ids": [
+    "producer:omarchy-1798224300-1798222095",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135751s"
+  },
+  {
+   "ts": "2026-12-25T18:45:33Z",
+   "segment_id": "20261225T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not a chance, Nova. Blocks kept coming, and the difficulty adjustment brought block times back toward ten minutes. Nobody called an emergency meeting. Nobody begged a boss. The protocol simply shrugged and adjusted.",
+   "source_ids": [
+    "producer:omarchy-1798224300-1798222095",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135759s"
+  },
+  {
+   "ts": "2026-12-25T18:45:46Z",
+   "segment_id": "20261225T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, it actually adjusted all by itself? So where on earth did those unplugged miners even end up?",
+   "source_ids": [
+    "producer:omarchy-1798224300-1798222095",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135772s"
+  },
+  {
+   "ts": "2026-12-25T18:45:52Z",
+   "segment_id": "20261225T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "By estimates from Cambridge researchers, the United States then became the largest mining country. The crackdown pulled the plug, and the band just packed its amps and kept playing.",
+   "source_ids": [
+    "producer:omarchy-1798224300-1798222095",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135778s"
+  },
+  {
+   "ts": "2026-12-25T18:46:02Z",
+   "segment_id": "20261225T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Nova, that's why I love a comeback story! In my opinion, that says plenty about Bitcoin's grit. You can't knock out a network that just shrugs, moves countries, and keeps building the next block.",
+   "source_ids": [
+    "producer:omarchy-1798224300-1798222095",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135788s"
+  },
+  {
+   "ts": "2026-12-25T18:46:13Z",
+   "segment_id": "20261225T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "You hear that, Rocky? You can pull the plug on the miners, just don't count on pulling the plug on the math.",
+   "source_ids": [
+    "producer:omarchy-1798224300-1798222095",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2135799s"
   }
  ]
 }
