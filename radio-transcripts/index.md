@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T18:01:07Z.
+Last updated 2026-12-25T18:10:59Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,11 @@ Last updated 2026-12-25T18:01:07Z.
 - [18:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133073s) **Victor:** Easy arithmetic. Careful crossbreeding and Dutch patience. Flowers do not just magically paint themselves, Max. _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
 - [18:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133081s) **Rocky:** Wrong, professor! I say it was a virus, and honestly, a little tulip swagger. _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
 - [18:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133086s) **Max:** Rocky nails it and we are tied up! The most prized petals had flame like streaks, and we now know a virus was making those patterns. Tiebreaker round! When Laszlo Hanyecz posted his pizza offer on the BitcoinTalk forum, which state did the buyer who took the deal live in? _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:01:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133107s) **Rocky:** Florida! No way a hungry pizza deal leaves the Sunshine State. My gut says Laszlo ordered from his own neighbor. _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:01:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133114s) **Victor:** California, Max. Only a California teenager stays up late enough on a forum to trade pizza for internet coins. _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:01:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133123s) **Max:** Victor takes the crown! Laszlo Hanyecz had posted the offer on the BitcoinTalk forum days earlier, and a nineteen year old in California named Jeremy Sturdivant took the deal. _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:01:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133132s) **Rocky:** Rigged! Calling Florida a bad guess is an outrage. Next time I demand a sudden death lightning round about bull markets! _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
+- [18:01:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133139s) **Max:** Tough luck, Rocky, the scoreboard does not negotiate. Folks at home, drop your own score in the live chat and tell us if you beat the bull! _(sources: producer:omarchy-1798221600-1798219950, money.newton_bubble.2, money.tulips.4, story.pizza_day.2, topic:9f0787854238)_
 
 ## 2026-12-25 17:45Z — Bitcoin Lounge
 

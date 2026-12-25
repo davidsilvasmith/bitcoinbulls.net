@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T18:01:07Z",
+ "generated": "2026-12-25T18:10:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -77668,6 +77668,81 @@
     "topic:9f0787854238"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133086s"
+  },
+  {
+   "ts": "2026-12-25T18:01:21Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Florida! No way a hungry pizza deal leaves the Sunshine State. My gut says Laszlo ordered from his own neighbor.",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133107s"
+  },
+  {
+   "ts": "2026-12-25T18:01:28Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "California, Max. Only a California teenager stays up late enough on a forum to trade pizza for internet coins.",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133114s"
+  },
+  {
+   "ts": "2026-12-25T18:01:37Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the crown! Laszlo Hanyecz had posted the offer on the BitcoinTalk forum days earlier, and a nineteen year old in California named Jeremy Sturdivant took the deal.",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133123s"
+  },
+  {
+   "ts": "2026-12-25T18:01:46Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Rigged! Calling Florida a bad guess is an outrage. Next time I demand a sudden death lightning round about bull markets!",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133132s"
+  },
+  {
+   "ts": "2026-12-25T18:01:53Z",
+   "segment_id": "20261225T180000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Tough luck, Rocky, the scoreboard does not negotiate. Folks at home, drop your own score in the live chat and tell us if you beat the bull!",
+   "source_ids": [
+    "producer:omarchy-1798221600-1798219950",
+    "money.newton_bubble.2",
+    "money.tulips.4",
+    "story.pizza_day.2",
+    "topic:9f0787854238"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2133139s"
   }
  ]
 }
