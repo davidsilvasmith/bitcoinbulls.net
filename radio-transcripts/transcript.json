@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T22:10:30Z",
+ "generated": "2026-12-25T22:20:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -79052,6 +79052,176 @@
     "topic:a0032ba38b41"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2147560s"
+  },
+  {
+   "ts": "2026-12-25T22:15:01Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happens when a magazine names the wrong man as the inventor of Bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148327s"
+  },
+  {
+   "ts": "2026-12-25T22:15:05Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a magazine actually pinned Bitcoin on the wrong guy? Who did they pick?",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148331s"
+  },
+  {
+   "ts": "2026-12-25T22:15:11Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In March two thousand fourteen, Newsweek published a cover story naming Dorian Nakamoto, a California engineer, as Bitcoin's creator.",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148337s"
+  },
+  {
+   "ts": "2026-12-25T22:15:20Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Dorian Nakamoto? Did they stop at the last name and call it a day? Please tell me the poor guy got left alone after denying it.",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148346s"
+  },
+  {
+   "ts": "2026-12-25T22:15:28Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "He denied it, and a crowd of reporters followed his car as he went to lunch with an Associated Press reporter.",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148354s"
+  },
+  {
+   "ts": "2026-12-25T22:15:35Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Followed his car to lunch? The man just wanted a quiet meal, not a rolling press parade! So how do you shake a crowd like that?",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148361s"
+  },
+  {
+   "ts": "2026-12-25T22:15:43Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The next day an old forum account associated with Satoshi posted a short message: I am not Dorian Nakamoto.",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148369s"
+  },
+  {
+   "ts": "2026-12-25T22:15:50Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I am not Dorian Nakamoto! That is pure mic drop, Miles. In my opinion, it shows what still makes Bitcoin different: no spokesperson runs the room, and a quiet message can outshine a glossy cover.",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148376s"
+  },
+  {
+   "ts": "2026-12-25T22:15:58Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The Bitcoin community later raised donations in bitcoin for him.",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148384s"
+  },
+  {
+   "ts": "2026-12-25T22:16:02Z",
+   "segment_id": "20261225T221500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Forget a correction column, Miles. My opinion? Turning a mistaken lunch into a community tip jar is the most Bitcoin ending imaginable, and nobody had to beg a newsroom for it.",
+   "source_ids": [
+    "producer:omarchy-1798236900-1798236490",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148388s"
   }
  ]
 }

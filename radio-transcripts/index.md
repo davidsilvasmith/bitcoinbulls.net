@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T22:10:30Z.
+Last updated 2026-12-25T22:20:44Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 22:15Z — Bitcoin Lounge
+
+- [22:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148327s) **Miles:** What happens when a magazine names the wrong man as the inventor of Bitcoin? _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [22:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148331s) **Nova:** Wait, Miles, a magazine actually pinned Bitcoin on the wrong guy? Who did they pick? _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [22:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148337s) **Miles:** In March two thousand fourteen, Newsweek published a cover story naming Dorian Nakamoto, a California engineer, as Bitcoin's creator. _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [22:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148346s) **Nova:** Dorian Nakamoto? Did they stop at the last name and call it a day? Please tell me the poor guy got left alone after denying it. _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [22:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148354s) **Miles:** He denied it, and a crowd of reporters followed his car as he went to lunch with an Associated Press reporter. _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [22:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148361s) **Nova:** Followed his car to lunch? The man just wanted a quiet meal, not a rolling press parade! So how do you shake a crowd like that? _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [22:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148369s) **Miles:** The next day an old forum account associated with Satoshi posted a short message: I am not Dorian Nakamoto. _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [22:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148376s) **Rocky:** I am not Dorian Nakamoto! That is pure mic drop, Miles. In my opinion, it shows what still makes Bitcoin different: no spokesperson runs the room, and a quiet message can outshine a glossy cover. _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [22:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148384s) **Miles:** The Bitcoin community later raised donations in bitcoin for him. _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [22:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2148388s) **Rocky:** Forget a correction column, Miles. My opinion? Turning a mistaken lunch into a community tip jar is the most Bitcoin ending imaginable, and nobody had to beg a newsroom for it. _(sources: producer:omarchy-1798236900-1798236490, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
 
 ## 2026-12-25 22:00Z — Bull vs Bear
 
