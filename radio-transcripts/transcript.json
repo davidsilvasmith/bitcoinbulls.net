@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T16:50:39Z",
+ "generated": "2026-12-25T17:20:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -77301,6 +77301,81 @@
     "topic:0f24b3d066c9"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128638s"
+  },
+  {
+   "ts": "2026-12-25T17:15:03Z",
+   "segment_id": "20261225T171500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Victor, you didn't weld that trophy case shut yet, did you?",
+   "source_ids": [
+    "producer:omarchy-1798218900-1798218488",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:841dfacf205e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2130329s"
+  },
+  {
+   "ts": "2026-12-25T17:15:13Z",
+   "segment_id": "20261225T171500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bitcoin's on chain price is about forty nine thousand four hundred ninety six dollars, up zero point two nine percent over the chart window. Three hours ago it was about forty nine thousand seven hundred sixty four dollars, so it is down zero point five percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798218900-1798218488",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:841dfacf205e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2130339s"
+  },
+  {
+   "ts": "2026-12-25T17:15:32Z",
+   "segment_id": "20261225T171500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Look at that green blip, Max. Tiny move, sure, yet in my view Victor's clean sweep just cracked. Comeback stories start somewhere.",
+   "source_ids": [
+    "producer:omarchy-1798218900-1798218488",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:841dfacf205e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2130358s"
+  },
+  {
+   "ts": "2026-12-25T17:15:40Z",
+   "segment_id": "20261225T171500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "A blip isn't a comeback, Rocky. You're popping confetti over a yawn while the longer look stays red, and my overhead supply call still owns the tape.",
+   "source_ids": [
+    "producer:omarchy-1798218900-1798218488",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:841dfacf205e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2130366s"
+  },
+  {
+   "ts": "2026-12-25T17:15:50Z",
+   "segment_id": "20261225T171500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Split scoreboard. Victor keeps a narrow edge on the bragging rights, in my view, and nobody gets a parade until the next print tells a bigger story.",
+   "source_ids": [
+    "producer:omarchy-1798218900-1798218488",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:841dfacf205e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2130376s"
   }
  ]
 }
