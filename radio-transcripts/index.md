@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T21:01:20Z.
+Last updated 2026-12-25T21:10:41Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,10 @@ Last updated 2026-12-25T21:01:20Z.
 - [21:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143873s) **Miles:** Order, order! New rule effective immediately: neither dragon may use excuses involving spine health or accidental floor welding. Also, any mention of a knight requires you to clarify how nice his horse is. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
 - [21:01:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143886s) **Victor:** Fine, Miles, magnificent horse, terrible thief. Still, Rocky, a dragon with claws cannot tap a tiny passphrase on a little screen without smashing it. What is your fire lizard doing, squinting through reading glasses while the villagers laugh? _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
 - [21:01:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143903s) **Rocky:** Sure, roaring turns passwords into smoke, so he keeps the vault invisible and travels light! Wait, better yet, he hires a royal scribe. A dragon flying across mountains lugging shiny soup bowls looks ridiculous. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:01:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143915s) **Miles:** Objection to my own silence! New rule: dragons cannot outsource chores to royal scribes, and whoever makes me picture a winged reptile carrying luggage loses style points. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:01:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143927s) **Victor:** Carrying luggage? He is the airplane, Miles! Gold stays right in the mountain where legends belong. Nobody writes an epic poem about a terrifying beast guarding a crumpled slip of paper behind a flowerpot. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:01:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143941s) **Rocky:** Legends don't stop thieves with handsome horses, Victor! Your gold beast loses sleep guarding shiny piles, while my dragon actually naps peacefully knowing nobody can haul off his hoard in a saddlebag. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
+- [21:02:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143951s) **Miles:** Verdict time. Rocky forgets claws shatter tiny screens, and Victor keeps risking molten cave floors. I rule the dragon naps on a pile of gold, hides a secret passphrase inside the mountain, and charges that very nice horse rent for parking in the doorway. _(sources: producer:omarchy-1798232400-1798229294, topic:af16cc3f1418)_
 
 ## 2026-12-25 20:30Z — Bitcoin Lounge
 

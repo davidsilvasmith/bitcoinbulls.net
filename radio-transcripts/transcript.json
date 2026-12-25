@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T21:01:20Z",
+ "generated": "2026-12-25T21:10:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -78486,6 +78486,54 @@
     "topic:af16cc3f1418"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143903s"
+  },
+  {
+   "ts": "2026-12-25T21:01:29Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Objection to my own silence! New rule: dragons cannot outsource chores to royal scribes, and whoever makes me picture a winged reptile carrying luggage loses style points.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143915s"
+  },
+  {
+   "ts": "2026-12-25T21:01:41Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Carrying luggage? He is the airplane, Miles! Gold stays right in the mountain where legends belong. Nobody writes an epic poem about a terrifying beast guarding a crumpled slip of paper behind a flowerpot.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143927s"
+  },
+  {
+   "ts": "2026-12-25T21:01:55Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Legends don't stop thieves with handsome horses, Victor! Your gold beast loses sleep guarding shiny piles, while my dragon actually naps peacefully knowing nobody can haul off his hoard in a saddlebag.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143941s"
+  },
+  {
+   "ts": "2026-12-25T21:02:05Z",
+   "segment_id": "20261225T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict time. Rocky forgets claws shatter tiny screens, and Victor keeps risking molten cave floors. I rule the dragon naps on a pile of gold, hides a secret passphrase inside the mountain, and charges that very nice horse rent for parking in the doorway.",
+   "source_ids": [
+    "producer:omarchy-1798232400-1798229294",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2143951s"
   }
  ]
 }
