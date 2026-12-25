@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T13:51:01Z.
+Last updated 2026-12-25T14:00:39Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 14:00Z — Bitcoin Lounge
+
+- [14:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118634s) **Miles:** How does a massive bitcoin heist end up colliding with a New York rap career? _(sources: producer:omarchy-1798207200-1798206124, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [14:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118640s) **Nova:** Hold on, Miles. A heist and a rapper in the same story? You're pulling my leg. _(sources: producer:omarchy-1798207200-1798206124, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [14:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118659s) **Miles:** Not a joke, Nova. What happened to one hundred twenty thousand stolen bitcoin? In August two thousand sixteen, hackers stole about one hundred twenty thousand bitcoin from the exchange Bitfinex. _(sources: producer:omarchy-1798207200-1798206124, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
 
 ## 2026-12-25 13:45Z — Market Pulse
 

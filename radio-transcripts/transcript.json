@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T13:51:01Z",
+ "generated": "2026-12-25T14:00:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -76790,6 +76790,57 @@
     "topic:736fdac98845"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2117839s"
+  },
+  {
+   "ts": "2026-12-25T14:00:08Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How does a massive bitcoin heist end up colliding with a New York rap career?",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118634s"
+  },
+  {
+   "ts": "2026-12-25T14:00:14Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Miles. A heist and a rapper in the same story? You're pulling my leg.",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118640s"
+  },
+  {
+   "ts": "2026-12-25T14:00:33Z",
+   "segment_id": "20261225T140000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not a joke, Nova. What happened to one hundred twenty thousand stolen bitcoin? In August two thousand sixteen, hackers stole about one hundred twenty thousand bitcoin from the exchange Bitfinex.",
+   "source_ids": [
+    "producer:omarchy-1798207200-1798206124",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2118659s"
   }
  ]
 }
