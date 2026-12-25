@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T15:20:55Z",
+ "generated": "2026-12-25T16:50:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -77067,6 +77067,240 @@
     "topic:891cb45e3d8e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2123191s"
+  },
+  {
+   "ts": "2026-12-25T16:45:05Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How did an argument about block size split Bitcoin in two?",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128531s"
+  },
+  {
+   "ts": "2026-12-25T16:45:12Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, hold on. People actually split Bitcoin over the size of a block? Why not just take a vote and move on?",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128538s"
+  },
+  {
+   "ts": "2026-12-25T16:45:20Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "From about two thousand fifteen to two thousand seventeen, Bitcoin's community fought over whether to make blocks bigger.",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128546s"
+  },
+  {
+   "ts": "2026-12-25T16:45:27Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That long over blocks? Somebody's definitely flipping a table before this ends.",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128553s"
+  },
+  {
+   "ts": "2026-12-25T16:45:34Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "On August first, two thousand seventeen, a group that wanted bigger blocks split off and created Bitcoin Cash.",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128560s"
+  },
+  {
+   "ts": "2026-12-25T16:45:42Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Table officially flipped! They really built their own coin? What did Bitcoin do after the breakup?",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128568s"
+  },
+  {
+   "ts": "2026-12-25T16:45:49Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Later that month, Bitcoin activated an upgrade called Segregated Witness, or SegWit.",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128575s"
+  },
+  {
+   "ts": "2026-12-25T16:45:56Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "SegWit? Wild name. Did that finally calm everybody down?",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128582s"
+  },
+  {
+   "ts": "2026-12-25T16:46:09Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not even close, Nova. Forget the victory lap. Just when you'd think the dust had settled, the twist walked straight through the door. A follow up plan called SegWit two X, backed by many large companies, was called off in November two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128595s"
+  },
+  {
+   "ts": "2026-12-25T16:46:24Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on. Large companies backed it and it still got called off? Who says no to the biggest names in the room?",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128610s"
+  },
+  {
+   "ts": "2026-12-25T16:46:33Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Many people still describe it as the moment users, not companies, showed who decides Bitcoin's rules.",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128619s"
+  },
+  {
+   "ts": "2026-12-25T16:46:42Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That's my favorite comeback story, Miles. In my opinion, that brawl is why Bitcoin still belongs to its users now. Big companies can join in, sure, they just can't rewrite the rules alone.",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128628s"
+  },
+  {
+   "ts": "2026-12-25T16:46:52Z",
+   "segment_id": "20261225T164500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Easy there, Rocky. Point is, big companies showed up like they owned the potluck and left with an empty casserole dish.",
+   "source_ids": [
+    "producer:omarchy-1798217100-1798214895",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2128638s"
   }
  ]
 }
