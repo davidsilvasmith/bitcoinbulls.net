@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-25T22:40:46Z.
+Last updated 2026-12-25T23:51:09Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-25 23:45Z — Bull vs Bear
+
+- [23:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153727s) **Miles:** Stranded on a desert island with a gold bar, a hardware wallet, or a fishing rod: which lifeline do you claim before the tide comes in? _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153736s) **Victor:** The fishing rod, obviously. I'm stunned this is even a debate. Dinner keeps you breathing. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153742s) **Rocky:** Dinner? Victor, you're thinking tiny! Rescue is on the way, and the moment that boat docks, a guy holding a damp mackerel looks desperate. I'm packing the hardware wallet, stepping onto that yacht with my stack intact, and booking the cabin with extra pillows. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153756s) **Victor:** Extra pillows on a yacht? Rocky, a cargo ship isn't a valet service for optimists. Try grilling a tiny screen over wet driftwood. You can't eat a backup phrase, and crabs don't take bragging rights. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153770s) **Miles:** Hold on, pause the seafood talk! New island bylaw from the bench: rescue boats only stop for signals that shine in the sun, and nobody may insult the crabs. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153780s) **Rocky:** Shine in the sun? Perfect, Miles! My hardware wallet has a bright screen and a glossy metal shell. I angle it at the horizon, bounce light straight into the captain's sunglasses, and meanwhile Victor is waving a limp stick at a seagull. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153786s) **Victor:** A limp stick catches that seagull if I'm desperate, Rocky. Your glossy shell works right up until saltwater ruins the screen, leaving you waving a fancy pocket brick. And when the captain spots you blinking on a rock, he tosses you a net, not a yacht. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:46:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153802s) **Miles:** Bench objection! Another rule straight from my palm leaf notebook: rescue crews turn away anyone smelling like bait buckets, and bragging about future pillows earns an instant splash penalty. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:46:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153814s) **Rocky:** Splash penalty? Worth it! Smelling fresh beats dragging a dripping bait bucket onto a deck. I board clean, flash my rescue plan, and Victor gets towed behind the hull on a rope until he washes off that mackerel perfume. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:46:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153827s) **Victor:** Fine, tow me behind the hull. At least I'm awake to grab the rope, Rocky. By the time that boat notices your clean shirt, you'll be sunburned and trying to trade a dead pocket brick to a pelican for a bite of seaweed. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
+- [23:46:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153841s) **Miles:** Gavel down! Verdict is final: Victor gets towed behind the hull, Rocky keeps pitching to pelicans, and victory goes to the local crab who skips the rod, ignores the wallet, uses the gold bar as a doorstep, and enjoys the peace. _(sources: producer:omarchy-1798242300-1798240091, topic:9a2d9e3e6388)_
 
 ## 2026-12-25 22:30Z — Bitcoin Lounge
 
