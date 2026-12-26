@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T15:30:46Z.
+Last updated 2026-12-26T15:41:45Z.
 
 ## Sources and Credits
 
@@ -26,6 +26,11 @@ Last updated 2026-12-26T15:30:46Z.
 - [15:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210455s) **Nova:** Took charge himself? He sent a polite letter, Victor. They mailed a check and went to lunch. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
 - [15:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210462s) **Victor:** One night in November he gathered the city's top financiers in his private library and had the doors locked. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
 - [15:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210469s) **Rocky:** Doors locked? Victor, that's kidnapping in a tuxedo. You can't lock rich men in a library! _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210474s) **Victor:** Near dawn, they signed up to a rescue worth twenty five million dollars, and he let them go home. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210481s) **Nova:** Twenty five million dollars, and he let them go home? I guessed lunch. They paid for the privilege of leaving! _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210488s) **Victor:** The scare helped lead to the creation of the Federal Reserve a few years later. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210493s) **Rocky:** A few years later? Victor, that's the sequel. In my view Bitcoin is the library with no lock and no J P Morgan holding the key. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210502s) **Victor:** No J P Morgan, Rocky. If you ask me, that is the whole pitch. The door stays open. No cage. No dawn. No new referee. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
 
 ## 2026-12-26 14:45Z — Bitcoin Lounge
 

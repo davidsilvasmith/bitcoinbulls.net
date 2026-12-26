@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T15:30:46Z",
+ "generated": "2026-12-26T15:41:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -84437,6 +84437,96 @@
     "topic:2517d020483d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210469s"
+  },
+  {
+   "ts": "2026-12-26T15:30:48Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Near dawn, they signed up to a rescue worth twenty five million dollars, and he let them go home.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210474s"
+  },
+  {
+   "ts": "2026-12-26T15:30:55Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Twenty five million dollars, and he let them go home? I guessed lunch. They paid for the privilege of leaving!",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210481s"
+  },
+  {
+   "ts": "2026-12-26T15:31:02Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The scare helped lead to the creation of the Federal Reserve a few years later.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210488s"
+  },
+  {
+   "ts": "2026-12-26T15:31:07Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A few years later? Victor, that's the sequel. In my view Bitcoin is the library with no lock and no J P Morgan holding the key.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210493s"
+  },
+  {
+   "ts": "2026-12-26T15:31:16Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No J P Morgan, Rocky. If you ask me, that is the whole pitch. The door stays open. No cage. No dawn. No new referee.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210502s"
   }
  ]
 }
