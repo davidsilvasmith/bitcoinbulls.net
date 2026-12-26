@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T20:21:19Z",
+ "generated": "2026-12-26T21:00:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -86173,6 +86173,82 @@
     "topic:68ab6821cd5c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227602s"
+  },
+  {
+   "ts": "2026-12-26T21:00:01Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Why would a king arrest his own bankers on a Friday the thirteenth? Rocky, Victor, swing. Do not be noble.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230227s"
+  },
+  {
+   "ts": "2026-12-26T21:00:14Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "They raised his rates. Kings hate a bill. Arrest the invoice, problem solved.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230240s"
+  },
+  {
+   "ts": "2026-12-26T21:00:19Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Arrest the invoice? He owed the invoice, Rocky. A king with a tab fires the bartender.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230245s"
+  },
+  {
+   "ts": "2026-12-26T21:00:25Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "King Philip the Fourth of France owed them a great deal of money. On Friday, October thirteenth, thirteen hundred seven, he had the Templars in France arrested, and within a few years the order was dissolved. Victor is ahead. When Marco Polo wrote about the court of Kublai Khan, one of the things that amazed him was paper money. Refuse those notes, and what was the punishment?",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230251s"
   }
  ]
 }

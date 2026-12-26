@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T20:21:19Z.
+Last updated 2026-12-26T21:00:27Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 21:00Z — Bitcoin Lounge
+
+- [21:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230227s) **Max:** Why would a king arrest his own bankers on a Friday the thirteenth? Rocky, Victor, swing. Do not be noble. _(sources: producer:omarchy-1798318800-1798315681, money.khan_paper.1, money.khan_paper.3, money.templars.0, money.templars.3, money.templars.4, story.silk_road.1, story.silk_road.2, topic:2d86e486def4)_
+- [21:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230240s) **Rocky:** They raised his rates. Kings hate a bill. Arrest the invoice, problem solved. _(sources: producer:omarchy-1798318800-1798315681, money.khan_paper.1, money.khan_paper.3, money.templars.0, money.templars.3, money.templars.4, story.silk_road.1, story.silk_road.2, topic:2d86e486def4)_
+- [21:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230245s) **Victor:** Arrest the invoice? He owed the invoice, Rocky. A king with a tab fires the bartender. _(sources: producer:omarchy-1798318800-1798315681, money.khan_paper.1, money.khan_paper.3, money.templars.0, money.templars.3, money.templars.4, story.silk_road.1, story.silk_road.2, topic:2d86e486def4)_
+- [21:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230251s) **Max:** King Philip the Fourth of France owed them a great deal of money. On Friday, October thirteenth, thirteen hundred seven, he had the Templars in France arrested, and within a few years the order was dissolved. Victor is ahead. When Marco Polo wrote about the court of Kublai Khan, one of the things that amazed him was paper money. Refuse those notes, and what was the punishment? _(sources: producer:omarchy-1798318800-1798315681, money.khan_paper.1, money.khan_paper.3, money.templars.0, money.templars.3, money.templars.4, story.silk_road.1, story.silk_road.2, topic:2d86e486def4)_
 
 ## 2026-12-26 20:15Z — Bitcoin Lounge
 
