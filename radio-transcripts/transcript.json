@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T12:11:06Z",
+ "generated": "2026-12-26T12:21:17Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -82991,6 +82991,204 @@
     "topic:8b9e81cfec3f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197929s"
+  },
+  {
+   "ts": "2026-12-26T12:15:01Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why did Bitcoin's creator hide a newspaper headline inside the very first block?",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198727s"
+  },
+  {
+   "ts": "2026-12-26T12:15:06Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a newspaper? Who stuffs a front page inside computer code? Stop teasing and tell me.",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198732s"
+  },
+  {
+   "ts": "2026-12-26T12:15:13Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Satoshi Nakamoto mined the first Bitcoin block, called the genesis block, on January third, two thousand nine. Think about that date while you hear what else got tucked inside.",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198739s"
+  },
+  {
+   "ts": "2026-12-26T12:15:23Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So what made the front page?",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198749s"
+  },
+  {
+   "ts": "2026-12-26T12:15:26Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Embedded in it is a line from that day's Times of London: Chancellor on brink of second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198752s"
+  },
+  {
+   "ts": "2026-12-26T12:15:32Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Second bailout for banks! Okay, that wasn't a sports score. Was Satoshi saving a receipt or throwing a punch?",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198758s"
+  },
+  {
+   "ts": "2026-12-26T12:15:40Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The headline works as a timestamp, proving the block was not created before that date. Many people also read it as a statement about why Bitcoin was built, in the middle of the financial crisis.",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198766s"
+  },
+  {
+   "ts": "2026-12-26T12:15:51Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Ooh, clever. Wait, though, whoever mined that block must've kept the payout, right?",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198777s"
+  },
+  {
+   "ts": "2026-12-26T12:15:57Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Oh, here's the twist I love. Because of a quirk in the code, the fifty bitcoin reward in the genesis block can never be spent.",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198783s"
+  },
+  {
+   "ts": "2026-12-26T12:16:05Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Locked up forever! That's the part that fires me up. In my view, leaving that headline there instead of a glossy sales pitch still says plenty about why people care about Bitcoin now. Proof over promises, right from the start.",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198791s"
+  },
+  {
+   "ts": "2026-12-26T12:16:17Z",
+   "segment_id": "20261226T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Proof over promises, Rocky. Satoshi left a timestamp, a message, and the world's stingiest piggy bank.",
+   "source_ids": [
+    "producer:omarchy-1798287300-1798286891",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198803s"
   }
  ]
 }
