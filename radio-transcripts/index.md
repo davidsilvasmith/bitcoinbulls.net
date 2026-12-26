@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T13:20:29Z.
+Last updated 2026-12-26T13:30:49Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 13:30Z — Bull vs Bear
+
+- [13:30:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203226s) **Miles:** Is gold just a shiny rock with a great publicist? _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:30:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203230s) **Rocky:** Yes, Miles, and that publicist deserves a raise. The rock sat there. The posters did the heavy lifting. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:30:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203236s) **Victor:** A raise? Rocky, a rock that keeps its job for thousands of years has earned it. The publicist showed up late and took credit. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203245s) **Rocky:** Showed up late? Victor, without the posters your rock is a doorstop with commitment issues! _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203250s) **Miles:** Order! New rule I just invented: say doorstop and you describe the hallway. Carpet, marble, or mud. Proceed. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203257s) **Victor:** Doorstop with commitment issues? It kept the job through empires, fashion, and every clever substitute. That is tenure, not a press tour. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203268s) **Rocky:** Tenure? Victor, tenure is what you call a rock when the brochure is boring. The publicist invented the brochure! _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
 
 ## 2026-12-26 13:15Z — Bitcoin Lounge
 

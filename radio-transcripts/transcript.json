@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T13:20:29Z",
+ "generated": "2026-12-26T13:30:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -83567,6 +83567,90 @@
     "topic:b49ce5a8c7b6"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202411s"
+  },
+  {
+   "ts": "2026-12-26T13:30:00Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Is gold just a shiny rock with a great publicist?",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203226s"
+  },
+  {
+   "ts": "2026-12-26T13:30:04Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Yes, Miles, and that publicist deserves a raise. The rock sat there. The posters did the heavy lifting.",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203230s"
+  },
+  {
+   "ts": "2026-12-26T13:30:10Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A raise? Rocky, a rock that keeps its job for thousands of years has earned it. The publicist showed up late and took credit.",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203236s"
+  },
+  {
+   "ts": "2026-12-26T13:30:19Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Showed up late? Victor, without the posters your rock is a doorstop with commitment issues!",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203245s"
+  },
+  {
+   "ts": "2026-12-26T13:30:24Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! New rule I just invented: say doorstop and you describe the hallway. Carpet, marble, or mud. Proceed.",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203250s"
+  },
+  {
+   "ts": "2026-12-26T13:30:31Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Doorstop with commitment issues? It kept the job through empires, fashion, and every clever substitute. That is tenure, not a press tour.",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203257s"
+  },
+  {
+   "ts": "2026-12-26T13:30:42Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Tenure? Victor, tenure is what you call a rock when the brochure is boring. The publicist invented the brochure!",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203268s"
   }
  ]
 }
