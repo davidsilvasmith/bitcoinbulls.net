@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T19:00:48Z.
+Last updated 2026-12-26T19:10:44Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,8 @@ Last updated 2026-12-26T19:00:48Z.
 - [19:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223045s) **Nova:** Down over the past month? I thought this thing only ever got louder. Somebody really dimmed the engines. _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
 - [19:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223052s) **Max:** The next difficulty adjustment is estimated at a decrease of about six point nine percent, with seventy nine blocks to go. It is an estimate and will move. That is mempool space too. Engines quieter. Picture a hill the whole town is climbing. When fewer bikes show up, they grade the hill a little kinder so the climb still finishes. _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
 - [19:00:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223071s) **Miles:** Kinder hill. Cute, Max. Why does a normal holder care if the bikes take a coffee break? _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
+- [19:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223076s) **Max:** The fee for the next block is about one satoshis per virtual byte and about one for the next hour, according to mempool space. _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
+- [19:00:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223084s) **Miles:** Coffee break. Pocket lint to move a coin. If you have been waiting to sweep the couch, the couch is practically waving you over. _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
 
 ## 2026-12-26 18:45Z — Bitcoin Lounge
 

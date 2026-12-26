@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T19:00:48Z",
+ "generated": "2026-12-26T19:10:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -85870,6 +85870,36 @@
     "topic:d0fc3fea6aad"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223071s"
+  },
+  {
+   "ts": "2026-12-26T19:00:50Z",
+   "segment_id": "20261226T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The fee for the next block is about one satoshis per virtual byte and about one for the next hour, according to mempool space.",
+   "source_ids": [
+    "producer:omarchy-1798311600-1798308494",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d0fc3fea6aad"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223076s"
+  },
+  {
+   "ts": "2026-12-26T19:00:58Z",
+   "segment_id": "20261226T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Coffee break. Pocket lint to move a coin. If you have been waiting to sweep the couch, the couch is practically waving you over.",
+   "source_ids": [
+    "producer:omarchy-1798311600-1798308494",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d0fc3fea6aad"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223084s"
   }
  ]
 }
