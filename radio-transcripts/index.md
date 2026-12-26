@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T18:50:24Z.
+Last updated 2026-12-26T19:00:48Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 19:00Z — Beyond the Price
+
+- [19:00:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223028s) **Nova:** Somebody turned the engines down, the lock looks ready to ease, and sending a coin still costs pocket lint. Max, what is the network doing? _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
+- [19:00:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223036s) **Max:** Bitcoin's mining hash rate is about eight hundred fifty one exahashes per second, down six point three percent over the past month, according to mempool space. _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
+- [19:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223045s) **Nova:** Down over the past month? I thought this thing only ever got louder. Somebody really dimmed the engines. _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
+- [19:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223052s) **Max:** The next difficulty adjustment is estimated at a decrease of about six point nine percent, with seventy nine blocks to go. It is an estimate and will move. That is mempool space too. Engines quieter. Picture a hill the whole town is climbing. When fewer bikes show up, they grade the hill a little kinder so the climb still finishes. _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
+- [19:00:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223071s) **Miles:** Kinder hill. Cute, Max. Why does a normal holder care if the bikes take a coffee break? _(sources: producer:omarchy-1798311600-1798308494, network.difficulty, network.fees, network.hashrate, topic:d0fc3fea6aad)_
 
 ## 2026-12-26 18:45Z — Bitcoin Lounge
 

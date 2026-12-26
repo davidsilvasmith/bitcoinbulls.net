@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T18:50:24Z",
+ "generated": "2026-12-26T19:00:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -85795,6 +85795,81 @@
     "topic:a571f51a2aae"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222202s"
+  },
+  {
+   "ts": "2026-12-26T19:00:02Z",
+   "segment_id": "20261226T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Somebody turned the engines down, the lock looks ready to ease, and sending a coin still costs pocket lint. Max, what is the network doing?",
+   "source_ids": [
+    "producer:omarchy-1798311600-1798308494",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d0fc3fea6aad"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223028s"
+  },
+  {
+   "ts": "2026-12-26T19:00:10Z",
+   "segment_id": "20261226T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about eight hundred fifty one exahashes per second, down six point three percent over the past month, according to mempool space.",
+   "source_ids": [
+    "producer:omarchy-1798311600-1798308494",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d0fc3fea6aad"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223036s"
+  },
+  {
+   "ts": "2026-12-26T19:00:19Z",
+   "segment_id": "20261226T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Down over the past month? I thought this thing only ever got louder. Somebody really dimmed the engines.",
+   "source_ids": [
+    "producer:omarchy-1798311600-1798308494",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d0fc3fea6aad"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223045s"
+  },
+  {
+   "ts": "2026-12-26T19:00:26Z",
+   "segment_id": "20261226T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point nine percent, with seventy nine blocks to go. It is an estimate and will move. That is mempool space too. Engines quieter. Picture a hill the whole town is climbing. When fewer bikes show up, they grade the hill a little kinder so the climb still finishes.",
+   "source_ids": [
+    "producer:omarchy-1798311600-1798308494",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d0fc3fea6aad"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223052s"
+  },
+  {
+   "ts": "2026-12-26T19:00:45Z",
+   "segment_id": "20261226T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Kinder hill. Cute, Max. Why does a normal holder care if the bikes take a coffee break?",
+   "source_ids": [
+    "producer:omarchy-1798311600-1798308494",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:d0fc3fea6aad"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223071s"
   }
  ]
 }
