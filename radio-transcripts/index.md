@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T13:40:31Z.
+Last updated 2026-12-26T13:51:08Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 13:45Z — Beyond the Price
+
+- [13:45:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204128s) **Nova:** Bitcoin's mining hash rate is about eight hundred fifty three exahashes per second, down six point one percent over the past month. Sleepy machines, or a lock about to go easy? _(sources: producer:omarchy-1798292700-1798290493, network.difficulty, network.fees, network.hashrate, topic:b001537d3512)_
+- [13:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204139s) **Max:** A lock about to go easy, Nova? Stay with me. This is the retune. _(sources: producer:omarchy-1798292700-1798290493, network.difficulty, network.fees, network.hashrate, topic:b001537d3512)_
+- [13:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204143s) **Nova:** The retune? Don't get cute, Max. What actually changes? _(sources: producer:omarchy-1798292700-1798290493, network.difficulty, network.fees, network.hashrate, topic:b001537d3512)_
+- [13:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204147s) **Max:** The next difficulty adjustment is estimated at a decrease of about six point eight percent, with one hundred six blocks to go. It is an estimate and will move. Picture a combination lock that grows extra digits when a crowd is guessing, then drops digits when the hallway thins out. The lock still opens. The hallway just got less crowded. _(sources: producer:omarchy-1798292700-1798290493, network.difficulty, network.fees, network.hashrate, topic:b001537d3512)_
+- [13:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204166s) **Miles:** Less crowded, Max. Cute hallway. Why should a normal holder care if the lock got friendlier? _(sources: producer:omarchy-1798292700-1798290493, network.difficulty, network.fees, network.hashrate, topic:b001537d3512)_
+- [13:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204172s) **Max:** The fee for the next block is about two satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798292700-1798290493, network.difficulty, network.fees, network.hashrate, topic:b001537d3512)_
+- [13:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204178s) **Nova:** Pocket lint to send a coin? Miles, I didn't have pocket lint on my bingo card. _(sources: producer:omarchy-1798292700-1798290493, network.difficulty, network.fees, network.hashrate, topic:b001537d3512)_
+- [13:45:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204183s) **Miles:** Pocket lint, Nova? That is why a holder cares. The network whispered, and everybody suddenly remembered an unpaid tab. Watch if that estimate still dares to move. _(sources: producer:omarchy-1798292700-1798290493, network.difficulty, network.fees, network.hashrate, topic:b001537d3512)_
 
 ## 2026-12-26 13:30Z — Bull vs Bear
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T13:40:31Z",
+ "generated": "2026-12-26T13:51:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -83699,6 +83699,126 @@
     "topic:033ea3813c1b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203298s"
+  },
+  {
+   "ts": "2026-12-26T13:45:02Z",
+   "segment_id": "20261226T134500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin's mining hash rate is about eight hundred fifty three exahashes per second, down six point one percent over the past month. Sleepy machines, or a lock about to go easy?",
+   "source_ids": [
+    "producer:omarchy-1798292700-1798290493",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b001537d3512"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204128s"
+  },
+  {
+   "ts": "2026-12-26T13:45:13Z",
+   "segment_id": "20261226T134500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "A lock about to go easy, Nova? Stay with me. This is the retune.",
+   "source_ids": [
+    "producer:omarchy-1798292700-1798290493",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b001537d3512"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204139s"
+  },
+  {
+   "ts": "2026-12-26T13:45:17Z",
+   "segment_id": "20261226T134500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The retune? Don't get cute, Max. What actually changes?",
+   "source_ids": [
+    "producer:omarchy-1798292700-1798290493",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b001537d3512"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204143s"
+  },
+  {
+   "ts": "2026-12-26T13:45:21Z",
+   "segment_id": "20261226T134500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point eight percent, with one hundred six blocks to go. It is an estimate and will move. Picture a combination lock that grows extra digits when a crowd is guessing, then drops digits when the hallway thins out. The lock still opens. The hallway just got less crowded.",
+   "source_ids": [
+    "producer:omarchy-1798292700-1798290493",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b001537d3512"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204147s"
+  },
+  {
+   "ts": "2026-12-26T13:45:40Z",
+   "segment_id": "20261226T134500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Less crowded, Max. Cute hallway. Why should a normal holder care if the lock got friendlier?",
+   "source_ids": [
+    "producer:omarchy-1798292700-1798290493",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b001537d3512"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204166s"
+  },
+  {
+   "ts": "2026-12-26T13:45:46Z",
+   "segment_id": "20261226T134500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The fee for the next block is about two satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798292700-1798290493",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b001537d3512"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204172s"
+  },
+  {
+   "ts": "2026-12-26T13:45:52Z",
+   "segment_id": "20261226T134500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Pocket lint to send a coin? Miles, I didn't have pocket lint on my bingo card.",
+   "source_ids": [
+    "producer:omarchy-1798292700-1798290493",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b001537d3512"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204178s"
+  },
+  {
+   "ts": "2026-12-26T13:45:57Z",
+   "segment_id": "20261226T134500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Pocket lint, Nova? That is why a holder cares. The network whispered, and everybody suddenly remembered an unpaid tab. Watch if that estimate still dares to move.",
+   "source_ids": [
+    "producer:omarchy-1798292700-1798290493",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b001537d3512"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204183s"
   }
  ]
 }
