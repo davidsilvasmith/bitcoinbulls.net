@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T00:50:51Z",
+ "generated": "2026-12-26T01:00:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -79792,6 +79792,78 @@
     "topic:4d59ca958a4e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157411s"
+  },
+  {
+   "ts": "2026-12-26T01:00:02Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "How do you fool some of the biggest names in finance with a tank of water? In the salad oil scandal, which famous young investor bought American Express shares while everyone else ran away?",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158228s"
+  },
+  {
+   "ts": "2026-12-26T01:00:18Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! That has to be Uncle Sam himself, marching up to the buffet with a giant ladle and calling it dinner.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158244s"
+  },
+  {
+   "ts": "2026-12-26T01:00:24Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Skip the buffet jokes, Rocky. Anyone who reads balance sheets knows that was Warren Buffett buying into the wreck. Pencil me in up front, Max.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158250s"
+  },
+  {
+   "ts": "2026-12-26T01:00:33Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the lead! Many of the tanks were mostly water, with a layer of oil floating on top to fool the inspectors. American Express was badly hit, and a young investor named Warren Buffett bought its shares while others were running away.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158259s"
   }
  ]
 }
