@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-25T23:51:09Z",
+ "generated": "2026-12-26T00:50:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -79588,6 +79588,210 @@
     "topic:9a2d9e3e6388"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2153841s"
+  },
+  {
+   "ts": "2026-12-26T00:45:00Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Who was the actual Ponzi in Ponzi scheme?",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157326s"
+  },
+  {
+   "ts": "2026-12-26T00:45:03Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Ooh, let me guess, Victor. An aristocrat in a powdered wig who lost a bet on a horse and named the loophole after himself?",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157329s"
+  },
+  {
+   "ts": "2026-12-26T00:45:11Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No wigs, Nova. In nineteen twenty, Charles Ponzi of Boston promised investors a fifty percent profit in forty five days.",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157337s"
+  },
+  {
+   "ts": "2026-12-26T00:45:20Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Whoa, I respect the sheer nerve on that pitch! Most folks barely dare pitch a neighborhood bake sale, and Charles goes straight for fireworks.",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157346s"
+  },
+  {
+   "ts": "2026-12-26T00:45:27Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Alright, next guess. He claimed he had a secret basement machine cranking out fancy pocket watches? No way it was anything dull.",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157353s"
+  },
+  {
+   "ts": "2026-12-26T00:45:35Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Dazzlingly dull, Nova. He said he was trading international postal reply coupons, buying them cheap overseas and cashing them in for more.",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157361s"
+  },
+  {
+   "ts": "2026-12-26T00:45:44Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, postal reply coupons? That's the part that offends me, Victor! If you're dazzling a crowd in Boston, pick something glamorous, not mailroom paper.",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157370s"
+  },
+  {
+   "ts": "2026-12-26T00:45:53Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The coupons were just stage dressing. In reality he was paying early investors with money from new ones.",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157379s"
+  },
+  {
+   "ts": "2026-12-26T00:46:00Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh no. Let me guess the ending. He sailed to an island, opened a stamp museum, and retired as the hero of Boston?",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157386s"
+  },
+  {
+   "ts": "2026-12-26T00:46:08Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite, Nova. The Boston Post investigated him, the scheme collapsed that August, and the paper won a Pulitzer Prize for its reporting.",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157394s"
+  },
+  {
+   "ts": "2026-12-26T00:46:17Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Okay, I'm mostly mad he ruined postal coupons for everyone. Still, in my opinion, that hustle looks just like flashy yield pitches wearing a Bitcoin coat of paint. Big promises, no open math.",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157403s"
+  },
+  {
+   "ts": "2026-12-26T00:46:25Z",
+   "segment_id": "20261226T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, that's the same trap lurking near Bitcoin too. Folks skip the dull arithmetic whenever a stranger promises easy profit. Nobody checks the math until the ink dries on a Pulitzer.",
+   "source_ids": [
+    "producer:omarchy-1798245900-1798243686",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2157411s"
   }
  ]
 }
