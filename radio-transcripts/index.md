@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T16:20:38Z.
+Last updated 2026-12-26T17:00:44Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 17:00Z — Bitcoin Lounge
+
+- [17:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215827s) **Nova:** If nobody sits in the corner office, who actually gets the final vote on Bitcoin? _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215833s) **Victor:** Ask the block size war, Nova. In my skeptical view, a years long fight that ends in a split is hard to call healthy governance. It plays like a pickup game where everybody brings their own whistle. _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:00:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215846s) **Nova:** Everybody brings a whistle? Still, something actually happened on the scoreboard. How did that standoff break? _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:00:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215853s) **Victor:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215859s) **Nova:** So the upgrade went through. Wait, Victor, did the opposing side just pack up their whistle and go home? _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215866s) **Victor:** Hardly. Bitcoin Cash split from Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
 
 ## 2026-12-26 16:15Z — Bitcoin Lounge
 

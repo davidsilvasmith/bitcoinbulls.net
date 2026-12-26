@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T16:20:38Z",
+ "generated": "2026-12-26T17:00:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -84905,6 +84905,90 @@
     "topic:9230f6ec2c29"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213214s"
+  },
+  {
+   "ts": "2026-12-26T17:00:01Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "If nobody sits in the corner office, who actually gets the final vote on Bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215827s"
+  },
+  {
+   "ts": "2026-12-26T17:00:07Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Ask the block size war, Nova. In my skeptical view, a years long fight that ends in a split is hard to call healthy governance. It plays like a pickup game where everybody brings their own whistle.",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215833s"
+  },
+  {
+   "ts": "2026-12-26T17:00:20Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Everybody brings a whistle? Still, something actually happened on the scoreboard. How did that standoff break?",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215846s"
+  },
+  {
+   "ts": "2026-12-26T17:00:27Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Segregated Witness activated on Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215853s"
+  },
+  {
+   "ts": "2026-12-26T17:00:33Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So the upgrade went through. Wait, Victor, did the opposing side just pack up their whistle and go home?",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215859s"
+  },
+  {
+   "ts": "2026-12-26T17:00:40Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hardly. Bitcoin Cash split from Bitcoin in August of two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215866s"
   }
  ]
 }
