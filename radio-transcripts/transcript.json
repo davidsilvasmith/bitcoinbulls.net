@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T10:51:12Z",
+ "generated": "2026-12-26T11:20:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -82336,6 +82336,193 @@
     "topic:231493a0c220"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193393s"
+  },
+  {
+   "ts": "2026-12-26T11:15:00Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What do people use for money when there is no money?",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195126s"
+  },
+  {
+   "ts": "2026-12-26T11:15:04Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy, Victor. Shiny pebbles, secret handshakes, or the biggest scoop of mashed potatoes in the mess hall?",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195130s"
+  },
+  {
+   "ts": "2026-12-26T11:15:11Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Aim smokier, Nova. During the Second World War, prisoners in German camps received Red Cross parcels with food and cigarettes.",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195137s"
+  },
+  {
+   "ts": "2026-12-26T11:15:20Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Cigarettes? So only the smokers got rich while everybody else just swapped soup spoons and crossed their fingers?",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195146s"
+  },
+  {
+   "ts": "2026-12-26T11:15:26Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite. Cigarettes turned into money, and even prisoners who did not smoke used them to trade for bread, jam and shirts.",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195152s"
+  },
+  {
+   "ts": "2026-12-26T11:15:35Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Trading shirts for smokes you never even light? Honestly, I love the hustle! Somebody hand those guys a storefront and a sign.",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195161s"
+  },
+  {
+   "ts": "2026-12-26T11:15:43Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Careful, Rocky. Prices rose when a fresh delivery of cigarettes arrived and fell as they were smoked.",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195169s"
+  },
+  {
+   "ts": "2026-12-26T11:15:49Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So the money supply literally vanished in smoke? How did nobody lose their notes on that mess?",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195175s"
+  },
+  {
+   "ts": "2026-12-26T11:15:55Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Turns out, somebody kept them. A former prisoner named R A Radford, an economist, described it all in a famous paper in nineteen forty five.",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195181s"
+  },
+  {
+   "ts": "2026-12-26T11:16:05Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wild! In my opinion, that makes me appreciate Bitcoin even more. Try lighting your savings on fire after lunch and watching prices drop.",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195191s"
+  },
+  {
+   "ts": "2026-12-26T11:16:13Z",
+   "segment_id": "20261226T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Relax, Rocky. In my view, Bitcoin fixes the smoke problem, though plenty of traders still manage to burn their stack without a match.",
+   "source_ids": [
+    "producer:omarchy-1798283700-1798283285",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195199s"
   }
  ]
 }
