@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T18:20:53Z",
+ "generated": "2026-12-26T18:50:24Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -85625,6 +85625,176 @@
     "topic:0040815b1dc4"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220392s"
+  },
+  {
+   "ts": "2026-12-26T18:45:01Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What do you do when you have to change the world's money, but a hit cowboy show is on?",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222127s"
+  },
+  {
+   "ts": "2026-12-26T18:45:06Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait for the credits. You do not pick a fight with cowboys. Slide the speech. Keep the gold. Keep the horses.",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222132s"
+  },
+  {
+   "ts": "2026-12-26T18:45:13Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "On Sunday, August fifteenth, nineteen seventy one, President Richard Nixon went on television to announce that foreign governments could no longer swap dollars for gold.",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222139s"
+  },
+  {
+   "ts": "2026-12-26T18:45:24Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "No more gold for governments? Nova, that's a comeback speech. Sunday television, rewrite the money, sit down. I would have cheered.",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222150s"
+  },
+  {
+   "ts": "2026-12-26T18:45:32Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Cheered? They must have debated this in public for months. You cannot change the world's money in a cabin.",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222158s"
+  },
+  {
+   "ts": "2026-12-26T18:45:39Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "His team had worked it out over a secret weekend at Camp David. A cabin with trees, Nova. Then the cameras.",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222165s"
+  },
+  {
+   "ts": "2026-12-26T18:45:47Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Keep the horses. Fine. The cowboy show is flavor, right? They did not actually worry about television.",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222173s"
+  },
+  {
+   "ts": "2026-12-26T18:45:54Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "One worry was that the speech would interrupt Bonanza, one of the most popular shows on television. He called the change temporary, and the dollar has not been convertible to gold since. Horses, then forever.",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222180s"
+  },
+  {
+   "ts": "2026-12-26T18:46:07Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Temporary. Bonanza. They bumped cowboys and renamed a forever break. In my opinion, that's the opposite of Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222193s"
+  },
+  {
+   "ts": "2026-12-26T18:46:16Z",
+   "segment_id": "20261226T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I would have cheered. Then he said temporary and kept it. In my view, a rule that cannot be paused for a western beats a promise from a president with a timeslot problem.",
+   "source_ids": [
+    "producer:omarchy-1798310700-1798308494",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2222202s"
   }
  ]
 }
