@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T12:00:38Z.
+Last updated 2026-12-26T12:11:06Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,13 @@ Last updated 2026-12-26T12:00:38Z.
 - [12:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197834s) **Rocky:** Easy ruling, Miles. A grandmother. Try cracking her kitchen with a crowbar. She hears a creaky floorboard from down the block and already has a wooden spoon ready. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
 - [12:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197843s) **Victor:** Wooden spoons do not stop fraud, Rocky. Give me the vault. A vault never melts when somebody shows up with a fresh bouquet, a compliment about the wallpaper, and promises to call on Sundays. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
 - [12:00:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197856s) **Rocky:** Call on Sundays? That is not bribery, Victor, that is an audit! She asks where you work, why you look tired, and suddenly the burglar confesses his whole life story over tea. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
+- [12:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197866s) **Miles:** Order! New courtroom rule I just invented: any mention of tea triggers an automatic sweater check. Keep arguing before I confiscate your mittens. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
+- [12:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197874s) **Victor:** Fine, no tea. Still, a vault has thick doors, silent alarms, and no interest in sending the burglar home with leftovers packed in old butter tubs. Security should not offer snacks. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
+- [12:01:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197888s) **Rocky:** Oh, sure, trust the fancy box! Everybody knows how to find a vault. Good luck finding Grandma's stash buried beneath mothballs, mystery coupons, and a casserole dish from before electricity. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
+- [12:01:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197898s) **Miles:** Hold it! Brand new bylaw straight from the bench: casserole dishes count as heavy artillery, and mothballs qualify as air defense. Final shots from both sides. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
+- [12:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197908s) **Victor:** My case is simple, Judge. A vault never gets bribed by a hug, never asks if you are eating enough, and never shares the secret code after somebody moves a heavy couch. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
+- [12:01:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197920s) **Rocky:** Keep your cold steel, Victor. A grandmother has neighborhood gossip sharper than radar, and no thief wants to disappoint a woman who remembers every birthday. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
+- [12:01:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197929s) **Miles:** Verdict! Neither the steel vault nor the grandmother wins. Victory goes to the decoy cookie tin stuffed with sewing needles, which has broken more hearts and fooled more intruders than either contender. Court adjourned. _(sources: producer:omarchy-1798286400-1798283285, topic:8b9e81cfec3f)_
 
 ## 2026-12-26 11:30Z — Bitcoin Lounge
 
