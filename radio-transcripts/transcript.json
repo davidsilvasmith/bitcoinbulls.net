@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T04:20:46Z",
+ "generated": "2026-12-26T04:50:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -81280,6 +81280,176 @@
     "topic:0df237aed04d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169970s"
+  },
+  {
+   "ts": "2026-12-26T04:45:00Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What do you do when your country's coins weigh more than your dog?",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171726s"
+  },
+  {
+   "ts": "2026-12-26T04:45:04Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, heavier than a dog, Victor? Easy, you sew giant pockets onto a winter coat, skip leg day, and hope the seams survive the bakery.",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171730s"
+  },
+  {
+   "ts": "2026-12-26T04:45:14Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the sixteen forties, Sweden had plenty of copper and began making money out of giant copper plates. The biggest, a ten daler plate, weighed nearly twenty kilograms, more than forty pounds.",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171740s"
+  },
+  {
+   "ts": "2026-12-26T04:45:27Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Forget coats, Nova, I respect the commitment! Imagine dropping dinner money on a wooden table hard enough to wake the whole neighborhood.",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171753s"
+  },
+  {
+   "ts": "2026-12-26T04:45:34Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, that's hauling luggage just to buy bread! Did they invent a tiny wheeled purse, or just assign every shopper a strong cousin?",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171760s"
+  },
+  {
+   "ts": "2026-12-26T04:45:43Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In sixteen sixty one, a Stockholm bank run by Johan Palmstruch began issuing Europe's first proper banknotes, so people could leave the plates behind.",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171769s"
+  },
+  {
+   "ts": "2026-12-26T04:45:53Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Aw, come on, they ruined the heavy metal charm! Still, Victor, nice work by Johan Palmstruch. Paper solves everything, smooth sailing forever, right?",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171779s"
+  },
+  {
+   "ts": "2026-12-26T04:46:04Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The bank printed too many notes, people lined up for their copper, and Palmstruch ended up in prison.",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171790s"
+  },
+  {
+   "ts": "2026-12-26T04:46:11Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Whoa, from banking genius straight to jail? In my opinion, that feels a lot like why Bitcoin fans love a strict supply rule over paper promises.",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171797s"
+  },
+  {
+   "ts": "2026-12-26T04:46:20Z",
+   "segment_id": "20261226T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Ouch, Victor, rough crowd. In my view, give me Bitcoin over mystery paper and giant copper any day: no backache, and nobody sees prison for hitting print.",
+   "source_ids": [
+    "producer:omarchy-1798260300-1798258095",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171806s"
   }
  ]
 }
