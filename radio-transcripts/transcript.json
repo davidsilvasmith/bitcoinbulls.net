@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T21:20:26Z",
+ "generated": "2026-12-26T21:50:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -86636,6 +86636,150 @@
     "topic:b0dbd984342e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231212s"
+  },
+  {
+   "ts": "2026-12-26T21:45:00Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Would Shakespeare have been a bull or a bear? Argue it like rent is due.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232926s"
+  },
+  {
+   "ts": "2026-12-26T21:45:05Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A bull. All that passion. All those speeches. A man who writes a speech before a battle is not selling, Victor.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232931s"
+  },
+  {
+   "ts": "2026-12-26T21:45:12Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Passion? Almost everyone in his plays ends badly, Rocky. That's not a bull. That's a body count with better lighting.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232938s"
+  },
+  {
+   "ts": "2026-12-26T21:45:20Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Body count with better lighting. You named the tragedies and skipped the weddings. People live. People marry. Classic comeback.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232946s"
+  },
+  {
+   "ts": "2026-12-26T21:45:27Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Comeback? They fake a death, hide in a tree, and then marry. Rocky, you just described a panic with costumes.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232953s"
+  },
+  {
+   "ts": "2026-12-26T21:45:35Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Stop. Fresh rule. No soliloquies. Talk to a skull and you forfeit the skull. I made that up. Proceed.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232961s"
+  },
+  {
+   "ts": "2026-12-26T21:45:42Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Panic with costumes is a dip, Victor. Dip, then a wedding. That's the whole bull case in a dress.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232968s"
+  },
+  {
+   "ts": "2026-12-26T21:45:48Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Dip, then a wedding. Romeo did the wedding, Rocky. Then the floor opened. You're cheering the opening and ignoring the tomb.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232974s"
+  },
+  {
+   "ts": "2026-12-26T21:45:56Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "The tomb is a nasty stretch. He still made the speech. He still showed up. Bears don't write the Saint Crispin speech.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232982s"
+  },
+  {
+   "ts": "2026-12-26T21:46:03Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "New invention. If you stab the plot, you fall in verse. No standing ovations for a stabbing. Rocky, tombs are on probation. Continue.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232989s"
+  },
+  {
+   "ts": "2026-12-26T21:46:11Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "The Agincourt king lives, and Lear does not. You pick the king who wins and call it a philosophy. That's selected scenes, Rocky.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232997s"
+  },
+  {
+   "ts": "2026-12-26T21:46:20Z",
+   "segment_id": "20261226T214500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict. Not a bull. Not a bear. The box office. He sold the wedding and the tomb on the same ticket, and got paid either way.",
+   "source_ids": [
+    "producer:omarchy-1798321500-1798319280",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233006s"
   }
  ]
 }

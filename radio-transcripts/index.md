@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T21:20:26Z.
+Last updated 2026-12-26T21:50:51Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 21:45Z — Bull vs Bear
+
+- [21:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232926s) **Miles:** Would Shakespeare have been a bull or a bear? Argue it like rent is due. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232931s) **Rocky:** A bull. All that passion. All those speeches. A man who writes a speech before a battle is not selling, Victor. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232938s) **Victor:** Passion? Almost everyone in his plays ends badly, Rocky. That's not a bull. That's a body count with better lighting. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232946s) **Rocky:** Body count with better lighting. You named the tragedies and skipped the weddings. People live. People marry. Classic comeback. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232953s) **Victor:** Comeback? They fake a death, hide in a tree, and then marry. Rocky, you just described a panic with costumes. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232961s) **Miles:** Stop. Fresh rule. No soliloquies. Talk to a skull and you forfeit the skull. I made that up. Proceed. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232968s) **Rocky:** Panic with costumes is a dip, Victor. Dip, then a wedding. That's the whole bull case in a dress. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232974s) **Victor:** Dip, then a wedding. Romeo did the wedding, Rocky. Then the floor opened. You're cheering the opening and ignoring the tomb. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232982s) **Rocky:** The tomb is a nasty stretch. He still made the speech. He still showed up. Bears don't write the Saint Crispin speech. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:46:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232989s) **Miles:** New invention. If you stab the plot, you fall in verse. No standing ovations for a stabbing. Rocky, tombs are on probation. Continue. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2232997s) **Victor:** The Agincourt king lives, and Lear does not. You pick the king who wins and call it a philosophy. That's selected scenes, Rocky. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
+- [21:46:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233006s) **Miles:** Verdict. Not a bull. Not a bear. The box office. He sold the wedding and the tomb on the same ticket, and got paid either way. _(sources: producer:omarchy-1798321500-1798319280, topic:0691c41c85a2)_
 
 ## 2026-12-26 21:15Z — Bitcoin Lounge
 
