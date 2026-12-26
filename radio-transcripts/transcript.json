@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T01:20:41Z",
+ "generated": "2026-12-26T01:30:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -80248,6 +80248,66 @@
     "topic:7dfce7c375bf"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159253s"
+  },
+  {
+   "ts": "2026-12-26T01:30:02Z",
+   "segment_id": "20261226T013000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hold on, Max, how does a network lose mining muscle and yet leave transaction fees practically sitting on the floor? That feels completely backwards.",
+   "source_ids": [
+    "producer:omarchy-1798248600-1798247291",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:8f1249c1e2a6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160028s"
+  },
+  {
+   "ts": "2026-12-26T01:30:11Z",
+   "segment_id": "20261226T013000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about eight hundred forty eight exahashes per second, down six point seven percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798248600-1798247291",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:8f1249c1e2a6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160037s"
+  },
+  {
+   "ts": "2026-12-26T01:30:17Z",
+   "segment_id": "20261226T013000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Wait, that drop sounds huge! Shouldn't the whole system slow to a crawl until someone plugs those machines back in?",
+   "source_ids": [
+    "producer:omarchy-1798248600-1798247291",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:8f1249c1e2a6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160043s"
+  },
+  {
+   "ts": "2026-12-26T01:30:27Z",
+   "segment_id": "20261226T013000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The next difficulty adjustment is estimated at a decrease of about six point six percent, with one hundred sixty nine blocks to go. It is an estimate and will move. Picture a tandem bike when your buddy hops off mid ride. You downshift the gears so the pedals feel easier and the bike keeps rolling smoothly without you collapsing on the curb. Difficulty does that automatic gear shift for miners.",
+   "source_ids": [
+    "producer:omarchy-1798248600-1798247291",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:8f1249c1e2a6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160053s"
   }
  ]
 }
