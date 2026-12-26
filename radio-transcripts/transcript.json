@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T21:50:51Z",
+ "generated": "2026-12-26T22:01:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -86780,6 +86780,97 @@
     "topic:0691c41c85a2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233006s"
+  },
+  {
+   "ts": "2026-12-26T22:00:01Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Is digital gold a real description or a marketing line? Rocky, you love a nickname. Victor, ruin it.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233827s"
+  },
+  {
+   "ts": "2026-12-26T22:00:07Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Real description. Hard supply. No issuer. You can carry it without a wagon. Gold lovers claim they want exactly that, Victor. We just skipped the mule.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233833s"
+  },
+  {
+   "ts": "2026-12-26T22:00:16Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Skipped the mule and skipped the trust, Rocky. Gold has a long memory. Bitcoin trades like a tech stock in a panic. That's not gold. That's a slogan with a pulse.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233842s"
+  },
+  {
+   "ts": "2026-12-26T22:00:28Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Slogan with a pulse. Pulse is the point. A rock that sits in a vault is a paperweight. Portability is what they asked for. Then they stayed with the paperweight.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233854s"
+  },
+  {
+   "ts": "2026-12-26T22:00:37Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "After the April two thousand twenty four halving, bitcoin's new supply grows by less than one percent a year.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233863s"
+  },
+  {
+   "ts": "2026-12-26T22:00:43Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "There it is, Victor. Hard supply. No issuer. Global. That's the spec they already wanted. You're mad it doesn't come with dirt on it.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233869s"
+  },
+  {
+   "ts": "2026-12-26T22:00:51Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Mad it doesn't come with memory. Fine. The spec is real. The nickname is still a marketing line. Gold sits still in a panic. Your coin does a tech stock impression.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233877s"
   }
  ]
 }

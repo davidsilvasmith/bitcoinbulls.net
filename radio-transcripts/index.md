@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T21:50:51Z.
+Last updated 2026-12-26T22:01:01Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 22:00Z — Bull vs Bear
+
+- [22:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233827s) **Max:** Is digital gold a real description or a marketing line? Rocky, you love a nickname. Victor, ruin it. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233833s) **Rocky:** Real description. Hard supply. No issuer. You can carry it without a wagon. Gold lovers claim they want exactly that, Victor. We just skipped the mule. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233842s) **Victor:** Skipped the mule and skipped the trust, Rocky. Gold has a long memory. Bitcoin trades like a tech stock in a panic. That's not gold. That's a slogan with a pulse. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:00:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233854s) **Rocky:** Slogan with a pulse. Pulse is the point. A rock that sits in a vault is a paperweight. Portability is what they asked for. Then they stayed with the paperweight. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233863s) **Max:** After the April two thousand twenty four halving, bitcoin's new supply grows by less than one percent a year. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:00:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233869s) **Rocky:** There it is, Victor. Hard supply. No issuer. Global. That's the spec they already wanted. You're mad it doesn't come with dirt on it. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:00:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233877s) **Victor:** Mad it doesn't come with memory. Fine. The spec is real. The nickname is still a marketing line. Gold sits still in a panic. Your coin does a tech stock impression. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
 
 ## 2026-12-26 21:45Z — Bull vs Bear
 
