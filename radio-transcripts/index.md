@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T04:11:03Z.
+Last updated 2026-12-26T04:20:46Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 04:15Z — Market Pulse
+
+- [04:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169930s) **Max:** Red lights flashing on the scoreboard! Did the bears just snatch the ball back while you guys were arguing over parsley and dinner manners? The price we quote is the on chain price of wrapped bitcoin, a token built to track Bitcoin. Bitcoin's on chain price is about forty eight thousand seven hundred ninety five dollars. _(sources: producer:omarchy-1798258500-1798258095, market.change, market.drift3h, market.identity, market.price, topic:0df237aed04d)_
+- [04:15:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169947s) **Victor:** Put the parsley down for a breath, Max. Give us the damage. _(sources: producer:omarchy-1798258500-1798258095, market.change, market.drift3h, market.identity, market.price, topic:0df237aed04d)_
+- [04:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169951s) **Max:** Over the chart window, the on chain price is down one point four one percent. Three hours ago the on chain price was about forty nine thousand eight hundred two dollars, so it is down two percent since then. _(sources: producer:omarchy-1798258500-1798258095, market.change, market.drift3h, market.identity, market.price, topic:0df237aed04d)_
+- [04:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169963s) **Rocky:** Come on, Victor, that's barely a trip on the shoelaces! In my view, dips like this wake up hungry bulls faster than a halftime pep talk. _(sources: producer:omarchy-1798258500-1798258095, market.change, market.drift3h, market.identity, market.price, topic:0df237aed04d)_
+- [04:15:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169970s) **Victor:** Sure, Rocky. In my view, nobody here actually predicted the slide, so put the trophy back on the shelf and tie your shoes. _(sources: producer:omarchy-1798258500-1798258095, market.change, market.drift3h, market.identity, market.price, topic:0df237aed04d)_
 
 ## 2026-12-26 04:00Z — Bull vs Bear
 

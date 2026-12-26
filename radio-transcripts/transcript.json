@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T04:11:03Z",
+ "generated": "2026-12-26T04:20:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -81200,6 +81200,86 @@
     "topic:0a49b8d0c696"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169156s"
+  },
+  {
+   "ts": "2026-12-26T04:15:04Z",
+   "segment_id": "20261226T041500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Red lights flashing on the scoreboard! Did the bears just snatch the ball back while you guys were arguing over parsley and dinner manners? The price we quote is the on chain price of wrapped bitcoin, a token built to track Bitcoin. Bitcoin's on chain price is about forty eight thousand seven hundred ninety five dollars.",
+   "source_ids": [
+    "producer:omarchy-1798258500-1798258095",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0df237aed04d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169930s"
+  },
+  {
+   "ts": "2026-12-26T04:15:21Z",
+   "segment_id": "20261226T041500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Put the parsley down for a breath, Max. Give us the damage.",
+   "source_ids": [
+    "producer:omarchy-1798258500-1798258095",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0df237aed04d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169947s"
+  },
+  {
+   "ts": "2026-12-26T04:15:25Z",
+   "segment_id": "20261226T041500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Over the chart window, the on chain price is down one point four one percent. Three hours ago the on chain price was about forty nine thousand eight hundred two dollars, so it is down two percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798258500-1798258095",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0df237aed04d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169951s"
+  },
+  {
+   "ts": "2026-12-26T04:15:37Z",
+   "segment_id": "20261226T041500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Come on, Victor, that's barely a trip on the shoelaces! In my view, dips like this wake up hungry bulls faster than a halftime pep talk.",
+   "source_ids": [
+    "producer:omarchy-1798258500-1798258095",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0df237aed04d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169963s"
+  },
+  {
+   "ts": "2026-12-26T04:15:44Z",
+   "segment_id": "20261226T041500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Sure, Rocky. In my view, nobody here actually predicted the slide, so put the trophy back on the shelf and tie your shoes.",
+   "source_ids": [
+    "producer:omarchy-1798258500-1798258095",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:0df237aed04d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169970s"
   }
  ]
 }
