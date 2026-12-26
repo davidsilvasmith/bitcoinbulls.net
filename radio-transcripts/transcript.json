@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T21:10:25Z",
+ "generated": "2026-12-26T21:20:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -86420,6 +86420,222 @@
     "topic:2d86e486def4"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230345s"
+  },
+  {
+   "ts": "2026-12-26T21:15:01Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What happens when two brothers try to buy all the silver?",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231127s"
+  },
+  {
+   "ts": "2026-12-26T21:15:04Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "They open a chain of spoons. They become kings of the salad fork. Victor, that's not a heist. That's a wedding registry.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231130s"
+  },
+  {
+   "ts": "2026-12-26T21:15:12Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the nineteen seventies, the Texas oil heirs Nelson Bunker Hunt and William Herbert Hunt began piling up an enormous amount of silver. Not a wedding registry. The metal.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231138s"
+  },
+  {
+   "ts": "2026-12-26T21:15:25Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Piling up silver? Oil heirs already had money, Victor. That's a hobby. They get bored and go home richer.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231151s"
+  },
+  {
+   "ts": "2026-12-26T21:15:32Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Silver climbed to around fifty dollars an ounce in January nineteen eighty. They did not go home.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231158s"
+  },
+  {
+   "ts": "2026-12-26T21:15:38Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Fifty dollars an ounce! Frame the ounce. Retire the brothers. Show over. Nova, that's not a hobby. That's a win in a cowboy hat.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231164s"
+  },
+  {
+   "ts": "2026-12-26T21:15:45Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Show over? They sell, they keep Texas, they never look at a spoon again. Victor, they sold. Please say they sold.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231171s"
+  },
+  {
+   "ts": "2026-12-26T21:15:53Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The exchanges changed their rules, and on March twenty seventh, now called Silver Thursday, the price collapsed to around eleven dollars.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231179s"
+  },
+  {
+   "ts": "2026-12-26T21:16:03Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Changed their rules? Eleven dollars? Mid stampede? That's a foul, Victor. You don't rewrite the game after the cowboy starts running.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231189s"
+  },
+  {
+   "ts": "2026-12-26T21:16:11Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The brothers could not cover what they owed, and lenders arranged a rescue of more than one billion dollars to calm the markets.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231197s"
+  },
+  {
+   "ts": "2026-12-26T21:16:18Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "More than one billion. A Thursday rewrite. Bitcoin does not get that treatment, Nova. Nobody rewrites the game after the cowboy starts running.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231204s"
+  },
+  {
+   "ts": "2026-12-26T21:16:26Z",
+   "segment_id": "20261226T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Asked about his losses, Bunker Hunt is remembered for saying that a billion dollars is not what it used to be.",
+   "source_ids": [
+    "producer:omarchy-1798319700-1798319280",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2231212s"
   }
  ]
 }
