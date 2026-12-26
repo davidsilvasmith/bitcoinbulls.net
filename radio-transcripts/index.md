@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T12:21:17Z.
+Last updated 2026-12-26T13:01:07Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 13:00Z — Bull vs Bear
+
+- [13:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201427s) **Max:** Should bitcoin holders actually lose sleep over quantum computers? Rocky says relax, Victor brought a helmet. Fight. _(sources: producer:omarchy-1798290000-1798286891, question.quantum.1, question.quantum.2, topic:a38999edfcaa)_
+- [13:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201434s) **Victor:** No helmet, Max, just math. Bitcoin uses elliptic curve digital signatures. If you want to sleep well, maybe explain how you upgrade a money nobody controls without turning it into a food fight. _(sources: producer:omarchy-1798290000-1798286891, question.quantum.1, question.quantum.2, topic:a38999edfcaa)_
+- [13:00:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201447s) **Rocky:** Food fight? Please, Victor, you act like builders stare at the wall until the lights go out. The United States standards agency NIST published its first finalized post quantum encryption standards in August of two thousand twenty four. Cryptography upgrades, and Bitcoin gets plenty of warning. _(sources: producer:omarchy-1798290000-1798286891, question.quantum.1, question.quantum.2, topic:a38999edfcaa)_
+- [13:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201463s) **Victor:** Oh, wonderful, a standards document. I love paperwork. Putting new locks on a bank happens when a boss signs a memo. Upgrading Bitcoin means convincing stubborn strangers who can't even agree on brunch to swap locks together. That's way harder than upgrading a bank. _(sources: producer:omarchy-1798290000-1798286891, question.quantum.1, question.quantum.2, topic:a38999edfcaa)_
+- [13:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201481s) **Rocky:** Stubborn strangers who can't agree on brunch? Victor, those folks protect their own savings! When the stakes are real, people don't sit on their hands debating napkins. Software builders adapt, holders want working locks, and the warning lights flash way before an emergency. _(sources: producer:omarchy-1798290000-1798286891, question.quantum.1, question.quantum.2, topic:a38999edfcaa)_
 
 ## 2026-12-26 12:15Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T12:21:17Z",
+ "generated": "2026-12-26T13:01:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -83189,6 +83189,76 @@
     "topic:698e63c7b865"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2198803s"
+  },
+  {
+   "ts": "2026-12-26T13:00:01Z",
+   "segment_id": "20261226T130000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Should bitcoin holders actually lose sleep over quantum computers? Rocky says relax, Victor brought a helmet. Fight.",
+   "source_ids": [
+    "producer:omarchy-1798290000-1798286891",
+    "question.quantum.1",
+    "question.quantum.2",
+    "topic:a38999edfcaa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201427s"
+  },
+  {
+   "ts": "2026-12-26T13:00:08Z",
+   "segment_id": "20261226T130000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "No helmet, Max, just math. Bitcoin uses elliptic curve digital signatures. If you want to sleep well, maybe explain how you upgrade a money nobody controls without turning it into a food fight.",
+   "source_ids": [
+    "producer:omarchy-1798290000-1798286891",
+    "question.quantum.1",
+    "question.quantum.2",
+    "topic:a38999edfcaa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201434s"
+  },
+  {
+   "ts": "2026-12-26T13:00:21Z",
+   "segment_id": "20261226T130000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Food fight? Please, Victor, you act like builders stare at the wall until the lights go out. The United States standards agency NIST published its first finalized post quantum encryption standards in August of two thousand twenty four. Cryptography upgrades, and Bitcoin gets plenty of warning.",
+   "source_ids": [
+    "producer:omarchy-1798290000-1798286891",
+    "question.quantum.1",
+    "question.quantum.2",
+    "topic:a38999edfcaa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201447s"
+  },
+  {
+   "ts": "2026-12-26T13:00:37Z",
+   "segment_id": "20261226T130000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Oh, wonderful, a standards document. I love paperwork. Putting new locks on a bank happens when a boss signs a memo. Upgrading Bitcoin means convincing stubborn strangers who can't even agree on brunch to swap locks together. That's way harder than upgrading a bank.",
+   "source_ids": [
+    "producer:omarchy-1798290000-1798286891",
+    "question.quantum.1",
+    "question.quantum.2",
+    "topic:a38999edfcaa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201463s"
+  },
+  {
+   "ts": "2026-12-26T13:00:55Z",
+   "segment_id": "20261226T130000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Stubborn strangers who can't agree on brunch? Victor, those folks protect their own savings! When the stakes are real, people don't sit on their hands debating napkins. Software builders adapt, holders want working locks, and the warning lights flash way before an emergency.",
+   "source_ids": [
+    "producer:omarchy-1798290000-1798286891",
+    "question.quantum.1",
+    "question.quantum.2",
+    "topic:a38999edfcaa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201481s"
   }
  ]
 }
