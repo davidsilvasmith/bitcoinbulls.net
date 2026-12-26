@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T14:51:12Z",
+ "generated": "2026-12-26T15:30:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -84293,6 +84293,150 @@
     "topic:05a8513809af"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2207868s"
+  },
+  {
+   "ts": "2026-12-26T15:30:01Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How do you make rich rivals save each other? Lock the door.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210427s"
+  },
+  {
+   "ts": "2026-12-26T15:30:05Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Lock the door? Victor, that's a dinner party with a deadbolt. Who even gets the invite?",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210431s"
+  },
+  {
+   "ts": "2026-12-26T15:30:11Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the autumn of nineteen hundred seven, panicked depositors were pulling their money out of New York trust companies.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210437s"
+  },
+  {
+   "ts": "2026-12-26T15:30:18Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "New York trust companies? Nova, I'd have shown up with a sack and asked if they needed a hero.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210444s"
+  },
+  {
+   "ts": "2026-12-26T15:30:24Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "America had no central bank, so the banker J P Morgan took charge himself.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210450s"
+  },
+  {
+   "ts": "2026-12-26T15:30:29Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Took charge himself? He sent a polite letter, Victor. They mailed a check and went to lunch.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210455s"
+  },
+  {
+   "ts": "2026-12-26T15:30:36Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "One night in November he gathered the city's top financiers in his private library and had the doors locked.",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210462s"
+  },
+  {
+   "ts": "2026-12-26T15:30:43Z",
+   "segment_id": "20261226T153000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Doors locked? Victor, that's kidnapping in a tuxedo. You can't lock rich men in a library!",
+   "source_ids": [
+    "producer:omarchy-1798299000-1798297686",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210469s"
   }
  ]
 }

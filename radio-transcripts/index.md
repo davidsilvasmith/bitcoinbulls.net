@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T14:51:12Z.
+Last updated 2026-12-26T15:30:46Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 15:30Z — Bitcoin Lounge
+
+- [15:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210427s) **Victor:** How do you make rich rivals save each other? Lock the door. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:30:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210431s) **Nova:** Lock the door? Victor, that's a dinner party with a deadbolt. Who even gets the invite? _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210437s) **Victor:** In the autumn of nineteen hundred seven, panicked depositors were pulling their money out of New York trust companies. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210444s) **Rocky:** New York trust companies? Nova, I'd have shown up with a sack and asked if they needed a hero. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210450s) **Victor:** America had no central bank, so the banker J P Morgan took charge himself. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210455s) **Nova:** Took charge himself? He sent a polite letter, Victor. They mailed a check and went to lunch. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:30:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210462s) **Victor:** One night in November he gathered the city's top financiers in his private library and had the doors locked. _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
+- [15:30:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210469s) **Rocky:** Doors locked? Victor, that's kidnapping in a tuxedo. You can't lock rich men in a library! _(sources: producer:omarchy-1798299000-1798297686, money.morgan_library.0, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, topic:2517d020483d)_
 
 ## 2026-12-26 14:45Z — Bitcoin Lounge
 
