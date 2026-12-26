@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T17:41:08Z",
+ "generated": "2026-12-26T18:00:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -85409,6 +85409,18 @@
     "topic:bf0c2b9eff27"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2217775s"
+  },
+  {
+   "ts": "2026-12-26T18:00:01Z",
+   "segment_id": "20261226T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "You can send one short message about money to yourself ten years ago. What do you say?",
+   "source_ids": [
+    "producer:omarchy-1798308000-1798304893",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2219427s"
   }
  ]
 }
