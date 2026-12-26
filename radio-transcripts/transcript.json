@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T21:00:27Z",
+ "generated": "2026-12-26T21:10:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -86249,6 +86249,177 @@
     "topic:2d86e486def4"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230251s"
+  },
+  {
+   "ts": "2026-12-26T21:00:51Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A scolding. Maybe you lose your stall. Paper is not a sword, Max.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230277s"
+  },
+  {
+   "ts": "2026-12-26T21:00:56Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Death. Paper with a threat behind it is still a threat. I do not need a map for that.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230282s"
+  },
+  {
+   "ts": "2026-12-26T21:01:02Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Refusing the notes, or forging them, could be punished by death. Death, Rocky. Not a scolding. Victor stays ahead. Silk Road was an online black market that used bitcoin for payment. In October two thousand thirteen, the F B I arrested its founder, Ross Ulbricht. Where?",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230288s"
+  },
+  {
+   "ts": "2026-12-26T21:01:24Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A yacht. Dark market, bright boat. I would have been on the deck, Max, waving.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230310s"
+  },
+  {
+   "ts": "2026-12-26T21:01:29Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Waving? His kitchen. People get sloppy at home, Rocky, not in a spy movie.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230315s"
+  },
+  {
+   "ts": "2026-12-26T21:01:35Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In October two thousand thirteen, the F B I arrested its founder, Ross Ulbricht, in a San Francisco public library. A library. Quiet please. Victor still ahead. The yacht has sailed, Rocky.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230321s"
+  },
+  {
+   "ts": "2026-12-26T21:01:47Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A library? I demand a rematch. Yachts are a lifestyle, Max. Nobody gets famous in the quiet section.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230333s"
+  },
+  {
+   "ts": "2026-12-26T21:01:53Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Demand it. I will still be here. You picked a yacht, Rocky. They picked a library.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230339s"
+  },
+  {
+   "ts": "2026-12-26T21:01:59Z",
+   "segment_id": "20261226T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the night. Rocky, save the protest. People at home, put your own score in the live chat.",
+   "source_ids": [
+    "producer:omarchy-1798318800-1798315681",
+    "money.khan_paper.1",
+    "money.khan_paper.3",
+    "money.templars.0",
+    "money.templars.3",
+    "money.templars.4",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "topic:2d86e486def4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2230345s"
   }
  ]
 }
