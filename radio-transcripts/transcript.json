@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T01:00:35Z",
+ "generated": "2026-12-26T01:11:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -79864,6 +79864,222 @@
     "topic:22c708dd6006"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158259s"
+  },
+  {
+   "ts": "2026-12-26T01:00:46Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Enjoy that lead while it's warm, Victor. I don't chase salad dressing stocks, I'm saving my energy for real history.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158272s"
+  },
+  {
+   "ts": "2026-12-26T01:00:53Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Next round! What do you do when your country's coins weigh more than your dog? When Sweden ditched giant copper plates, who ran the Stockholm bank that issued Europe's first proper banknotes?",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158279s"
+  },
+  {
+   "ts": "2026-12-26T01:01:09Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Easy win, Max. That was Johan Palmstruch, who basically begged Sweden to stop hauling giant frying pans to the bakery.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158295s"
+  },
+  {
+   "ts": "2026-12-26T01:01:17Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on, Palmstruch sounds like a sneeze! Clearly it was King Sven the Cardboard Merchant, trying to save his lower back at the market.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158303s"
+  },
+  {
+   "ts": "2026-12-26T01:01:24Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor pulls further ahead! In sixteen sixty one, a Stockholm bank run by Johan Palmstruch began issuing Europe's first proper banknotes, so people could leave the plates behind. The bank printed too many notes, people lined up for their copper, and Palmstruch ended up in prison.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158310s"
+  },
+  {
+   "ts": "2026-12-26T01:01:40Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Feel free to frame the scoreboard, Rocky. A sneeze just bought me a comfortable cushion while King Sven hunts for paper towels.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158326s"
+  },
+  {
+   "ts": "2026-12-26T01:01:48Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Final round, and pride is on the line! Who was the first person to get bitcoin from Satoshi?",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158334s"
+  },
+  {
+   "ts": "2026-12-26T01:01:59Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Finally, my turf! That's the legend Hal Finney, taking the pass straight from Satoshi while Victor is still muttering about frying pans.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158345s"
+  },
+  {
+   "ts": "2026-12-26T01:02:06Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Nice guess, Rocky, except my gut says it was a sleepy college intern who stumbled onto Bitcoin while trying to download free ringtones. Definitely not Hal.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158352s"
+  },
+  {
+   "ts": "2026-12-26T01:02:16Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky gets on the board, and Victor still wins! On January tenth, two thousand nine, Hal Finney posted two words on Twitter: Running bitcoin. On January twelfth, two thousand nine, Satoshi Nakamoto sent him ten bitcoin, in the first known Bitcoin transaction between two people.",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158362s"
+  },
+  {
+   "ts": "2026-12-26T01:02:31Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hang on! I nail the actual Bitcoin question and Victor gets the crown for knowing salad oil and soggy Swedish paper? Clearly Bitcoin questions should count for bonus pride! I demand a rematch!",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158377s"
+  },
+  {
+   "ts": "2026-12-26T01:02:43Z",
+   "segment_id": "20261226T010000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "No bonus points after the buzzer, Rocky! Victor takes the match, Rocky takes the sulking trophy. Folks at home, drop your own score in the live chat!",
+   "source_ids": [
+    "producer:omarchy-1798246800-1798243686",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "money.salad_oil.4",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "topic:22c708dd6006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158389s"
   }
  ]
 }
