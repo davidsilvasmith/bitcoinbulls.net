@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T17:00:44Z.
+Last updated 2026-12-26T17:11:00Z.
 
 ## Sources and Credits
 
@@ -24,6 +24,12 @@ Last updated 2026-12-26T17:00:44Z.
 - [17:00:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215853s) **Victor:** Segregated Witness activated on Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
 - [17:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215859s) **Nova:** So the upgrade went through. Wait, Victor, did the opposing side just pack up their whistle and go home? _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
 - [17:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215866s) **Victor:** Hardly. Bitcoin Cash split from Bitcoin in August of two thousand seventeen. _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215872s) **Nova:** Hold on, Victor. You keep calling that ugly, yet folks who back Bitcoin argue that users running their own software held the line, not miners or big companies. Isn't that proof the rules actually work? _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:00:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215884s) **Victor:** Proof they work, or proof nobody could agree on a timeout? Leaving a pickup game to start a rival game down the block keeps the peace only until the next bad call. _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:01:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215895s) **Miles:** Careful, Victor. You brought a spare whistle to a pickup game just so you could complain louder from the bleachers. _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:01:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215901s) **Nova:** He kind of got you there, Victor. Forget comfort for a moment. If nobody could force a rule through without users accepting it, who really holds the power here? _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:01:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215911s) **Victor:** Fine, Nova, I will give it up with a grumble. A noisy standoff beats a quiet boardroom changing rules overnight. Maybe messy resistance is the price of keeping the referee seat empty. _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
+- [17:01:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215924s) **Nova:** So here is the sharper question: when the next big fight hits, does refusing to budge protect the game, or just split the players onto a new field? _(sources: producer:omarchy-1798304400-1798301285, question.block_size_war.1, question.block_size_war.2, topic:fb3d2b46ddbc)_
 
 ## 2026-12-26 16:15Z — Bitcoin Lounge
 

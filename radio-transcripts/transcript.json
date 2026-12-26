@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T17:00:44Z",
+ "generated": "2026-12-26T17:11:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -84989,6 +84989,90 @@
     "topic:fb3d2b46ddbc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215866s"
+  },
+  {
+   "ts": "2026-12-26T17:00:46Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Victor. You keep calling that ugly, yet folks who back Bitcoin argue that users running their own software held the line, not miners or big companies. Isn't that proof the rules actually work?",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215872s"
+  },
+  {
+   "ts": "2026-12-26T17:00:58Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Proof they work, or proof nobody could agree on a timeout? Leaving a pickup game to start a rival game down the block keeps the peace only until the next bad call.",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215884s"
+  },
+  {
+   "ts": "2026-12-26T17:01:09Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Careful, Victor. You brought a spare whistle to a pickup game just so you could complain louder from the bleachers.",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215895s"
+  },
+  {
+   "ts": "2026-12-26T17:01:15Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "He kind of got you there, Victor. Forget comfort for a moment. If nobody could force a rule through without users accepting it, who really holds the power here?",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215901s"
+  },
+  {
+   "ts": "2026-12-26T17:01:25Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Fine, Nova, I will give it up with a grumble. A noisy standoff beats a quiet boardroom changing rules overnight. Maybe messy resistance is the price of keeping the referee seat empty.",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215911s"
+  },
+  {
+   "ts": "2026-12-26T17:01:38Z",
+   "segment_id": "20261226T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So here is the sharper question: when the next big fight hits, does refusing to budge protect the game, or just split the players onto a new field?",
+   "source_ids": [
+    "producer:omarchy-1798304400-1798301285",
+    "question.block_size_war.1",
+    "question.block_size_war.2",
+    "topic:fb3d2b46ddbc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215924s"
   }
  ]
 }
