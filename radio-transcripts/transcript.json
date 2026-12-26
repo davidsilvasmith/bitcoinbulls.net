@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T13:11:08Z",
+ "generated": "2026-12-26T13:20:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -83329,6 +83329,244 @@
     "topic:a38999edfcaa"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2201548s"
+  },
+  {
+   "ts": "2026-12-26T13:15:01Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What happens when the governor tries to take away the money, and the money is rum?",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202327s"
+  },
+  {
+   "ts": "2026-12-26T13:15:06Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "They switch to tea, Victor. Governors love a polite letter and a dry biscuit.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202332s"
+  },
+  {
+   "ts": "2026-12-26T13:15:11Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not tea. In the early years of the British colony in New South Wales, coins were scarce and rum was widely used for payment.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202337s"
+  },
+  {
+   "ts": "2026-12-26T13:15:20Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Widely used for payment? A haircut costs a sip and a headache?",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202346s"
+  },
+  {
+   "ts": "2026-12-26T13:15:24Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A sip and a headache? Nova, I would have moved there on a raft.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202350s"
+  },
+  {
+   "ts": "2026-12-26T13:15:27Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "On a raft, Rocky? Officers of the local army corps controlled so much of the trade that people called them the Rum Corps.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202353s"
+  },
+  {
+   "ts": "2026-12-26T13:15:35Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Rum Corps? They named the army after the liquor cabinet. I guessed tea. Tea is retired.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202361s"
+  },
+  {
+   "ts": "2026-12-26T13:15:42Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Named after the liquor cabinet? Victor, that's branding. Those officers understood marketing before marketing had a name.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202368s"
+  },
+  {
+   "ts": "2026-12-26T13:15:49Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Fine. So the governor shrugs, pours a glass, and joins the club?",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202375s"
+  },
+  {
+   "ts": "2026-12-26T13:15:54Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Wrong. Governor William Bligh tried to stop it, and in eighteen hundred eight the soldiers marched on his house and overthrew him.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202380s"
+  },
+  {
+   "ts": "2026-12-26T13:16:02Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Marched on his house! Overthrew him over rum! I'm impressed. That's the most honest coup I have ever heard.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202388s"
+  },
+  {
+   "ts": "2026-12-26T13:16:08Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Impressed? It was his second famous mutiny: this was the same Captain Bligh who had been cast adrift from the Bounty.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202394s"
+  },
+  {
+   "ts": "2026-12-26T13:16:16Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Cast adrift, then overthrown over rum. My opinion: if soldiers can drink the money and sack the mint, I want a money nobody can pour.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202402s"
+  },
+  {
+   "ts": "2026-12-26T13:16:25Z",
+   "segment_id": "20261226T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Nobody can pour it, Nova. My opinion: rum fails the hangover test. Bitcoin does not evaporate after payday. Watch who still wants to run a Rum Corps.",
+   "source_ids": [
+    "producer:omarchy-1798290900-1798290493",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2202411s"
   }
  ]
 }
