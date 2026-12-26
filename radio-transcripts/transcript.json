@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T18:00:53Z",
+ "generated": "2026-12-26T18:20:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -85421,6 +85421,210 @@
     "topic:caceb482d9b2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2219427s"
+  },
+  {
+   "ts": "2026-12-26T18:15:00Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Where did the word hodl actually come from?",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220326s"
+  },
+  {
+   "ts": "2026-12-26T18:15:03Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Where did it come from? If you say a branding meeting, Miles, I'm walking out.",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220329s"
+  },
+  {
+   "ts": "2026-12-26T18:15:08Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "On December eighteenth, two thousand thirteen, during a sharp price drop, a BitcoinTalk user posted a rant titled I AM HODLING. Forum at night. A man who has had enough.",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220334s"
+  },
+  {
+   "ts": "2026-12-26T18:15:19Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "I AM HODLING. He misspelled hold in the title? That's not a branding meeting. That's a typo with a megaphone.",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220345s"
+  },
+  {
+   "ts": "2026-12-26T18:15:27Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "He admitted in the post that he had been drinking whisky and that he was a bad trader.",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220353s"
+  },
+  {
+   "ts": "2026-12-26T18:15:32Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Whisky? A bad trader? Coins getting chopped and the master plan is a glass plus a spelling disaster?",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220358s"
+  },
+  {
+   "ts": "2026-12-26T18:15:38Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "His point was simple: he was not going to sell in a panic.",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220364s"
+  },
+  {
+   "ts": "2026-12-26T18:15:42Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Not going to sell in a panic. That's the sermon? A whisky rant is the origin story?",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220368s"
+  },
+  {
+   "ts": "2026-12-26T18:15:48Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The misspelling caught on, and hodl became one of the best known words in crypto.",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220374s"
+  },
+  {
+   "ts": "2026-12-26T18:15:53Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "One of the best known words, born as a typo. I thought a committee invented it on a whiteboard.",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220379s"
+  },
+  {
+   "ts": "2026-12-26T18:15:59Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Whiteboard would have sold, Nova. In my view, the typo sat. Ugly night, itchy fingers, coins still yours. That's the sport.",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220385s"
+  },
+  {
+   "ts": "2026-12-26T18:16:06Z",
+   "segment_id": "20261226T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Coins still yours? Rocky, you built a cathedral on a bar napkin and a misspelled title. White papers die in drawers. A whisky typo named the tribe.",
+   "source_ids": [
+    "producer:omarchy-1798308900-1798308494",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220392s"
   }
  ]
 }

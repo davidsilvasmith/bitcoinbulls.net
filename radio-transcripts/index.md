@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T18:00:53Z.
+Last updated 2026-12-26T18:20:53Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 18:15Z — Bitcoin Lounge
+
+- [18:15:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220326s) **Miles:** Where did the word hodl actually come from? _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220329s) **Nova:** Where did it come from? If you say a branding meeting, Miles, I'm walking out. _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220334s) **Miles:** On December eighteenth, two thousand thirteen, during a sharp price drop, a BitcoinTalk user posted a rant titled I AM HODLING. Forum at night. A man who has had enough. _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220345s) **Nova:** I AM HODLING. He misspelled hold in the title? That's not a branding meeting. That's a typo with a megaphone. _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220353s) **Miles:** He admitted in the post that he had been drinking whisky and that he was a bad trader. _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220358s) **Nova:** Whisky? A bad trader? Coins getting chopped and the master plan is a glass plus a spelling disaster? _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220364s) **Miles:** His point was simple: he was not going to sell in a panic. _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220368s) **Nova:** Not going to sell in a panic. That's the sermon? A whisky rant is the origin story? _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220374s) **Miles:** The misspelling caught on, and hodl became one of the best known words in crypto. _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220379s) **Nova:** One of the best known words, born as a typo. I thought a committee invented it on a whiteboard. _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220385s) **Rocky:** Whiteboard would have sold, Nova. In my view, the typo sat. Ugly night, itchy fingers, coins still yours. That's the sport. _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [18:16:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2220392s) **Miles:** Coins still yours? Rocky, you built a cathedral on a bar napkin and a misspelled title. White papers die in drawers. A whisky typo named the tribe. _(sources: producer:omarchy-1798308900-1798308494, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
 
 ## 2026-12-26 18:00Z — Bull vs Bear
 
