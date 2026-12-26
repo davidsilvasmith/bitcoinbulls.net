@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T07:50:40Z.
+Last updated 2026-12-26T08:51:16Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 08:45Z — Bitcoin Lounge
+
+- [08:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186126s) **Miles:** What happens when an upgrade accidentally splits the network? _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:45:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186130s) **Nova:** Splits the network? Miles, start over. That sounds like photocopying Bitcoin and watching the copy steal the couch. _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186138s) **Miles:** Steal the couch, Nova. Except this isn't a riddle. It happened. In March two thousand thirteen, a software upgrade accidentally split the Bitcoin chain in two. _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186148s) **Nova:** The Bitcoin chain in two? In two? Miles, who even notices a split like that? _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186153s) **Miles:** The computers notice, Nova. Every machine is supposed to see the same chain. Then they don't. And the thing that just split is the money. _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186161s) **Nova:** Then they don't? One quiet disagreement and the whole experiment has an identity crisis? _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186167s) **Miles:** Computers running the new version and the old version disagreed about one unusually large block. _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186173s) **Nova:** Disagreed about one unusually large block? That's the whole fight? So who blinks, the new version or the old version? _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186181s) **Miles:** Developers and the largest mining pools agreed to fall back to the old version, and the split was resolved within hours. _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186188s) **Nova:** Fall back to the old version? Within hours? Miles, I'd still be arguing about that unusually large block. _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:46:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186196s) **Rocky:** In my view, Nova, that's why I stay in. They picked a version, kept one Bitcoin, and the split didn't get to live. A pretty brochure can't do that. _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186204s) **Nova:** A pretty brochure? Rocky, I'm still stuck on the copy that stole the couch. _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [08:46:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186209s) **Miles:** Rocky's cheering the comeback. I'm still side-eyeing that unusually large block like it owes me rent. _(sources: producer:omarchy-1798274700-1798272485, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
 
 ## 2026-12-26 07:45Z — Bitcoin Lounge
 

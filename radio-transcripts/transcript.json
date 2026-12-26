@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T07:50:40Z",
+ "generated": "2026-12-26T08:51:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -81958,6 +81958,214 @@
     "topic:365607abbe37"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2182619s"
+  },
+  {
+   "ts": "2026-12-26T08:45:00Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happens when an upgrade accidentally splits the network?",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186126s"
+  },
+  {
+   "ts": "2026-12-26T08:45:04Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Splits the network? Miles, start over. That sounds like photocopying Bitcoin and watching the copy steal the couch.",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186130s"
+  },
+  {
+   "ts": "2026-12-26T08:45:12Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Steal the couch, Nova. Except this isn't a riddle. It happened. In March two thousand thirteen, a software upgrade accidentally split the Bitcoin chain in two.",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186138s"
+  },
+  {
+   "ts": "2026-12-26T08:45:22Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Bitcoin chain in two? In two? Miles, who even notices a split like that?",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186148s"
+  },
+  {
+   "ts": "2026-12-26T08:45:27Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The computers notice, Nova. Every machine is supposed to see the same chain. Then they don't. And the thing that just split is the money.",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186153s"
+  },
+  {
+   "ts": "2026-12-26T08:45:35Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Then they don't? One quiet disagreement and the whole experiment has an identity crisis?",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186161s"
+  },
+  {
+   "ts": "2026-12-26T08:45:41Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Computers running the new version and the old version disagreed about one unusually large block.",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186167s"
+  },
+  {
+   "ts": "2026-12-26T08:45:47Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Disagreed about one unusually large block? That's the whole fight? So who blinks, the new version or the old version?",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186173s"
+  },
+  {
+   "ts": "2026-12-26T08:45:55Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Developers and the largest mining pools agreed to fall back to the old version, and the split was resolved within hours.",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186181s"
+  },
+  {
+   "ts": "2026-12-26T08:46:02Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Fall back to the old version? Within hours? Miles, I'd still be arguing about that unusually large block.",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186188s"
+  },
+  {
+   "ts": "2026-12-26T08:46:10Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my view, Nova, that's why I stay in. They picked a version, kept one Bitcoin, and the split didn't get to live. A pretty brochure can't do that.",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186196s"
+  },
+  {
+   "ts": "2026-12-26T08:46:18Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A pretty brochure? Rocky, I'm still stuck on the copy that stole the couch.",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186204s"
+  },
+  {
+   "ts": "2026-12-26T08:46:23Z",
+   "segment_id": "20261226T084500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Rocky's cheering the comeback. I'm still side-eyeing that unusually large block like it owes me rent.",
+   "source_ids": [
+    "producer:omarchy-1798274700-1798272485",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186209s"
   }
  ]
 }
