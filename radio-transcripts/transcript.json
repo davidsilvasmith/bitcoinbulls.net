@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T11:30:32Z",
+ "generated": "2026-12-26T11:40:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -82607,6 +82607,258 @@
     "topic:14875c234e1f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196055s"
+  },
+  {
+   "ts": "2026-12-26T11:30:45Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Oh sure, hand the nerd a boat question. Give me finance next, Max, and watch me clean house.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196071s"
+  },
+  {
+   "ts": "2026-12-26T11:30:50Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Your wish is granted, Rocky. During a New York banking panic, which financier locked rival bosses inside his private library until they signed a rescue?",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196076s"
+  },
+  {
+   "ts": "2026-12-26T11:31:05Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "My money is on Andrew Carnegie, lecturing them about libraries until they signed just to escape.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196091s"
+  },
+  {
+   "ts": "2026-12-26T11:31:11Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Nope! That is pure J P Morgan energy, Victor. Lock the door, hide the key, and stare until the ink dries.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196097s"
+  },
+  {
+   "ts": "2026-12-26T11:31:18Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "All tied up! In the autumn of nineteen hundred seven, panicked depositors pulled money from New York trust companies. America had no central bank, so J P Morgan gathered top financiers in his private library one November night, locked the doors, and near dawn they signed a rescue worth twenty five million dollars.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196104s"
+  },
+  {
+   "ts": "2026-12-26T11:31:36Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Fine, Rocky knows a locked room when he hears about it. Bring on the finale, Max, before he starts celebrating too early.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196122s"
+  },
+  {
+   "ts": "2026-12-26T11:31:44Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Tiebreaker time! Before Mount Gox ran most of the world's Bitcoin trading, what did the name Mount Gox originally stand for?",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196130s"
+  },
+  {
+   "ts": "2026-12-26T11:31:57Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy victory! Mountain Goat Exchange, built by stubborn hikers who refused to carry heavy coins uphill. Crown the bull, Max!",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196143s"
+  },
+  {
+   "ts": "2026-12-26T11:32:04Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Mountain Goat? Seriously? It came from Magic The Gathering Online Exchange. Nice try with the hiking club, Rocky.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196150s"
+  },
+  {
+   "ts": "2026-12-26T11:32:12Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor wins! Mount Gox came from Magic The Gathering Online Exchange, since the domain started as a site for trading game cards. By two thousand thirteen, the Tokyo based exchange handled the majority of Bitcoin trading worldwide.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196158s"
+  },
+  {
+   "ts": "2026-12-26T11:32:25Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Robbery! I demand a rematch on bull markets, Max. Losing to a wizard card site over Mountain Goat is pure tragedy.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196171s"
+  },
+  {
+   "ts": "2026-12-26T11:32:32Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Save the protest, Rocky, Victor takes Stump the Bull cleanly. Folks at home, drop your own score in the live chat and see if you beat the bull!",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196178s"
   }
  ]
 }
