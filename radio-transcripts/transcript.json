@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T17:11:00Z",
+ "generated": "2026-12-26T17:30:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -85073,6 +85073,126 @@
     "topic:fb3d2b46ddbc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2215924s"
+  },
+  {
+   "ts": "2026-12-26T17:30:01Z",
+   "segment_id": "20261226T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "How do you split a fortune in stuffed animals? Rocky, Victor, you first. People at home, play along.",
+   "source_ids": [
+    "producer:omarchy-1798306200-1798304893",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.1",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:bf0c2b9eff27"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2217627s"
+  },
+  {
+   "ts": "2026-12-26T17:30:13Z",
+   "segment_id": "20261226T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Auction, Max. Fast gavel. Split the cash. I would have bid on the rare ones and called it a comeback.",
+   "source_ids": [
+    "producer:omarchy-1798306200-1798304893",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.1",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:bf0c2b9eff27"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2217639s"
+  },
+  {
+   "ts": "2026-12-26T17:30:19Z",
+   "segment_id": "20261226T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "You don't split them. You bag them, walk them to the alley, and call it a clean break. Toys are not a pension.",
+   "source_ids": [
+    "producer:omarchy-1798306200-1798304893",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.1",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:bf0c2b9eff27"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2217645s"
+  },
+  {
+   "ts": "2026-12-26T17:30:26Z",
+   "segment_id": "20261226T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Beanie Babies. In the late nineteen nineties, many people believed Beanie Babies would pay for college or retirement. In nineteen ninety nine, a divorcing couple in Las Vegas could not agree on how to divide their collection. The judge had them spread the toys on the courtroom floor and take turns picking them one at a time.",
+   "source_ids": [
+    "producer:omarchy-1798306200-1798304893",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.1",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:bf0c2b9eff27"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2217652s"
+  },
+  {
+   "ts": "2026-12-26T17:30:42Z",
+   "segment_id": "20261226T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Neither of you left the store with a toy. Still tied. Victor, keep the calculator where I can see it. Next up. In May nineteen seventy, a dispute shut the main banks in Ireland, and they stayed closed for about six months. How did people keep paying each other?",
+   "source_ids": [
+    "producer:omarchy-1798306200-1798304893",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.1",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:bf0c2b9eff27"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2217668s"
   }
  ]
 }
