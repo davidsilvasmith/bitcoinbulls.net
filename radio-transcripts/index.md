@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T04:00:36Z.
+Last updated 2026-12-26T04:11:03Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,14 @@ Last updated 2026-12-26T04:00:36Z.
 - [04:00:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169038s) **Rocky:** Thank you, Judge Miles. Shaking salt before tasting slaps the cook right across the apron. You just announced to the kitchen that their simmered masterpiece arrived bland and unfinished. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
 - [04:00:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169047s) **Victor:** Dramatic defense of soup, Rocky. Yet pulling out a glowing phone to check the bitcoin chart insults every breathing soul around the table. At least the salt stays quiet and aims at the plate. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
 - [04:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169060s) **Rocky:** Quietly ruining dinner, Victor! A phone peek takes a quick glance under the tablecloth and hurts nobody. Dumping a snowstorm of crystals over Grandma's roast starts a kitchen feud that echoes across generations. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169072s) **Miles:** Order at the booth! I just invented a bylaw: anyone who cites Grandma's roast must also describe the exact chewiness of the potatoes, or surrender their napkin privileges. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:00:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169083s) **Victor:** Gladly accepting that bylaw, Miles. The potatoes are fluffy, unlike Rocky's napkin logic. Checking your glowing rectangle announces to live human company that a blinking candle matters more than their entire week. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169097s) **Rocky:** Oh, fluffy potatoes now? Bold talk from a guy who pretends he is adjusting his chair while peeking at the screen hidden in his lap like a guilty raccoon hoarding shiny trinkets. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:01:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169107s) **Victor:** A raccoon at least appreciates what lands on its plate, Rocky. You grab the salt shaker with the confidence of an unlicensed chemist rewriting someone else's hard work without reading the recipe. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:01:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169119s) **Miles:** Bang goes my butter knife! New rule effective immediately: arguments involving wildlife now require a formal apology to the nearest condiment jar, and the salad fork gets veto power. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:01:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169131s) **Rocky:** Apologies to the mustard, Judge. Look, Victor, food is sacred labor, and distrusting the chef before tasting breaks the whole truce of hospitality. Checking a ticker only breaks awkward silence about your cousin's lawn mower. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:01:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169143s) **Victor:** Sorry to the ketchup as well. Rocky, a chef can shrug off salty seasoning in the kitchen, yet my cousin poured real pride into that lawn mower, and your glowing screen just ghosted a whole table during dessert. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:02:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169156s) **Miles:** Court has decided. Rocky disrespected the apron, Victor ghosted the lawn mower, and both forgot table manners. I award victory to the untouched parsley garnish, quiet, dignified, unseasoned, and completely off the phone. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
 
 ## 2026-12-26 03:45Z — Bitcoin Lounge
 

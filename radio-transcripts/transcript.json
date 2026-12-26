@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T04:00:36Z",
+ "generated": "2026-12-26T04:11:03Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -81104,6 +81104,102 @@
     "topic:0a49b8d0c696"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169060s"
+  },
+  {
+   "ts": "2026-12-26T04:00:46Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order at the booth! I just invented a bylaw: anyone who cites Grandma's roast must also describe the exact chewiness of the potatoes, or surrender their napkin privileges.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169072s"
+  },
+  {
+   "ts": "2026-12-26T04:00:57Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Gladly accepting that bylaw, Miles. The potatoes are fluffy, unlike Rocky's napkin logic. Checking your glowing rectangle announces to live human company that a blinking candle matters more than their entire week.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169083s"
+  },
+  {
+   "ts": "2026-12-26T04:01:11Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Oh, fluffy potatoes now? Bold talk from a guy who pretends he is adjusting his chair while peeking at the screen hidden in his lap like a guilty raccoon hoarding shiny trinkets.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169097s"
+  },
+  {
+   "ts": "2026-12-26T04:01:21Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A raccoon at least appreciates what lands on its plate, Rocky. You grab the salt shaker with the confidence of an unlicensed chemist rewriting someone else's hard work without reading the recipe.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169107s"
+  },
+  {
+   "ts": "2026-12-26T04:01:33Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Bang goes my butter knife! New rule effective immediately: arguments involving wildlife now require a formal apology to the nearest condiment jar, and the salad fork gets veto power.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169119s"
+  },
+  {
+   "ts": "2026-12-26T04:01:45Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Apologies to the mustard, Judge. Look, Victor, food is sacred labor, and distrusting the chef before tasting breaks the whole truce of hospitality. Checking a ticker only breaks awkward silence about your cousin's lawn mower.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169131s"
+  },
+  {
+   "ts": "2026-12-26T04:01:57Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sorry to the ketchup as well. Rocky, a chef can shrug off salty seasoning in the kitchen, yet my cousin poured real pride into that lawn mower, and your glowing screen just ghosted a whole table during dessert.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169143s"
+  },
+  {
+   "ts": "2026-12-26T04:02:10Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court has decided. Rocky disrespected the apron, Victor ghosted the lawn mower, and both forgot table manners. I award victory to the untouched parsley garnish, quiet, dignified, unseasoned, and completely off the phone.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169156s"
   }
  ]
 }
