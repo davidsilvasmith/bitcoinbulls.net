@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T13:51:08Z",
+ "generated": "2026-12-26T14:20:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -83819,6 +83819,168 @@
     "topic:b001537d3512"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2204183s"
+  },
+  {
+   "ts": "2026-12-26T14:15:00Z",
+   "segment_id": "20261226T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Who was the first person to get bitcoin from Satoshi?",
+   "source_ids": [
+    "producer:omarchy-1798294500-1798294092",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2205926s"
+  },
+  {
+   "ts": "2026-12-26T14:15:03Z",
+   "segment_id": "20261226T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, probably some secret spy in a basement with blinking green screens? Tell me it was a movie villain.",
+   "source_ids": [
+    "producer:omarchy-1798294500-1798294092",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2205929s"
+  },
+  {
+   "ts": "2026-12-26T14:15:10Z",
+   "segment_id": "20261226T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not a villain, Nova. Hal Finney was a veteran cryptographer who had worked on the encryption program P G P. On January tenth, two thousand nine, he posted two words on Twitter: Running bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798294500-1798294092",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2205936s"
+  },
+  {
+   "ts": "2026-12-26T14:15:22Z",
+   "segment_id": "20261226T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Running bitcoin? That's it? Sounds like he just plugged in a toaster and called it a morning!",
+   "source_ids": [
+    "producer:omarchy-1798294500-1798294092",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2205948s"
+  },
+  {
+   "ts": "2026-12-26T14:15:28Z",
+   "segment_id": "20261226T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And the toaster worked. On January twelfth, two thousand nine, Satoshi Nakamoto sent him ten bitcoin, in the first known Bitcoin transaction between two people.",
+   "source_ids": [
+    "producer:omarchy-1798294500-1798294092",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2205954s"
+  },
+  {
+   "ts": "2026-12-26T14:15:38Z",
+   "segment_id": "20261226T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "From Satoshi directly? I barely trust myself to text the right group chat!",
+   "source_ids": [
+    "producer:omarchy-1798294500-1798294092",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2205964s"
+  },
+  {
+   "ts": "2026-12-26T14:15:43Z",
+   "segment_id": "20261226T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And here's where the story turns heavy. Finney was later diagnosed with A L S and kept writing code using eye tracking software. He died in August two thousand fourteen, and his body was cryopreserved by the Alcor Life Extension Foundation.",
+   "source_ids": [
+    "producer:omarchy-1798294500-1798294092",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2205969s"
+  },
+  {
+   "ts": "2026-12-26T14:15:58Z",
+   "segment_id": "20261226T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Man, Miles, that stays with you. In my view, that's the whole spirit of Bitcoin right there. When a builder keeps coding with eye tracking software, complaining about a slow laptop feels pretty silly.",
+   "source_ids": [
+    "producer:omarchy-1798294500-1798294092",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2205984s"
+  },
+  {
+   "ts": "2026-12-26T14:16:08Z",
+   "segment_id": "20261226T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "If science ever wakes him up, Nova, I bet he skips the big speech and just posts, Running bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798294500-1798294092",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2205994s"
   }
  ]
 }
