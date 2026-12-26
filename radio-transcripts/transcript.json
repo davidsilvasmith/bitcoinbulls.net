@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T01:30:33Z",
+ "generated": "2026-12-26T01:40:55Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -80308,6 +80308,81 @@
     "topic:8f1249c1e2a6"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160053s"
+  },
+  {
+   "ts": "2026-12-26T01:30:48Z",
+   "segment_id": "20261226T013000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Oh! So the puzzle eases up to match whoever is still pedaling. Alright, then why aren't users jostling for room in line while that adjustment waits?",
+   "source_ids": [
+    "producer:omarchy-1798248600-1798247291",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:8f1249c1e2a6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160074s"
+  },
+  {
+   "ts": "2026-12-26T01:30:58Z",
+   "segment_id": "20261226T013000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The fee for the next block is about one satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798248600-1798247291",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:8f1249c1e2a6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160084s"
+  },
+  {
+   "ts": "2026-12-26T01:31:04Z",
+   "segment_id": "20261226T013000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Lovely gear metaphor, Max, really painted the Lycra. Put yourself in a regular holder's sneakers though: if difficulty tunes itself and sending stays cheap, why should anyone outside a mining warehouse care?",
+   "source_ids": [
+    "producer:omarchy-1798248600-1798247291",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:8f1249c1e2a6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160090s"
+  },
+  {
+   "ts": "2026-12-26T01:31:17Z",
+   "segment_id": "20261226T013000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "In my view, it's quiet insurance. You don't need to cheer when miners unplug, and you shouldn't panic either. The protocol tracks the work coming in and tunes itself without waiting for a boardroom vote or a press release.",
+   "source_ids": [
+    "producer:omarchy-1798248600-1798247291",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:8f1249c1e2a6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160103s"
+  },
+  {
+   "ts": "2026-12-26T01:31:28Z",
+   "segment_id": "20261226T013000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Nice relief for anyone just sending lunch money. Now if only my toaster learned to adjust its own difficulty before turning bagels into charcoal.",
+   "source_ids": [
+    "producer:omarchy-1798248600-1798247291",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:8f1249c1e2a6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160114s"
   }
  ]
 }

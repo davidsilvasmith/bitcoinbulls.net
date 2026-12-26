@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T01:30:33Z.
+Last updated 2026-12-26T01:40:55Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,11 @@ Last updated 2026-12-26T01:30:33Z.
 - [01:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160037s) **Max:** Bitcoin's mining hash rate is about eight hundred forty eight exahashes per second, down six point seven percent over the past month. _(sources: producer:omarchy-1798248600-1798247291, network.difficulty, network.fees, network.hashrate, topic:8f1249c1e2a6)_
 - [01:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160043s) **Nova:** Wait, that drop sounds huge! Shouldn't the whole system slow to a crawl until someone plugs those machines back in? _(sources: producer:omarchy-1798248600-1798247291, network.difficulty, network.fees, network.hashrate, topic:8f1249c1e2a6)_
 - [01:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160053s) **Max:** The next difficulty adjustment is estimated at a decrease of about six point six percent, with one hundred sixty nine blocks to go. It is an estimate and will move. Picture a tandem bike when your buddy hops off mid ride. You downshift the gears so the pedals feel easier and the bike keeps rolling smoothly without you collapsing on the curb. Difficulty does that automatic gear shift for miners. _(sources: producer:omarchy-1798248600-1798247291, network.difficulty, network.fees, network.hashrate, topic:8f1249c1e2a6)_
+- [01:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160074s) **Nova:** Oh! So the puzzle eases up to match whoever is still pedaling. Alright, then why aren't users jostling for room in line while that adjustment waits? _(sources: producer:omarchy-1798248600-1798247291, network.difficulty, network.fees, network.hashrate, topic:8f1249c1e2a6)_
+- [01:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160084s) **Max:** The fee for the next block is about one satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798248600-1798247291, network.difficulty, network.fees, network.hashrate, topic:8f1249c1e2a6)_
+- [01:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160090s) **Miles:** Lovely gear metaphor, Max, really painted the Lycra. Put yourself in a regular holder's sneakers though: if difficulty tunes itself and sending stays cheap, why should anyone outside a mining warehouse care? _(sources: producer:omarchy-1798248600-1798247291, network.difficulty, network.fees, network.hashrate, topic:8f1249c1e2a6)_
+- [01:31:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160103s) **Max:** In my view, it's quiet insurance. You don't need to cheer when miners unplug, and you shouldn't panic either. The protocol tracks the work coming in and tunes itself without waiting for a boardroom vote or a press release. _(sources: producer:omarchy-1798248600-1798247291, network.difficulty, network.fees, network.hashrate, topic:8f1249c1e2a6)_
+- [01:31:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160114s) **Miles:** Nice relief for anyone just sending lunch money. Now if only my toaster learned to adjust its own difficulty before turning bagels into charcoal. _(sources: producer:omarchy-1798248600-1798247291, network.difficulty, network.fees, network.hashrate, topic:8f1249c1e2a6)_
 
 ## 2026-12-26 01:15Z — Bull vs Bear
 
