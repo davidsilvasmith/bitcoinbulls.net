@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T11:40:39Z",
+ "generated": "2026-12-26T12:00:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -82859,6 +82859,54 @@
     "topic:14875c234e1f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196178s"
+  },
+  {
+   "ts": "2026-12-26T12:00:02Z",
+   "segment_id": "20261226T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Motion before this serious bench: who guards your savings better, a steel bank vault or a grandmother?",
+   "source_ids": [
+    "producer:omarchy-1798286400-1798283285",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197828s"
+  },
+  {
+   "ts": "2026-12-26T12:00:08Z",
+   "segment_id": "20261226T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Easy ruling, Miles. A grandmother. Try cracking her kitchen with a crowbar. She hears a creaky floorboard from down the block and already has a wooden spoon ready.",
+   "source_ids": [
+    "producer:omarchy-1798286400-1798283285",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197834s"
+  },
+  {
+   "ts": "2026-12-26T12:00:17Z",
+   "segment_id": "20261226T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Wooden spoons do not stop fraud, Rocky. Give me the vault. A vault never melts when somebody shows up with a fresh bouquet, a compliment about the wallpaper, and promises to call on Sundays.",
+   "source_ids": [
+    "producer:omarchy-1798286400-1798283285",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197843s"
+  },
+  {
+   "ts": "2026-12-26T12:00:30Z",
+   "segment_id": "20261226T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Call on Sundays? That is not bribery, Victor, that is an audit! She asks where you work, why you look tired, and suddenly the burglar confesses his whole life story over tea.",
+   "source_ids": [
+    "producer:omarchy-1798286400-1798283285",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2197856s"
   }
  ]
 }
