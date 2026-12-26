@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T16:11:10Z",
+ "generated": "2026-12-26T16:20:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -84671,6 +84671,240 @@
     "topic:75260142d94f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212309s"
+  },
+  {
+   "ts": "2026-12-26T16:15:01Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why does the amount of new bitcoin get cut in half every four years?",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213127s"
+  },
+  {
+   "ts": "2026-12-26T16:15:05Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Cut in half on purpose, Miles? Nobody signs a job contract that slashes their own paycheck like clockwork.",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213131s"
+  },
+  {
+   "ts": "2026-12-26T16:15:12Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213138s"
+  },
+  {
+   "ts": "2026-12-26T16:15:18Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, it runs on a block countdown instead of a wall calendar? No committee vote, no delay when folks complain? When did the pay cuts actually begin?",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213144s"
+  },
+  {
+   "ts": "2026-12-26T16:15:28Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The first halving was in November two thousand twelve, cutting the block reward from fifty to twenty five bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213154s"
+  },
+  {
+   "ts": "2026-12-26T16:15:35Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Ouch. Same hard work, slashed reward, and nobody even left an apology fruit basket in the break room?",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213161s"
+  },
+  {
+   "ts": "2026-12-26T16:15:42Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not even a dry muffin, Nova. The fourth halving, in April two thousand twenty four, cut it to three point one two five bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213168s"
+  },
+  {
+   "ts": "2026-12-26T16:15:49Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Down that far already? Hold on, does the timer just keep slicing forever until there is nothing left but dust?",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213175s"
+  },
+  {
+   "ts": "2026-12-26T16:15:56Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The next halving is expected around two thousand twenty eight.",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213182s"
+  },
+  {
+   "ts": "2026-12-26T16:16:00Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "And in my opinion, Miles, that brutal schedule is the whole beauty of it. You can charm a banker or lobby a politician, never a stubborn clock. Predictability beats promises.",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213186s"
+  },
+  {
+   "ts": "2026-12-26T16:16:10Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "For the real payoff, Rocky. The schedule ends with a total supply of twenty one million coins, with the last ones expected around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213196s"
+  },
+  {
+   "ts": "2026-12-26T16:16:20Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "So the stingy boss actually stops handing out fresh coins for good. In my view, that makes Bitcoin the only strict employer on Earth I cheer for.",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213206s"
+  },
+  {
+   "ts": "2026-12-26T16:16:28Z",
+   "segment_id": "20261226T161500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Cheer all you want, Rocky. Pack a sturdy lunch, since there is no retirement party, no gold watch, and no chance anyone here stays up for the closing toast.",
+   "source_ids": [
+    "producer:omarchy-1798301700-1798301285",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2213214s"
   }
  ]
 }
