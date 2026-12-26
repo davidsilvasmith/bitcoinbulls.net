@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T11:20:34Z.
+Last updated 2026-12-26T11:30:32Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 11:30Z — Bitcoin Lounge
+
+- [11:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196027s) **Max:** What happens when a governor tries to take away the money, and the money is rum? Name the governor soldiers overthrew in New South Wales. _(sources: producer:omarchy-1798284600-1798283285, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.rum_rebellion.1, money.rum_rebellion.3, money.rum_rebellion.4, story.mount_gox.1, story.mount_gox.2, topic:14875c234e1f)_
+- [11:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196041s) **Rocky:** Easy, Max! That has to be Captain Morgan. Nobody guards a rum barrel harder than a guy printed right on the bottle. _(sources: producer:omarchy-1798284600-1798283285, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.rum_rebellion.1, money.rum_rebellion.3, money.rum_rebellion.4, story.mount_gox.1, story.mount_gox.2, topic:14875c234e1f)_
+- [11:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196047s) **Victor:** Please, Rocky. It was Captain Bligh, the man who could not even hang onto his own ship before running a colony. _(sources: producer:omarchy-1798284600-1798283285, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.rum_rebellion.1, money.rum_rebellion.3, money.rum_rebellion.4, story.mount_gox.1, story.mount_gox.2, topic:14875c234e1f)_
+- [11:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196055s) **Max:** Victor takes the lead! In the early years of New South Wales, a British colony short on coins, rum was widely used for payment. Governor William Bligh tried to stop it, and in eighteen hundred eight soldiers marched on his house and overthrew him, his second famous mutiny after the Bounty. _(sources: producer:omarchy-1798284600-1798283285, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.rum_rebellion.1, money.rum_rebellion.3, money.rum_rebellion.4, story.mount_gox.1, story.mount_gox.2, topic:14875c234e1f)_
 
 ## 2026-12-26 11:15Z — Bitcoin Lounge
 

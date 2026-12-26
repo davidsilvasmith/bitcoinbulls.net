@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T11:20:34Z",
+ "generated": "2026-12-26T11:30:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -82523,6 +82523,90 @@
     "topic:756beb6e3006"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2195199s"
+  },
+  {
+   "ts": "2026-12-26T11:30:01Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "What happens when a governor tries to take away the money, and the money is rum? Name the governor soldiers overthrew in New South Wales.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196027s"
+  },
+  {
+   "ts": "2026-12-26T11:30:15Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! That has to be Captain Morgan. Nobody guards a rum barrel harder than a guy printed right on the bottle.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196041s"
+  },
+  {
+   "ts": "2026-12-26T11:30:21Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Please, Rocky. It was Captain Bligh, the man who could not even hang onto his own ship before running a colony.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196047s"
+  },
+  {
+   "ts": "2026-12-26T11:30:29Z",
+   "segment_id": "20261226T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the lead! In the early years of New South Wales, a British colony short on coins, rum was widely used for payment. Governor William Bligh tried to stop it, and in eighteen hundred eight soldiers marched on his house and overthrew him, his second famous mutiny after the Bounty.",
+   "source_ids": [
+    "producer:omarchy-1798284600-1798283285",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:14875c234e1f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2196055s"
   }
  ]
 }
