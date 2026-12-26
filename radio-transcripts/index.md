@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T04:50:31Z.
+Last updated 2026-12-26T05:20:51Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 05:15Z — Bitcoin Lounge
+
+- [05:15:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173528s) **Max:** Time to grade the homework, boys! Did Rocky's halftime pep talk wake up any hungry bulls, or is Victor keeping the trophy case bolted shut? _(sources: producer:omarchy-1798262100-1798261698, market.change, market.drift3h, market.identity, market.price, topic:1919286252c2)_
+- [05:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173536s) **Rocky:** Bolted shut? Grab the bolt cutters, Max! I told this booth dips wake up hungry bulls. Put the board up! _(sources: producer:omarchy-1798262100-1798261698, market.change, market.drift3h, market.identity, market.price, topic:1919286252c2)_
+- [05:15:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173542s) **Max:** The price we quote is the on chain price of wrapped bitcoin, a token built to track Bitcoin. Bitcoin's on chain price is about forty eight thousand nine hundred ninety nine dollars. _(sources: producer:omarchy-1798262100-1798261698, market.change, market.drift3h, market.identity, market.price, topic:1919286252c2)_
+- [05:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173553s) **Victor:** Hold the parade, Rocky. My last call still stands, nobody on this panel predicted the slide, so nobody earned bragging rights. Read the rest, Max. _(sources: producer:omarchy-1798262100-1798261698, market.change, market.drift3h, market.identity, market.price, topic:1919286252c2)_
+- [05:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173563s) **Max:** Over the chart window, the on chain price is up zero point four two percent. Three hours ago the on chain price was about forty nine thousand nine hundred fifty seven dollars, so it is down one point nine percent since then. _(sources: producer:omarchy-1798262100-1798261698, market.change, market.drift3h, market.identity, market.price, topic:1919286252c2)_
+- [05:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173576s) **Rocky:** Oof, fine, Victor, I'll take the buzzer on that round. A tiny bounce after a steeper slide doesn't buy confetti. In my view, those hungry bulls just stretched and hit snooze. _(sources: producer:omarchy-1798262100-1798261698, market.change, market.drift3h, market.identity, market.price, topic:1919286252c2)_
+- [05:16:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173586s) **Victor:** I'll happily guard the empty trophy, Rocky. In my view, bragging rights stay bolted up until somebody around here dares to plant an actual directional call before the next bell. _(sources: producer:omarchy-1798262100-1798261698, market.change, market.drift3h, market.identity, market.price, topic:1919286252c2)_
 
 ## 2026-12-26 04:45Z — Bitcoin Lounge
 

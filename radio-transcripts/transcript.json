@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T04:50:31Z",
+ "generated": "2026-12-26T05:20:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -81450,6 +81450,118 @@
     "topic:8bb6640cbd54"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2171806s"
+  },
+  {
+   "ts": "2026-12-26T05:15:02Z",
+   "segment_id": "20261226T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Time to grade the homework, boys! Did Rocky's halftime pep talk wake up any hungry bulls, or is Victor keeping the trophy case bolted shut?",
+   "source_ids": [
+    "producer:omarchy-1798262100-1798261698",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:1919286252c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173528s"
+  },
+  {
+   "ts": "2026-12-26T05:15:10Z",
+   "segment_id": "20261226T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Bolted shut? Grab the bolt cutters, Max! I told this booth dips wake up hungry bulls. Put the board up!",
+   "source_ids": [
+    "producer:omarchy-1798262100-1798261698",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:1919286252c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173536s"
+  },
+  {
+   "ts": "2026-12-26T05:15:16Z",
+   "segment_id": "20261226T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The price we quote is the on chain price of wrapped bitcoin, a token built to track Bitcoin. Bitcoin's on chain price is about forty eight thousand nine hundred ninety nine dollars.",
+   "source_ids": [
+    "producer:omarchy-1798262100-1798261698",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:1919286252c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173542s"
+  },
+  {
+   "ts": "2026-12-26T05:15:27Z",
+   "segment_id": "20261226T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hold the parade, Rocky. My last call still stands, nobody on this panel predicted the slide, so nobody earned bragging rights. Read the rest, Max.",
+   "source_ids": [
+    "producer:omarchy-1798262100-1798261698",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:1919286252c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173553s"
+  },
+  {
+   "ts": "2026-12-26T05:15:37Z",
+   "segment_id": "20261226T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Over the chart window, the on chain price is up zero point four two percent. Three hours ago the on chain price was about forty nine thousand nine hundred fifty seven dollars, so it is down one point nine percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798262100-1798261698",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:1919286252c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173563s"
+  },
+  {
+   "ts": "2026-12-26T05:15:50Z",
+   "segment_id": "20261226T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Oof, fine, Victor, I'll take the buzzer on that round. A tiny bounce after a steeper slide doesn't buy confetti. In my view, those hungry bulls just stretched and hit snooze.",
+   "source_ids": [
+    "producer:omarchy-1798262100-1798261698",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:1919286252c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173576s"
+  },
+  {
+   "ts": "2026-12-26T05:16:00Z",
+   "segment_id": "20261226T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I'll happily guard the empty trophy, Rocky. In my view, bragging rights stay bolted up until somebody around here dares to plant an actual directional call before the next bell.",
+   "source_ids": [
+    "producer:omarchy-1798262100-1798261698",
+    "market.change",
+    "market.drift3h",
+    "market.identity",
+    "market.price",
+    "topic:1919286252c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2173586s"
   }
  ]
 }
