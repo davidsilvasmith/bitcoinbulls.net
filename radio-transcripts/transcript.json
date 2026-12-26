@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T02:50:27Z",
+ "generated": "2026-12-26T03:20:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -80662,6 +80662,166 @@
     "topic:6ddcf83ebda7"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164603s"
+  },
+  {
+   "ts": "2026-12-26T03:15:01Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happened when a whole country made bitcoin legal tender?",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166327s"
+  },
+  {
+   "ts": "2026-12-26T03:15:05Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, an entire nation, Miles? Not just a town or a neighborhood cafe, the actual government said, yep, pay your bills with internet coins?",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166331s"
+  },
+  {
+   "ts": "2026-12-26T03:15:14Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In September two thousand twenty one, El Salvador became the first country to make bitcoin legal tender.",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166340s"
+  },
+  {
+   "ts": "2026-12-26T03:15:20Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on. That is a wild leap off the high dive. Did they hand out pamphlets at the post office, or how on earth do you get regular folks to actually try it?",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166346s"
+  },
+  {
+   "ts": "2026-12-26T03:15:30Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Oh, they skipped the dusty pamphlet, Nova. You do not persuade hungry crowds with a brochure when you can wave a bright digital welcome mat right on their phones. The government launched a wallet app called Chivo and offered citizens thirty dollars in bitcoin to sign up.",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166356s"
+  },
+  {
+   "ts": "2026-12-26T03:15:45Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bonus bitcoin just to sign up? Forget the pamphlet, my whole family would install Chivo before the coffee even cooled! Wait, Miles, what went sideways?",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166371s"
+  },
+  {
+   "ts": "2026-12-26T03:15:55Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Ah, here comes the twist, Nova. The confetti barely settles on that bold experiment before a big international negotiation clears its throat and flips the script. In early two thousand twenty five, after a deal with the International Monetary Fund, lawmakers made accepting bitcoin voluntary.",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166381s"
+  },
+  {
+   "ts": "2026-12-26T03:16:11Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold everything, Miles. In my opinion, calling it voluntary is not the end of the movie. You do not have to force people to use a tool if the tool can stand on its own.",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166397s"
+  },
+  {
+   "ts": "2026-12-26T03:16:20Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Rocky, does voluntary actually feel stronger than a law, or is it just polite language for everyone quietly backing out of the room?",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166406s"
+  },
+  {
+   "ts": "2026-12-26T03:16:27Z",
+   "segment_id": "20261226T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "My view, Nova, a mandate grabs the loud headlines, while voluntary use shows who actually stays at the party. And honestly, Bitcoin never needed a hall pass anyway.",
+   "source_ids": [
+    "producer:omarchy-1798254900-1798254493",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166413s"
   }
  ]
 }
