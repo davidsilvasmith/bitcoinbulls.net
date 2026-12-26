@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T01:40:55Z.
+Last updated 2026-12-26T01:51:00Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 01:45Z — Bull vs Bear
+
+- [01:45:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160930s) **Max:** When fresh mining rewards fade away, what actually pays the guards outside Bitcoin's vault? Rocky backs rising fees, Victor doubts the math. The reward for mining a block is now three point one two five bitcoin after the April two thousand twenty four halving. Bitcoin's protocol limits the total supply to twenty one million coins. _(sources: producer:omarchy-1798249500-1798247291, question.security_budget.1, question.security_budget.2, topic:8788dba5aa49)_
+- [01:45:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160948s) **Rocky:** That supply cap is my whole case, Max! Block space stays scarce, and during busy stretches users already bid up fees to jump ahead. In my view, rising demand for settlement fills the bucket long before rewards dry up. _(sources: producer:omarchy-1798249500-1798247291, question.security_budget.1, question.security_budget.2, topic:8788dba5aa49)_
+- [01:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160960s) **Victor:** Fills the bucket, Rocky? That sounds comforting until the room goes quiet. Nobody has shown fees alone can fund security at the scale the block reward does. Occasional bursts don't pay a full time security guard. _(sources: producer:omarchy-1798249500-1798247291, question.security_budget.1, question.security_budget.2, topic:8788dba5aa49)_
+- [01:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160975s) **Rocky:** A full time guard, Victor? You act like this network is a sleepy strip mall! Busy periods already prove people pay up for priority. Judging a whole future by quiet moments is like pricing an umbrella during a heatwave. _(sources: producer:omarchy-1798249500-1798247291, question.security_budget.1, question.security_budget.2, topic:8788dba5aa49)_
+- [01:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160987s) **Victor:** Cute umbrella line, Rocky, except a vault needs protection during the heatwave too. You don't tell the locksmith to take a nap simply when the weather looks sunny. Show me steady fee income, not wishful weather forecasts. _(sources: producer:omarchy-1798249500-1798247291, question.security_budget.1, question.security_budget.2, topic:8788dba5aa49)_
+- [01:46:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2161002s) **Max:** Alright, put the umbrellas down and step to the line. What specific proof would actually make each of you switch jerseys here? Victor, your turn. _(sources: producer:omarchy-1798249500-1798247291, question.security_budget.1, question.security_budget.2, topic:8788dba5aa49)_
+- [01:46:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2161010s) **Victor:** My view flips if steady fee revenue keeps funding heavy mining protection through calm markets without relying on sudden frenzies. Until I see that track record, I stay skeptical. _(sources: producer:omarchy-1798249500-1798247291, question.security_budget.1, question.security_budget.2, topic:8788dba5aa49)_
+- [01:46:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2161022s) **Rocky:** I accept the challenge, Victor. I'll switch jerseys if heavy settlement demand piles up over long stretches and users still refuse to bid meaningful fees for scarce space. _(sources: producer:omarchy-1798249500-1798247291, question.security_budget.1, question.security_budget.2, topic:8788dba5aa49)_
+- [01:46:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2161031s) **Max:** Verdict from the chair: Bitcoin's vault has a brilliant lock, but Rocky's fee thesis still has to pass its quiet weather test. _(sources: producer:omarchy-1798249500-1798247291, question.security_budget.1, question.security_budget.2, topic:8788dba5aa49)_
 
 ## 2026-12-26 01:30Z — Beyond the Price
 

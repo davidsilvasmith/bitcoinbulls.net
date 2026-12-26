@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T01:40:55Z",
+ "generated": "2026-12-26T01:51:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -80383,6 +80383,132 @@
     "topic:8f1249c1e2a6"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160114s"
+  },
+  {
+   "ts": "2026-12-26T01:45:04Z",
+   "segment_id": "20261226T014500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "When fresh mining rewards fade away, what actually pays the guards outside Bitcoin's vault? Rocky backs rising fees, Victor doubts the math. The reward for mining a block is now three point one two five bitcoin after the April two thousand twenty four halving. Bitcoin's protocol limits the total supply to twenty one million coins.",
+   "source_ids": [
+    "producer:omarchy-1798249500-1798247291",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160930s"
+  },
+  {
+   "ts": "2026-12-26T01:45:22Z",
+   "segment_id": "20261226T014500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That supply cap is my whole case, Max! Block space stays scarce, and during busy stretches users already bid up fees to jump ahead. In my view, rising demand for settlement fills the bucket long before rewards dry up.",
+   "source_ids": [
+    "producer:omarchy-1798249500-1798247291",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160948s"
+  },
+  {
+   "ts": "2026-12-26T01:45:34Z",
+   "segment_id": "20261226T014500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fills the bucket, Rocky? That sounds comforting until the room goes quiet. Nobody has shown fees alone can fund security at the scale the block reward does. Occasional bursts don't pay a full time security guard.",
+   "source_ids": [
+    "producer:omarchy-1798249500-1798247291",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160960s"
+  },
+  {
+   "ts": "2026-12-26T01:45:49Z",
+   "segment_id": "20261226T014500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A full time guard, Victor? You act like this network is a sleepy strip mall! Busy periods already prove people pay up for priority. Judging a whole future by quiet moments is like pricing an umbrella during a heatwave.",
+   "source_ids": [
+    "producer:omarchy-1798249500-1798247291",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160975s"
+  },
+  {
+   "ts": "2026-12-26T01:46:01Z",
+   "segment_id": "20261226T014500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Cute umbrella line, Rocky, except a vault needs protection during the heatwave too. You don't tell the locksmith to take a nap simply when the weather looks sunny. Show me steady fee income, not wishful weather forecasts.",
+   "source_ids": [
+    "producer:omarchy-1798249500-1798247291",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2160987s"
+  },
+  {
+   "ts": "2026-12-26T01:46:16Z",
+   "segment_id": "20261226T014500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Alright, put the umbrellas down and step to the line. What specific proof would actually make each of you switch jerseys here? Victor, your turn.",
+   "source_ids": [
+    "producer:omarchy-1798249500-1798247291",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2161002s"
+  },
+  {
+   "ts": "2026-12-26T01:46:24Z",
+   "segment_id": "20261226T014500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "My view flips if steady fee revenue keeps funding heavy mining protection through calm markets without relying on sudden frenzies. Until I see that track record, I stay skeptical.",
+   "source_ids": [
+    "producer:omarchy-1798249500-1798247291",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2161010s"
+  },
+  {
+   "ts": "2026-12-26T01:46:36Z",
+   "segment_id": "20261226T014500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I accept the challenge, Victor. I'll switch jerseys if heavy settlement demand piles up over long stretches and users still refuse to bid meaningful fees for scarce space.",
+   "source_ids": [
+    "producer:omarchy-1798249500-1798247291",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2161022s"
+  },
+  {
+   "ts": "2026-12-26T01:46:45Z",
+   "segment_id": "20261226T014500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Verdict from the chair: Bitcoin's vault has a brilliant lock, but Rocky's fee thesis still has to pass its quiet weather test.",
+   "source_ids": [
+    "producer:omarchy-1798249500-1798247291",
+    "question.security_budget.1",
+    "question.security_budget.2",
+    "topic:8788dba5aa49"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2161031s"
   }
  ]
 }
