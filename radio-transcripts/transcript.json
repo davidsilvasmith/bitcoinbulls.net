@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T08:51:16Z",
+ "generated": "2026-12-26T10:51:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -82166,6 +82166,176 @@
     "topic:bf8ed9c55434"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2186209s"
+  },
+  {
+   "ts": "2026-12-26T10:45:01Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How does a giant crypto exchange collapse in about a week?",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193327s"
+  },
+  {
+   "ts": "2026-12-26T10:45:05Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Miles, gone in about a week? Stop dangling the cliffhanger and drop me straight into the wreckage.",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193331s"
+  },
+  {
+   "ts": "2026-12-26T10:45:12Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In November two thousand twenty two, the exchange FTX collapsed within about a week and filed for bankruptcy. Honestly, Nova, I've got a carton of milk in the fridge with a longer business run than that.",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193338s"
+  },
+  {
+   "ts": "2026-12-26T10:45:23Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Okay, forget the milk, Miles, check your fridge later. Did the founder just vanish too, or did the story keep rolling?",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193349s"
+  },
+  {
+   "ts": "2026-12-26T10:45:31Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It rolled straight into a courtroom, Nova. Founder Sam Bankman Fried was convicted of fraud in November two thousand twenty three.",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193357s"
+  },
+  {
+   "ts": "2026-12-26T10:45:38Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Convicted of fraud! Tell me he didn't walk out with a stern lecture and a polite handshake, Miles.",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193364s"
+  },
+  {
+   "ts": "2026-12-26T10:45:44Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "No handshakes in this chapter, Nova. In March two thousand twenty four, he was sentenced to twenty five years in prison.",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193370s"
+  },
+  {
+   "ts": "2026-12-26T10:45:51Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Whoa, that's a real sting! Wait, Rocky, jump in here. Did Bitcoin itself go down with FTX?",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193377s"
+  },
+  {
+   "ts": "2026-12-26T10:45:59Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Before Rocky cranks up the megaphone, here's the twist. FTX traded many cryptocurrencies and was not part of the Bitcoin network itself.",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193385s"
+  },
+  {
+   "ts": "2026-12-26T10:46:07Z",
+   "segment_id": "20261226T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hey, I keep the megaphone warm for moments like this! In my view, FTX was just the ticket booth out front. The booth collapsed and its founder headed to prison, yet Bitcoin itself stayed separate. That keeps me optimistic about Bitcoin. Stop confusing the ticket guy with the show.",
+   "source_ids": [
+    "producer:omarchy-1798281900-1798279689",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2193393s"
   }
  ]
 }
