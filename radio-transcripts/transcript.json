@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T19:10:44Z",
+ "generated": "2026-12-26T19:20:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -85900,6 +85900,126 @@
     "topic:d0fc3fea6aad"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223084s"
+  },
+  {
+   "ts": "2026-12-26T19:15:00Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Should children get their allowance in bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223926s"
+  },
+  {
+   "ts": "2026-12-26T19:15:04Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Yes. Best lesson in patience ever invented. You earn it, you sit with it, and you don't blow the whole stash the instant the candy aisle winks.",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223930s"
+  },
+  {
+   "ts": "2026-12-26T19:15:11Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Patience? They should first learn that ice cream melts, Rocky. A child with bitcoin is a child watching a screen while the cone turns into soup.",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223937s"
+  },
+  {
+   "ts": "2026-12-26T19:15:21Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Ice cream melts. That's the pitch, Victor. You can't lick a coin. Wait, or cry over soup. I call that a comeback waiting to happen.",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223947s"
+  },
+  {
+   "ts": "2026-12-26T19:15:29Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it. House rule. No dessert until somebody produces a piggy bank. I made that up just now. Rocky, soup is banned. Proceed.",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223955s"
+  },
+  {
+   "ts": "2026-12-26T19:15:37Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Piggy bank. Named. A piggy bank rattles, Miles. Bitcoin doesn't rattle. If it doesn't rattle, a kid decides it is empty and swaps it for stickers.",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223963s"
+  },
+  {
+   "ts": "2026-12-26T19:15:48Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Swaps it for stickers? Then they learn. Stickers fade. The coins that sat still are still sitting. That's the comeback, not the rattle.",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223974s"
+  },
+  {
+   "ts": "2026-12-26T19:15:57Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "New house rule, fresh off the bench. Say learn or lesson again and you talk chores, not coins. Rocky, that was your last one. Victor, wipe the smirk off.",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223983s"
+  },
+  {
+   "ts": "2026-12-26T19:16:06Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Chores, then. Mow the lawn. Buy the ice cream. Feel it melt down the wrist. Then, maybe, talk about money that doesn't drip. Rocky wants a monastery. I want a napkin.",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223992s"
+  },
+  {
+   "ts": "2026-12-26T19:16:19Z",
+   "segment_id": "20261226T191500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict. The tooth fairy takes it. She pays in coins you can bite, and she already beat both of you to the pillow. Bitcoin allowance can wait in the hallway. Court closed.",
+   "source_ids": [
+    "producer:omarchy-1798312500-1798312087",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2224005s"
   }
  ]
 }

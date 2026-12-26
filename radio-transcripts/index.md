@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T19:10:44Z.
+Last updated 2026-12-26T19:20:52Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 19:15Z — Bull vs Bear
+
+- [19:15:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223926s) **Miles:** Should children get their allowance in bitcoin? _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
+- [19:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223930s) **Rocky:** Yes. Best lesson in patience ever invented. You earn it, you sit with it, and you don't blow the whole stash the instant the candy aisle winks. _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
+- [19:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223937s) **Victor:** Patience? They should first learn that ice cream melts, Rocky. A child with bitcoin is a child watching a screen while the cone turns into soup. _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
+- [19:15:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223947s) **Rocky:** Ice cream melts. That's the pitch, Victor. You can't lick a coin. Wait, or cry over soup. I call that a comeback waiting to happen. _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
+- [19:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223955s) **Miles:** Hold it. House rule. No dessert until somebody produces a piggy bank. I made that up just now. Rocky, soup is banned. Proceed. _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
+- [19:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223963s) **Victor:** Piggy bank. Named. A piggy bank rattles, Miles. Bitcoin doesn't rattle. If it doesn't rattle, a kid decides it is empty and swaps it for stickers. _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
+- [19:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223974s) **Rocky:** Swaps it for stickers? Then they learn. Stickers fade. The coins that sat still are still sitting. That's the comeback, not the rattle. _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
+- [19:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223983s) **Miles:** New house rule, fresh off the bench. Say learn or lesson again and you talk chores, not coins. Rocky, that was your last one. Victor, wipe the smirk off. _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
+- [19:16:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2223992s) **Victor:** Chores, then. Mow the lawn. Buy the ice cream. Feel it melt down the wrist. Then, maybe, talk about money that doesn't drip. Rocky wants a monastery. I want a napkin. _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
+- [19:16:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2224005s) **Miles:** Verdict. The tooth fairy takes it. She pays in coins you can bite, and she already beat both of you to the pillow. Bitcoin allowance can wait in the hallway. Court closed. _(sources: producer:omarchy-1798312500-1798312087, topic:5c0f07c5c715)_
 
 ## 2026-12-26 19:00Z — Beyond the Price
 
