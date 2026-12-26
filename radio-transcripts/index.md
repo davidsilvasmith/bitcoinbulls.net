@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T13:30:49Z.
+Last updated 2026-12-26T13:40:31Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,10 @@ Last updated 2026-12-26T13:30:49Z.
 - [13:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203250s) **Miles:** Order! New rule I just invented: say doorstop and you describe the hallway. Carpet, marble, or mud. Proceed. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
 - [13:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203257s) **Victor:** Doorstop with commitment issues? It kept the job through empires, fashion, and every clever substitute. That is tenure, not a press tour. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
 - [13:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203268s) **Rocky:** Tenure? Victor, tenure is what you call a rock when the brochure is boring. The publicist invented the brochure! _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203274s) **Miles:** Another rule, cooked up this instant: mention a brochure and you owe the court a headline. No blank paper in my courtroom. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:30:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203282s) **Rocky:** Headline: Rare Glow, Limited Edition, Makes Your Neighbor Jealous. See, Victor? The rock never wrote that line. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203289s) **Victor:** Makes your neighbor jealous? The neighbor was jealous before paper existed, Rocky. The rock needed to exist. It did not need a slogan. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
+- [13:31:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203298s) **Miles:** I fire the publicist, I bench the rock, and I crown fool's gold, which fooled people for free and never hired a soul. _(sources: producer:omarchy-1798291800-1798290493, topic:033ea3813c1b)_
 
 ## 2026-12-26 13:15Z — Bitcoin Lounge
 

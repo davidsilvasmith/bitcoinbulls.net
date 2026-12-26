@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T13:30:49Z",
+ "generated": "2026-12-26T13:40:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -83651,6 +83651,54 @@
     "topic:033ea3813c1b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203268s"
+  },
+  {
+   "ts": "2026-12-26T13:30:48Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Another rule, cooked up this instant: mention a brochure and you owe the court a headline. No blank paper in my courtroom.",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203274s"
+  },
+  {
+   "ts": "2026-12-26T13:30:56Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Headline: Rare Glow, Limited Edition, Makes Your Neighbor Jealous. See, Victor? The rock never wrote that line.",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203282s"
+  },
+  {
+   "ts": "2026-12-26T13:31:03Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Makes your neighbor jealous? The neighbor was jealous before paper existed, Rocky. The rock needed to exist. It did not need a slogan.",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203289s"
+  },
+  {
+   "ts": "2026-12-26T13:31:12Z",
+   "segment_id": "20261226T133000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "I fire the publicist, I bench the rock, and I crown fool's gold, which fooled people for free and never hired a soul.",
+   "source_ids": [
+    "producer:omarchy-1798291800-1798290493",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2203298s"
   }
  ]
 }
