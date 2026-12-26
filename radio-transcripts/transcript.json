@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T16:01:22Z",
+ "generated": "2026-12-26T16:11:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -84659,6 +84659,18 @@
     "topic:75260142d94f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212302s"
+  },
+  {
+   "ts": "2026-12-26T16:01:23Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Upholstered. I find for the couch. It never needed a password. You two can fight over the leftovers behind the fridge.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212309s"
   }
  ]
 }

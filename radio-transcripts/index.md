@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T16:01:22Z.
+Last updated 2026-12-26T16:11:10Z.
 
 ## Sources and Credits
 
@@ -29,6 +29,7 @@ Last updated 2026-12-26T16:01:22Z.
 - [16:01:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212288s) **Miles:** Bears are out of order. Second rule. Forgetfulness may only speak if it blames a piece of furniture. Proceed, Victor. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
 - [16:01:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212296s) **Rocky:** Furniture? My couch is a coach, Miles. It sat on me until the circus got bored. That's patience with cushions. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
 - [16:01:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212302s) **Victor:** Patience with cushions? Rocky, the couch ate the phrase card. You're not skilled. You're upholstered. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:01:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212309s) **Miles:** Upholstered. I find for the couch. It never needed a password. You two can fight over the leftovers behind the fridge. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
 
 ## 2026-12-26 15:30Z — Bitcoin Lounge
 
