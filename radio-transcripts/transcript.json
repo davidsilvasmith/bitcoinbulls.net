@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T19:20:52Z",
+ "generated": "2026-12-26T20:21:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -86020,6 +86020,159 @@
     "topic:5c0f07c5c715"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2224005s"
+  },
+  {
+   "ts": "2026-12-26T20:15:01Z",
+   "segment_id": "20261226T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What would you do if your fortune was buried in a city dump? Not a riddle. Trucks. Mud. Seagulls. Your whole stack under other people's leftovers.",
+   "source_ids": [
+    "producer:omarchy-1798316100-1798315681",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227527s"
+  },
+  {
+   "ts": "2026-12-26T20:15:10Z",
+   "segment_id": "20261226T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Buy a shovel, Miles. Hire a crew. Camp at the gate. How lost can a hard drive even get?",
+   "source_ids": [
+    "producer:omarchy-1798316100-1798315681",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227536s"
+  },
+  {
+   "ts": "2026-12-26T20:15:17Z",
+   "segment_id": "20261226T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "James Howells, an I T worker in Newport, Wales, says a hard drive holding about eight thousand bitcoin was thrown out in two thousand thirteen. Newport. Wales. An I T guy. Then the drive is gone.",
+   "source_ids": [
+    "producer:omarchy-1798316100-1798315681",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227543s"
+  },
+  {
+   "ts": "2026-12-26T20:15:30Z",
+   "segment_id": "20261226T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Eight thousand? Thrown out? Miles, that is not a messy drawer. That is a horror film where the monster is a garbage bag.",
+   "source_ids": [
+    "producer:omarchy-1798316100-1798315681",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227556s"
+  },
+  {
+   "ts": "2026-12-26T20:15:37Z",
+   "segment_id": "20261226T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Eight thousand. He spent more than a decade asking the city council to let him dig through the landfill. More than a decade, Nova. Knocking. Pleading. Please, just let me look.",
+   "source_ids": [
+    "producer:omarchy-1798316100-1798315681",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227563s"
+  },
+  {
+   "ts": "2026-12-26T20:15:48Z",
+   "segment_id": "20261226T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "They handed him a permit, right? You do not leave a man standing at the fence for more than a decade.",
+   "source_ids": [
+    "producer:omarchy-1798316100-1798315681",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227574s"
+  },
+  {
+   "ts": "2026-12-26T20:15:54Z",
+   "segment_id": "20261226T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The council refused, citing environmental risks. No permit, Nova. In January two thousand twenty five, a court threw out his legal case. Door still shut.",
+   "source_ids": [
+    "producer:omarchy-1798316100-1798315681",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227580s"
+  },
+  {
+   "ts": "2026-12-26T20:16:05Z",
+   "segment_id": "20261226T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Door still shut. My opinion? Those coins can sit under the trash until the sun gives out, and Bitcoin will not even blink. Keys are the whole game. Lose them, and the network keeps living without you.",
+   "source_ids": [
+    "producer:omarchy-1798316100-1798315681",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227591s"
+  },
+  {
+   "ts": "2026-12-26T20:16:16Z",
+   "segment_id": "20261226T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Check the junk drawer twice. The dump does not do refunds, and seagulls do not take appointments.",
+   "source_ids": [
+    "producer:omarchy-1798316100-1798315681",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2227602s"
   }
  ]
 }
