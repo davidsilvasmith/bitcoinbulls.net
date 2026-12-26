@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T01:11:10Z.
+Last updated 2026-12-26T01:20:41Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 01:15Z — Bull vs Bear
+
+- [01:15:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159128s) **Miles:** Motion on the deck: would pirates have loved Bitcoin, or hated every minute of it? Rocky backs the wallet, Victor wants the chest. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159136s) **Rocky:** Loved it, Miles! Think of the hauling alone. No soggy wooden chest, no busted spade, no treasure map tumbling out of a waistcoat pocket in a gale. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159145s) **Victor:** A chest gives you drama, Rocky. Nobody ever wrote a tavern shanty about staring at a tiny screen and whispering a recovery phrase into a mug of warm grog. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:15:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159156s) **Rocky:** Whispering beats shouting, Victor! You bury gold on an island, then every cabin boy with a shovel starts digging up the palms behind your back. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159164s) **Victor:** A rogue wave hits, Rocky, and your paper backup turns into wet confetti before the anchor clears the sand. Good luck fishing ink out of the bilge. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159174s) **Miles:** Order at the helm! Fresh maritime decree from the judge: any crew hiding booty inside a hollowed wooden leg loses bragging rights, and parrot eavesdropping is high treason. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159184s) **Rocky:** That helps my case! A parrot squawks where X marks the spot every time, Victor. Nobody gets to crack a vault just by bribing a bird with crackers. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:16:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159192s) **Victor:** Bribe a bird with crackers? Rocky, you just made my case. A pirate repeating backup words out loud to avoid forgetting them is handing his ship to a feathered rival. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:16:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159204s) **Rocky:** Then leave the bird on shore and memorize it! Imagine a notorious captain strolling straight past a royal inspection, empty pockets, biggest grin on the ocean. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:16:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159213s) **Victor:** Empty pockets and a grin? The mutiny starts before lunch, Rocky. A crew wants shiny loot clanging on the table, not a boss swearing he keeps it safe inside his own skull. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:16:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159225s) **Miles:** Belay that mutiny! Judge's closing bylaw: pirates only keep treasure that sparkles in candlelight, and anyone blaming a parrot must personally scrub the rigging. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:16:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159235s) **Rocky:** Hold on, Miles, that sinks my whole pitch! A memorized fortune never sparkles in candlelight. You rigged the rigging! _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:16:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159242s) **Victor:** Finally, a judge who respects bookkeeping. Shiny brass beats invisible promises, and shanties stay loud. Admit it, Rocky, the wallet gets tossed overboard. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
+- [01:17:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159253s) **Miles:** Verdict delivered: pirates hate the wallet and ditch the chest too. The crew crowns the ship's carpenter, who charges steady rent for sturdy floorboards. _(sources: producer:omarchy-1798247700-1798247291, topic:7dfce7c375bf)_
 
 ## 2026-12-26 01:00Z — Bitcoin Lounge
 

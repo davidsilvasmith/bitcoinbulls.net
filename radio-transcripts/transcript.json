@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T01:11:10Z",
+ "generated": "2026-12-26T01:20:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -80080,6 +80080,174 @@
     "topic:22c708dd6006"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2158389s"
+  },
+  {
+   "ts": "2026-12-26T01:15:02Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Motion on the deck: would pirates have loved Bitcoin, or hated every minute of it? Rocky backs the wallet, Victor wants the chest.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159128s"
+  },
+  {
+   "ts": "2026-12-26T01:15:10Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Loved it, Miles! Think of the hauling alone. No soggy wooden chest, no busted spade, no treasure map tumbling out of a waistcoat pocket in a gale.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159136s"
+  },
+  {
+   "ts": "2026-12-26T01:15:19Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A chest gives you drama, Rocky. Nobody ever wrote a tavern shanty about staring at a tiny screen and whispering a recovery phrase into a mug of warm grog.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159145s"
+  },
+  {
+   "ts": "2026-12-26T01:15:30Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Whispering beats shouting, Victor! You bury gold on an island, then every cabin boy with a shovel starts digging up the palms behind your back.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159156s"
+  },
+  {
+   "ts": "2026-12-26T01:15:38Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A rogue wave hits, Rocky, and your paper backup turns into wet confetti before the anchor clears the sand. Good luck fishing ink out of the bilge.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159164s"
+  },
+  {
+   "ts": "2026-12-26T01:15:48Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order at the helm! Fresh maritime decree from the judge: any crew hiding booty inside a hollowed wooden leg loses bragging rights, and parrot eavesdropping is high treason.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159174s"
+  },
+  {
+   "ts": "2026-12-26T01:15:58Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That helps my case! A parrot squawks where X marks the spot every time, Victor. Nobody gets to crack a vault just by bribing a bird with crackers.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159184s"
+  },
+  {
+   "ts": "2026-12-26T01:16:06Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Bribe a bird with crackers? Rocky, you just made my case. A pirate repeating backup words out loud to avoid forgetting them is handing his ship to a feathered rival.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159192s"
+  },
+  {
+   "ts": "2026-12-26T01:16:18Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Then leave the bird on shore and memorize it! Imagine a notorious captain strolling straight past a royal inspection, empty pockets, biggest grin on the ocean.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159204s"
+  },
+  {
+   "ts": "2026-12-26T01:16:27Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Empty pockets and a grin? The mutiny starts before lunch, Rocky. A crew wants shiny loot clanging on the table, not a boss swearing he keeps it safe inside his own skull.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159213s"
+  },
+  {
+   "ts": "2026-12-26T01:16:39Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Belay that mutiny! Judge's closing bylaw: pirates only keep treasure that sparkles in candlelight, and anyone blaming a parrot must personally scrub the rigging.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159225s"
+  },
+  {
+   "ts": "2026-12-26T01:16:49Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Hold on, Miles, that sinks my whole pitch! A memorized fortune never sparkles in candlelight. You rigged the rigging!",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159235s"
+  },
+  {
+   "ts": "2026-12-26T01:16:56Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Finally, a judge who respects bookkeeping. Shiny brass beats invisible promises, and shanties stay loud. Admit it, Rocky, the wallet gets tossed overboard.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159242s"
+  },
+  {
+   "ts": "2026-12-26T01:17:07Z",
+   "segment_id": "20261226T011500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict delivered: pirates hate the wallet and ditch the chest too. The crew crowns the ship's carpenter, who charges steady rent for sturdy floorboards.",
+   "source_ids": [
+    "producer:omarchy-1798247700-1798247291",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2159253s"
   }
  ]
 }
