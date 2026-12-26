@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T15:41:45Z",
+ "generated": "2026-12-26T16:01:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -84527,6 +84527,138 @@
     "topic:2517d020483d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2210502s"
+  },
+  {
+   "ts": "2026-12-26T16:00:01Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The court will now ruin a friendship. Holding bitcoin for years: a skill, or a password you dropped behind the fridge? Argue.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212227s"
+  },
+  {
+   "ts": "2026-12-26T16:00:08Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A skill, Miles. The hardest one. Anyone can tap a button. Sitting still while your cousin sends you panic faces? That's training.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212234s"
+  },
+  {
+   "ts": "2026-12-26T16:00:15Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Panic faces? Rocky, that's not training. That's a man who lost a password and called the wait a strategy.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212241s"
+  },
+  {
+   "ts": "2026-12-26T16:00:23Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Lost a password? Victor, patience does not misplace itself. It stands there. It waits. It does not rummage through a junk drawer at midnight.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212249s"
+  },
+  {
+   "ts": "2026-12-26T16:00:32Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Junk drawer is illegal. House rule. Patience must be something you can trip over. Name the object or sit down.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212258s"
+  },
+  {
+   "ts": "2026-12-26T16:00:39Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Trip over? Fine. He tripped over a winter coat, Miles. The password was in the pocket. He called the season a time horizon.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212265s"
+  },
+  {
+   "ts": "2026-12-26T16:00:48Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A time horizon? Victor, the coat is equipment. Athletes have gear. Mine just happens to have sleeves and a zipper.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212274s"
+  },
+  {
+   "ts": "2026-12-26T16:00:55Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sleeves and a zipper? You didn't hold. You hibernated. A bear with good timing is still a bear.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212281s"
+  },
+  {
+   "ts": "2026-12-26T16:01:02Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Bears are out of order. Second rule. Forgetfulness may only speak if it blames a piece of furniture. Proceed, Victor.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212288s"
+  },
+  {
+   "ts": "2026-12-26T16:01:10Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Furniture? My couch is a coach, Miles. It sat on me until the circus got bored. That's patience with cushions.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212296s"
+  },
+  {
+   "ts": "2026-12-26T16:01:16Z",
+   "segment_id": "20261226T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Patience with cushions? Rocky, the couch ate the phrase card. You're not skilled. You're upholstered.",
+   "source_ids": [
+    "producer:omarchy-1798300800-1798297686",
+    "topic:75260142d94f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212302s"
   }
  ]
 }

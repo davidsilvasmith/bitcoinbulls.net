@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T15:41:45Z.
+Last updated 2026-12-26T16:01:22Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 16:00Z — Bull vs Bear
+
+- [16:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212227s) **Miles:** The court will now ruin a friendship. Holding bitcoin for years: a skill, or a password you dropped behind the fridge? Argue. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212234s) **Rocky:** A skill, Miles. The hardest one. Anyone can tap a button. Sitting still while your cousin sends you panic faces? That's training. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212241s) **Victor:** Panic faces? Rocky, that's not training. That's a man who lost a password and called the wait a strategy. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212249s) **Rocky:** Lost a password? Victor, patience does not misplace itself. It stands there. It waits. It does not rummage through a junk drawer at midnight. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:00:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212258s) **Miles:** Junk drawer is illegal. House rule. Patience must be something you can trip over. Name the object or sit down. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:00:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212265s) **Victor:** Trip over? Fine. He tripped over a winter coat, Miles. The password was in the pocket. He called the season a time horizon. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212274s) **Rocky:** A time horizon? Victor, the coat is equipment. Athletes have gear. Mine just happens to have sleeves and a zipper. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212281s) **Victor:** Sleeves and a zipper? You didn't hold. You hibernated. A bear with good timing is still a bear. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:01:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212288s) **Miles:** Bears are out of order. Second rule. Forgetfulness may only speak if it blames a piece of furniture. Proceed, Victor. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:01:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212296s) **Rocky:** Furniture? My couch is a coach, Miles. It sat on me until the circus got bored. That's patience with cushions. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
+- [16:01:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2212302s) **Victor:** Patience with cushions? Rocky, the couch ate the phrase card. You're not skilled. You're upholstered. _(sources: producer:omarchy-1798300800-1798297686, topic:75260142d94f)_
 
 ## 2026-12-26 15:30Z — Bitcoin Lounge
 
