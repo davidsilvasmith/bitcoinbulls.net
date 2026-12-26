@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T22:01:01Z",
+ "generated": "2026-12-26T22:10:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -86871,6 +86871,97 @@
     "topic:113d2eaf3926"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233877s"
+  },
+  {
+   "ts": "2026-12-26T22:01:03Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Tech stock impression. You want it boring, Victor. Boring is a rock. I'll take the portable hard supply. You can keep the dirt.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233889s"
+  },
+  {
+   "ts": "2026-12-26T22:01:10Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Keep the dirt? The dirt is the trust, Rocky. Nobody has to explain gold to a nervous room. Your digital gold still needs a pep talk.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233896s"
+  },
+  {
+   "ts": "2026-12-26T22:01:20Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Pep talk later. Rocky, what would actually change your mind?",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233906s"
+  },
+  {
+   "ts": "2026-12-26T22:01:24Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "If it grew an issuer. If I needed a wagon. If the supply story learned a printing press. Then I drop digital gold and call it whatever you want.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233910s"
+  },
+  {
+   "ts": "2026-12-26T22:01:32Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Victor. Your turn. What would change yours?",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233918s"
+  },
+  {
+   "ts": "2026-12-26T22:01:35Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "If it sat still in a panic like gold. No pep talk. No tech stock impression. Then I retire the marketing line.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233921s"
+  },
+  {
+   "ts": "2026-12-26T22:01:43Z",
+   "segment_id": "20261226T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Call it gold when the panic looks bored.",
+   "source_ids": [
+    "producer:omarchy-1798322400-1798319280",
+    "question.digital_gold.1",
+    "topic:113d2eaf3926"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233929s"
   }
  ]
 }

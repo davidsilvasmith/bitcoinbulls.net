@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T22:01:01Z.
+Last updated 2026-12-26T22:10:27Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,13 @@ Last updated 2026-12-26T22:01:01Z.
 - [22:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233863s) **Max:** After the April two thousand twenty four halving, bitcoin's new supply grows by less than one percent a year. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
 - [22:00:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233869s) **Rocky:** There it is, Victor. Hard supply. No issuer. Global. That's the spec they already wanted. You're mad it doesn't come with dirt on it. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
 - [22:00:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233877s) **Victor:** Mad it doesn't come with memory. Fine. The spec is real. The nickname is still a marketing line. Gold sits still in a panic. Your coin does a tech stock impression. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233889s) **Rocky:** Tech stock impression. You want it boring, Victor. Boring is a rock. I'll take the portable hard supply. You can keep the dirt. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:01:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233896s) **Victor:** Keep the dirt? The dirt is the trust, Rocky. Nobody has to explain gold to a nervous room. Your digital gold still needs a pep talk. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:01:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233906s) **Max:** Pep talk later. Rocky, what would actually change your mind? _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:01:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233910s) **Rocky:** If it grew an issuer. If I needed a wagon. If the supply story learned a printing press. Then I drop digital gold and call it whatever you want. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:01:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233918s) **Max:** Victor. Your turn. What would change yours? _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:01:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233921s) **Victor:** If it sat still in a panic like gold. No pep talk. No tech stock impression. Then I retire the marketing line. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
+- [22:01:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233929s) **Max:** Call it gold when the panic looks bored. _(sources: producer:omarchy-1798322400-1798319280, question.digital_gold.1, topic:113d2eaf3926)_
 
 ## 2026-12-26 21:45Z — Bull vs Bear
 
