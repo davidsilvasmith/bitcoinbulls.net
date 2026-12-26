@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T03:20:28Z",
+ "generated": "2026-12-26T03:50:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -80822,6 +80822,240 @@
     "topic:550e95d12441"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2166413s"
+  },
+  {
+   "ts": "2026-12-26T03:45:01Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "What unusual item does an Italian bank called Credito Emiliano lock in its warehouses as collateral for loans? Victor, Rocky, you are on the clock.",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168127s"
+  },
+  {
+   "ts": "2026-12-26T03:45:16Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Finally my rematch, Max! Forget shiny vaults, I am betting Credito Emiliano locks up giant wheels of Parmesan cheese right beside the cash!",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168142s"
+  },
+  {
+   "ts": "2026-12-26T03:45:23Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Delicious fantasy, Rocky. Italian bankers have dignity. Clearly they lend against vintage espresso machines and politely hope the steam wands stay polished.",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168149s"
+  },
+  {
+   "ts": "2026-12-26T03:45:34Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky jumps ahead early! In northern Italy, a bank called Credito Emiliano takes wheels of Parmesan cheese as collateral for loans. If a borrower cannot pay, the bank can sell the cheese, and thieves have been known to target the warehouses.",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168160s"
+  },
+  {
+   "ts": "2026-12-26T03:45:47Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Next up, history round. In German prisoner camps during the Second World War, what everyday item from Red Cross parcels turned into money for trading bread, jam and shirts?",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168173s"
+  },
+  {
+   "ts": "2026-12-26T03:46:04Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Keep it simple, Max. Prisoners traded cigarettes, even the folks who never smoked a puff. Go ahead and get the scoreboard ready to call it even.",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168190s"
+  },
+  {
+   "ts": "2026-12-26T03:46:13Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wrong, Victor! Smoke disappears, nobody banks on ash. I say it was wool socks! Warm toes beat stale tobacco every day, plus you can hide them in your boots.",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168199s"
+  },
+  {
+   "ts": "2026-12-26T03:46:22Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "We are all tied up! Cigarettes turned into money, and even prisoners who did not smoke used them to trade for bread, jam and shirts. A former prisoner named R A Radford, an economist, described it all in a famous paper in nineteen forty five.",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168208s"
+  },
+  {
+   "ts": "2026-12-26T03:46:36Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Tiebreaker for the crown! When Bitcoin hit its most serious bug and suddenly spat out way too many extra coins, how did the network get rid of that bad transaction?",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168222s"
+  },
+  {
+   "ts": "2026-12-26T03:46:51Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Classic comeback play, Max! Developers rushed out a quick software fix, and miners rebuilt the chain right around that bad transaction like a fresh detour.",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168237s"
+  },
+  {
+   "ts": "2026-12-26T03:47:00Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Cute storybook ending, Rocky. No, they clearly mailed polite apology notes to every mailbox on earth and asked the prankster to pinky promise not to spend it.",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168246s"
+  },
+  {
+   "ts": "2026-12-26T03:47:11Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky takes the trophy! On August fifteenth, two thousand ten, a bug let someone create more than one hundred eighty four billion bitcoin in a single transaction. Developers released a fix within hours, and miners rebuilt the chain without the bad transaction. Put your own score in the live chat!",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168257s"
+  },
+  {
+   "ts": "2026-12-26T03:47:27Z",
+   "segment_id": "20261226T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Enjoy that shiny ribbon, Rocky. I still demand a recount over my vintage espresso guess, and I am filing a formal protest with the cheese thieves before the next rematch.",
+   "source_ids": [
+    "producer:omarchy-1798256700-1798254493",
+    "money.cheese_bank.1",
+    "money.cheese_bank.4",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "story.overflow_bug.1",
+    "story.overflow_bug.3",
+    "topic:b165af859dd9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168273s"
   }
  ]
 }
