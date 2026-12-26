@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T03:50:57Z.
+Last updated 2026-12-26T04:00:36Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 04:00Z — Bull vs Bear
+
+- [04:00:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169028s) **Miles:** Motion before the table: what is ruder at dinner, checking the bitcoin price, or salting your food before you taste it? Rocky attacks the shaker, Victor attacks the phone. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:00:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169038s) **Rocky:** Thank you, Judge Miles. Shaking salt before tasting slaps the cook right across the apron. You just announced to the kitchen that their simmered masterpiece arrived bland and unfinished. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:00:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169047s) **Victor:** Dramatic defense of soup, Rocky. Yet pulling out a glowing phone to check the bitcoin chart insults every breathing soul around the table. At least the salt stays quiet and aims at the plate. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
+- [04:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169060s) **Rocky:** Quietly ruining dinner, Victor! A phone peek takes a quick glance under the tablecloth and hurts nobody. Dumping a snowstorm of crystals over Grandma's roast starts a kitchen feud that echoes across generations. _(sources: producer:omarchy-1798257600-1798254493, topic:0a49b8d0c696)_
 
 ## 2026-12-26 03:45Z — Bitcoin Lounge
 

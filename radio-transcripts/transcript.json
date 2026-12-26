@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T03:50:57Z",
+ "generated": "2026-12-26T04:00:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -81056,6 +81056,54 @@
     "topic:b165af859dd9"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2168273s"
+  },
+  {
+   "ts": "2026-12-26T04:00:02Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Motion before the table: what is ruder at dinner, checking the bitcoin price, or salting your food before you taste it? Rocky attacks the shaker, Victor attacks the phone.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169028s"
+  },
+  {
+   "ts": "2026-12-26T04:00:12Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Thank you, Judge Miles. Shaking salt before tasting slaps the cook right across the apron. You just announced to the kitchen that their simmered masterpiece arrived bland and unfinished.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169038s"
+  },
+  {
+   "ts": "2026-12-26T04:00:21Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Dramatic defense of soup, Rocky. Yet pulling out a glowing phone to check the bitcoin chart insults every breathing soul around the table. At least the salt stays quiet and aims at the plate.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169047s"
+  },
+  {
+   "ts": "2026-12-26T04:00:34Z",
+   "segment_id": "20261226T040000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Quietly ruining dinner, Victor! A phone peek takes a quick glance under the tablecloth and hurts nobody. Dumping a snowstorm of crystals over Grandma's roast starts a kitchen feud that echoes across generations.",
+   "source_ids": [
+    "producer:omarchy-1798257600-1798254493",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2169060s"
   }
  ]
 }
