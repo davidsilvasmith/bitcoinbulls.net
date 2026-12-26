@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-26T01:51:00Z.
+Last updated 2026-12-26T02:50:27Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-26 02:45Z — Bitcoin Lounge
+
+- [02:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164527s) **Victor:** How do you fool some of the biggest names in finance with a tank of water? _(sources: producer:omarchy-1798253100-1798250891, money.salad_oil.0, money.salad_oil.1, money.salad_oil.2, money.salad_oil.3, money.salad_oil.4, topic:6ddcf83ebda7)_
+- [02:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164531s) **Nova:** Ooh, let me guess, Victor. You tell the bankers it's rare glacier water from a secret mountaintop and slap a gold label on the faucet? _(sources: producer:omarchy-1798253100-1798250891, money.salad_oil.0, money.salad_oil.1, money.salad_oil.2, money.salad_oil.3, money.salad_oil.4, topic:6ddcf83ebda7)_
+- [02:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164540s) **Victor:** Nothing that poetic, Nova. In the early nineteen sixties, a commodities trader named Tino De Angelis borrowed huge sums against tanks of salad oil in New Jersey. _(sources: producer:omarchy-1798253100-1798250891, money.salad_oil.0, money.salad_oil.1, money.salad_oil.2, money.salad_oil.3, money.salad_oil.4, topic:6ddcf83ebda7)_
+- [02:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164551s) **Rocky:** Wait, kitchen oil in New Jersey? Forget the scandal, I'm almost impressed he talked grown adults into taking pantry supplies seriously. _(sources: producer:omarchy-1798253100-1798250891, money.salad_oil.0, money.salad_oil.1, money.salad_oil.2, money.salad_oil.3, money.salad_oil.4, topic:6ddcf83ebda7)_
+- [02:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164558s) **Victor:** They should've brought a very long straw, Rocky. Many of the tanks were mostly water, with a layer of oil floating on top to fool the inspectors. _(sources: producer:omarchy-1798253100-1798250891, money.salad_oil.0, money.salad_oil.1, money.salad_oil.2, money.salad_oil.3, money.salad_oil.4, topic:6ddcf83ebda7)_
+- [02:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164568s) **Nova:** No way! Wait, let me guess what happened next. Nobody noticed until someone tried to fry potatoes, and then everybody just called it even? _(sources: producer:omarchy-1798253100-1798250891, money.salad_oil.0, money.salad_oil.1, money.salad_oil.2, money.salad_oil.3, money.salad_oil.4, topic:6ddcf83ebda7)_
+- [02:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164577s) **Victor:** Not quite even, Nova. When it fell apart in November nineteen sixty three, the losses ran to well over one hundred million dollars. American Express was badly hit, and a young investor named Warren Buffett bought its shares while others were running away. _(sources: producer:omarchy-1798253100-1798250891, money.salad_oil.0, money.salad_oil.1, money.salad_oil.2, money.salad_oil.3, money.salad_oil.4, topic:6ddcf83ebda7)_
+- [02:46:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164593s) **Rocky:** Oh, Warren Buffett bought the wreck! In my opinion, that's what makes this story hit close in Bitcoin: nobody wants to trust someone else's clipboard when only the top layer might be real. _(sources: producer:omarchy-1798253100-1798250891, money.salad_oil.0, money.salad_oil.1, money.salad_oil.2, money.salad_oil.3, money.salad_oil.4, topic:6ddcf83ebda7)_
+- [02:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164603s) **Victor:** In my view, Rocky, that rule never ages, even in Bitcoin: folks who never check past the top layer end up buying a whole tank of water. _(sources: producer:omarchy-1798253100-1798250891, money.salad_oil.0, money.salad_oil.1, money.salad_oil.2, money.salad_oil.3, money.salad_oil.4, topic:6ddcf83ebda7)_
 
 ## 2026-12-26 01:45Z — Bull vs Bear
 

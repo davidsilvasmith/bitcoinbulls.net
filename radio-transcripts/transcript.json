@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T01:51:00Z",
+ "generated": "2026-12-26T02:50:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -80509,6 +80509,159 @@
     "topic:8788dba5aa49"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2161031s"
+  },
+  {
+   "ts": "2026-12-26T02:45:01Z",
+   "segment_id": "20261226T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How do you fool some of the biggest names in finance with a tank of water?",
+   "source_ids": [
+    "producer:omarchy-1798253100-1798250891",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164527s"
+  },
+  {
+   "ts": "2026-12-26T02:45:05Z",
+   "segment_id": "20261226T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Ooh, let me guess, Victor. You tell the bankers it's rare glacier water from a secret mountaintop and slap a gold label on the faucet?",
+   "source_ids": [
+    "producer:omarchy-1798253100-1798250891",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164531s"
+  },
+  {
+   "ts": "2026-12-26T02:45:14Z",
+   "segment_id": "20261226T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Nothing that poetic, Nova. In the early nineteen sixties, a commodities trader named Tino De Angelis borrowed huge sums against tanks of salad oil in New Jersey.",
+   "source_ids": [
+    "producer:omarchy-1798253100-1798250891",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164540s"
+  },
+  {
+   "ts": "2026-12-26T02:45:25Z",
+   "segment_id": "20261226T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, kitchen oil in New Jersey? Forget the scandal, I'm almost impressed he talked grown adults into taking pantry supplies seriously.",
+   "source_ids": [
+    "producer:omarchy-1798253100-1798250891",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164551s"
+  },
+  {
+   "ts": "2026-12-26T02:45:32Z",
+   "segment_id": "20261226T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "They should've brought a very long straw, Rocky. Many of the tanks were mostly water, with a layer of oil floating on top to fool the inspectors.",
+   "source_ids": [
+    "producer:omarchy-1798253100-1798250891",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164558s"
+  },
+  {
+   "ts": "2026-12-26T02:45:42Z",
+   "segment_id": "20261226T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "No way! Wait, let me guess what happened next. Nobody noticed until someone tried to fry potatoes, and then everybody just called it even?",
+   "source_ids": [
+    "producer:omarchy-1798253100-1798250891",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164568s"
+  },
+  {
+   "ts": "2026-12-26T02:45:51Z",
+   "segment_id": "20261226T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite even, Nova. When it fell apart in November nineteen sixty three, the losses ran to well over one hundred million dollars. American Express was badly hit, and a young investor named Warren Buffett bought its shares while others were running away.",
+   "source_ids": [
+    "producer:omarchy-1798253100-1798250891",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164577s"
+  },
+  {
+   "ts": "2026-12-26T02:46:07Z",
+   "segment_id": "20261226T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Oh, Warren Buffett bought the wreck! In my opinion, that's what makes this story hit close in Bitcoin: nobody wants to trust someone else's clipboard when only the top layer might be real.",
+   "source_ids": [
+    "producer:omarchy-1798253100-1798250891",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164593s"
+  },
+  {
+   "ts": "2026-12-26T02:46:17Z",
+   "segment_id": "20261226T024500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, that rule never ages, even in Bitcoin: folks who never check past the top layer end up buying a whole tank of water.",
+   "source_ids": [
+    "producer:omarchy-1798253100-1798250891",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2164603s"
   }
  ]
 }
