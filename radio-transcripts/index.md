@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T07:51:07Z.
+Last updated 2026-12-27T08:50:53Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 08:45Z — Bitcoin Lounge
+
+- [08:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272526s) **Victor:** Why would a king arrest his own bankers on a Friday the thirteenth? _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272531s) **Nova:** Friday? Did his bankers freeze his account right before a long weekend, Victor? Or charge him a fee for forgetting his secret handshake? _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272539s) **Victor:** The Knights Templar let pilgrims leave money in one place and collect it in another, using written letters of credit. _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272546s) **Rocky:** Written letters of credit? Forget the money, Victor, I'm impressed the knights kept their stationery dry. _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272552s) **Victor:** Their network of castles and houses made them bankers to nobles and kings. _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272557s) **Nova:** Castles and houses! Oh, I know this ending. They blew the budget renovating moats and went under, didn't they? _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272564s) **Victor:** King Philip the Fourth of France owed them a great deal of money. _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272568s) **Nova:** So naturally he skipped the royal banquets, tightened his belt, and set up a polite payment plan? _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272575s) **Victor:** On Friday, October thirteenth, thirteen hundred seven, he had the Templars in France arrested, and within a few years the order was dissolved. _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272584s) **Rocky:** Dissolved? Outrageous! He ruined everybody's Friday, Victor. In my opinion, that's the whole reminder with Bitcoin. I like a ledger with no headquarters for a king to lock up. _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
+- [08:46:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272593s) **Victor:** Big talk about ledgers, Rocky. To me, the real takeaway from King Philip is much simpler. Never let the guy who owes you money also own the dungeon. _(sources: producer:omarchy-1798361100-1798358881, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, topic:87f5f4013e23)_
 
 ## 2026-12-27 07:45Z — Bitcoin Lounge
 
