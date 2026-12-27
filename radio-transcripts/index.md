@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T18:51:14Z.
+Last updated 2026-12-27T19:21:07Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 19:15Z — Bitcoin Lounge
+
+- [19:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310327s) **Miles:** How did a dark web marketplace become part of Bitcoin's story? _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310331s) **Nova:** Wait, Miles, early Bitcoin history really cuts straight through the dark web? _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310336s) **Miles:** Silk Road was an online black market that used bitcoin for payment. _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310340s) **Nova:** Pure spy movie energy right out of the gate. Where did the trail even end, Miles? _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310345s) **Miles:** In October two thousand thirteen, the F B I arrested its founder, Ross Ulbricht, in a San Francisco public library. _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310353s) **Nova:** A public library? I braced for a rooftop chase, and instead everybody gets hushed near the bookshelves. _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310359s) **Miles:** He was sentenced to life in prison in two thousand fifteen. _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310363s) **Nova:** Life in prison. That reads like the final page of the whole book, doesn't it? _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310367s) **Miles:** In January two thousand twenty five, President Trump granted him a full pardon. _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310372s) **Rocky:** Talk about a comeback chapter. In my opinion, Nova, you don't condemn a whole highway over its wildest early drivers. That dark web tag still hangs around, yet I think Bitcoin proved it can outgrow its rowdiest crowd and just keep humming. _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
+- [19:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310385s) **Miles:** Easy, Rocky, save the highway speech. In this story we're still standing in a quiet reading room, and somebody is about to shush the bull. _(sources: producer:omarchy-1798398900-1798398499, story.silk_road.0, story.silk_road.1, story.silk_road.2, story.silk_road.3, story.silk_road.4, topic:fe46262ca9f8)_
 
 ## 2026-12-27 18:45Z — Bitcoin Lounge
 
