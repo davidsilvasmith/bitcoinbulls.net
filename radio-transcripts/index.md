@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T12:20:43Z.
+Last updated 2026-12-27T12:50:37Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 12:45Z — Beyond the Price
+
+- [12:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2286931s) **Nova:** How does a giant computer network keep its cool when a chunk of its mining power drops away? _(sources: producer:omarchy-1798375500-1798373287, network.difficulty, network.fees, network.hashrate, topic:f905f72e0bcd)_
+- [12:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2286938s) **Max:** Bitcoin's mining hash rate is about eight hundred sixty six exahashes per second, down ten point eight percent over the past month. _(sources: producer:omarchy-1798375500-1798373287, network.difficulty, network.fees, network.hashrate, topic:f905f72e0bcd)_
+- [12:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2286945s) **Miles:** Exahashes? Max, that sounds like what happens when a cat sprints across a keyboard. Should normal folks be grabbing a flashlight? _(sources: producer:omarchy-1798375500-1798373287, network.difficulty, network.fees, network.hashrate, topic:f905f72e0bcd)_
+- [12:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2286955s) **Max:** No flashlight needed. The next difficulty adjustment is estimated at a decrease of about three point three percent, with one thousand nine hundred seventy eight blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798375500-1798373287, network.difficulty, network.fees, network.hashrate, topic:f905f72e0bcd)_
+- [12:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2286966s) **Nova:** And look at the lane to get in line. The fee for the next block is about one satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798375500-1798373287, network.difficulty, network.fees, network.hashrate, topic:f905f72e0bcd)_
+- [12:45:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2286975s) **Max:** Picture a bicycle clicking into an easier gear when fewer legs push the pedals. The protocol shifts on its own so nobody has to call an emergency meeting or grease the gears by hand. _(sources: producer:omarchy-1798375500-1798373287, network.difficulty, network.fees, network.hashrate, topic:f905f72e0bcd)_
+- [12:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2286984s) **Miles:** All right, Max, translator hat on. If a normal holder is just sitting on their sofa with a mug of tea, why should they care about easier bike gears and quiet fee lines? _(sources: producer:omarchy-1798375500-1798373287, network.difficulty, network.fees, network.hashrate, topic:f905f72e0bcd)_
+- [12:46:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2286994s) **Max:** In my view, self adjusting plumbing means you rely on software rules instead of emergency committee meetings, and cheap fees keep moving coins practical. _(sources: producer:omarchy-1798375500-1798373287, network.difficulty, network.fees, network.hashrate, topic:f905f72e0bcd)_
+- [12:46:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287002s) **Miles:** So I do not have to wake up at dawn to pedal the network myself, Max? Thank goodness, my knees already filed a complaint about the stairs. _(sources: producer:omarchy-1798375500-1798373287, network.difficulty, network.fees, network.hashrate, topic:f905f72e0bcd)_
 
 ## 2026-12-27 12:15Z — Bitcoin Lounge
 
