@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T13:00:46Z.
+Last updated 2026-12-27T13:10:57Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,11 @@ Last updated 2026-12-27T13:00:46Z.
 - [13:00:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287848s) **Nova:** Well, look at the experiment we already got, Victor. El Salvador made bitcoin legal tender in September of two thousand twenty one. _(sources: producer:omarchy-1798376400-1798373287, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
 - [13:00:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287857s) **Victor:** And then look at the sequel, Nova. In January of two thousand twenty five El Salvador amended its law so that accepting bitcoin became voluntary. _(sources: producer:omarchy-1798376400-1798373287, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
 - [13:00:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287867s) **Nova:** Voluntary does not mean gone, though. What about the bull argument that a small country can use neutral money to skip the banks? _(sources: producer:omarchy-1798376400-1798373287, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [13:00:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287877s) **Victor:** Skipping a middleman sounds lovely on paper, Nova, until a baker has to balance groceries, payroll, and a noisy line of hungry customers before breakfast. _(sources: producer:omarchy-1798376400-1798373287, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [13:01:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287888s) **Miles:** Sorry to interrupt the courtroom drama, folks, I just love the idea of telling a hungry guy buying warm bread that he needs a keynote speech before getting his change. _(sources: producer:omarchy-1798376400-1798373287, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [13:01:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287898s) **Nova:** Laugh all you want, Miles. Still, Victor, maybe forcing every shopkeeper was the clumsy part. Does neutral money work better as an option than as an order? _(sources: producer:omarchy-1798376400-1798373287, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [13:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287908s) **Victor:** All right, I admit it with a grumble, Nova. Making it voluntary is actually the more honest test, since it asks whether people want the tool rather than whether they follow a decree. _(sources: producer:omarchy-1798376400-1798373287, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
+- [13:01:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287920s) **Nova:** So forget whether lawmakers can stamp bitcoin onto a statute. The sharper question is whether everyday neighbors choose it when the law stops forcing their hand. _(sources: producer:omarchy-1798376400-1798373287, question.el_salvador.1, question.el_salvador.2, topic:7a1b177d7038)_
 
 ## 2026-12-27 12:45Z — Beyond the Price
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T13:00:46Z",
+ "generated": "2026-12-27T13:10:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -89933,6 +89933,76 @@
     "topic:7a1b177d7038"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287867s"
+  },
+  {
+   "ts": "2026-12-27T13:00:51Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Skipping a middleman sounds lovely on paper, Nova, until a baker has to balance groceries, payroll, and a noisy line of hungry customers before breakfast.",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287877s"
+  },
+  {
+   "ts": "2026-12-27T13:01:02Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Sorry to interrupt the courtroom drama, folks, I just love the idea of telling a hungry guy buying warm bread that he needs a keynote speech before getting his change.",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287888s"
+  },
+  {
+   "ts": "2026-12-27T13:01:12Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Laugh all you want, Miles. Still, Victor, maybe forcing every shopkeeper was the clumsy part. Does neutral money work better as an option than as an order?",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287898s"
+  },
+  {
+   "ts": "2026-12-27T13:01:22Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "All right, I admit it with a grumble, Nova. Making it voluntary is actually the more honest test, since it asks whether people want the tool rather than whether they follow a decree.",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287908s"
+  },
+  {
+   "ts": "2026-12-27T13:01:34Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So forget whether lawmakers can stamp bitcoin onto a statute. The sharper question is whether everyday neighbors choose it when the law stops forcing their hand.",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287920s"
   }
  ]
 }
