@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T20:20:29Z",
+ "generated": "2026-12-27T20:30:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -92635,6 +92635,42 @@
     "topic:81f75fe15f93"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314019s"
+  },
+  {
+   "ts": "2026-12-27T20:30:04Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Still squinting at that podium lightbulb, Rocky, or are you ready for a rematch after Victor took the crown last round? Opening round. In Britain's South Sea Company craze, which famous thinker at the Royal Mint sold early, bought back near the top, and lost a fortune?",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314830s"
+  },
+  {
+   "ts": "2026-12-27T20:30:26Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! That screams William Shakespeare. Clearly he grew bored of fancy speeches and jumped straight into hot stock tips.",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314852s"
   }
  ]
 }
