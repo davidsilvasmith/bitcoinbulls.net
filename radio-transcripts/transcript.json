@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T14:21:04Z",
+ "generated": "2026-12-27T14:31:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -90315,6 +90315,176 @@
     "topic:b835a9f51268"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292419s"
+  },
+  {
+   "ts": "2026-12-27T14:30:03Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Has bookkeeping ever burned down a palace?",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293229s"
+  },
+  {
+   "ts": "2026-12-27T14:30:09Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Let me guess, Victor. An accountant threw a flaming pencil at a tax audit and missed the wastebasket?",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293235s"
+  },
+  {
+   "ts": "2026-12-27T14:30:18Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "For centuries, England's treasury recorded debts by cutting notches into wooden sticks and splitting them in two, one half for each side.",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293244s"
+  },
+  {
+   "ts": "2026-12-27T14:30:27Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Now that is craftsmanship! Forget spreadsheets, I respect a receipt you can also use to stir soup.",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293253s"
+  },
+  {
+   "ts": "2026-12-27T14:30:33Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The split had to match, which made a tally stick very hard to fake.",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293259s"
+  },
+  {
+   "ts": "2026-12-27T14:30:39Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh, I see where this goes. Termites ate the national debt and the king blamed the neighbor's porch.",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293265s"
+  },
+  {
+   "ts": "2026-12-27T14:30:53Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Close in spirit, Nova, deeply wrong in biology. Wait until you hear where those old sticks ended up. In October eighteen thirty four, workers were told to burn cartloads of the old sticks in furnaces under the House of Lords.",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293279s"
+  },
+  {
+   "ts": "2026-12-27T14:31:09Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on, under the House of Lords? I am outraged they did not at least roast marshmallows on the national archives!",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293295s"
+  },
+  {
+   "ts": "2026-12-27T14:31:15Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The furnaces overheated, and the fire destroyed most of the Palace of Westminster.",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293301s"
+  },
+  {
+   "ts": "2026-12-27T14:31:22Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, that is why Bitcoin's boring little digital ledger looks so good. Nobody can accidentally shove it under a parliament floor.",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293308s"
   }
  ]
 }

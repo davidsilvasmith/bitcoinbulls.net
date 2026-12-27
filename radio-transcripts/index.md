@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T14:21:04Z.
+Last updated 2026-12-27T14:31:25Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 14:30Z — Bitcoin Lounge
+
+- [14:30:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293229s) **Victor:** Has bookkeeping ever burned down a palace? _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293235s) **Nova:** Let me guess, Victor. An accountant threw a flaming pencil at a tax audit and missed the wastebasket? _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293244s) **Victor:** For centuries, England's treasury recorded debts by cutting notches into wooden sticks and splitting them in two, one half for each side. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293253s) **Rocky:** Now that is craftsmanship! Forget spreadsheets, I respect a receipt you can also use to stir soup. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293259s) **Victor:** The split had to match, which made a tally stick very hard to fake. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293265s) **Nova:** Oh, I see where this goes. Termites ate the national debt and the king blamed the neighbor's porch. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293279s) **Victor:** Close in spirit, Nova, deeply wrong in biology. Wait until you hear where those old sticks ended up. In October eighteen thirty four, workers were told to burn cartloads of the old sticks in furnaces under the House of Lords. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293295s) **Rocky:** Hold on, under the House of Lords? I am outraged they did not at least roast marshmallows on the national archives! _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293301s) **Victor:** The furnaces overheated, and the fire destroyed most of the Palace of Westminster. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:31:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293308s) **Rocky:** In my opinion, that is why Bitcoin's boring little digital ledger looks so good. Nobody can accidentally shove it under a parliament floor. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
 
 ## 2026-12-27 14:15Z — Bitcoin Lounge
 
