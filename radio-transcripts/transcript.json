@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T18:10:54Z",
+ "generated": "2026-12-27T18:51:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -91748,6 +91748,176 @@
     "topic:75ef0f8b3683"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305960s"
+  },
+  {
+   "ts": "2026-12-27T18:45:01Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Can you become emperor of the United States just by saying so?",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308527s"
+  },
+  {
+   "ts": "2026-12-27T18:45:05Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Obviously not, Victor. Let me guess, somebody marched into a courthouse wearing a velvet cape and got tossed out immediately.",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308531s"
+  },
+  {
+   "ts": "2026-12-27T18:45:13Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite, Nova. Joshua Norton lost his fortune in San Francisco trying to corner the market in rice.",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308539s"
+  },
+  {
+   "ts": "2026-12-27T18:45:20Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Trying to corner rice? Victor, I admire the sheer swagger! Most people barely buy enough dinner grain, and Joshua aimed for the whole bowl.",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308546s"
+  },
+  {
+   "ts": "2026-12-27T18:45:28Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Yes, truly visionary grain management. In eighteen fifty nine, he sent a notice to a newspaper declaring himself Emperor of the United States.",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308554s"
+  },
+  {
+   "ts": "2026-12-27T18:45:38Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A newspaper notice! Wait, let me guess what happened next. Surely the city locked the doors and ignored every word he wrote?",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308564s"
+  },
+  {
+   "ts": "2026-12-27T18:45:46Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "You underestimate San Francisco, Nova. He printed his own small banknotes, and some shops and restaurants in the city accepted them.",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308572s"
+  },
+  {
+   "ts": "2026-12-27T18:45:55Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Shops actually took his paper? I am outraged I never declared myself boss of a neighborhood cafe and handed out lunch coupons. Tell me they ran him out after that.",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308581s"
+  },
+  {
+   "ts": "2026-12-27T18:46:04Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Keep the cafe coupons to yourself, Rocky. When he died in eighteen eighty, thousands of people turned out for his funeral, and collectors now prize his notes.",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308590s"
+  },
+  {
+   "ts": "2026-12-27T18:46:14Z",
+   "segment_id": "20261227T184500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Thousands turned out and collectors prize them? Wait, Victor, in my opinion that reminds me of Bitcoin. People mock odd money until enough neighbors decide it counts, though I still would not try ordering rice from an emperor.",
+   "source_ids": [
+    "producer:omarchy-1798397100-1798394889",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2308600s"
   }
  ]
 }
