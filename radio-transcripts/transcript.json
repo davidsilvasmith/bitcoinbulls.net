@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T08:50:53Z",
+ "generated": "2026-12-27T09:51:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -88614,6 +88614,186 @@
     "topic:87f5f4013e23"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2272593s"
+  },
+  {
+   "ts": "2026-12-27T09:45:00Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What is the most expensive meal anyone has ever ordered?",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276126s"
+  },
+  {
+   "ts": "2026-12-27T09:45:04Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Ooh, gold leaf steak, Miles? Some tiny plate with fancy foam where you still hit a drive thru after?",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276130s"
+  },
+  {
+   "ts": "2026-12-27T09:45:11Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "On May twenty second, two thousand ten, a Florida programmer named Laszlo Hanyecz paid ten thousand bitcoin for two Papa John's pizzas.",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276137s"
+  },
+  {
+   "ts": "2026-12-27T09:45:20Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, for pizza? Not even a tablecloth, Miles? Who on earth actually took that trade?",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276146s"
+  },
+  {
+   "ts": "2026-12-27T09:45:27Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "He had posted the offer on the BitcoinTalk forum days earlier, and a nineteen year old in California named Jeremy Sturdivant took the deal. Sturdivant ordered the pizzas to Hanyecz's house and kept the coins, which were worth roughly forty dollars at the time.",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276153s"
+  },
+  {
+   "ts": "2026-12-27T09:45:41Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Cross country delivery from a teenager for pocket change? Miles, tell me Laszlo didn't spend years staring at the receipt!",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276167s"
+  },
+  {
+   "ts": "2026-12-27T09:45:49Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It is widely remembered as one of the first purchases of a physical good with bitcoin, and fans now call May twenty second Bitcoin Pizza Day. Hanyecz has said he does not regret it, because someone had to show that bitcoin could actually buy something.",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276175s"
+  },
+  {
+   "ts": "2026-12-27T09:46:04Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, Laszlo is a legend. He took something off a forum and put it on the kitchen table. To me, that's the whole upside of Bitcoin: real people proving it can actually move through the real world.",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276190s"
+  },
+  {
+   "ts": "2026-12-27T09:46:15Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy to cheer from the kitchen table, Rocky. Miles, would you call that fearless, or would you still be checking the pizza box for a refund policy?",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276201s"
+  },
+  {
+   "ts": "2026-12-27T09:46:24Z",
+   "segment_id": "20261227T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "No refunds, Nova. I just hope Laszlo ate slowly. Nobody has ever chewed through history quite like that.",
+   "source_ids": [
+    "producer:omarchy-1798364700-1798362492",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2276210s"
   }
  ]
 }
