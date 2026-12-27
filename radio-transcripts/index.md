@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T14:31:25Z.
+Last updated 2026-12-27T14:40:38Z.
 
 ## Sources and Credits
 
@@ -28,6 +28,7 @@ Last updated 2026-12-27T14:31:25Z.
 - [14:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293295s) **Rocky:** Hold on, under the House of Lords? I am outraged they did not at least roast marshmallows on the national archives! _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
 - [14:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293301s) **Victor:** The furnaces overheated, and the fire destroyed most of the Palace of Westminster. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
 - [14:31:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293308s) **Rocky:** In my opinion, that is why Bitcoin's boring little digital ledger looks so good. Nobody can accidentally shove it under a parliament floor. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
+- [14:31:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293318s) **Victor:** In my view, Rocky, the real lesson is simpler. People invent clever ledgers, then someone tries to declutter. Save your backups off the stove. _(sources: producer:omarchy-1798381800-1798380484, money.tally_fire.0, money.tally_fire.1, money.tally_fire.2, money.tally_fire.3, money.tally_fire.4, topic:4e8a1dee5f1d)_
 
 ## 2026-12-27 14:15Z — Bitcoin Lounge
 

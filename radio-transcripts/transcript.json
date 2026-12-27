@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T14:31:25Z",
+ "generated": "2026-12-27T14:40:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -90485,6 +90485,23 @@
     "topic:4e8a1dee5f1d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293308s"
+  },
+  {
+   "ts": "2026-12-27T14:31:32Z",
+   "segment_id": "20261227T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, the real lesson is simpler. People invent clever ledgers, then someone tries to declutter. Save your backups off the stove.",
+   "source_ids": [
+    "producer:omarchy-1798381800-1798380484",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293318s"
   }
  ]
 }
