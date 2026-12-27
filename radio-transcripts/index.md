@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T21:01:22Z.
+Last updated 2026-12-27T21:10:48Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,8 @@ Last updated 2026-12-27T21:01:22Z.
 - [21:00:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316680s) **Victor:** Nobody wants a bouncer, Rocky. I am talking about storage bills and manners. Regular payments already pay for space without forcing everyone's copy of the ledger to hold a stranger's souvenir doodles forever. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
 - [21:01:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316694s) **Max:** Hold it right there, counselors. Rocky first, then Victor. Tell me honestly, what would actually change your mind? _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
 - [21:01:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316700s) **Rocky:** If arbitrary data ever pushed ordinary payments off the rails completely and left regular users locked out for good, I would rethink it, Max. Short of that, open space stays open. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
+- [21:01:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316711s) **Victor:** Show me fees from that data clearly strengthening security over the long haul without turning node storage into a permanent headache, and I might stop complaining. Might. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
+- [21:01:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316722s) **Max:** Here is my verdict. An open ledger loses its soul the moment someone grabs a veto stamp, so let fees settle the fight and learn to live with the noise. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
 
 ## 2026-12-27 20:30Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T21:01:22Z",
+ "generated": "2026-12-27T21:10:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -92985,6 +92985,34 @@
     "topic:e6a97c19a843"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316700s"
+  },
+  {
+   "ts": "2026-12-27T21:01:25Z",
+   "segment_id": "20261227T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Show me fees from that data clearly strengthening security over the long haul without turning node storage into a permanent headache, and I might stop complaining. Might.",
+   "source_ids": [
+    "producer:omarchy-1798405200-1798402097",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316711s"
+  },
+  {
+   "ts": "2026-12-27T21:01:36Z",
+   "segment_id": "20261227T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Here is my verdict. An open ledger loses its soul the moment someone grabs a veto stamp, so let fees settle the fight and learn to live with the noise.",
+   "source_ids": [
+    "producer:omarchy-1798405200-1798402097",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316722s"
   }
  ]
 }
