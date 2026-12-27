@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T17:31:07Z",
+ "generated": "2026-12-27T17:40:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -91370,6 +91370,216 @@
     "topic:c014cdb9e08f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304077s"
+  },
+  {
+   "ts": "2026-12-27T17:31:06Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Clearly the Pretzelmark, Max, backed by warm mustard and stern looks from every baker in town.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304092s"
+  },
+  {
+   "ts": "2026-12-27T17:31:14Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Ignore the mustard, Max. I am locking in the Rentenmark, the comeback player that slammed the brakes on runaway prices.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304100s"
+  },
+  {
+   "ts": "2026-12-27T17:31:20Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In nineteen twenty three, Germany's prices rose so fast that some workers were paid twice a day. By November, one American dollar was worth more than four trillion marks. A new currency called the Rentenmark arrived that month, and the runaway prices stopped. All tied up! Rocky evened the board, Victor lost his grin, and everything comes down to the final buzzer.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304106s"
+  },
+  {
+   "ts": "2026-12-27T17:31:41Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Winner takes bragging rights. What exact title did Satoshi Nakamoto give the Bitcoin white paper on that cryptography mailing list?",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304127s"
+  },
+  {
+   "ts": "2026-12-27T17:31:54Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy pick, Max! It had to be Bitcoin, Goodbye Banks and Hello Laser Eyes Forever.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304140s"
+  },
+  {
+   "ts": "2026-12-27T17:31:59Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Subtle as ever, Rocky. The title is Bitcoin, A Peer to Peer Electronic Cash System. Clean, quiet, and allergic to laser eyes.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304145s"
+  },
+  {
+   "ts": "2026-12-27T17:32:08Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on October thirty first, two thousand eight. It was shared on a cryptography mailing list under the title Bitcoin: A Peer to Peer Electronic Cash System. The paper is nine pages long. Early replies on the list were skeptical, including doubts that it could scale.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304154s"
+  },
+  {
+   "ts": "2026-12-27T17:32:26Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the crown! Turns out he did not need a buzzer audit, just a calm guess and a sharp memory.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304172s"
+  },
+  {
+   "ts": "2026-12-27T17:32:32Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I demand a lighting check on that podium, Max! Nobody warned me Victor was going to bring actual reading comprehension instead of mustard jokes.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304178s"
+  },
+  {
+   "ts": "2026-12-27T17:32:39Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor gets the trophy, Rocky blames the bulbs, and you folks at home drop your own score in the live chat before Rocky files a protest.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304185s"
   }
  ]
 }
