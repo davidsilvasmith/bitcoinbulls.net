@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T10:50:51Z",
+ "generated": "2026-12-27T11:20:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -88981,6 +88981,159 @@
     "topic:9fb0925b85a0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279815s"
+  },
+  {
+   "ts": "2026-12-27T11:15:03Z",
+   "segment_id": "20261227T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why would the creator of Bitcoin just disappear?",
+   "source_ids": [
+    "producer:omarchy-1798370100-1798369696",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281529s"
+  },
+  {
+   "ts": "2026-12-27T11:15:10Z",
+   "segment_id": "20261227T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, disappear? Miles, if I built something this huge I would be hanging around the coffee shop hinting for free lattes.",
+   "source_ids": [
+    "producer:omarchy-1798370100-1798369696",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281536s"
+  },
+  {
+   "ts": "2026-12-27T11:15:25Z",
+   "segment_id": "20261227T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not this founder. Satoshi Nakamoto's last widely accepted public forum post was in December two thousand ten. Just vanished off the forum.",
+   "source_ids": [
+    "producer:omarchy-1798370100-1798369696",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281551s"
+  },
+  {
+   "ts": "2026-12-27T11:15:34Z",
+   "segment_id": "20261227T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "And then nothing? No farewell tour, no dramatic exit note?",
+   "source_ids": [
+    "producer:omarchy-1798370100-1798369696",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281560s"
+  },
+  {
+   "ts": "2026-12-27T11:15:50Z",
+   "segment_id": "20261227T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Just a quiet goodbye. In April two thousand eleven, Satoshi wrote to a developer that they had moved on to other things. Like cooking a grand feast and slipping out the kitchen door before dessert.",
+   "source_ids": [
+    "producer:omarchy-1798370100-1798369696",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281576s"
+  },
+  {
+   "ts": "2026-12-27T11:16:02Z",
+   "segment_id": "20261227T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Moved on to other things? Like gardening? Miles, did they leave a stack of coins behind or what?",
+   "source_ids": [
+    "producer:omarchy-1798370100-1798369696",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281588s"
+  },
+  {
+   "ts": "2026-12-27T11:16:13Z",
+   "segment_id": "20261227T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That is the sting. Researchers estimate the early coins linked to Satoshi at around one million bitcoin, and those coins have never moved. Nobody has proven who Satoshi is.",
+   "source_ids": [
+    "producer:omarchy-1798370100-1798369696",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281599s"
+  },
+  {
+   "ts": "2026-12-27T11:16:29Z",
+   "segment_id": "20261227T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Untouched coins and no vanity, Nova. To me, that silence says plenty about Bitcoin now. In my opinion, a network without a living boss yelling from the stage is much harder for anyone to bully or steer.",
+   "source_ids": [
+    "producer:omarchy-1798370100-1798369696",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281615s"
+  },
+  {
+   "ts": "2026-12-27T11:16:41Z",
+   "segment_id": "20261227T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Harder to bully, sure, Rocky. Plus Satoshi gets the ultimate brag at dinner parties, except nobody knows which chair they are sitting in.",
+   "source_ids": [
+    "producer:omarchy-1798370100-1798369696",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281627s"
   }
  ]
 }
