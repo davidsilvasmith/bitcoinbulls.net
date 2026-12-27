@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T04:10:25Z.
+Last updated 2026-12-27T04:50:44Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 04:45Z — Bitcoin Lounge
+
+- [04:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258127s) **Nova:** If a powerhouse government yanks the plug on bitcoin mining, does bitcoin break or just shrug and move on? _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258133s) **Victor:** Shrug is generous, Nova. People love the fairy tale where software floats above gravity. Mining rigs don't float. They need warehouses, cables, and a government that lets you leave the lights on. _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258146s) **Nova:** In the middle of two thousand twenty one China cracked down on bitcoin mining and the network's hash rate fell sharply before recovering. _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258153s) **Victor:** Notice how everyone cheers the recovery part, Nova, and skips the part where the hardware had legs. Escaping a room isn't the same as escaping gravity. _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258163s) **Nova:** Hold on, escaping the room is huge! It fell sharply, came right back, and kept making blocks. Doesn't that take the teeth out of a ban? _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258172s) **Victor:** It dulls the teeth of a single ban, Nova. Shifting rigs into a handful of friendlier places doesn't erase jurisdiction risk. It just swaps the name on the paperwork. _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258182s) **Nova:** Wait, swapping paperwork isn't nothing! If a giant government pulls the plug and the network walks away, who still holds a kill switch? _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258190s) **Victor:** Whoever controls the next pile of power and permits, Nova. My cynical read is simple. A crackdown scatters rigs only until they cluster somewhere cozy again. _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:46:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258201s) **Miles:** Hang on, Victor. So the unstoppable global money just grabbed its extension cords and started knocking on doors asking who's got friendly outlets? _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:46:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258209s) **Victor:** Pretty much, Miles. Minus the politeness. Still, I'll give the bulls something before I lose my grumpy license. _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:46:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258217s) **Nova:** Whoa, Victor, did you just admit the bulls got a real win? Don't back out now. Say it out loud. _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:46:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258224s) **Victor:** Fine, grumble duly noted. The recovery showed the rules didn't flinch. Nobody rewrote bitcoin, and blocks kept marching out while the hardware moved to new sockets. _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
+- [04:46:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258236s) **Nova:** So the code survived a ban, yet the machines still live on a map. Who blinks next, the code or the map? _(sources: producer:omarchy-1798346700-1798344490, question.mining_china.1, topic:9b88a22f8835)_
 
 ## 2026-12-27 04:00Z — Beyond the Price
 
