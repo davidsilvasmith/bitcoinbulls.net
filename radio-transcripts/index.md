@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T04:00:34Z.
+Last updated 2026-12-27T04:10:25Z.
 
 ## Sources and Credits
 
@@ -22,6 +22,11 @@ Last updated 2026-12-27T04:00:34Z.
 - [04:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255432s) **Max:** Bitcoin's mining hash rate is about eight hundred seventy three exahashes per second, down ten percent over the past month. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
 - [04:00:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255439s) **Nova:** And right on cue comes the twist. The next difficulty adjustment is estimated at a decrease of about six percent, with ten blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
 - [04:00:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255450s) **Max:** Picture shifting gears on a bicycle, Nova. When your legs get tired and your pedaling slows down, you drop to an easier gear so your cadence stays steady. Difficulty does that automatically for the whole network, no referee blowing a whistle. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
+- [04:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255462s) **Nova:** And meanwhile the network looks pretty calm on the fee side. The fee for the next block is about two satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
+- [04:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255472s) **Miles:** Okay, hold the bicycle helmet, Max. Why should a normal holder who just checks their wallet and eats breakfast care about gears and difficulty estimates? _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
+- [04:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255481s) **Max:** Nobody has to babysit the machine, Miles. When total mining power shifts, the rules self adjust so blocks keep humming along on a steady beat, and moving coins stays smooth while traffic is quiet. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
+- [04:01:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255492s) **Nova:** So the network basically keeps itself upright without anyone grabbing the handlebars. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
+- [04:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255497s) **Miles:** I wish my own metabolism worked like Bitcoin difficulty, Max. Skip the gym for a stretch and watch the staircase gently flatten itself out for me. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
 
 ## 2026-12-27 03:45Z — Bull vs Bear
 

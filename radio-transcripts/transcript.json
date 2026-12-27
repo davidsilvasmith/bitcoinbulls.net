@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T04:00:34Z",
+ "generated": "2026-12-27T04:10:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -87620,6 +87620,81 @@
     "topic:cad5ab20c29d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255450s"
+  },
+  {
+   "ts": "2026-12-27T04:00:36Z",
+   "segment_id": "20261227T040000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "And meanwhile the network looks pretty calm on the fee side. The fee for the next block is about two satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798344000-1798340886",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:cad5ab20c29d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255462s"
+  },
+  {
+   "ts": "2026-12-27T04:00:46Z",
+   "segment_id": "20261227T040000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Okay, hold the bicycle helmet, Max. Why should a normal holder who just checks their wallet and eats breakfast care about gears and difficulty estimates?",
+   "source_ids": [
+    "producer:omarchy-1798344000-1798340886",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:cad5ab20c29d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255472s"
+  },
+  {
+   "ts": "2026-12-27T04:00:55Z",
+   "segment_id": "20261227T040000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Nobody has to babysit the machine, Miles. When total mining power shifts, the rules self adjust so blocks keep humming along on a steady beat, and moving coins stays smooth while traffic is quiet.",
+   "source_ids": [
+    "producer:omarchy-1798344000-1798340886",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:cad5ab20c29d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255481s"
+  },
+  {
+   "ts": "2026-12-27T04:01:06Z",
+   "segment_id": "20261227T040000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "So the network basically keeps itself upright without anyone grabbing the handlebars.",
+   "source_ids": [
+    "producer:omarchy-1798344000-1798340886",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:cad5ab20c29d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255492s"
+  },
+  {
+   "ts": "2026-12-27T04:01:11Z",
+   "segment_id": "20261227T040000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "I wish my own metabolism worked like Bitcoin difficulty, Max. Skip the gym for a stretch and watch the staircase gently flatten itself out for me.",
+   "source_ids": [
+    "producer:omarchy-1798344000-1798340886",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:cad5ab20c29d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255497s"
   }
  ]
 }
