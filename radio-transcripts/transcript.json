@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T23:30:54Z",
+ "generated": "2026-12-27T23:40:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -93618,6 +93618,126 @@
     "topic:e120356c2a63"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325665s"
+  },
+  {
+   "ts": "2026-12-27T23:31:02Z",
+   "segment_id": "20261227T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Obviously fancy imported sardine tins, Max. Folks will believe anything if you wave a shiny can and wear a crisp hat.",
+   "source_ids": [
+    "producer:omarchy-1798414200-1798412885",
+    "money.eiffel_tower.5",
+    "money.ponzi.2",
+    "story.blocksize_war.3",
+    "topic:e120356c2a63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325688s"
+  },
+  {
+   "ts": "2026-12-27T23:31:11Z",
+   "segment_id": "20261227T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "No fish, Victor! I am going with international postal reply coupons. Nothing screams wild profits like a stack of glorified postage slips.",
+   "source_ids": [
+    "producer:omarchy-1798414200-1798412885",
+    "money.eiffel_tower.5",
+    "money.ponzi.2",
+    "story.blocksize_war.3",
+    "topic:e120356c2a63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325697s"
+  },
+  {
+   "ts": "2026-12-27T23:31:19Z",
+   "segment_id": "20261227T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Point to Rocky, and we are tied! He said he was trading international postal reply coupons, buying them cheap overseas and cashing them in for more. Final round, tied up. After a group that wanted bigger blocks split off to create Bitcoin Cash, what upgrade did Bitcoin activate later that month?",
+   "source_ids": [
+    "producer:omarchy-1798414200-1798412885",
+    "money.eiffel_tower.5",
+    "money.ponzi.2",
+    "story.blocksize_war.3",
+    "topic:e120356c2a63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325705s"
+  },
+  {
+   "ts": "2026-12-27T23:31:41Z",
+   "segment_id": "20261227T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Oh, I know this, Max! It had to be Lightning Espresso, built for folks impatient enough to yell at their toaster.",
+   "source_ids": [
+    "producer:omarchy-1798414200-1798412885",
+    "money.eiffel_tower.5",
+    "money.ponzi.2",
+    "story.blocksize_war.3",
+    "topic:e120356c2a63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325727s"
+  },
+  {
+   "ts": "2026-12-27T23:31:46Z",
+   "segment_id": "20261227T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Put the coffee pot away, Rocky. It was Segregated Witness, or SegWit. Boring name, tidy math, my favorite combination.",
+   "source_ids": [
+    "producer:omarchy-1798414200-1798412885",
+    "money.eiffel_tower.5",
+    "money.ponzi.2",
+    "story.blocksize_war.3",
+    "topic:e120356c2a63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325732s"
+  },
+  {
+   "ts": "2026-12-27T23:31:55Z",
+   "segment_id": "20261227T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Later that month, Bitcoin activated an upgrade called Segregated Witness, or SegWit. Victor pulls ahead and wins the game!",
+   "source_ids": [
+    "producer:omarchy-1798414200-1798412885",
+    "money.eiffel_tower.5",
+    "money.ponzi.2",
+    "story.blocksize_war.3",
+    "topic:e120356c2a63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325741s"
+  },
+  {
+   "ts": "2026-12-27T23:32:03Z",
+   "segment_id": "20261227T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Rigged buzzers, Max! Everybody knows Lightning Espresso deserved partial credit. I am filing a formal protest alongside Victor's old dictionary complaint.",
+   "source_ids": [
+    "producer:omarchy-1798414200-1798412885",
+    "money.eiffel_tower.5",
+    "money.ponzi.2",
+    "story.blocksize_war.3",
+    "topic:e120356c2a63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325749s"
+  },
+  {
+   "ts": "2026-12-27T23:32:11Z",
+   "segment_id": "20261227T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "No refunds and no espresso recounts, Rocky. Victor takes the trophy tonight, and folks at home, drop your own score in the live chat!",
+   "source_ids": [
+    "producer:omarchy-1798414200-1798412885",
+    "money.eiffel_tower.5",
+    "money.ponzi.2",
+    "story.blocksize_war.3",
+    "topic:e120356c2a63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325757s"
   }
  ]
 }
