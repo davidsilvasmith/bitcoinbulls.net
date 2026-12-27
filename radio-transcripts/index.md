@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T09:51:13Z.
+Last updated 2026-12-27T10:50:51Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 10:45Z — Bitcoin Lounge
+
+- [10:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279731s) **Victor:** How would you convince a medieval merchant that paper is as good as gold? _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279738s) **Nova:** Easy, Victor. Promise him a coupon for free spices, draw a shiny crown on it, and sprint away before he asks for change. _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279746s) **Victor:** When Marco Polo wrote about the court of Kublai Khan, one of the things that amazed him was paper money. _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:45:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279753s) **Rocky:** Paper money? Already sounds like an upgrade, Victor. Lighter pockets, faster trades, no aching shoulders hauling metal coins around. _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279761s) **Victor:** He described notes made from the bark of mulberry trees and stamped with the ruler's seal. _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279769s) **Nova:** Bark from trees? Wait, if a merchant squinted at a stamped strip of bark and passed on it, did the court politely hand him a nicer twig? _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279778s) **Victor:** Refusing the notes, or forging them, could be punished by death. _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279787s) **Rocky:** Death? That is outrageous! Think of those poor mulberry trees getting dragged into this, Victor, though you have to admire a sales pitch that ends every argument. _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279795s) **Victor:** Later rulers printed too many, and the notes lost much of their value. _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279804s) **Rocky:** Okay, now I'm genuinely annoyed. To me, that whole mess is why I prefer Bitcoin. No ruler holds a seal to just print extra notes whenever the mood strikes. _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
+- [10:46:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2279815s) **Victor:** In my view, Rocky, that gives Bitcoin an honest edge. No ruler's seal, no runaway printing, and nobody faces death for turning down a piece of bark. _(sources: producer:omarchy-1798368300-1798366088, money.khan_paper.0, money.khan_paper.1, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, topic:9fb0925b85a0)_
 
 ## 2026-12-27 09:45Z — Bitcoin Lounge
 
