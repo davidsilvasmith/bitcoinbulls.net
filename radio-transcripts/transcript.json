@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T20:30:32Z",
+ "generated": "2026-12-27T20:40:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -92671,6 +92671,222 @@
     "topic:e3c1059e2944"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314852s"
+  },
+  {
+   "ts": "2026-12-27T20:30:33Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Put the quill away, Rocky. That was Isaac Newton, who also ran the Royal Mint and still tripped over wild crowd timing.",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314859s"
+  },
+  {
+   "ts": "2026-12-27T20:30:41Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In seventeen twenty, shares in Britain's South Sea Company soared and collapsed. Isaac Newton, who also ran the Royal Mint, owned shares, sold early for a handsome profit, bought back in near the top, and is widely reported to have lost around twenty thousand pounds, a fortune at the time. Victor takes the lead!",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314867s"
+  },
+  {
+   "ts": "2026-12-27T20:30:59Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Next up, the Dutch tulip craze. Those prized flame like streaks on the petals had folks bidding wildly. What was actually making those patterns?",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314885s"
+  },
+  {
+   "ts": "2026-12-27T20:31:14Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Obviously sneaky tavern painters, Max, creeping behind flower stalls after dark with tiny brushes and leftover dye.",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314900s"
+  },
+  {
+   "ts": "2026-12-27T20:31:23Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "No shot, Victor! That was a virus. Buyers threw house level money at petals with a cold and called it luxury!",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314909s"
+  },
+  {
+   "ts": "2026-12-27T20:31:29Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The most prized petals had flame like streaks, and we now know a virus was making those patterns. Rocky pulls even, and we are tied! Tiebreaker time! After the Bitfinex exchange theft, a New York couple was arrested. What was Heather Morgan's rapper stage name?",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314915s"
+  },
+  {
+   "ts": "2026-12-27T20:31:49Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Lock it in, Max! Her stage name was Razzlekhan. Pure fearless swagger behind a microphone.",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314935s"
+  },
+  {
+   "ts": "2026-12-27T20:31:54Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Impossible, Rocky. Nobody picks Razzlekhan. My guess is Countess Ledger, wearing velvet shades while dodging every audit.",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314940s"
+  },
+  {
+   "ts": "2026-12-27T20:32:03Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "A New York couple, Ilya Lichtenstein and Heather Morgan, were arrested, and Morgan had a side career as a rapper called Razzlekhan. Both later pleaded guilty. Rocky surges ahead and wins the match!",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314949s"
+  },
+  {
+   "ts": "2026-12-27T20:32:13Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Oh, the new podium lighting works wonders, Victor! Hand me the trophy, cue the spotlight, and try not to cry over the scoreboard.",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314959s"
+  },
+  {
+   "ts": "2026-12-27T20:32:20Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Enjoy that shiny trophy, Rocky. A rapper question in a tiebreaker is ambush trivia, and I am demanding a dictionary review.",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314966s"
+  },
+  {
+   "ts": "2026-12-27T20:32:28Z",
+   "segment_id": "20261227T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Sorry, Victor, the board stays final. Rocky takes the win, and folks at home, put your own score in the live chat!",
+   "source_ids": [
+    "producer:omarchy-1798403400-1798402097",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.tulips.4",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:e3c1059e2944"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314974s"
   }
  ]
 }
