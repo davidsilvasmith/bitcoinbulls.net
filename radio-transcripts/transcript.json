@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T12:50:37Z",
+ "generated": "2026-12-27T13:00:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -89863,6 +89863,76 @@
     "topic:f905f72e0bcd"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287002s"
+  },
+  {
+   "ts": "2026-12-27T13:00:06Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "If you write a new kind of money into law, does a whole nation actually start spending it at the corner shop?",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287832s"
+  },
+  {
+   "ts": "2026-12-27T13:00:13Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, legal tender status without everyday use is just a press release with a flag taped to it.",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287839s"
+  },
+  {
+   "ts": "2026-12-27T13:00:22Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Well, look at the experiment we already got, Victor. El Salvador made bitcoin legal tender in September of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287848s"
+  },
+  {
+   "ts": "2026-12-27T13:00:31Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "And then look at the sequel, Nova. In January of two thousand twenty five El Salvador amended its law so that accepting bitcoin became voluntary.",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287857s"
+  },
+  {
+   "ts": "2026-12-27T13:00:41Z",
+   "segment_id": "20261227T130000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Voluntary does not mean gone, though. What about the bull argument that a small country can use neutral money to skip the banks?",
+   "source_ids": [
+    "producer:omarchy-1798376400-1798373287",
+    "question.el_salvador.1",
+    "question.el_salvador.2",
+    "topic:7a1b177d7038"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287867s"
   }
  ]
 }
