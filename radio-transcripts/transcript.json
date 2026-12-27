@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-26T22:10:27Z",
+ "generated": "2026-12-27T02:41:11Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -86962,6 +86962,198 @@
     "topic:113d2eaf3926"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2233929s"
+  },
+  {
+   "ts": "2026-12-26T22:45:00Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Can you pass a payment around the world hand to hand?",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236526s"
+  },
+  {
+   "ts": "2026-12-26T22:45:03Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, pass a payment? Miles, my wallet gets nervous if someone just borrows my pen.",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236529s"
+  },
+  {
+   "ts": "2026-12-26T22:45:09Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Hold on to your pen, Nova. Before anyone passed anything, somebody had to build the lane. Picture a quiet stretch of paperwork years before the fun started. The Lightning Network white paper was written by Joseph Poon and Thaddeus Dryja in two thousand fifteen.",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236535s"
+  },
+  {
+   "ts": "2026-12-26T22:45:25Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Okay, Joseph Poon and Thaddeus Dryja. Sounds sharp, Miles, except what problem were those guys actually fixing?",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236551s"
+  },
+  {
+   "ts": "2026-12-26T22:45:32Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It proposed payment channels that settle many small payments away from the main chain. Think of a running tab at a corner diner. You don't settle up at the register for every refill of coffee or side of toast. You keep a tally and pay the whole tab at once.",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236558s"
+  },
+  {
+   "ts": "2026-12-26T22:45:47Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh, I get that! Wait, then how did a nerdy white paper about diner tabs turn into people throwing money around the globe?",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236573s"
+  },
+  {
+   "ts": "2026-12-26T22:45:55Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In early two thousand nineteen, users passed a growing Lightning payment from person to person around the world in a relay called the Lightning torch.",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236581s"
+  },
+  {
+   "ts": "2026-12-26T22:46:04Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A growing payment? Passed from person to person? Miles, why wouldn't someone just pocket the torch and buy lunch?",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236590s"
+  },
+  {
+   "ts": "2026-12-26T22:46:11Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That's the whole suspense, Nova! Every handoff puts that lunch money in a stranger's hands and hopes they pass the torch instead of disappearing.",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236597s"
+  },
+  {
+   "ts": "2026-12-26T22:46:20Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Here's my take, Nova. That relay says Bitcoin isn't just something you stash away and stare at. In my view, people want money they can actually move and put to work.",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236606s"
+  },
+  {
+   "ts": "2026-12-26T22:46:29Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Rocky, you've got guts. Still takes nerve to pass a growing payment to a total stranger.",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236615s"
+  },
+  {
+   "ts": "2026-12-26T22:46:35Z",
+   "segment_id": "20261226T224500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Rocky wants to pass the torch around the planet. Me, Nova? I'm still keeping a tight grip on that pen.",
+   "source_ids": [
+    "producer:omarchy-1798325100-1798322899",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:49d0771a9349"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236621s"
   }
  ]
 }
