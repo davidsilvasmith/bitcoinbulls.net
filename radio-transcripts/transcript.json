@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T03:00:51Z",
+ "generated": "2026-12-27T03:21:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -87205,6 +87205,193 @@
     "topic:177b861dd66b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2251846s"
+  },
+  {
+   "ts": "2026-12-27T03:15:01Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why would a business software company put its cash into bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252727s"
+  },
+  {
+   "ts": "2026-12-27T03:15:04Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, software folks? Miles, I thought corporate cash was supposed to sit quietly in a vault and buy nicer swivel chairs.",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252730s"
+  },
+  {
+   "ts": "2026-12-27T03:15:12Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not this crew, Nova. In August two thousand twenty, the software company MicroStrategy announced it had bought twenty one thousand four hundred fifty four bitcoin for two hundred fifty million dollars.",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252738s"
+  },
+  {
+   "ts": "2026-12-27T03:15:24Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A minute, that's a massive leap from spreadsheets! Surely the board patted themselves on the back and went back to writing software?",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252750s"
+  },
+  {
+   "ts": "2026-12-27T03:15:32Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not even close. Co founder Michael Saylor kept buying and turned the company into the largest corporate holder of bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252758s"
+  },
+  {
+   "ts": "2026-12-27T03:15:39Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Okay, Michael Saylor really meant it. Nobody hid the company checkbook from him, and I kinda respect the nerve.",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252765s"
+  },
+  {
+   "ts": "2026-12-27T03:15:47Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Then came the name change. In February two thousand twenty five, the company renamed itself Strategy.",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252773s"
+  },
+  {
+   "ts": "2026-12-27T03:15:53Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Just Strategy? They tossed the micro right out the window! Honestly, it fits when your cash pile gets louder than your software.",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252779s"
+  },
+  {
+   "ts": "2026-12-27T03:16:01Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And the ripple kept going. Other public companies have since copied the idea of holding bitcoin as a treasury asset.",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252787s"
+  },
+  {
+   "ts": "2026-12-27T03:16:08Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Here's my opinion, Nova. I love a bold comeback story, and this feels like the moment bitcoin stopped hiding in the tech basement and walked straight into the corporate boardroom.",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252794s"
+  },
+  {
+   "ts": "2026-12-27T03:16:18Z",
+   "segment_id": "20261227T031500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "They started out selling charts and ended up being the chart, Nova. Somewhere a swivel chair salesman is still waiting on that purchase order.",
+   "source_ids": [
+    "producer:omarchy-1798341300-1798340886",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252804s"
   }
  ]
 }
