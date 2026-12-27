@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T15:11:16Z",
+ "generated": "2026-12-27T15:30:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -90838,6 +90838,42 @@
     "topic:6a08e2e14f6d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2295234s"
+  },
+  {
+   "ts": "2026-12-27T15:30:06Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Aliens park a saucer on the lawn and want to trade. What do we slide across the ramp, counselors?",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296832s"
+  },
+  {
+   "ts": "2026-12-27T15:30:15Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Easy, Miles. Hand them bitcoin. Rockets break, flags fade, and slang changes every summer, yet pure math works on every rock in the sky. No translation manual required.",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296841s"
+  },
+  {
+   "ts": "2026-12-27T15:30:29Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Pure math, Rocky? Nobody burns through a galaxy just to admire a tidy ledger. They arrive tired, cranky, and staring at the dashboard. Slide them hot coffee before anybody starts a speech.",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296855s"
   }
  ]
 }
