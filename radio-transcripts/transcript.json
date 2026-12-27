@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T17:10:49Z",
+ "generated": "2026-12-27T17:31:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -91265,6 +91265,111 @@
     "topic:7738bf6a1f5b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302310s"
+  },
+  {
+   "ts": "2026-12-27T17:30:02Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Still demanding that buzzer audit, Victor? Here is your shot at Rocky. Which country printed a banknote so giant that collectors pay far more for it than it could buy in a shop?",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304028s"
+  },
+  {
+   "ts": "2026-12-27T17:30:19Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! That screams Switzerland. Picture a velvet receipt the size of a beach towel folded neatly inside a ski lodge.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304045s"
+  },
+  {
+   "ts": "2026-12-27T17:30:26Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Enjoy your beach towel, Rocky. My guess is Zimbabwe, where shoppers needed spare luggage just to pay for a snack.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304052s"
+  },
+  {
+   "ts": "2026-12-27T17:30:34Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In early two thousand nine, Zimbabwe issued a banknote for one hundred trillion dollars. The notes became souvenirs, and collectors have paid far more for them than they could ever buy in a shop. Victor pulls ahead right out of the gate! That buzzer sounds crisp to me, Rocky, so wipe the sweat off your palms and get ready.",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304060s"
+  },
+  {
+   "ts": "2026-12-27T17:30:51Z",
+   "segment_id": "20261227T173000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "What do you do with money that loses value before lunch? In Germany back then, what new currency arrived and finally stopped the runaway prices?",
+   "source_ids": [
+    "producer:omarchy-1798392600-1798391281",
+    "money.trillion_note.1",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.3",
+    "money.weimar.5",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:c014cdb9e08f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304077s"
   }
  ]
 }

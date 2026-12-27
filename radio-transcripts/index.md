@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T17:10:49Z.
+Last updated 2026-12-27T17:31:07Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 17:30Z — Bitcoin Lounge
+
+- [17:30:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304028s) **Max:** Still demanding that buzzer audit, Victor? Here is your shot at Rocky. Which country printed a banknote so giant that collectors pay far more for it than it could buy in a shop? _(sources: producer:omarchy-1798392600-1798391281, money.trillion_note.1, money.trillion_note.4, money.weimar.1, money.weimar.3, money.weimar.5, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:c014cdb9e08f)_
+- [17:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304045s) **Rocky:** Easy, Max! That screams Switzerland. Picture a velvet receipt the size of a beach towel folded neatly inside a ski lodge. _(sources: producer:omarchy-1798392600-1798391281, money.trillion_note.1, money.trillion_note.4, money.weimar.1, money.weimar.3, money.weimar.5, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:c014cdb9e08f)_
+- [17:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304052s) **Victor:** Enjoy your beach towel, Rocky. My guess is Zimbabwe, where shoppers needed spare luggage just to pay for a snack. _(sources: producer:omarchy-1798392600-1798391281, money.trillion_note.1, money.trillion_note.4, money.weimar.1, money.weimar.3, money.weimar.5, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:c014cdb9e08f)_
+- [17:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304060s) **Max:** In early two thousand nine, Zimbabwe issued a banknote for one hundred trillion dollars. The notes became souvenirs, and collectors have paid far more for them than they could ever buy in a shop. Victor pulls ahead right out of the gate! That buzzer sounds crisp to me, Rocky, so wipe the sweat off your palms and get ready. _(sources: producer:omarchy-1798392600-1798391281, money.trillion_note.1, money.trillion_note.4, money.weimar.1, money.weimar.3, money.weimar.5, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:c014cdb9e08f)_
+- [17:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304077s) **Max:** What do you do with money that loses value before lunch? In Germany back then, what new currency arrived and finally stopped the runaway prices? _(sources: producer:omarchy-1798392600-1798391281, money.trillion_note.1, money.trillion_note.4, money.weimar.1, money.weimar.3, money.weimar.5, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:c014cdb9e08f)_
 
 ## 2026-12-27 17:00Z — Bitcoin Lounge
 
