@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T17:40:38Z",
+ "generated": "2026-12-27T18:00:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -91580,6 +91580,66 @@
     "topic:c014cdb9e08f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2304185s"
+  },
+  {
+   "ts": "2026-12-27T18:00:00Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court is in session. Is a ceramic piggy bank better than a real bank?",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305826s"
+  },
+  {
+   "ts": "2026-12-27T18:00:05Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Yes, Your Honor. A piggy bank charges no fees, remembers no passwords, and greets you with a friendly ceramic smile every morning. Try walking into a downtown lobby and finding a teller with floppy ears and pure optimism.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305831s"
+  },
+  {
+   "ts": "2026-12-27T18:00:17Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Floppy ears are adorable until you need groceries, Rocky. Any bank you have to smash with a hammer has a serious design problem. Call me picky, yet I prefer savings accounts that survive an emergency without flying across the kitchen wall.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305843s"
+  },
+  {
+   "ts": "2026-12-27T18:00:32Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "You call a hammer a design problem, Victor? I call it enthusiastic security! No hacker can slip through a firewall made of baked clay and sheer commitment, and my branch never closes early on a sunny afternoon.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305858s"
+  },
+  {
+   "ts": "2026-12-27T18:00:44Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sheer commitment, Rocky? That is just pottery with anxiety. And good luck depositing a paycheck through a tiny snout slot while the ceramic pig stares back at you in silent judgment.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305870s"
   }
  ]
 }
