@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T19:40:52Z.
+Last updated 2026-12-27T19:50:34Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 19:45Z — Beyond the Price
+
+- [19:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312127s) **Nova:** How does a global network keep its steady rhythm when a hefty slice of its computing muscle pulls back? _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312133s) **Max:** Now that is a sharp puzzle, Nova. Let's lay the readings out on the board. _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312137s) **Nova:** Bitcoin's mining hash rate is about eight hundred seventy seven exahashes per second, down nine point seven percent over the past month. _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312146s) **Miles:** Hold on, Max. That sounds like a chunk of the engine room stepped outside. Does the whole network start sputtering? _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312152s) **Max:** Not a chance, Miles. Hash rate measures how much raw guessing power miners throw at sealing new blocks. When that crowd gets smaller, the rulebook adjusts itself instead of panicking. _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312162s) **Nova:** The next difficulty adjustment is estimated at a decrease of about one point one percent, with one thousand nine hundred thirty one blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312173s) **Max:** Think of it like an arcade game watching how fast players clear levels. When less computing muscle shows up, the game dials the challenge slightly easier so blocks keep landing evenly, with no referee reaching for a wrench. That countdown is still a moving estimate, so it can shift. _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312188s) **Nova:** The fee for the next block is about three satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312195s) **Miles:** Wait up, Max. Translator hat on. Why should a normal holder with no whirring machines care about softer muscle, a shifting estimate, and tiny bids for a spot in line? _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:46:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312206s) **Max:** It shows the network keeps itself balanced in the open, Miles, with no boardroom panic switch. And those fee bids simply let you pick a quicker spot or a patient wait whenever you send coins. _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
+- [19:46:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312216s) **Miles:** So the arcade game stays fair and the checkout line tells the truth. If only my coffee shop dropped the difficulty whenever I mumble before noon. _(sources: producer:omarchy-1798400700-1798398499, network.difficulty, network.fees, network.hashrate, topic:f19c3dacca62)_
 
 ## 2026-12-27 19:30Z — Bull vs Bear
 

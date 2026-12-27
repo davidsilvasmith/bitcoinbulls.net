@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T19:40:52Z",
+ "generated": "2026-12-27T19:50:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -92249,6 +92249,171 @@
     "topic:c840cfa65d03"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311365s"
+  },
+  {
+   "ts": "2026-12-27T19:45:01Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "How does a global network keep its steady rhythm when a hefty slice of its computing muscle pulls back?",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312127s"
+  },
+  {
+   "ts": "2026-12-27T19:45:07Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Now that is a sharp puzzle, Nova. Let's lay the readings out on the board.",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312133s"
+  },
+  {
+   "ts": "2026-12-27T19:45:11Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin's mining hash rate is about eight hundred seventy seven exahashes per second, down nine point seven percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312137s"
+  },
+  {
+   "ts": "2026-12-27T19:45:20Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Hold on, Max. That sounds like a chunk of the engine room stepped outside. Does the whole network start sputtering?",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312146s"
+  },
+  {
+   "ts": "2026-12-27T19:45:26Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Not a chance, Miles. Hash rate measures how much raw guessing power miners throw at sealing new blocks. When that crowd gets smaller, the rulebook adjusts itself instead of panicking.",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312152s"
+  },
+  {
+   "ts": "2026-12-27T19:45:36Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The next difficulty adjustment is estimated at a decrease of about one point one percent, with one thousand nine hundred thirty one blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312162s"
+  },
+  {
+   "ts": "2026-12-27T19:45:47Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Think of it like an arcade game watching how fast players clear levels. When less computing muscle shows up, the game dials the challenge slightly easier so blocks keep landing evenly, with no referee reaching for a wrench. That countdown is still a moving estimate, so it can shift.",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312173s"
+  },
+  {
+   "ts": "2026-12-27T19:46:02Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The fee for the next block is about three satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312188s"
+  },
+  {
+   "ts": "2026-12-27T19:46:09Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Wait up, Max. Translator hat on. Why should a normal holder with no whirring machines care about softer muscle, a shifting estimate, and tiny bids for a spot in line?",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312195s"
+  },
+  {
+   "ts": "2026-12-27T19:46:20Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "It shows the network keeps itself balanced in the open, Miles, with no boardroom panic switch. And those fee bids simply let you pick a quicker spot or a patient wait whenever you send coins.",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312206s"
+  },
+  {
+   "ts": "2026-12-27T19:46:30Z",
+   "segment_id": "20261227T194500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So the arcade game stays fair and the checkout line tells the truth. If only my coffee shop dropped the difficulty whenever I mumble before noon.",
+   "source_ids": [
+    "producer:omarchy-1798400700-1798398499",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f19c3dacca62"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2312216s"
   }
  ]
 }
