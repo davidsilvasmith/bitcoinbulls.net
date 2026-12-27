@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T19:21:07Z.
+Last updated 2026-12-27T19:30:50Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 19:30Z — Bull vs Bear
+
+- [19:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311227s) **Miles:** Aprons on, counselors. Who wins a cooking show, a bull or a bear? _(sources: producer:omarchy-1798399800-1798398499, topic:c840cfa65d03)_
+- [19:30:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311231s) **Rocky:** The bull runs away with that trophy, Miles. Cooking needs big flavors, bold seasoning, and no fear of the splatter. You toss garlic, chili flakes, and a splash of hot sauce in the skillet, crank the burner, and let the whole kitchen wake up grinning. _(sources: producer:omarchy-1798399800-1798398499, topic:c840cfa65d03)_
+- [19:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311244s) **Victor:** Wake up grinning, Rocky? They are waking up coughing while you wave a charred spatula like a pennant. A bear actually reads the recipe. While you improvise a bonfire, I measure the salt, check the oven dial, and serve dinner that doesn't require goggles. _(sources: producer:omarchy-1798399800-1798398499, topic:c840cfa65d03)_
+- [19:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311260s) **Rocky:** Goggles, Victor? That's just eyewear for ambition. A bear follows tiny printed lines like an accountant reading tax mail, terrified of an extra pinch of pepper. Nobody remembers a timid casserole that politely asks permission before tasting like lunch. _(sources: producer:omarchy-1798399800-1798398499, topic:c840cfa65d03)_
+- [19:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311274s) **Miles:** Hold on, new rule from the judge's booth. Any chef who insults a casserole has to flip a damp pancake using only a stubborn wooden spoon while humming politely. _(sources: producer:omarchy-1798399800-1798398499, topic:c840cfa65d03)_
 
 ## 2026-12-27 19:15Z — Bitcoin Lounge
 

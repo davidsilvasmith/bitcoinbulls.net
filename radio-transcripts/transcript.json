@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T19:21:07Z",
+ "generated": "2026-12-27T19:30:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -92105,6 +92105,66 @@
     "topic:fe46262ca9f8"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2310385s"
+  },
+  {
+   "ts": "2026-12-27T19:30:01Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Aprons on, counselors. Who wins a cooking show, a bull or a bear?",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311227s"
+  },
+  {
+   "ts": "2026-12-27T19:30:05Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "The bull runs away with that trophy, Miles. Cooking needs big flavors, bold seasoning, and no fear of the splatter. You toss garlic, chili flakes, and a splash of hot sauce in the skillet, crank the burner, and let the whole kitchen wake up grinning.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311231s"
+  },
+  {
+   "ts": "2026-12-27T19:30:18Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Wake up grinning, Rocky? They are waking up coughing while you wave a charred spatula like a pennant. A bear actually reads the recipe. While you improvise a bonfire, I measure the salt, check the oven dial, and serve dinner that doesn't require goggles.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311244s"
+  },
+  {
+   "ts": "2026-12-27T19:30:34Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Goggles, Victor? That's just eyewear for ambition. A bear follows tiny printed lines like an accountant reading tax mail, terrified of an extra pinch of pepper. Nobody remembers a timid casserole that politely asks permission before tasting like lunch.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311260s"
+  },
+  {
+   "ts": "2026-12-27T19:30:48Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold on, new rule from the judge's booth. Any chef who insults a casserole has to flip a damp pancake using only a stubborn wooden spoon while humming politely.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311274s"
   }
  ]
 }
