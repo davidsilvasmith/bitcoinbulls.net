@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T03:50:33Z.
+Last updated 2026-12-27T04:00:34Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 04:00Z — Beyond the Price
+
+- [04:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255427s) **Nova:** Why does Bitcoin loosen its mining puzzle whenever total computing power slips lower? _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
+- [04:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255432s) **Max:** Bitcoin's mining hash rate is about eight hundred seventy three exahashes per second, down ten percent over the past month. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
+- [04:00:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255439s) **Nova:** And right on cue comes the twist. The next difficulty adjustment is estimated at a decrease of about six percent, with ten blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
+- [04:00:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255450s) **Max:** Picture shifting gears on a bicycle, Nova. When your legs get tired and your pedaling slows down, you drop to an easier gear so your cadence stays steady. Difficulty does that automatically for the whole network, no referee blowing a whistle. _(sources: producer:omarchy-1798344000-1798340886, network.difficulty, network.fees, network.hashrate, topic:cad5ab20c29d)_
 
 ## 2026-12-27 03:45Z — Bull vs Bear
 

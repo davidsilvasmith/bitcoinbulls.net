@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T03:50:33Z",
+ "generated": "2026-12-27T04:00:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -87560,6 +87560,66 @@
     "topic:009daead068c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254619s"
+  },
+  {
+   "ts": "2026-12-27T04:00:01Z",
+   "segment_id": "20261227T040000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Why does Bitcoin loosen its mining puzzle whenever total computing power slips lower?",
+   "source_ids": [
+    "producer:omarchy-1798344000-1798340886",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:cad5ab20c29d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255427s"
+  },
+  {
+   "ts": "2026-12-27T04:00:06Z",
+   "segment_id": "20261227T040000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about eight hundred seventy three exahashes per second, down ten percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798344000-1798340886",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:cad5ab20c29d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255432s"
+  },
+  {
+   "ts": "2026-12-27T04:00:13Z",
+   "segment_id": "20261227T040000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "And right on cue comes the twist. The next difficulty adjustment is estimated at a decrease of about six percent, with ten blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798344000-1798340886",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:cad5ab20c29d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255439s"
+  },
+  {
+   "ts": "2026-12-27T04:00:24Z",
+   "segment_id": "20261227T040000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Picture shifting gears on a bicycle, Nova. When your legs get tired and your pedaling slows down, you drop to an easier gear so your cadence stays steady. Difficulty does that automatically for the whole network, no referee blowing a whistle.",
+   "source_ids": [
+    "producer:omarchy-1798344000-1798340886",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:cad5ab20c29d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2255450s"
   }
  ]
 }
