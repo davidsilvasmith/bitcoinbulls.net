@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T16:11:22Z",
+ "generated": "2026-12-27T17:01:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -91112,6 +91112,125 @@
     "topic:4113910a99e2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298750s"
+  },
+  {
+   "ts": "2026-12-27T17:00:04Z",
+   "segment_id": "20261227T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Is it counterfeit if the real printer made it?",
+   "source_ids": [
+    "producer:omarchy-1798390800-1798387689",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "topic:7738bf6a1f5b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302230s"
+  },
+  {
+   "ts": "2026-12-27T17:00:10Z",
+   "segment_id": "20261227T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Let me guess, Victor. Somebody snuck into a mint at midnight wearing dark gloves and leaned on the print button?",
+   "source_ids": [
+    "producer:omarchy-1798390800-1798387689",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "topic:7738bf6a1f5b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302236s"
+  },
+  {
+   "ts": "2026-12-27T17:00:18Z",
+   "segment_id": "20261227T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the nineteen twenties, a Portuguese man named Artur Alves dos Reis forged papers saying he acted for the Bank of Portugal.",
+   "source_ids": [
+    "producer:omarchy-1798390800-1798387689",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "topic:7738bf6a1f5b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302244s"
+  },
+  {
+   "ts": "2026-12-27T17:00:26Z",
+   "segment_id": "20261227T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Forget dark gloves, Victor! I have to respect a guy who skips the crowbar and brings nice stationery instead.",
+   "source_ids": [
+    "producer:omarchy-1798390800-1798387689",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "topic:7738bf6a1f5b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302252s"
+  },
+  {
+   "ts": "2026-12-27T17:00:33Z",
+   "segment_id": "20261227T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "He convinced the respected London printer Waterlow and Sons to print genuine Portuguese banknotes for him.",
+   "source_ids": [
+    "producer:omarchy-1798390800-1798387689",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "topic:7738bf6a1f5b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302259s"
+  },
+  {
+   "ts": "2026-12-27T17:00:42Z",
+   "segment_id": "20261227T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Waterlow and Sons printed real notes for him? Oh, I know this ending. He disappears to a sunny island before breakfast and lives quiet forever.",
+   "source_ids": [
+    "producer:omarchy-1798390800-1798387689",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "topic:7738bf6a1f5b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302268s"
+  },
+  {
+   "ts": "2026-12-27T17:00:55Z",
+   "segment_id": "20261227T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "He used the money to open his own bank and began buying shares in the Bank of Portugal itself. In December nineteen twenty five, investigators noticed notes with duplicate serial numbers, and he was arrested.",
+   "source_ids": [
+    "producer:omarchy-1798390800-1798387689",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "topic:7738bf6a1f5b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302281s"
   }
  ]
 }

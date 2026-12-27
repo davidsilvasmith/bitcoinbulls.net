@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T16:11:22Z.
+Last updated 2026-12-27T17:01:00Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 17:00Z — Bitcoin Lounge
+
+- [17:00:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302230s) **Victor:** Is it counterfeit if the real printer made it? _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
+- [17:00:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302236s) **Nova:** Let me guess, Victor. Somebody snuck into a mint at midnight wearing dark gloves and leaned on the print button? _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
+- [17:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302244s) **Victor:** In the nineteen twenties, a Portuguese man named Artur Alves dos Reis forged papers saying he acted for the Bank of Portugal. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
+- [17:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302252s) **Rocky:** Forget dark gloves, Victor! I have to respect a guy who skips the crowbar and brings nice stationery instead. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
+- [17:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302259s) **Victor:** He convinced the respected London printer Waterlow and Sons to print genuine Portuguese banknotes for him. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
+- [17:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302268s) **Nova:** Waterlow and Sons printed real notes for him? Oh, I know this ending. He disappears to a sunny island before breakfast and lives quiet forever. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
+- [17:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302281s) **Victor:** He used the money to open his own bank and began buying shares in the Bank of Portugal itself. In December nineteen twenty five, investigators noticed notes with duplicate serial numbers, and he was arrested. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
 
 ## 2026-12-27 16:00Z — Bull vs Bear
 
