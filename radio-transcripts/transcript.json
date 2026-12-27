@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T19:30:50Z",
+ "generated": "2026-12-27T19:40:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -92165,6 +92165,90 @@
     "topic:c840cfa65d03"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311274s"
+  },
+  {
+   "ts": "2026-12-27T19:30:59Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Delighted to hum politely, Your Honor. Meanwhile, Rocky's brave pancake just stuck itself to the ceiling fan like wallpaper. A recipe isn't cowardice, Rocky, it's why soup tastes like soup instead of warm lawn clippings with aggressive paprika.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311285s"
+  },
+  {
+   "ts": "2026-12-27T19:31:14Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Warm lawn clippings? Listen to this grumpy librarian of the spice rack. Bold heat builds memories, Victor. Your careful bear serves lukewarm beige gravy in silence and calls it victory while the judges quietly slide mints across the table.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311300s"
+  },
+  {
+   "ts": "2026-12-27T19:31:27Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order near the toaster. New rule. Extra points go only to whichever contestant explains the dish to an unimpressed onion without losing eye contact.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311313s"
+  },
+  {
+   "ts": "2026-12-27T19:31:36Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Easy, Miles. I tell the onion gently that its layers earn respect when sliced evenly, diced cleanly, and simmered slowly. Rocky just yells at the produce until it starts weeping, then calls the puddle on the cutting board a bold reduction.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311322s"
+  },
+  {
+   "ts": "2026-12-27T19:31:52Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A bold reduction with soul, Victor! And speaking of weeping, your soggy beige soup still needs a rescue mission and a ladle of courage. By the time your bear finishes checking the index card, the studio lights cool off and the judges leave for pizza.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311338s"
+  },
+  {
+   "ts": "2026-12-27T19:32:06Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Leaving for pizza sounds heavenly next to Rocky's smoky skillet rodeo. At least the pizza shop actually reads the dough instructions instead of flinging oregano at the wall and hoping applause fixes raw garlic.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311352s"
+  },
+  {
+   "ts": "2026-12-27T19:32:19Z",
+   "segment_id": "20261227T193000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict. I am awarding the cooking crown to the crumpled takeout menu stuck under a plastic banana magnet on the fridge. Neither of you survived the onion stare down, and that paper legend feeds the whole table without lighting a pan on fire.",
+   "source_ids": [
+    "producer:omarchy-1798399800-1798398499",
+    "topic:c840cfa65d03"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2311365s"
   }
  ]
 }
