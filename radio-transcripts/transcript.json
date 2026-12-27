@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T11:40:55Z",
+ "generated": "2026-12-27T12:00:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -89368,6 +89368,42 @@
     "topic:d438c79bc64e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2282570s"
+  },
+  {
+   "ts": "2026-12-27T12:00:04Z",
+   "segment_id": "20261227T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Motion before the court: should your neighbors know you own bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798372800-1798369696",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2284230s"
+  },
+  {
+   "ts": "2026-12-27T12:00:14Z",
+   "segment_id": "20261227T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Absolutely, Your Honor. Put up a banner, rent a bounce house, and fire up the grill. If you are excited about something, you invite the whole block over for ribs and bragging rights.",
+   "source_ids": [
+    "producer:omarchy-1798372800-1798369696",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2284240s"
+  },
+  {
+   "ts": "2026-12-27T12:00:27Z",
+   "segment_id": "20261227T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Spoken like a man who wants guests borrowing his lawnmower forever. The only safe cover story is stamp collecting. Nobody kicks down a front door demanding access to a dusty binder of commemorative ferns.",
+   "source_ids": [
+    "producer:omarchy-1798372800-1798369696",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2284253s"
   }
  ]
 }
