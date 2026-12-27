@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T18:00:50Z.
+Last updated 2026-12-27T18:10:54Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,15 @@ Last updated 2026-12-27T18:00:50Z.
 - [18:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305843s) **Victor:** Floppy ears are adorable until you need groceries, Rocky. Any bank you have to smash with a hammer has a serious design problem. Call me picky, yet I prefer savings accounts that survive an emergency without flying across the kitchen wall. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
 - [18:00:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305858s) **Rocky:** You call a hammer a design problem, Victor? I call it enthusiastic security! No hacker can slip through a firewall made of baked clay and sheer commitment, and my branch never closes early on a sunny afternoon. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
 - [18:00:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305870s) **Victor:** Sheer commitment, Rocky? That is just pottery with anxiety. And good luck depositing a paycheck through a tiny snout slot while the ceramic pig stares back at you in silent judgment. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
+- [18:00:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305882s) **Miles:** Order in the barn! New courtroom rule effective immediately: any counselor who mentions a hammer must also state what slippers they wear while sweeping up ceramic dust. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
+- [18:01:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305892s) **Victor:** Leather house shoes with decent arch support, Your Honor. Unlike Rocky's vault, my footwear protects my toes from his banking strategy. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
+- [18:01:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305901s) **Rocky:** Arch support will not save you from fluorescent lobby music, Victor! At least my pig never hands me a tiny pen chained to a desk like I am about to steal office stationery. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
+- [18:01:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305910s) **Victor:** The chained pen is there to stop people like you from walking off with the furniture, Rocky! My real bank keeps a neat ledger and a roof intact, while your friendly face drops loose change into the sofa whenever a dog barks. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
+- [18:01:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305925s) **Miles:** Hold it! Additional rule from the bench: both sides must now explain where they store a damp receipt after buying a sandwich in the rain. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
+- [18:01:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305933s) **Rocky:** Taped politely to the pig's forehead, Miles. That shows trust, transparency, and a snout that keeps secrets without charging a maintenance fee. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
+- [18:01:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305940s) **Victor:** Folded neatly in my coat pocket, Your Honor, dry and boring, right beside my debit card and the dignity of not chasing loose coins under the fridge with a broom. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
+- [18:02:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305951s) **Rocky:** Dignity is overrated when the lobby clerk never sits quietly on your bookshelf, Victor! My pig matches the teapot and never calls me at dinner. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
+- [18:02:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305960s) **Miles:** Silence! Both ceramic hogs and marble lobbies lose on technicalities. This court awards the entire debate to the battered cookie tin packed with sewing needles. Nobody dares open it, and the biscuit promise builds character. _(sources: producer:omarchy-1798394400-1798391281, topic:75ef0f8b3683)_
 
 ## 2026-12-27 17:30Z — Bitcoin Lounge
 

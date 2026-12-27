@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T18:00:50Z",
+ "generated": "2026-12-27T18:10:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -91640,6 +91640,114 @@
     "topic:75ef0f8b3683"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305870s"
+  },
+  {
+   "ts": "2026-12-27T18:00:56Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the barn! New courtroom rule effective immediately: any counselor who mentions a hammer must also state what slippers they wear while sweeping up ceramic dust.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305882s"
+  },
+  {
+   "ts": "2026-12-27T18:01:06Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Leather house shoes with decent arch support, Your Honor. Unlike Rocky's vault, my footwear protects my toes from his banking strategy.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305892s"
+  },
+  {
+   "ts": "2026-12-27T18:01:15Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Arch support will not save you from fluorescent lobby music, Victor! At least my pig never hands me a tiny pen chained to a desk like I am about to steal office stationery.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305901s"
+  },
+  {
+   "ts": "2026-12-27T18:01:24Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "The chained pen is there to stop people like you from walking off with the furniture, Rocky! My real bank keeps a neat ledger and a roof intact, while your friendly face drops loose change into the sofa whenever a dog barks.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305910s"
+  },
+  {
+   "ts": "2026-12-27T18:01:39Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it! Additional rule from the bench: both sides must now explain where they store a damp receipt after buying a sandwich in the rain.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305925s"
+  },
+  {
+   "ts": "2026-12-27T18:01:47Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Taped politely to the pig's forehead, Miles. That shows trust, transparency, and a snout that keeps secrets without charging a maintenance fee.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305933s"
+  },
+  {
+   "ts": "2026-12-27T18:01:54Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Folded neatly in my coat pocket, Your Honor, dry and boring, right beside my debit card and the dignity of not chasing loose coins under the fridge with a broom.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305940s"
+  },
+  {
+   "ts": "2026-12-27T18:02:05Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Dignity is overrated when the lobby clerk never sits quietly on your bookshelf, Victor! My pig matches the teapot and never calls me at dinner.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305951s"
+  },
+  {
+   "ts": "2026-12-27T18:02:14Z",
+   "segment_id": "20261227T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Silence! Both ceramic hogs and marble lobbies lose on technicalities. This court awards the entire debate to the battered cookie tin packed with sewing needles. Nobody dares open it, and the biscuit promise builds character.",
+   "source_ids": [
+    "producer:omarchy-1798394400-1798391281",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2305960s"
   }
  ]
 }
