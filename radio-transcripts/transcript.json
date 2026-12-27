@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T06:50:47Z",
+ "generated": "2026-12-27T07:51:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -88283,6 +88283,150 @@
     "topic:eb16b2d4cd36"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265404s"
+  },
+  {
+   "ts": "2026-12-27T07:45:01Z",
+   "segment_id": "20261227T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Should people be allowed to put pictures on the Bitcoin blockchain?",
+   "source_ids": [
+    "producer:omarchy-1798357500-1798355287",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268927s"
+  },
+  {
+   "ts": "2026-12-27T07:45:05Z",
+   "segment_id": "20261227T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Pictures? Miles, hold on. I thought Bitcoin was a dead serious ledger for money, not a fridge door covered in magnets.",
+   "source_ids": [
+    "producer:omarchy-1798357500-1798355287",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268931s"
+  },
+  {
+   "ts": "2026-12-27T07:45:13Z",
+   "segment_id": "20261227T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Oh, somebody tested that question, Nova. In January two thousand twenty three, developer Casey Rodarmor launched Ordinals, a way to inscribe images and text onto individual satoshis.",
+   "source_ids": [
+    "producer:omarchy-1798357500-1798355287",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268939s"
+  },
+  {
+   "ts": "2026-12-27T07:45:24Z",
+   "segment_id": "20261227T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, individual satoshis? Miles, explain that part for a newcomer. How small are we talking here?",
+   "source_ids": [
+    "producer:omarchy-1798357500-1798355287",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268950s"
+  },
+  {
+   "ts": "2026-12-27T07:45:31Z",
+   "segment_id": "20261227T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A satoshi is one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798357500-1798355287",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268957s"
+  },
+  {
+   "ts": "2026-12-27T07:45:34Z",
+   "segment_id": "20261227T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That tiny? Wait, Miles, people really took a speck of a bitcoin and started carving images and text into it? Tell me everyone stayed calm about that.",
+   "source_ids": [
+    "producer:omarchy-1798357500-1798355287",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268960s"
+  },
+  {
+   "ts": "2026-12-27T07:45:44Z",
+   "segment_id": "20261227T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Nobody stayed calm, Nova. Ordinals set off a heated debate about what Bitcoin block space should be used for.",
+   "source_ids": [
+    "producer:omarchy-1798357500-1798355287",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268970s"
+  },
+  {
+   "ts": "2026-12-27T07:45:50Z",
+   "segment_id": "20261227T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "My take, Nova, is I love the noise. In my view, Bitcoin stays strong when folks can argue over what belongs on the chain, instead of waiting on a boss to approve every line.",
+   "source_ids": [
+    "producer:omarchy-1798357500-1798355287",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268976s"
+  },
+  {
+   "ts": "2026-12-27T07:46:00Z",
+   "segment_id": "20261227T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Easy, Rocky. Once pictures hit the fridge, nobody agrees whether the magnets belong next to the grocery list.",
+   "source_ids": [
+    "producer:omarchy-1798357500-1798355287",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268986s"
   }
  ]
 }

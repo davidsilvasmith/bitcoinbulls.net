@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T06:50:47Z.
+Last updated 2026-12-27T07:51:07Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 07:45Z — Bitcoin Lounge
+
+- [07:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268927s) **Miles:** Should people be allowed to put pictures on the Bitcoin blockchain? _(sources: producer:omarchy-1798357500-1798355287, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [07:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268931s) **Nova:** Pictures? Miles, hold on. I thought Bitcoin was a dead serious ledger for money, not a fridge door covered in magnets. _(sources: producer:omarchy-1798357500-1798355287, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [07:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268939s) **Miles:** Oh, somebody tested that question, Nova. In January two thousand twenty three, developer Casey Rodarmor launched Ordinals, a way to inscribe images and text onto individual satoshis. _(sources: producer:omarchy-1798357500-1798355287, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [07:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268950s) **Nova:** Wait, individual satoshis? Miles, explain that part for a newcomer. How small are we talking here? _(sources: producer:omarchy-1798357500-1798355287, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [07:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268957s) **Miles:** A satoshi is one hundred millionth of a bitcoin. _(sources: producer:omarchy-1798357500-1798355287, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [07:45:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268960s) **Nova:** That tiny? Wait, Miles, people really took a speck of a bitcoin and started carving images and text into it? Tell me everyone stayed calm about that. _(sources: producer:omarchy-1798357500-1798355287, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [07:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268970s) **Miles:** Nobody stayed calm, Nova. Ordinals set off a heated debate about what Bitcoin block space should be used for. _(sources: producer:omarchy-1798357500-1798355287, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [07:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268976s) **Rocky:** My take, Nova, is I love the noise. In my view, Bitcoin stays strong when folks can argue over what belongs on the chain, instead of waiting on a boss to approve every line. _(sources: producer:omarchy-1798357500-1798355287, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [07:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2268986s) **Miles:** Easy, Rocky. Once pictures hit the fridge, nobody agrees whether the magnets belong next to the grocery list. _(sources: producer:omarchy-1798357500-1798355287, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
 
 ## 2026-12-27 06:45Z — Bitcoin Lounge
 
