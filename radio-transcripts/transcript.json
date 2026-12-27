@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T11:20:34Z",
+ "generated": "2026-12-27T11:30:38Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -89134,6 +89134,58 @@
     "topic:3326aeb565e0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2281627s"
+  },
+  {
+   "ts": "2026-12-27T11:30:09Z",
+   "segment_id": "20261227T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Is it counterfeit if the real printer made it? After a con man fooled a London printer into making real Portuguese banknotes for him, what tripped him up and got him arrested?",
+   "source_ids": [
+    "producer:omarchy-1798371000-1798369696",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:d438c79bc64e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2282435s"
+  },
+  {
+   "ts": "2026-12-27T11:30:31Z",
+   "segment_id": "20261227T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max. He bragged about it at a fancy bakery and tried to tip the baker with a fresh sheet of wet bills that smeared ink on the pastries.",
+   "source_ids": [
+    "producer:omarchy-1798371000-1798369696",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:d438c79bc64e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2282457s"
   }
  ]
 }
