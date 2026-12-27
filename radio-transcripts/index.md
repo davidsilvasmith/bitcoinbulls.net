@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T13:10:57Z.
+Last updated 2026-12-27T14:01:16Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 14:00Z — Bull vs Bear
+
+- [14:00:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291430s) **Miles:** Motion before the court. Would you give a robot butler its own wallet? _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:00:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291436s) **Rocky:** Yes, Your Honor. The poor thing is hauling trays and polishing silver all evening, so it should finally buy its own oil. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291444s) **Victor:** No, Your Honor. Handing a metal servant spending money is the opening chapter of every bad movie ever projected. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291451s) **Rocky:** Victor, you are panicking over tin cans with pocket change. You trust your toaster to stop before burning rye bread, right? _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:00:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291461s) **Victor:** My toaster does not have wheels or a spending limit, Rocky. Give a butler its own coins and suddenly I am paying for premium wax it uses to shine its own elbows. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291472s) **Miles:** Order! New courtroom rule. Nobody may slander kitchen appliances, and anyone mentioning oil must immediately name the flavor. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291481s) **Rocky:** Fine, olive oil for the hinges and a crisp napkin for the judge. Now listen, Victor. A butler with a budget stops pestering me every morning about batteries and squeaky knees. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:01:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291493s) **Victor:** Oh, brilliant plan. Let the squeaky butler run its own errands. Next thing you know it tips the vacuum cleaner, joins a bowling league, and locks you out on the porch. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
 
 ## 2026-12-27 13:00Z — Bitcoin Lounge
 

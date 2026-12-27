@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T13:10:57Z",
+ "generated": "2026-12-27T14:01:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -90003,6 +90003,102 @@
     "topic:7a1b177d7038"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2287920s"
+  },
+  {
+   "ts": "2026-12-27T14:00:04Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Motion before the court. Would you give a robot butler its own wallet?",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291430s"
+  },
+  {
+   "ts": "2026-12-27T14:00:10Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Yes, Your Honor. The poor thing is hauling trays and polishing silver all evening, so it should finally buy its own oil.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291436s"
+  },
+  {
+   "ts": "2026-12-27T14:00:18Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "No, Your Honor. Handing a metal servant spending money is the opening chapter of every bad movie ever projected.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291444s"
+  },
+  {
+   "ts": "2026-12-27T14:00:25Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Victor, you are panicking over tin cans with pocket change. You trust your toaster to stop before burning rye bread, right?",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291451s"
+  },
+  {
+   "ts": "2026-12-27T14:00:35Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "My toaster does not have wheels or a spending limit, Rocky. Give a butler its own coins and suddenly I am paying for premium wax it uses to shine its own elbows.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291461s"
+  },
+  {
+   "ts": "2026-12-27T14:00:46Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! New courtroom rule. Nobody may slander kitchen appliances, and anyone mentioning oil must immediately name the flavor.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291472s"
+  },
+  {
+   "ts": "2026-12-27T14:00:55Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fine, olive oil for the hinges and a crisp napkin for the judge. Now listen, Victor. A butler with a budget stops pestering me every morning about batteries and squeaky knees.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291481s"
+  },
+  {
+   "ts": "2026-12-27T14:01:07Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Oh, brilliant plan. Let the squeaky butler run its own errands. Next thing you know it tips the vacuum cleaner, joins a bowling league, and locks you out on the porch.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291493s"
   }
  ]
 }
