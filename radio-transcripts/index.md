@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T21:31:18Z.
+Last updated 2026-12-27T22:00:56Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 22:00Z — Bull vs Bear
+
+- [22:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320227s) **Miles:** Is all money just a joke we agreed not to laugh at? _(sources: producer:omarchy-1798408800-1798405683, topic:6e254efe5fbd)_
+- [22:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320232s) **Rocky:** Guilty as charged, Your Honor, and Bitcoin has the best timing in the building. Everyone else rushes the punchline, shouts over their own setup, and forgets who invited the crowd. Bitcoin just holds a straight face, waits for the awkward hush, and lets the whole room chuckle together. _(sources: producer:omarchy-1798408800-1798405683, topic:6e254efe5fbd)_
+- [22:00:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320246s) **Victor:** Best timing in the building, Rocky? Yes, it is a joke, and I appear to be the lone soul still reading the fine print taped behind the stage. While everybody claps at flying confetti, I am squinting at the tiny gray footnote explaining who has to sweep the glitter up afterward. _(sources: producer:omarchy-1798408800-1798405683, topic:6e254efe5fbd)_
+- [22:00:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320264s) **Miles:** Bench interruption! Fresh rule, effective immediately. Any debater who brings up confetti or brags about timing must now deliver their next plea while offering a heartfelt apology to the nearest stapler. _(sources: producer:omarchy-1798408800-1798405683, topic:6e254efe5fbd)_
+- [22:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320276s) **Rocky:** My deepest apologies, little stapler, you deserved better office morale. Still, Victor, nobody sits at a dinner party peering through a magnifying glass at the joke's footnote on a napkin. You do not win a room by muttering disclaimers. You win by landing the deadpan pause without flinching. _(sources: producer:omarchy-1798408800-1798405683, topic:6e254efe5fbd)_
 
 ## 2026-12-27 21:30Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T21:31:18Z",
+ "generated": "2026-12-27T22:00:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -93200,6 +93200,66 @@
     "topic:ccbc6e3b37af"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318500s"
+  },
+  {
+   "ts": "2026-12-27T22:00:01Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Is all money just a joke we agreed not to laugh at?",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320227s"
+  },
+  {
+   "ts": "2026-12-27T22:00:06Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Guilty as charged, Your Honor, and Bitcoin has the best timing in the building. Everyone else rushes the punchline, shouts over their own setup, and forgets who invited the crowd. Bitcoin just holds a straight face, waits for the awkward hush, and lets the whole room chuckle together.",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320232s"
+  },
+  {
+   "ts": "2026-12-27T22:00:20Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Best timing in the building, Rocky? Yes, it is a joke, and I appear to be the lone soul still reading the fine print taped behind the stage. While everybody claps at flying confetti, I am squinting at the tiny gray footnote explaining who has to sweep the glitter up afterward.",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320246s"
+  },
+  {
+   "ts": "2026-12-27T22:00:38Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Bench interruption! Fresh rule, effective immediately. Any debater who brings up confetti or brags about timing must now deliver their next plea while offering a heartfelt apology to the nearest stapler.",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320264s"
+  },
+  {
+   "ts": "2026-12-27T22:00:50Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "My deepest apologies, little stapler, you deserved better office morale. Still, Victor, nobody sits at a dinner party peering through a magnifying glass at the joke's footnote on a napkin. You do not win a room by muttering disclaimers. You win by landing the deadpan pause without flinching.",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320276s"
   }
  ]
 }
