@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T15:30:39Z",
+ "generated": "2026-12-27T15:40:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -90874,6 +90874,114 @@
     "topic:20a3aa2490c2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296855s"
+  },
+  {
+   "ts": "2026-12-27T15:30:42Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Coffee, Victor? You want to greet advanced visitors with jittery bean water? What if caffeine turns a peaceful scout into a twitchy banjo player tapping lasers against the windshield?",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296868s"
+  },
+  {
+   "ts": "2026-12-27T15:30:54Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "At least a twitchy banjo player stays awake to park between the lines. Give them your shiny math and they will stare at the blinking screen, sigh deeply, and ask if the snack bar takes roasted beans.",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296880s"
+  },
+  {
+   "ts": "2026-12-27T15:31:06Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the driveway. New court rule, effective immediately. Whatever you offer has to survive floating across a cabin without staining the velvet seats. Explain yourselves.",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296892s"
+  },
+  {
+   "ts": "2026-12-27T15:31:16Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Victor is sunk, Your Honor! His hot puddle would paint the ceiling brown and spark a turf war over wet napkins. Bitcoin leaves no drips, no crumbs, and no regret.",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296902s"
+  },
+  {
+   "ts": "2026-12-27T15:31:30Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "No drips, sure, just cold silence while the pilot waits for an apology. Pack the coffee in a squeezable pouch like brave astronauts do, Rocky. Warm aroma beats a dry puzzle on a foggy windshield.",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296916s"
+  },
+  {
+   "ts": "2026-12-27T15:31:44Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold the ramp. Another rule straight off my clipboard. It has to pass the squinting aunt test. If she unwraps it at supper, does she grin warmly or quietly call the family lawyer?",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296930s"
+  },
+  {
+   "ts": "2026-12-27T15:31:55Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "My aunt adores clever math! She would frame bitcoin on the fridge and boast to the bowling league. Hand her a squeezable coffee pouch and she assumes the blender finally lost the fight.",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296941s"
+  },
+  {
+   "ts": "2026-12-27T15:32:06Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Your aunt runs the bowling league off pure dark roast, Rocky, so stop fibbing to the bench. She smiles at a fresh mug and leaves your cosmic ledger right under the coupons.",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296952s"
+  },
+  {
+   "ts": "2026-12-27T15:32:20Z",
+   "segment_id": "20261227T153000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Silence on the lawn. Math brings no snacks and coffee needs a mug, so this court rules for the lukewarm blueberry muffin on the porch rail. Neither side mentioned pastries, yet the saucer just flashed its hazards. Case closed.",
+   "source_ids": [
+    "producer:omarchy-1798385400-1798384091",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296966s"
   }
  ]
 }

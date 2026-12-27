@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T15:30:39Z.
+Last updated 2026-12-27T15:40:47Z.
 
 ## Sources and Credits
 
@@ -21,6 +21,15 @@ Last updated 2026-12-27T15:30:39Z.
 - [15:30:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296832s) **Miles:** Aliens park a saucer on the lawn and want to trade. What do we slide across the ramp, counselors? _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
 - [15:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296841s) **Rocky:** Easy, Miles. Hand them bitcoin. Rockets break, flags fade, and slang changes every summer, yet pure math works on every rock in the sky. No translation manual required. _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
 - [15:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296855s) **Victor:** Pure math, Rocky? Nobody burns through a galaxy just to admire a tidy ledger. They arrive tired, cranky, and staring at the dashboard. Slide them hot coffee before anybody starts a speech. _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
+- [15:30:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296868s) **Rocky:** Coffee, Victor? You want to greet advanced visitors with jittery bean water? What if caffeine turns a peaceful scout into a twitchy banjo player tapping lasers against the windshield? _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
+- [15:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296880s) **Victor:** At least a twitchy banjo player stays awake to park between the lines. Give them your shiny math and they will stare at the blinking screen, sigh deeply, and ask if the snack bar takes roasted beans. _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
+- [15:31:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296892s) **Miles:** Order in the driveway. New court rule, effective immediately. Whatever you offer has to survive floating across a cabin without staining the velvet seats. Explain yourselves. _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
+- [15:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296902s) **Rocky:** Victor is sunk, Your Honor! His hot puddle would paint the ceiling brown and spark a turf war over wet napkins. Bitcoin leaves no drips, no crumbs, and no regret. _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
+- [15:31:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296916s) **Victor:** No drips, sure, just cold silence while the pilot waits for an apology. Pack the coffee in a squeezable pouch like brave astronauts do, Rocky. Warm aroma beats a dry puzzle on a foggy windshield. _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
+- [15:31:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296930s) **Miles:** Hold the ramp. Another rule straight off my clipboard. It has to pass the squinting aunt test. If she unwraps it at supper, does she grin warmly or quietly call the family lawyer? _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
+- [15:31:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296941s) **Rocky:** My aunt adores clever math! She would frame bitcoin on the fridge and boast to the bowling league. Hand her a squeezable coffee pouch and she assumes the blender finally lost the fight. _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
+- [15:32:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296952s) **Victor:** Your aunt runs the bowling league off pure dark roast, Rocky, so stop fibbing to the bench. She smiles at a fresh mug and leaves your cosmic ledger right under the coupons. _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
+- [15:32:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296966s) **Miles:** Silence on the lawn. Math brings no snacks and coffee needs a mug, so this court rules for the lukewarm blueberry muffin on the porch rail. Neither side mentioned pastries, yet the saucer just flashed its hazards. Case closed. _(sources: producer:omarchy-1798385400-1798384091, topic:20a3aa2490c2)_
 
 ## 2026-12-27 15:00Z — Bitcoin Lounge
 
