@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T17:01:00Z",
+ "generated": "2026-12-27T17:10:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -91231,6 +91231,40 @@
     "topic:7738bf6a1f5b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302281s"
+  },
+  {
+   "ts": "2026-12-27T17:01:10Z",
+   "segment_id": "20261227T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, buying the Bank of Portugal and tripping over duplicate serial numbers? I am genuinely outraged at how sloppy the ending was! In my opinion, that shows why I like Bitcoin. Nobody can sweet talk a printer in London into spinning up extra supply.",
+   "source_ids": [
+    "producer:omarchy-1798390800-1798387689",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "topic:7738bf6a1f5b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302296s"
+  },
+  {
+   "ts": "2026-12-27T17:01:24Z",
+   "segment_id": "20261227T170000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Calm down, Rocky. In my view, checking the numbers openly beats trusting a signature on fancy paper. The real joke is not the forged note, it is how smoothly everything runs until the numbers repeat.",
+   "source_ids": [
+    "producer:omarchy-1798390800-1798387689",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.3",
+    "money.portugal_notes.4",
+    "topic:7738bf6a1f5b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302310s"
   }
  ]
 }

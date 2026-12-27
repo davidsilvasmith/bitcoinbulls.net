@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T17:01:00Z.
+Last updated 2026-12-27T17:10:49Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,8 @@ Last updated 2026-12-27T17:01:00Z.
 - [17:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302259s) **Victor:** He convinced the respected London printer Waterlow and Sons to print genuine Portuguese banknotes for him. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
 - [17:00:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302268s) **Nova:** Waterlow and Sons printed real notes for him? Oh, I know this ending. He disappears to a sunny island before breakfast and lives quiet forever. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
 - [17:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302281s) **Victor:** He used the money to open his own bank and began buying shares in the Bank of Portugal itself. In December nineteen twenty five, investigators noticed notes with duplicate serial numbers, and he was arrested. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
+- [17:01:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302296s) **Rocky:** Wait, buying the Bank of Portugal and tripping over duplicate serial numbers? I am genuinely outraged at how sloppy the ending was! In my opinion, that shows why I like Bitcoin. Nobody can sweet talk a printer in London into spinning up extra supply. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
+- [17:01:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2302310s) **Victor:** Calm down, Rocky. In my view, checking the numbers openly beats trusting a signature on fancy paper. The real joke is not the forged note, it is how smoothly everything runs until the numbers repeat. _(sources: producer:omarchy-1798390800-1798387689, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.3, money.portugal_notes.4, topic:7738bf6a1f5b)_
 
 ## 2026-12-27 16:00Z — Bull vs Bear
 
