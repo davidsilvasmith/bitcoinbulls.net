@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T14:01:16Z",
+ "generated": "2026-12-27T14:10:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -90099,6 +90099,78 @@
     "topic:1e5dec5e1131"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291493s"
+  },
+  {
+   "ts": "2026-12-27T14:01:17Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A bowling league? Victor, at least my robot has hobbies. If it locks me on the porch, maybe I forgot to say please when asking for fresh tea.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291503s"
+  },
+  {
+   "ts": "2026-12-27T14:01:28Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Saying please to a receipt printer is how we lose the living room, Rocky. Soon the butler negotiates dental coverage for the blender and demands quiet hours from the doorbell.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291514s"
+  },
+  {
+   "ts": "2026-12-27T14:01:39Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Sustained silence! Fresh bench rule. No robot uprising speeches unless you apologize to the microwave, and each counselor must praise the porch.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291525s"
+  },
+  {
+   "ts": "2026-12-27T14:01:49Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sorry, microwave, you warm leftovers with grace, and porches offer lovely shade. Still, the robot stays broke until it stops eyeballing the thermostat.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291535s"
+  },
+  {
+   "ts": "2026-12-27T14:01:59Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fine, splendid porch, humble microwave. Keep your fear, Victor. A butler that buys its own canola oil builds loyalty, dignity, and spotless hallways.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291545s"
+  },
+  {
+   "ts": "2026-12-27T14:02:08Z",
+   "segment_id": "20261227T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "I have heard enough. Neither side wins. The wallet goes to the coffee maker, which actually carries this whole house and never even drops a tray.",
+   "source_ids": [
+    "producer:omarchy-1798380000-1798376896",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291554s"
   }
  ]
 }

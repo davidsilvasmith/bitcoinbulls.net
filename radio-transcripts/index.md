@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T14:01:16Z.
+Last updated 2026-12-27T14:10:43Z.
 
 ## Sources and Credits
 
@@ -26,6 +26,12 @@ Last updated 2026-12-27T14:01:16Z.
 - [14:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291472s) **Miles:** Order! New courtroom rule. Nobody may slander kitchen appliances, and anyone mentioning oil must immediately name the flavor. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
 - [14:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291481s) **Rocky:** Fine, olive oil for the hinges and a crisp napkin for the judge. Now listen, Victor. A butler with a budget stops pestering me every morning about batteries and squeaky knees. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
 - [14:01:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291493s) **Victor:** Oh, brilliant plan. Let the squeaky butler run its own errands. Next thing you know it tips the vacuum cleaner, joins a bowling league, and locks you out on the porch. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:01:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291503s) **Rocky:** A bowling league? Victor, at least my robot has hobbies. If it locks me on the porch, maybe I forgot to say please when asking for fresh tea. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:01:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291514s) **Victor:** Saying please to a receipt printer is how we lose the living room, Rocky. Soon the butler negotiates dental coverage for the blender and demands quiet hours from the doorbell. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:01:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291525s) **Miles:** Sustained silence! Fresh bench rule. No robot uprising speeches unless you apologize to the microwave, and each counselor must praise the porch. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:01:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291535s) **Victor:** Sorry, microwave, you warm leftovers with grace, and porches offer lovely shade. Still, the robot stays broke until it stops eyeballing the thermostat. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:01:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291545s) **Rocky:** Fine, splendid porch, humble microwave. Keep your fear, Victor. A butler that buys its own canola oil builds loyalty, dignity, and spotless hallways. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
+- [14:02:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291554s) **Miles:** I have heard enough. Neither side wins. The wallet goes to the coffee maker, which actually carries this whole house and never even drops a tray. _(sources: producer:omarchy-1798380000-1798376896, topic:1e5dec5e1131)_
 
 ## 2026-12-27 13:00Z — Bitcoin Lounge
 
