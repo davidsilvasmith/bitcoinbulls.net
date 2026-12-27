@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T21:10:48Z",
+ "generated": "2026-12-27T21:31:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -93013,6 +93013,193 @@
     "topic:e6a97c19a843"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316722s"
+  },
+  {
+   "ts": "2026-12-27T21:30:00Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why did it take a decade to get a Bitcoin fund on the stock market?",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318426s"
+  },
+  {
+   "ts": "2026-12-27T21:30:04Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a whole decade just to put a fund on the stock market? Who even started that filing?",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318430s"
+  },
+  {
+   "ts": "2026-12-27T21:30:10Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The Winklevoss twins first filed for a Bitcoin exchange traded fund in two thousand thirteen.",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318436s"
+  },
+  {
+   "ts": "2026-12-27T21:30:16Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Winklevoss twins? Picture that awkward silence while somebody explains Bitcoin to folks wearing really serious ties.",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318442s"
+  },
+  {
+   "ts": "2026-12-27T21:30:23Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And everybody waited. Seasons flipped, calendars changed, and that stubborn pitch turned into the longest hold music on earth. Then came the twist.",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318449s"
+  },
+  {
+   "ts": "2026-12-27T21:30:32Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Miles, a twist right before the finish line? What happened?",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318458s"
+  },
+  {
+   "ts": "2026-12-27T21:30:37Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "On January ninth, two thousand twenty four, the S E C's account on X was hacked and falsely announced that Bitcoin funds were approved.",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318463s"
+  },
+  {
+   "ts": "2026-12-27T21:30:46Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Shut the front door! A hacked post stole the spoiler? I would have spit my coffee straight across the room.",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318472s"
+  },
+  {
+   "ts": "2026-12-27T21:30:53Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The real approval came the next day, January tenth, two thousand twenty four, for the first spot Bitcoin exchange traded funds in the United States. Eleven funds began trading on January eleventh.",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318479s"
+  },
+  {
+   "ts": "2026-12-27T21:31:04Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Look at that rollout, Nova! In my opinion, that wild stretch shows Bitcoin is built for the long haul. It just kept ticking along until traditional finance finally pulled up a chair.",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318490s"
+  },
+  {
+   "ts": "2026-12-27T21:31:14Z",
+   "segment_id": "20261227T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Funny part, Rocky? After all that suspense, the real approval had to walk out on stage right behind a prank post waving the trophy.",
+   "source_ids": [
+    "producer:omarchy-1798407000-1798405683",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2318500s"
   }
  ]
 }
