@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T14:10:43Z",
+ "generated": "2026-12-27T14:21:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -90171,6 +90171,150 @@
     "topic:1e5dec5e1131"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2291554s"
+  },
+  {
+   "ts": "2026-12-27T14:15:04Z",
+   "segment_id": "20261227T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What if Bitcoin's biggest promise nearly blew up in its cradle?",
+   "source_ids": [
+    "producer:omarchy-1798380900-1798380484",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292330s"
+  },
+  {
+   "ts": "2026-12-27T14:15:12Z",
+   "segment_id": "20261227T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Blew up how, Miles? I thought the whole pitch was that nobody gets to print extra coins.",
+   "source_ids": [
+    "producer:omarchy-1798380900-1798380484",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292338s"
+  },
+  {
+   "ts": "2026-12-27T14:15:20Z",
+   "segment_id": "20261227T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "On August fifteenth, two thousand ten, a bug let someone create more than one hundred eighty four billion bitcoin in a single transaction.",
+   "source_ids": [
+    "producer:omarchy-1798380900-1798380484",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292346s"
+  },
+  {
+   "ts": "2026-12-27T14:15:33Z",
+   "segment_id": "20261227T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, one hundred eighty four billion? In a single transaction? That is not a rounding error, Miles, that is a fireworks factory.",
+   "source_ids": [
+    "producer:omarchy-1798380900-1798380484",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292359s"
+  },
+  {
+   "ts": "2026-12-27T14:15:45Z",
+   "segment_id": "20261227T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The supply is supposed to stop at twenty one million coins, so the error was obvious to anyone who looked at the block. Sneaking that past the network was like hiding a cruise ship inside a backyard kiddie pool. Subtlety was not invited.",
+   "source_ids": [
+    "producer:omarchy-1798380900-1798380484",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292371s"
+  },
+  {
+   "ts": "2026-12-27T14:16:02Z",
+   "segment_id": "20261227T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Okay, so everybody stares at this giant mistake sitting on the ledger. Did Bitcoin just pack up and go home?",
+   "source_ids": [
+    "producer:omarchy-1798380900-1798380484",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292388s"
+  },
+  {
+   "ts": "2026-12-27T14:16:12Z",
+   "segment_id": "20261227T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Developers released a fix within hours, and miners rebuilt the chain without the bad transaction. It is still remembered as the most serious bug in Bitcoin's history.",
+   "source_ids": [
+    "producer:omarchy-1798380900-1798380484",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292398s"
+  },
+  {
+   "ts": "2026-12-27T14:16:23Z",
+   "segment_id": "20261227T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, that scare is why I trust the cap more, not less. Bitcoin ate its worst nightmare early and kept marching without blinking.",
+   "source_ids": [
+    "producer:omarchy-1798380900-1798380484",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292409s"
+  },
+  {
+   "ts": "2026-12-27T14:16:33Z",
+   "segment_id": "20261227T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And if you ever feel bad about a typo at work, Rocky, at least you never accidentally invented spare galaxies of money before lunch.",
+   "source_ids": [
+    "producer:omarchy-1798380900-1798380484",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292419s"
   }
  ]
 }

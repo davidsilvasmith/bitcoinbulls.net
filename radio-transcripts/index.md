@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T14:10:43Z.
+Last updated 2026-12-27T14:21:04Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 14:15Z — Bitcoin Lounge
+
+- [14:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292330s) **Miles:** What if Bitcoin's biggest promise nearly blew up in its cradle? _(sources: producer:omarchy-1798380900-1798380484, story.overflow_bug.1, story.overflow_bug.2, story.overflow_bug.3, story.overflow_bug.4, topic:b835a9f51268)_
+- [14:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292338s) **Nova:** Blew up how, Miles? I thought the whole pitch was that nobody gets to print extra coins. _(sources: producer:omarchy-1798380900-1798380484, story.overflow_bug.1, story.overflow_bug.2, story.overflow_bug.3, story.overflow_bug.4, topic:b835a9f51268)_
+- [14:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292346s) **Miles:** On August fifteenth, two thousand ten, a bug let someone create more than one hundred eighty four billion bitcoin in a single transaction. _(sources: producer:omarchy-1798380900-1798380484, story.overflow_bug.1, story.overflow_bug.2, story.overflow_bug.3, story.overflow_bug.4, topic:b835a9f51268)_
+- [14:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292359s) **Nova:** Wait, one hundred eighty four billion? In a single transaction? That is not a rounding error, Miles, that is a fireworks factory. _(sources: producer:omarchy-1798380900-1798380484, story.overflow_bug.1, story.overflow_bug.2, story.overflow_bug.3, story.overflow_bug.4, topic:b835a9f51268)_
+- [14:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292371s) **Miles:** The supply is supposed to stop at twenty one million coins, so the error was obvious to anyone who looked at the block. Sneaking that past the network was like hiding a cruise ship inside a backyard kiddie pool. Subtlety was not invited. _(sources: producer:omarchy-1798380900-1798380484, story.overflow_bug.1, story.overflow_bug.2, story.overflow_bug.3, story.overflow_bug.4, topic:b835a9f51268)_
+- [14:16:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292388s) **Nova:** Okay, so everybody stares at this giant mistake sitting on the ledger. Did Bitcoin just pack up and go home? _(sources: producer:omarchy-1798380900-1798380484, story.overflow_bug.1, story.overflow_bug.2, story.overflow_bug.3, story.overflow_bug.4, topic:b835a9f51268)_
+- [14:16:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292398s) **Miles:** Developers released a fix within hours, and miners rebuilt the chain without the bad transaction. It is still remembered as the most serious bug in Bitcoin's history. _(sources: producer:omarchy-1798380900-1798380484, story.overflow_bug.1, story.overflow_bug.2, story.overflow_bug.3, story.overflow_bug.4, topic:b835a9f51268)_
+- [14:16:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292409s) **Rocky:** In my opinion, that scare is why I trust the cap more, not less. Bitcoin ate its worst nightmare early and kept marching without blinking. _(sources: producer:omarchy-1798380900-1798380484, story.overflow_bug.1, story.overflow_bug.2, story.overflow_bug.3, story.overflow_bug.4, topic:b835a9f51268)_
+- [14:16:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2292419s) **Miles:** And if you ever feel bad about a typo at work, Rocky, at least you never accidentally invented spare galaxies of money before lunch. _(sources: producer:omarchy-1798380900-1798380484, story.overflow_bug.1, story.overflow_bug.2, story.overflow_bug.3, story.overflow_bug.4, topic:b835a9f51268)_
 
 ## 2026-12-27 14:00Z — Bull vs Bear
 
