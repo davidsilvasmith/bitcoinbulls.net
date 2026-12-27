@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T05:50:42Z",
+ "generated": "2026-12-27T06:50:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -88062,6 +88062,227 @@
     "topic:d9f8761380c3"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261812s"
+  },
+  {
+   "ts": "2026-12-27T06:45:00Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What happens when every big bank in the country closes for half a year?",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265326s"
+  },
+  {
+   "ts": "2026-12-27T06:45:05Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy, Victor. Total panic by lunch, bartering chickens by Friday, and someone crowns the guy with the loudest megaphone as treasurer.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265331s"
+  },
+  {
+   "ts": "2026-12-27T06:45:14Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Closed banks? Best news my credit card ever heard.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265340s"
+  },
+  {
+   "ts": "2026-12-27T06:45:17Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In May nineteen seventy, a dispute shut the main banks in Ireland, and they stayed closed for about six months.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265343s"
+  },
+  {
+   "ts": "2026-12-27T06:45:25Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "No vaults, no tellers, nothing? Did everyone just stuff cash under the mattress and glare at their neighbours?",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265351s"
+  },
+  {
+   "ts": "2026-12-27T06:45:31Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "People kept paying each other with cheques that nobody could cash, passing them from hand to hand.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265357s"
+  },
+  {
+   "ts": "2026-12-27T06:45:37Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Cheques nobody could cash? Like a hot potato with a signature on it, and you pray it never lands back in your lap?",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265363s"
+  },
+  {
+   "ts": "2026-12-27T06:45:44Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I love that nerve, Victor. Nobody can cash a cheque and they keep spending it? I'm furious the banks ever reopened.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265370s"
+  },
+  {
+   "ts": "2026-12-27T06:45:51Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Pubs and shops became the judges of who could be trusted, because the owners knew their customers.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265377s"
+  },
+  {
+   "ts": "2026-12-27T06:45:57Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So the bartender became the credit bureau? Surely the whole economy ground to a halt right there.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265383s"
+  },
+  {
+   "ts": "2026-12-27T06:46:03Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The economy kept going, and economists still study it as a lesson in how far trust can stand in for money.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265389s"
+  },
+  {
+   "ts": "2026-12-27T06:46:10Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "To me, that's the wildest reminder of Bitcoin. You don't need marble lobbies when people agree on what counts, though I still want software checking the math.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265396s"
+  },
+  {
+   "ts": "2026-12-27T06:46:18Z",
+   "segment_id": "20261227T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "My take, Rocky, Bitcoin beats waiting on a locked bank door. It just never had to ask a grumpy bartender whether your face is good for the next round.",
+   "source_ids": [
+    "producer:omarchy-1798353900-1798351683",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2265404s"
   }
  ]
 }
