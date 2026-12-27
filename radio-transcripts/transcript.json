@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T15:40:47Z",
+ "generated": "2026-12-27T16:01:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -90982,6 +90982,84 @@
     "topic:20a3aa2490c2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2296966s"
+  },
+  {
+   "ts": "2026-12-27T16:00:05Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Are dollar stablecoins bitcoin's best friend at the gate, or the rival sneaking in to steal its lunch?",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298631s"
+  },
+  {
+   "ts": "2026-12-27T16:00:17Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Best friend, Max, no contest. In my view, they bring familiar dollars on chain and pull nervous newcomers into the whole ecosystem. People hesitate to learn new money overnight, so starting with dollars they recognize gets them in the door.",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298643s"
+  },
+  {
+   "ts": "2026-12-27T16:00:32Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Gets them in the door, Rocky, straight into a room with a lock on it. Calling controlled, censorable money a friend of bitcoin flips the whole pitch upside down. To me, dollar stablecoins look like the very gatekeeping bitcoin was built to escape.",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298658s"
+  },
+  {
+   "ts": "2026-12-27T16:00:48Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "The GENIUS Act, a United States federal law on payment stablecoins, was signed in July of two thousand twenty five.",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298674s"
+  },
+  {
+   "ts": "2026-12-27T16:01:03Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Listen to Victor hollering about gatekeeping. In my opinion, clear federal rules ease the jitters for cautious people who want to try dollars on chain. Once they see fast global payments work around the clock, I bet plenty get curious about bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298689s"
+  },
+  {
+   "ts": "2026-12-27T16:01:18Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Curious enough to stare at a permission slip, Rocky. To me, if an issuer can still block or reverse those dollars, newcomers just get cozy with the convenient copy and forget why open money matters.",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298704s"
   }
  ]
 }

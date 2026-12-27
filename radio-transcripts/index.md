@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T15:40:47Z.
+Last updated 2026-12-27T16:01:30Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 16:00Z — Bull vs Bear
+
+- [16:00:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298631s) **Max:** Are dollar stablecoins bitcoin's best friend at the gate, or the rival sneaking in to steal its lunch? _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
+- [16:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298643s) **Rocky:** Best friend, Max, no contest. In my view, they bring familiar dollars on chain and pull nervous newcomers into the whole ecosystem. People hesitate to learn new money overnight, so starting with dollars they recognize gets them in the door. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
+- [16:00:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298658s) **Victor:** Gets them in the door, Rocky, straight into a room with a lock on it. Calling controlled, censorable money a friend of bitcoin flips the whole pitch upside down. To me, dollar stablecoins look like the very gatekeeping bitcoin was built to escape. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
+- [16:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298674s) **Max:** The GENIUS Act, a United States federal law on payment stablecoins, was signed in July of two thousand twenty five. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
+- [16:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298689s) **Rocky:** Listen to Victor hollering about gatekeeping. In my opinion, clear federal rules ease the jitters for cautious people who want to try dollars on chain. Once they see fast global payments work around the clock, I bet plenty get curious about bitcoin. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
+- [16:01:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298704s) **Victor:** Curious enough to stare at a permission slip, Rocky. To me, if an issuer can still block or reverse those dollars, newcomers just get cozy with the convenient copy and forget why open money matters. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
 
 ## 2026-12-27 15:30Z — Bull vs Bear
 
