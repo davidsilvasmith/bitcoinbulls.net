@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T16:01:30Z.
+Last updated 2026-12-27T16:11:22Z.
 
 ## Sources and Credits
 
@@ -24,6 +24,10 @@ Last updated 2026-12-27T16:01:30Z.
 - [16:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298674s) **Max:** The GENIUS Act, a United States federal law on payment stablecoins, was signed in July of two thousand twenty five. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
 - [16:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298689s) **Rocky:** Listen to Victor hollering about gatekeeping. In my opinion, clear federal rules ease the jitters for cautious people who want to try dollars on chain. Once they see fast global payments work around the clock, I bet plenty get curious about bitcoin. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
 - [16:01:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298704s) **Victor:** Curious enough to stare at a permission slip, Rocky. To me, if an issuer can still block or reverse those dollars, newcomers just get cozy with the convenient copy and forget why open money matters. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
+- [16:01:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298718s) **Max:** Final round, gents. Rocky, Victor, no dodging now. Name the single shift that actually flips your mind. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
+- [16:01:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298727s) **Rocky:** I can answer that, Max. If years roll by and stablecoin users never graduate to holding bitcoin, never even ask how open money works, then I will admit Victor saw the trap sooner than I did. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
+- [16:01:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298738s) **Victor:** And if stablecoin users reliably move on to holding their own bitcoin keys instead of parking inside issuer accounts with shinier fonts, I will grumble loudly and buy Rocky lunch. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
+- [16:02:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298750s) **Max:** Verdict from the anchor desk: dollars on chain make a slick front porch, yet a porch never replaces owning the house. _(sources: producer:omarchy-1798387200-1798384091, question.stablecoins.1, topic:4113910a99e2)_
 
 ## 2026-12-27 15:30Z — Bull vs Bear
 

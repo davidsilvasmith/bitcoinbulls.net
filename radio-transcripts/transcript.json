@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T16:01:30Z",
+ "generated": "2026-12-27T16:11:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -91060,6 +91060,58 @@
     "topic:4113910a99e2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298704s"
+  },
+  {
+   "ts": "2026-12-27T16:01:32Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Final round, gents. Rocky, Victor, no dodging now. Name the single shift that actually flips your mind.",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298718s"
+  },
+  {
+   "ts": "2026-12-27T16:01:41Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I can answer that, Max. If years roll by and stablecoin users never graduate to holding bitcoin, never even ask how open money works, then I will admit Victor saw the trap sooner than I did.",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298727s"
+  },
+  {
+   "ts": "2026-12-27T16:01:52Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "And if stablecoin users reliably move on to holding their own bitcoin keys instead of parking inside issuer accounts with shinier fonts, I will grumble loudly and buy Rocky lunch.",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298738s"
+  },
+  {
+   "ts": "2026-12-27T16:02:04Z",
+   "segment_id": "20261227T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Verdict from the anchor desk: dollars on chain make a slick front porch, yet a porch never replaces owning the house.",
+   "source_ids": [
+    "producer:omarchy-1798387200-1798384091",
+    "question.stablecoins.1",
+    "topic:4113910a99e2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2298750s"
   }
  ]
 }
