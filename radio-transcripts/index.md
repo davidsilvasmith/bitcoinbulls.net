@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T20:40:50Z.
+Last updated 2026-12-27T21:01:22Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 21:00Z — Bull vs Bear
+
+- [21:00:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316629s) **Max:** Should bitcoin blocks carry pictures and tokens, or should they stick strictly to payments? The Taproot upgrade activated in November of two thousand twenty one. Ordinals inscriptions, which embed arbitrary data in bitcoin transactions, launched in January of two thousand twenty three. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
+- [21:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316645s) **Rocky:** Let them stay, Max! In my view, fees from any use help pay for security, and nobody gets to veto how block space is used. If you pay the freight, your data rides. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
+- [21:00:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316655s) **Victor:** Your data rides, Rocky? Cute slogan until spam crowds out actual payments and sits in everyone's copy of the ledger forever. People run nodes to verify money, not to archive junk mail from strangers. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
+- [21:00:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316669s) **Rocky:** Junk mail from strangers? Who hands out the red stamp, Victor? Put up a velvet rope with a bouncer deciding which paying customers count as respectable, and you just broke the whole point of open money. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
+- [21:00:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316680s) **Victor:** Nobody wants a bouncer, Rocky. I am talking about storage bills and manners. Regular payments already pay for space without forcing everyone's copy of the ledger to hold a stranger's souvenir doodles forever. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
+- [21:01:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316694s) **Max:** Hold it right there, counselors. Rocky first, then Victor. Tell me honestly, what would actually change your mind? _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
+- [21:01:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316700s) **Rocky:** If arbitrary data ever pushed ordinary payments off the rails completely and left regular users locked out for good, I would rethink it, Max. Short of that, open space stays open. _(sources: producer:omarchy-1798405200-1798402097, question.inscriptions.1, question.inscriptions.2, topic:e6a97c19a843)_
 
 ## 2026-12-27 20:30Z — Bitcoin Lounge
 

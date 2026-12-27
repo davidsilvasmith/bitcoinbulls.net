@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T20:40:50Z",
+ "generated": "2026-12-27T21:01:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -92887,6 +92887,104 @@
     "topic:e3c1059e2944"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2314974s"
+  },
+  {
+   "ts": "2026-12-27T21:00:03Z",
+   "segment_id": "20261227T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Should bitcoin blocks carry pictures and tokens, or should they stick strictly to payments? The Taproot upgrade activated in November of two thousand twenty one. Ordinals inscriptions, which embed arbitrary data in bitcoin transactions, launched in January of two thousand twenty three.",
+   "source_ids": [
+    "producer:omarchy-1798405200-1798402097",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316629s"
+  },
+  {
+   "ts": "2026-12-27T21:00:19Z",
+   "segment_id": "20261227T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Let them stay, Max! In my view, fees from any use help pay for security, and nobody gets to veto how block space is used. If you pay the freight, your data rides.",
+   "source_ids": [
+    "producer:omarchy-1798405200-1798402097",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316645s"
+  },
+  {
+   "ts": "2026-12-27T21:00:29Z",
+   "segment_id": "20261227T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Your data rides, Rocky? Cute slogan until spam crowds out actual payments and sits in everyone's copy of the ledger forever. People run nodes to verify money, not to archive junk mail from strangers.",
+   "source_ids": [
+    "producer:omarchy-1798405200-1798402097",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316655s"
+  },
+  {
+   "ts": "2026-12-27T21:00:43Z",
+   "segment_id": "20261227T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Junk mail from strangers? Who hands out the red stamp, Victor? Put up a velvet rope with a bouncer deciding which paying customers count as respectable, and you just broke the whole point of open money.",
+   "source_ids": [
+    "producer:omarchy-1798405200-1798402097",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316669s"
+  },
+  {
+   "ts": "2026-12-27T21:00:54Z",
+   "segment_id": "20261227T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Nobody wants a bouncer, Rocky. I am talking about storage bills and manners. Regular payments already pay for space without forcing everyone's copy of the ledger to hold a stranger's souvenir doodles forever.",
+   "source_ids": [
+    "producer:omarchy-1798405200-1798402097",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316680s"
+  },
+  {
+   "ts": "2026-12-27T21:01:08Z",
+   "segment_id": "20261227T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Hold it right there, counselors. Rocky first, then Victor. Tell me honestly, what would actually change your mind?",
+   "source_ids": [
+    "producer:omarchy-1798405200-1798402097",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316694s"
+  },
+  {
+   "ts": "2026-12-27T21:01:14Z",
+   "segment_id": "20261227T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "If arbitrary data ever pushed ordinary payments off the rails completely and left regular users locked out for good, I would rethink it, Max. Short of that, open space stays open.",
+   "source_ids": [
+    "producer:omarchy-1798405200-1798402097",
+    "question.inscriptions.1",
+    "question.inscriptions.2",
+    "topic:e6a97c19a843"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2316700s"
   }
  ]
 }
