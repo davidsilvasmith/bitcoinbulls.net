@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T04:50:44Z",
+ "generated": "2026-12-27T05:50:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -87864,6 +87864,204 @@
     "topic:9b88a22f8835"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2258236s"
+  },
+  {
+   "ts": "2026-12-27T05:45:01Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How did a website for trading Magic cards end up running most of the world's Bitcoin trading?",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261727s"
+  },
+  {
+   "ts": "2026-12-27T05:45:06Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Magic cards? Miles, I barely trust a hobby shop to keep my binders dry. Folks brought Bitcoin there?",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261732s"
+  },
+  {
+   "ts": "2026-12-27T05:45:14Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Oh, it gets better, Nova. The name Mount Gox came from Magic The Gathering Online Exchange, because the domain started as a site for trading game cards. And that name stuck. By two thousand thirteen, the Tokyo based exchange handled the majority of Bitcoin trading worldwide.",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261740s"
+  },
+  {
+   "ts": "2026-12-27T05:45:30Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A card game name in Tokyo carrying most of the world's trading? Miles, please tell me it ended cleanly.",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261756s"
+  },
+  {
+   "ts": "2026-12-27T05:45:37Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not cleanly at all. In February two thousand fourteen it halted withdrawals and filed for bankruptcy, saying about eight hundred fifty thousand bitcoin were missing.",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261763s"
+  },
+  {
+   "ts": "2026-12-27T05:45:47Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Halted withdrawals and all that bitcoin vanished? How do you misplace something that massive?",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261773s"
+  },
+  {
+   "ts": "2026-12-27T05:45:53Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Here's the twist nobody could write. About two hundred thousand of those coins were later found in an old wallet the exchange had forgotten about.",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261779s"
+  },
+  {
+   "ts": "2026-12-27T05:46:01Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Forgotten about? Like pulling an old winter coat from the back of the closet and finding a fortune? How long did people have to wait?",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261787s"
+  },
+  {
+   "ts": "2026-12-27T05:46:08Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Settle in for this part, Nova. Creditors waited about ten years, and repayments finally began in two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261794s"
+  },
+  {
+   "ts": "2026-12-27T05:46:16Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "My opinion? That whole saga screams comeback story. A giant exchange fell apart, yet here Bitcoin still stands. To me, the risk sat with the exchange, not with Bitcoin itself.",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261802s"
+  },
+  {
+   "ts": "2026-12-27T05:46:26Z",
+   "segment_id": "20261227T054500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And Rocky, next time you clean out a winter coat, check the pockets before you file for bankruptcy.",
+   "source_ids": [
+    "producer:omarchy-1798350300-1798348096",
+    "story.mount_gox.0",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "story.mount_gox.3",
+    "story.mount_gox.4",
+    "story.mount_gox.5",
+    "topic:d9f8761380c3"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2261812s"
   }
  ]
 }
