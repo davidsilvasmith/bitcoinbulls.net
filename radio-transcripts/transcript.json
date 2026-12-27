@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T14:40:38Z",
+ "generated": "2026-12-27T15:00:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -90502,6 +90502,30 @@
     "topic:4e8a1dee5f1d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2293318s"
+  },
+  {
+   "ts": "2026-12-27T15:00:16Z",
+   "segment_id": "20261227T150000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Bragging rights on the line, buzzer warmed up, and Rocky is still salty about Emperor Norton. Ready to get stumped? Can a tourist really crash gold? Mansa Musa, the ruler of Mali, stopped in which city on his pilgrimage to Mecca and handed out an enormous amount of gold?",
+   "source_ids": [
+    "producer:omarchy-1798383600-1798380484",
+    "money.double_eagle.0",
+    "money.double_eagle.1",
+    "money.double_eagle.3",
+    "money.double_eagle.4",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:6a08e2e14f6d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2295042s"
   }
  ]
 }
