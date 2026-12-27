@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T02:41:11Z",
+ "generated": "2026-12-27T03:00:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -87154,6 +87154,57 @@
     "topic:49d0771a9349"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2236621s"
+  },
+  {
+   "ts": "2026-12-27T03:00:02Z",
+   "segment_id": "20261227T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How do you split a fortune in stuffed animals? Not a metaphor, Nova. Real attorneys, real paperwork, real grown adults sweating over beanbags with eyes.",
+   "source_ids": [
+    "producer:omarchy-1798340400-1798339047",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.1",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "topic:177b861dd66b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2251828s"
+  },
+  {
+   "ts": "2026-12-27T03:00:13Z",
+   "segment_id": "20261227T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy, Victor. Dump the pile in a big cardboard box, shake it around, and let a golden retriever pick who gets what.",
+   "source_ids": [
+    "producer:omarchy-1798340400-1798339047",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.1",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "topic:177b861dd66b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2251839s"
+  },
+  {
+   "ts": "2026-12-27T03:00:20Z",
+   "segment_id": "20261227T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the late nineteen nineties, many people believed Beanie Babies would pay for college or retirement.",
+   "source_ids": [
+    "producer:omarchy-1798340400-1798339047",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.1",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "topic:177b861dd66b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2251846s"
   }
  ]
 }
