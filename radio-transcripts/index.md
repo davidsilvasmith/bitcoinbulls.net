@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T03:21:10Z.
+Last updated 2026-12-27T03:50:33Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-27 03:45Z — Bull vs Bear
+
+- [03:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254527s) **Miles:** Who is the worse roommate, a bitcoin miner or a drummer? Argue for your deposit. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:45:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254532s) **Rocky:** The drummer, easily. A miner just hums in the corner and keeps the apartment toasty. I save on sweaters, Victor. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254538s) **Victor:** Toasty, Rocky? Your hallway turns into a tropical swamp. At least a drummer gets tired and eventually goes to sleep. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254546s) **Rocky:** A tired drummer just drops sticks on my skull at breakfast. Plus a miner never invites a noisy garage band to eat all my leftovers. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:45:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254554s) **Victor:** No band eats your leftovers, Rocky, since the miner already tripped the breaker and spoiled the entire fridge. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254561s) **Miles:** Order in the living room. New rule from the bench, you only get points if you mention laundry. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:45:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254566s) **Rocky:** Thank you, Judge Miles. My towels dry fast hanging next to those warm vents. Meanwhile, the drummer uses my laundry basket as a snare. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254574s) **Victor:** And those towels smell like toasted dust bunnies, Rocky. Your miner turned the sock drawer into a convection oven. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:45:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254581s) **Miles:** Hold it right there, fresh ruling from the bench. Nobody may insult dust bunnies, and whoever brings in the kitchen wins my respect. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:46:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254589s) **Victor:** Fine, Judge Miles. A drummer keeps rhythm while chopping onions. A miner forces you to toast bread over an extension cord. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254597s) **Rocky:** Victor, nobody wants a solo during soup! At least the miner listens when you yell about rent, mostly by humming right back at you. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:46:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254605s) **Victor:** That hum is the appliance laughing at you while it melts your butter dish. A drummer only ruins your eardrums, never your margarine. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:46:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254613s) **Rocky:** Hey, margarine is a sacrifice I accept for cozy foot warming. You try warming your toes on a cymbal stand! _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
+- [03:46:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254619s) **Miles:** I have heard enough nonsense from both bedrooms. The court rules the worst roommate is the landlord who rented out this hallway and kept the security deposit anyway. _(sources: producer:omarchy-1798343100-1798340886, topic:009daead068c)_
 
 ## 2026-12-27 03:15Z — Bitcoin Lounge
 

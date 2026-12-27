@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T03:21:10Z",
+ "generated": "2026-12-27T03:50:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -87392,6 +87392,174 @@
     "topic:9e2c2d8e3a98"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2252804s"
+  },
+  {
+   "ts": "2026-12-27T03:45:01Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Who is the worse roommate, a bitcoin miner or a drummer? Argue for your deposit.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254527s"
+  },
+  {
+   "ts": "2026-12-27T03:45:06Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "The drummer, easily. A miner just hums in the corner and keeps the apartment toasty. I save on sweaters, Victor.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254532s"
+  },
+  {
+   "ts": "2026-12-27T03:45:12Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Toasty, Rocky? Your hallway turns into a tropical swamp. At least a drummer gets tired and eventually goes to sleep.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254538s"
+  },
+  {
+   "ts": "2026-12-27T03:45:20Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A tired drummer just drops sticks on my skull at breakfast. Plus a miner never invites a noisy garage band to eat all my leftovers.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254546s"
+  },
+  {
+   "ts": "2026-12-27T03:45:28Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "No band eats your leftovers, Rocky, since the miner already tripped the breaker and spoiled the entire fridge.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254554s"
+  },
+  {
+   "ts": "2026-12-27T03:45:35Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the living room. New rule from the bench, you only get points if you mention laundry.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254561s"
+  },
+  {
+   "ts": "2026-12-27T03:45:40Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Thank you, Judge Miles. My towels dry fast hanging next to those warm vents. Meanwhile, the drummer uses my laundry basket as a snare.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254566s"
+  },
+  {
+   "ts": "2026-12-27T03:45:48Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "And those towels smell like toasted dust bunnies, Rocky. Your miner turned the sock drawer into a convection oven.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254574s"
+  },
+  {
+   "ts": "2026-12-27T03:45:55Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it right there, fresh ruling from the bench. Nobody may insult dust bunnies, and whoever brings in the kitchen wins my respect.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254581s"
+  },
+  {
+   "ts": "2026-12-27T03:46:03Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fine, Judge Miles. A drummer keeps rhythm while chopping onions. A miner forces you to toast bread over an extension cord.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254589s"
+  },
+  {
+   "ts": "2026-12-27T03:46:11Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Victor, nobody wants a solo during soup! At least the miner listens when you yell about rent, mostly by humming right back at you.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254597s"
+  },
+  {
+   "ts": "2026-12-27T03:46:19Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That hum is the appliance laughing at you while it melts your butter dish. A drummer only ruins your eardrums, never your margarine.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254605s"
+  },
+  {
+   "ts": "2026-12-27T03:46:27Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Hey, margarine is a sacrifice I accept for cozy foot warming. You try warming your toes on a cymbal stand!",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254613s"
+  },
+  {
+   "ts": "2026-12-27T03:46:33Z",
+   "segment_id": "20261227T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "I have heard enough nonsense from both bedrooms. The court rules the worst roommate is the landlord who rented out this hallway and kept the security deposit anyway.",
+   "source_ids": [
+    "producer:omarchy-1798343100-1798340886",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2254619s"
   }
  ]
 }
