@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T22:00:56Z",
+ "generated": "2026-12-27T22:11:24Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -93260,6 +93260,66 @@
     "topic:6e254efe5fbd"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320276s"
+  },
+  {
+   "ts": "2026-12-27T22:01:06Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Peering through a magnifying glass sounds fussy until that fancy napkin catches a stray candle, Rocky. Someone has to read the disclaimer on the matchbox while the comics bow to applause. I happily admit the room is hilarious, right before checking the exit signs and the fine print on the smoke alarm.",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320292s"
+  },
+  {
+   "ts": "2026-12-27T22:01:26Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Gavel down! Another brand new rule from my totally legitimate bench. Mentioning matchboxes or dinner napkins now requires an immediate compliment to the hallway fern, and nobody may glare at my coffee mug.",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320312s"
+  },
+  {
+   "ts": "2026-12-27T22:01:38Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That hallway fern has magnificent posture and truly heroic leaves. Now, Victor, comedy dies the moment someone pulls out a soggy binder and reads the smoke alarm warranty aloud. Bitcoin skips the binder altogether. It just drops the microphone and trusts the room to keep up with the beat.",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320324s"
+  },
+  {
+   "ts": "2026-12-27T22:01:54Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Drops the microphone straight onto somebody's shiny loafer, Rocky. That fern does look remarkably dignified, by the way. I will gladly laugh along with the loudest table in the room, just right after I inspect the speaker cable, check the warranty card, and keep my giggle properly filed.",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320340s"
+  },
+  {
+   "ts": "2026-12-27T22:02:12Z",
+   "segment_id": "20261227T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court is adjourned, and neither the comic nor the proofreader takes this crown. The verdict goes straight to the squeaky wheel on the grocery cart, tirelessly giggling across the whole parking lot while everybody pretends it is completely serious business.",
+   "source_ids": [
+    "producer:omarchy-1798408800-1798405683",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2320358s"
   }
  ]
 }
