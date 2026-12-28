@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T23:30:51Z",
+ "generated": "2026-12-28T23:41:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -100309,6 +100309,96 @@
     "topic:5b5b9324d174"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412071s"
+  },
+  {
+   "ts": "2026-12-28T23:30:52Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A second, Victor. He slipped out of the country without even offering a polite thank you note or a receipt? Outrageous!",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412078s"
+  },
+  {
+   "ts": "2026-12-28T23:30:58Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh, that dealer marched straight to the police and plastered his face on every lamppost in Paris, right?",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412084s"
+  },
+  {
+   "ts": "2026-12-28T23:31:04Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The victim was reportedly too embarrassed to go to the police, so Lustig came back and tried to sell it again. He was later caught in America for counterfeiting and sent to Alcatraz.",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412090s"
+  },
+  {
+   "ts": "2026-12-28T23:31:17Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, that story makes me glad Bitcoin runs in the open. Nobody can rent a fancy Paris room and quietly sell you the whole ledger.",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412103s"
+  },
+  {
+   "ts": "2026-12-28T23:31:25Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "And my view, Rocky, is that Lustig proves you can fake a badge anywhere. In Bitcoin, checking the rules yourself beats trusting the sharpest suit in the hotel.",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412111s"
   }
  ]
 }
