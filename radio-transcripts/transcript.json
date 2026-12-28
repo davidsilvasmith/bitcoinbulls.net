@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T11:30:40Z",
+ "generated": "2026-12-28T11:41:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -97161,6 +97161,126 @@
     "topic:5c65d088dff9"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368860s"
+  },
+  {
+   "ts": "2026-12-28T11:30:45Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fuzzy socks cannot survive a clue written on the back of a stained receipt, Rocky. Your grand puzzle is probably your uncle's favorite sandwich topped with your dog's nickname. Pure domestic tragedy.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368871s"
+  },
+  {
+   "ts": "2026-12-28T11:30:58Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the courtroom! Gavel down. New decree. Whoever says shovel, secret, or sweaty must immediately congratulate the nearest houseplant on its posture before pleading another word.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368884s"
+  },
+  {
+   "ts": "2026-12-28T11:31:09Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Splendid spine, fern, truly upright leaves. Now listen, Victor. A stained receipt is still romance! At least I am chasing pure brainpower instead of hauling dirt over my Sunday loafers for a rusted tin.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368895s"
+  },
+  {
+   "ts": "2026-12-28T11:31:21Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Look at those noble fronds, ficus, very commanding. And Rocky, hauling dirt is the point! Sweat builds character. Sitting indoors typing guesses until your keyboard wheezes just breeds grumpy posture.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368907s"
+  },
+  {
+   "ts": "2026-12-28T11:31:36Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, did you just accuse me of grumpy posture in front of the ferns? Try explaining to the neighbors why you dug a moat around the mailbox wearing a pirate bandana! The password never ruins a lawn.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368922s"
+  },
+  {
+   "ts": "2026-12-28T11:31:46Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Neighbors respect a man with a spade and a mission, Rocky. Nobody respects a guy pacing his kitchen muttering about a sticky note he accidentally threw out with the pizza boxes. Digging leaves proof.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368932s"
+  },
+  {
+   "ts": "2026-12-28T11:31:59Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold everything! Emergency courtroom decree! Whoever says sticky, dirt, or puzzle must salute the hallway thermostat and apologize for ever touching it.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368945s"
+  },
+  {
+   "ts": "2026-12-28T11:32:08Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Sorry, thermostat, I never meant to bump your comfort zone. Judge Miles, look at Victor's map fantasy: rain melts ink! A soggy sketch turns into confetti, leaving him holding nothing but wet gravel and regret.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368954s"
+  },
+  {
+   "ts": "2026-12-28T11:32:20Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Forgive my rude fingers, thermostat. And Rocky, rain cannot erase a giant oak tree! Better wet gravel than your fancy brainteaser locking out humanity forever after someone forgot a capital letter.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368966s"
+  },
+  {
+   "ts": "2026-12-28T11:32:35Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court is done! Forget the password and burn the map. Victory goes to the rusty padlock hanging on a garden shed whose key vanished summers ago. No digging, no typing, pure mystery, and total peace.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368981s"
   }
  ]
 }
