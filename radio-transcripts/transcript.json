@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T08:51:02Z",
+ "generated": "2026-12-28T09:20:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -96542,6 +96542,118 @@
     "topic:ed6112d65917"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2359150s"
+  },
+  {
+   "ts": "2026-12-28T09:15:01Z",
+   "segment_id": "20261228T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Who filled our entire scorecard with buzzer complaints instead of an actual call on Bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798449300-1798448899",
+    "market.drift3h",
+    "market.price",
+    "topic:027d66783d0c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360727s"
+  },
+  {
+   "ts": "2026-12-28T09:15:05Z",
+   "segment_id": "20261228T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I asked for a full review of the buzzers, the microphones, and the forum account, Max. That is civic duty, not complaining.",
+   "source_ids": [
+    "producer:omarchy-1798449300-1798448899",
+    "market.drift3h",
+    "market.price",
+    "topic:027d66783d0c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360731s"
+  },
+  {
+   "ts": "2026-12-28T09:15:14Z",
+   "segment_id": "20261228T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Civic duty? Victor, you lost the tiebreaker on J P Morgan's library and the line saying I am not Dorian Nakamoto. Let the champ polish the belt.",
+   "source_ids": [
+    "producer:omarchy-1798449300-1798448899",
+    "market.drift3h",
+    "market.price",
+    "topic:027d66783d0c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360740s"
+  },
+  {
+   "ts": "2026-12-28T09:15:23Z",
+   "segment_id": "20261228T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Bitcoin's on chain price is about forty eight thousand one hundred sixty nine dollars. Three hours ago it was about forty eight thousand three hundred seventy nine dollars, so it is down zero point four percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798449300-1798448899",
+    "market.drift3h",
+    "market.price",
+    "topic:027d66783d0c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360749s"
+  },
+  {
+   "ts": "2026-12-28T09:15:34Z",
+   "segment_id": "20261228T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Fine, Rocky, take your lap on the quiz crown. Still, like I said before, when the floor softens even a hair, patience starts feeling like spelling practice.",
+   "source_ids": [
+    "producer:omarchy-1798449300-1798448899",
+    "market.drift3h",
+    "market.price",
+    "topic:027d66783d0c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360760s"
+  },
+  {
+   "ts": "2026-12-28T09:15:45Z",
+   "segment_id": "20261228T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Spelling practice beats panic, Victor. In my opinion, Bitcoin shrugged off skeptical inbox replies without a glossy keynote, so a tiny dip doesn't rattle me.",
+   "source_ids": [
+    "producer:omarchy-1798449300-1798448899",
+    "market.drift3h",
+    "market.price",
+    "topic:027d66783d0c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360771s"
+  },
+  {
+   "ts": "2026-12-28T09:15:54Z",
+   "segment_id": "20261228T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Funny how brave you sound with the belt, Rocky. Just don't forget who demanded a full warehouse audit after losing the forged documents tiebreaker.",
+   "source_ids": [
+    "producer:omarchy-1798449300-1798448899",
+    "market.drift3h",
+    "market.price",
+    "topic:027d66783d0c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360780s"
+  },
+  {
+   "ts": "2026-12-28T09:16:04Z",
+   "segment_id": "20261228T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Put the microphones down, boys. Nobody risked a forecast on Bitcoin, so the rematch starts the moment someone stops blaming the buzzer.",
+   "source_ids": [
+    "producer:omarchy-1798449300-1798448899",
+    "market.drift3h",
+    "market.price",
+    "topic:027d66783d0c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360790s"
   }
  ]
 }

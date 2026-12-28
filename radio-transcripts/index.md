@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T08:51:02Z.
+Last updated 2026-12-28T09:20:45Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 09:15Z — Bitcoin Lounge
+
+- [09:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360727s) **Max:** Who filled our entire scorecard with buzzer complaints instead of an actual call on Bitcoin? _(sources: producer:omarchy-1798449300-1798448899, market.drift3h, market.price, topic:027d66783d0c)_
+- [09:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360731s) **Victor:** I asked for a full review of the buzzers, the microphones, and the forum account, Max. That is civic duty, not complaining. _(sources: producer:omarchy-1798449300-1798448899, market.drift3h, market.price, topic:027d66783d0c)_
+- [09:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360740s) **Rocky:** Civic duty? Victor, you lost the tiebreaker on J P Morgan's library and the line saying I am not Dorian Nakamoto. Let the champ polish the belt. _(sources: producer:omarchy-1798449300-1798448899, market.drift3h, market.price, topic:027d66783d0c)_
+- [09:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360749s) **Max:** Bitcoin's on chain price is about forty eight thousand one hundred sixty nine dollars. Three hours ago it was about forty eight thousand three hundred seventy nine dollars, so it is down zero point four percent since then. _(sources: producer:omarchy-1798449300-1798448899, market.drift3h, market.price, topic:027d66783d0c)_
+- [09:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360760s) **Victor:** Fine, Rocky, take your lap on the quiz crown. Still, like I said before, when the floor softens even a hair, patience starts feeling like spelling practice. _(sources: producer:omarchy-1798449300-1798448899, market.drift3h, market.price, topic:027d66783d0c)_
+- [09:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360771s) **Rocky:** Spelling practice beats panic, Victor. In my opinion, Bitcoin shrugged off skeptical inbox replies without a glossy keynote, so a tiny dip doesn't rattle me. _(sources: producer:omarchy-1798449300-1798448899, market.drift3h, market.price, topic:027d66783d0c)_
+- [09:15:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360780s) **Victor:** Funny how brave you sound with the belt, Rocky. Just don't forget who demanded a full warehouse audit after losing the forged documents tiebreaker. _(sources: producer:omarchy-1798449300-1798448899, market.drift3h, market.price, topic:027d66783d0c)_
+- [09:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2360790s) **Max:** Put the microphones down, boys. Nobody risked a forecast on Bitcoin, so the rematch starts the moment someone stops blaming the buzzer. _(sources: producer:omarchy-1798449300-1798448899, market.drift3h, market.price, topic:027d66783d0c)_
 
 ## 2026-12-28 08:45Z — Bitcoin Lounge
 
