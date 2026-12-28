@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T19:20:56Z",
+ "generated": "2026-12-28T20:00:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -99245,6 +99245,45 @@
     "topic:f7836e29b405"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2396814s"
+  },
+  {
+   "ts": "2026-12-28T20:00:02Z",
+   "segment_id": "20261228T200000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Is the Lightning Network Bitcoin's payment future, or just a clever detour? The Lightning Network was first described in a paper by Joseph Poon and Thaddeus Dryja in February of two thousand fifteen.",
+   "source_ids": [
+    "producer:omarchy-1798488000-1798484890",
+    "question.lightning.1",
+    "topic:83eb77a13e6b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399428s"
+  },
+  {
+   "ts": "2026-12-28T20:00:13Z",
+   "segment_id": "20261228T200000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Future, Max, easy call! In my opinion, instant, cheap payments built on top of a slow, secure base layer is the right design. You don't haul a vault out to buy breakfast when a quick payment lane handles the rush and the base layer settles the serious stuff.",
+   "source_ids": [
+    "producer:omarchy-1798488000-1798484890",
+    "question.lightning.1",
+    "topic:83eb77a13e6b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399439s"
+  },
+  {
+   "ts": "2026-12-28T20:00:27Z",
+   "segment_id": "20261228T200000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A quick payment lane, Rocky? Please. Years in, everyday payments still mostly don't run on it. That paper came out in February of two thousand fifteen, and folks still pull out regular cards at the checkout counter. In my view, that's a detour wearing running shoes.",
+   "source_ids": [
+    "producer:omarchy-1798488000-1798484890",
+    "question.lightning.1",
+    "topic:83eb77a13e6b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399453s"
   }
  ]
 }

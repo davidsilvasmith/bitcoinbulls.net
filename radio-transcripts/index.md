@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T19:20:56Z.
+Last updated 2026-12-28T20:00:45Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 20:00Z — Bull vs Bear
+
+- [20:00:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399428s) **Max:** Is the Lightning Network Bitcoin's payment future, or just a clever detour? The Lightning Network was first described in a paper by Joseph Poon and Thaddeus Dryja in February of two thousand fifteen. _(sources: producer:omarchy-1798488000-1798484890, question.lightning.1, topic:83eb77a13e6b)_
+- [20:00:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399439s) **Rocky:** Future, Max, easy call! In my opinion, instant, cheap payments built on top of a slow, secure base layer is the right design. You don't haul a vault out to buy breakfast when a quick payment lane handles the rush and the base layer settles the serious stuff. _(sources: producer:omarchy-1798488000-1798484890, question.lightning.1, topic:83eb77a13e6b)_
+- [20:00:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399453s) **Victor:** A quick payment lane, Rocky? Please. Years in, everyday payments still mostly don't run on it. That paper came out in February of two thousand fifteen, and folks still pull out regular cards at the checkout counter. In my view, that's a detour wearing running shoes. _(sources: producer:omarchy-1798488000-1798484890, question.lightning.1, topic:83eb77a13e6b)_
 
 ## 2026-12-28 19:15Z — Bitcoin Lounge
 
