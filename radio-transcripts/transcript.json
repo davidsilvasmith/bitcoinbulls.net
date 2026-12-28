@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T14:20:43Z",
+ "generated": "2026-12-28T14:30:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -97848,6 +97848,126 @@
     "topic:924738271b73"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378813s"
+  },
+  {
+   "ts": "2026-12-28T14:30:01Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Ready for a rematch after demanding that taco audit, Rocky, or is Victor sweeping you again?",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379627s"
+  },
+  {
+   "ts": "2026-12-28T14:30:06Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "No sweeping, Max. I studied history all morning. Victor can dust off his buzzer complaints.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379632s"
+  },
+  {
+   "ts": "2026-12-28T14:30:11Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Round up the toys, gentlemen! When a divorcing couple in Las Vegas fought over Beanie Babies, how did the judge make them split the collection?",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379637s"
+  },
+  {
+   "ts": "2026-12-28T14:30:25Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! Claw machine in the lobby. Whoever grabs the shiny bear wins custody.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379651s"
+  },
+  {
+   "ts": "2026-12-28T14:30:30Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Tragic guess, Rocky. I am saying the judge made them dump the toys on the courtroom floor and pick turns.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379656s"
+  },
+  {
+   "ts": "2026-12-28T14:30:38Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor jumps ahead! In nineteen ninety nine, a divorcing couple in Las Vegas could not agree on how to divide their collection. The judge had them spread the toys on the courtroom floor and take turns picking them one at a time. The craze faded soon after, and most Beanie Babies are now worth very little.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379664s"
   }
  ]
 }

@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T14:20:43Z.
+Last updated 2026-12-28T14:30:47Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 14:30Z — Bitcoin Lounge
+
+- [14:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379627s) **Max:** Ready for a rematch after demanding that taco audit, Rocky, or is Victor sweeping you again? _(sources: producer:omarchy-1798468200-1798466894, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.irish_bank_strike.1, money.irish_bank_strike.3, story.first_price.1, story.first_price.2, story.first_price.3, topic:c74093ed9ec0)_
+- [14:30:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379632s) **Rocky:** No sweeping, Max. I studied history all morning. Victor can dust off his buzzer complaints. _(sources: producer:omarchy-1798468200-1798466894, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.irish_bank_strike.1, money.irish_bank_strike.3, story.first_price.1, story.first_price.2, story.first_price.3, topic:c74093ed9ec0)_
+- [14:30:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379637s) **Max:** Round up the toys, gentlemen! When a divorcing couple in Las Vegas fought over Beanie Babies, how did the judge make them split the collection? _(sources: producer:omarchy-1798468200-1798466894, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.irish_bank_strike.1, money.irish_bank_strike.3, story.first_price.1, story.first_price.2, story.first_price.3, topic:c74093ed9ec0)_
+- [14:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379651s) **Rocky:** Easy, Max! Claw machine in the lobby. Whoever grabs the shiny bear wins custody. _(sources: producer:omarchy-1798468200-1798466894, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.irish_bank_strike.1, money.irish_bank_strike.3, story.first_price.1, story.first_price.2, story.first_price.3, topic:c74093ed9ec0)_
+- [14:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379656s) **Victor:** Tragic guess, Rocky. I am saying the judge made them dump the toys on the courtroom floor and pick turns. _(sources: producer:omarchy-1798468200-1798466894, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.irish_bank_strike.1, money.irish_bank_strike.3, story.first_price.1, story.first_price.2, story.first_price.3, topic:c74093ed9ec0)_
+- [14:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379664s) **Max:** Victor jumps ahead! In nineteen ninety nine, a divorcing couple in Las Vegas could not agree on how to divide their collection. The judge had them spread the toys on the courtroom floor and take turns picking them one at a time. The craze faded soon after, and most Beanie Babies are now worth very little. _(sources: producer:omarchy-1798468200-1798466894, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.irish_bank_strike.1, money.irish_bank_strike.3, story.first_price.1, story.first_price.2, story.first_price.3, topic:c74093ed9ec0)_
 
 ## 2026-12-28 14:15Z — Bitcoin Lounge
 
