@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T21:31:18Z",
+ "generated": "2026-12-28T22:00:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -99931,6 +99931,114 @@
     "topic:47c368c96ece"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404881s"
+  },
+  {
+   "ts": "2026-12-28T22:00:00Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Would you trade a house for a flower that has not bloomed yet?",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406626s"
+  },
+  {
+   "ts": "2026-12-28T22:00:04Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Only if it folds the laundry, Victor. Let me guess, somebody traded a cottage for a magical fern?",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406630s"
+  },
+  {
+   "ts": "2026-12-28T22:00:10Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the sixteen thirties, Dutch buyers bid wildly for rare tulip bulbs, often through contracts signed in taverns.",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406636s"
+  },
+  {
+   "ts": "2026-12-28T22:00:19Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Contracts signed in taverns? I respect that hustle, Victor! Nothing clears up fine print like loud singing and a wobbly wooden table.",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406645s"
+  },
+  {
+   "ts": "2026-12-28T22:00:26Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "At the peak, a few of the rarest bulbs were priced like a fine house in Amsterdam.",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406652s"
+  },
+  {
+   "ts": "2026-12-28T22:00:32Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A fine house in Amsterdam? Let me guess what ruined it, Victor. Did a stray goat sneak into the garden and eat the whole market?",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406658s"
   }
  ]
 }

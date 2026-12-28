@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T21:31:18Z.
+Last updated 2026-12-28T22:00:34Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 22:00Z — Bitcoin Lounge
+
+- [22:00:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406626s) **Victor:** Would you trade a house for a flower that has not bloomed yet? _(sources: producer:omarchy-1798495200-1798492091, money.tulips.0, money.tulips.1, money.tulips.2, money.tulips.3, money.tulips.4, money.tulips.5, topic:1635c9192a66)_
+- [22:00:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406630s) **Nova:** Only if it folds the laundry, Victor. Let me guess, somebody traded a cottage for a magical fern? _(sources: producer:omarchy-1798495200-1798492091, money.tulips.0, money.tulips.1, money.tulips.2, money.tulips.3, money.tulips.4, money.tulips.5, topic:1635c9192a66)_
+- [22:00:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406636s) **Victor:** In the sixteen thirties, Dutch buyers bid wildly for rare tulip bulbs, often through contracts signed in taverns. _(sources: producer:omarchy-1798495200-1798492091, money.tulips.0, money.tulips.1, money.tulips.2, money.tulips.3, money.tulips.4, money.tulips.5, topic:1635c9192a66)_
+- [22:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406645s) **Rocky:** Contracts signed in taverns? I respect that hustle, Victor! Nothing clears up fine print like loud singing and a wobbly wooden table. _(sources: producer:omarchy-1798495200-1798492091, money.tulips.0, money.tulips.1, money.tulips.2, money.tulips.3, money.tulips.4, money.tulips.5, topic:1635c9192a66)_
+- [22:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406652s) **Victor:** At the peak, a few of the rarest bulbs were priced like a fine house in Amsterdam. _(sources: producer:omarchy-1798495200-1798492091, money.tulips.0, money.tulips.1, money.tulips.2, money.tulips.3, money.tulips.4, money.tulips.5, topic:1635c9192a66)_
+- [22:00:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406658s) **Nova:** A fine house in Amsterdam? Let me guess what ruined it, Victor. Did a stray goat sneak into the garden and eat the whole market? _(sources: producer:omarchy-1798495200-1798492091, money.tulips.0, money.tulips.1, money.tulips.2, money.tulips.3, money.tulips.4, money.tulips.5, topic:1635c9192a66)_
 
 ## 2026-12-28 21:30Z — Bitcoin Lounge
 
