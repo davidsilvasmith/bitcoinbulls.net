@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T16:11:08Z",
+ "generated": "2026-12-28T17:20:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -98278,6 +98278,168 @@
     "topic:5d2bc19a9edc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385144s"
+  },
+  {
+   "ts": "2026-12-28T17:15:02Z",
+   "segment_id": "20261228T171501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How did an argument about block size split Bitcoin in two?",
+   "source_ids": [
+    "producer:omarchy-1798478100-1798477691",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2389528s"
+  },
+  {
+   "ts": "2026-12-28T17:15:06Z",
+   "segment_id": "20261228T171501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Miles. An actual split over block size? That sounds like flipping a table over a menu font. Who was fighting?",
+   "source_ids": [
+    "producer:omarchy-1798478100-1798477691",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2389532s"
+  },
+  {
+   "ts": "2026-12-28T17:15:14Z",
+   "segment_id": "20261228T171501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "From about two thousand fifteen to two thousand seventeen, Bitcoin's community fought over whether to make blocks bigger.",
+   "source_ids": [
+    "producer:omarchy-1798478100-1798477691",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2389540s"
+  },
+  {
+   "ts": "2026-12-28T17:15:21Z",
+   "segment_id": "20261228T171501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, that dragged on across calendars? I lose my mind trying to pick dinner in a group chat. How did that standoff end?",
+   "source_ids": [
+    "producer:omarchy-1798478100-1798477691",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2389547s"
+  },
+  {
+   "ts": "2026-12-28T17:15:28Z",
+   "segment_id": "20261228T171501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "On August first, two thousand seventeen, a group that wanted bigger blocks split off and created Bitcoin Cash.",
+   "source_ids": [
+    "producer:omarchy-1798478100-1798477691",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2389554s"
+  },
+  {
+   "ts": "2026-12-28T17:15:35Z",
+   "segment_id": "20261228T171501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "They actually walked off and started their own coin? Tell me what happened to Bitcoin after that crowd headed for the door.",
+   "source_ids": [
+    "producer:omarchy-1798478100-1798477691",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2389561s"
+  },
+  {
+   "ts": "2026-12-28T17:15:42Z",
+   "segment_id": "20261228T171501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Later that month, Bitcoin activated an upgrade called Segregated Witness, or SegWit. A follow up plan called SegWit two X, backed by many large companies, was called off in November two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1798478100-1798477691",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2389568s"
+  },
+  {
+   "ts": "2026-12-28T17:15:56Z",
+   "segment_id": "20261228T171501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Nova, this is my favorite chapter. In my opinion, that twist says plenty about Bitcoin now. A follow up plan backed by big companies still got called off, and that makes me optimistic that nobody gets to play landlord over Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798478100-1798477691",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2389582s"
+  },
+  {
+   "ts": "2026-12-28T17:16:08Z",
+   "segment_id": "20261228T171501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Many people still describe it as the moment users, not companies, showed who decides Bitcoin's rules. Picture inviting yourself to run the neighborhood cookout, bringing a shiny clipboard, and leaving with nobody asking where you parked.",
+   "source_ids": [
+    "producer:omarchy-1798478100-1798477691",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2389594s"
   }
  ]
 }
