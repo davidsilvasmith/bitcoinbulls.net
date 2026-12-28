@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T01:31:11Z.
+Last updated 2026-12-28T01:40:52Z.
 
 ## Sources and Credits
 
@@ -24,6 +24,10 @@ Last updated 2026-12-28T01:31:11Z.
 - [01:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332861s) **Miles:** Gavel slap! New courtroom rule. Anyone who mentions ghosts, hallways, or whispering must start their next plea by politely praising the bravery of a squeaky doorknob. _(sources: producer:omarchy-1798421400-1798420087, topic:e9f85b8273bf)_
 - [01:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332872s) **Rocky:** Stand proud, squeaky doorknob, your courage holds the whole pantry together. Now, Victor, writing words down like an adult just means giving your own house a thrilling scavenger hunt. Wait until you forget which adult drawer looked smartest during spring cleaning. _(sources: producer:omarchy-1798421400-1798420087, topic:e9f85b8273bf)_
 - [01:31:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332886s) **Victor:** An adult drawer stays put, Rocky. It never slams shut behind me, dims the lamp, or plays spooky organ music while I search for a pencil. You laugh until a cold breeze lifts your hat in a basement full of cobwebs and antique dolls. _(sources: producer:omarchy-1798421400-1798420087, topic:e9f85b8273bf)_
+- [01:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332902s) **Miles:** Hold the cobwebs! Fresh bench rule. Anyone who mentions drawers, basements, or dolls must give a solemn pep talk to a lonely left sock before speaking again. _(sources: producer:omarchy-1798421400-1798420087, topic:e9f85b8273bf)_
+- [01:31:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332913s) **Rocky:** Keep your chin up, lonely left sock, your match is out there living its best life. See, Victor, those antique dolls can keep their organ music. At least you can lock the door and walk away from a creepy basement. Lose that phrase and the haunting moves right inside your own skull. _(sources: producer:omarchy-1798421400-1798420087, topic:e9f85b8273bf)_
+- [01:31:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332928s) **Victor:** Fine, maybe losing a sheet of paper bruises the pride. Still, Rocky, a haunted house invites cold drafts and keeps slamming the attic hatch while my teacup rattles right off the saucer. Try writing anything calmly under that roof. _(sources: producer:omarchy-1798421400-1798420087, topic:e9f85b8273bf)_
+- [01:31:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332944s) **Miles:** Order! Both arguments have chilled this bench thoroughly, so the court awards victory to the rattling attic squirrel guarding a dusty box of mystery cables. Neither side scares anybody more than untangling those. Court adjourned! _(sources: producer:omarchy-1798421400-1798420087, topic:e9f85b8273bf)_
 
 ## 2026-12-28 01:15Z — Bitcoin Lounge
 

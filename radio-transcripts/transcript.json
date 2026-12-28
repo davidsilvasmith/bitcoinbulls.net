@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T01:31:11Z",
+ "generated": "2026-12-28T01:40:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94319,6 +94319,54 @@
     "topic:e9f85b8273bf"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332886s"
+  },
+  {
+   "ts": "2026-12-28T01:31:16Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold the cobwebs! Fresh bench rule. Anyone who mentions drawers, basements, or dolls must give a solemn pep talk to a lonely left sock before speaking again.",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332902s"
+  },
+  {
+   "ts": "2026-12-28T01:31:27Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Keep your chin up, lonely left sock, your match is out there living its best life. See, Victor, those antique dolls can keep their organ music. At least you can lock the door and walk away from a creepy basement. Lose that phrase and the haunting moves right inside your own skull.",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332913s"
+  },
+  {
+   "ts": "2026-12-28T01:31:42Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fine, maybe losing a sheet of paper bruises the pride. Still, Rocky, a haunted house invites cold drafts and keeps slamming the attic hatch while my teacup rattles right off the saucer. Try writing anything calmly under that roof.",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332928s"
+  },
+  {
+   "ts": "2026-12-28T01:31:58Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! Both arguments have chilled this bench thoroughly, so the court awards victory to the rattling attic squirrel guarding a dusty box of mystery cables. Neither side scares anybody more than untangling those. Court adjourned!",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332944s"
   }
  ]
 }
