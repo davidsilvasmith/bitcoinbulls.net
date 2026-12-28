@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T11:41:21Z",
+ "generated": "2026-12-28T12:01:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -97281,6 +97281,141 @@
     "topic:5c65d088dff9"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368981s"
+  },
+  {
+   "ts": "2026-12-28T12:00:01Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "How can mining power drop over the past month while the puzzle is still estimated to get harder next time?",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370627s"
+  },
+  {
+   "ts": "2026-12-28T12:00:07Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Wild, isn't it, Nova? Bitcoin's mining hash rate is about eight hundred eighty nine exahashes per second, down six point six percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370633s"
+  },
+  {
+   "ts": "2026-12-28T12:00:16Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Down six point six percent, Max? That sounds like fewer hands pulling the rope, so why would the climb get steeper?",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370642s"
+  },
+  {
+   "ts": "2026-12-28T12:00:23Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Here is the twist. The next difficulty adjustment is estimated at an increase of about five point eight percent, with one thousand eight hundred fourteen blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370649s"
+  },
+  {
+   "ts": "2026-12-28T12:00:34Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "One thousand eight hundred fourteen blocks to go, and it is still tilting upward? My brain just hit a wall.",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370660s"
+  },
+  {
+   "ts": "2026-12-28T12:00:41Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Think of a track coach raising or lowering the hurdles automatically. Difficulty measures how hard the mining puzzle is, and the estimate checks the pace of the current stretch of blocks, not the whole past month. So early numbers shift as more blocks roll in.",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370667s"
+  },
+  {
+   "ts": "2026-12-28T12:00:55Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Hold on, track coach. Suppose I am just a normal holder eating cereal in pajamas. Why should I care whether the hurdles wiggle up or down before my toast pops?",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370681s"
+  },
+  {
+   "ts": "2026-12-28T12:01:05Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Check the checkout lane, Miles. The fee for the next block is about one satoshis per virtual byte and about one for the next hour. That is what everyday senders actually feel.",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370691s"
+  },
+  {
+   "ts": "2026-12-28T12:01:15Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "So the difficulty estimate keeps wobbling as blocks arrive, while normal senders look straight at the fee lane instead of panicking over the hurdles. I actually like that split.",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370701s"
   }
  ]
 }
