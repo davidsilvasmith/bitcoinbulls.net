@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T14:30:47Z",
+ "generated": "2026-12-28T14:40:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -97968,6 +97968,186 @@
     "topic:c74093ed9ec0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379664s"
+  },
+  {
+   "ts": "2026-12-28T14:30:54Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Next up, banking chaos. When a dispute shut Ireland's main banks for months, what everyday places became the judges of who could be trusted?",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379680s"
+  },
+  {
+   "ts": "2026-12-28T14:31:09Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Obviously libraries, Max. Shush the town, check the overdue slip, issue a stern glance.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379695s"
+  },
+  {
+   "ts": "2026-12-28T14:31:15Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Libraries? Nobody buys a round at the checkout desk, Victor. Put me down for pubs and local shops.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379701s"
+  },
+  {
+   "ts": "2026-12-28T14:31:21Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky ties it up! In May nineteen seventy, a dispute shut the main banks in Ireland, and they stayed closed for about six months. Pubs and shops became the judges of who could be trusted, because the owners knew their customers. Tiebreaker! Before anyone really traded bitcoin, New Liberty Standard published an early exchange rate. What was that rate based on?",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379707s"
+  },
+  {
+   "ts": "2026-12-28T14:31:48Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Probably how much coffee a programmer drank while arguing on the internet. Lock in coffee.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379734s"
+  },
+  {
+   "ts": "2026-12-28T14:31:54Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Coffee? Come on, Victor. Put me down for electricity, the cost of power needed to mine the coins.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379740s"
+  },
+  {
+   "ts": "2026-12-28T14:32:00Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky takes the crown! In October two thousand nine, a site called New Liberty Standard published one of the first exchange rates for bitcoin. It valued one dollar at about one thousand three hundred nine bitcoin. The rate was based on the cost of the electricity needed to mine the coins.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379746s"
+  },
+  {
+   "ts": "2026-12-28T14:32:15Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Unbelievable. I demanded a review of the buzzers and microphones earlier, and now I lose to a light bulb guess? Enjoy your crown, Rocky.",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379761s"
+  },
+  {
+   "ts": "2026-12-28T14:32:24Z",
+   "segment_id": "20261228T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky wins the night, Victor wants another equipment review, and there is no taco audit needed. Drop your own score in the live chat and see if you beat the bull!",
+   "source_ids": [
+    "producer:omarchy-1798468200-1798466894",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:c74093ed9ec0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379770s"
   }
  ]
 }
