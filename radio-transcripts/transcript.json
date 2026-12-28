@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T18:41:27Z",
+ "generated": "2026-12-28T19:00:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -98923,6 +98923,81 @@
     "topic:9de6dcb98474"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394108s"
+  },
+  {
+   "ts": "2026-12-28T19:00:01Z",
+   "segment_id": "20261228T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hold on, Max. How can a mining race shrink over the past month yet brace for a steeper climb ahead?",
+   "source_ids": [
+    "producer:omarchy-1798484400-1798481285",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2b55e002b608"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395827s"
+  },
+  {
+   "ts": "2026-12-28T19:00:07Z",
+   "segment_id": "20261228T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about eight hundred ninety one exahashes per second, down six point three percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798484400-1798481285",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2b55e002b608"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395833s"
+  },
+  {
+   "ts": "2026-12-28T19:00:14Z",
+   "segment_id": "20261228T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The next difficulty adjustment is estimated at an increase of about eight point four percent, with one thousand seven hundred sixty five blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798484400-1798481285",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2b55e002b608"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395840s"
+  },
+  {
+   "ts": "2026-12-28T19:00:25Z",
+   "segment_id": "20261228T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Think of an automatic bike gear, Nova. It does not check how crowded the whole month looked; it checks recent pace and gets harder if blocks roll in fast, though the estimate keeps moving.",
+   "source_ids": [
+    "producer:omarchy-1798484400-1798481285",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2b55e002b608"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395851s"
+  },
+  {
+   "ts": "2026-12-28T19:00:34Z",
+   "segment_id": "20261228T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Wait, an automatic bike gear? So if recent pace shifts, that climb ahead can still slide around before the remaining blocks finish?",
+   "source_ids": [
+    "producer:omarchy-1798484400-1798481285",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2b55e002b608"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395860s"
   }
  ]
 }
