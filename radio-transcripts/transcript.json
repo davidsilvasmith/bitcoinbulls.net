@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T12:50:43Z",
+ "generated": "2026-12-28T14:20:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -97627,6 +97627,227 @@
     "topic:0958773fbe63"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373468s"
+  },
+  {
+   "ts": "2026-12-28T14:15:01Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How does a massive bitcoin heist end with a rapper?",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378727s"
+  },
+  {
+   "ts": "2026-12-28T14:15:04Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, a rapper? Miles, you cannot drop that line and walk away. What went missing?",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378730s"
+  },
+  {
+   "ts": "2026-12-28T14:15:11Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happened to one hundred twenty thousand stolen bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378737s"
+  },
+  {
+   "ts": "2026-12-28T14:15:15Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, stop everything. That is a wild amount to lose. Who actually got hit?",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378741s"
+  },
+  {
+   "ts": "2026-12-28T14:15:21Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In August two thousand sixteen, hackers stole about one hundred twenty thousand bitcoin from the exchange Bitfinex.",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378747s"
+  },
+  {
+   "ts": "2026-12-28T14:15:28Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitfinex? So it just sat out there in the dark while everyone waited to see if those coins would ever pop up again?",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378754s"
+  },
+  {
+   "ts": "2026-12-28T14:15:34Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Just silence, Nova. Like someone dropped the loot into the quietest basement in town and hoped nobody ever looked behind the furnace. In February two thousand twenty two, the Justice Department announced it had seized about ninety four thousand of those coins, then worth around three point six billion dollars.",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378760s"
+  },
+  {
+   "ts": "2026-12-28T14:15:52Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Three point six billion dollars? Whoa! Wait, who on earth got arrested for that pile?",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378778s"
+  },
+  {
+   "ts": "2026-12-28T14:15:58Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A New York couple, Ilya Lichtenstein and Heather Morgan, were arrested, and Morgan had a side career as a rapper called Razzlekhan.",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378784s"
+  },
+  {
+   "ts": "2026-12-28T14:16:06Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Razzlekhan? Miles, stop, I am losing my mind! A New York couple and a rap name straight out of a cartoon. Did they fight it?",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378792s"
+  },
+  {
+   "ts": "2026-12-28T14:16:14Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Nope, no movie courtroom showdown. Both later pleaded guilty.",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378800s"
+  },
+  {
+   "ts": "2026-12-28T14:16:19Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that shows an exchange getting hit is not a knock on Bitcoin itself. The ledger keeps humming while people trip over their own spotlight.",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378805s"
+  },
+  {
+   "ts": "2026-12-28T14:16:27Z",
+   "segment_id": "20261228T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Sure, Rocky. Lesson learned: if you pull off a heist, maybe stay away from the microphone.",
+   "source_ids": [
+    "producer:omarchy-1798467300-1798466894",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2378813s"
   }
  ]
 }
