@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T22:11:20Z",
+ "generated": "2026-12-28T23:30:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -100183,6 +100183,132 @@
     "topic:1635c9192a66"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406717s"
+  },
+  {
+   "ts": "2026-12-28T23:30:01Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How do you sell something you do not own, that everyone in the world can see?",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412027s"
+  },
+  {
+   "ts": "2026-12-28T23:30:05Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy, Victor. You put a bow on a city bus and tell a tourist it runs on compliments. Wait, what did somebody actually try to sell?",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412031s"
+  },
+  {
+   "ts": "2026-12-28T23:30:14Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In nineteen twenty five, a con man named Victor Lustig read that the Eiffel Tower was expensive to maintain.",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412040s"
+  },
+  {
+   "ts": "2026-12-28T23:30:22Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Victor Lustig? Nice first name, pal. Honestly, I respect a guy who hears something is expensive to maintain and immediately smells opportunity.",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412048s"
+  },
+  {
+   "ts": "2026-12-28T23:30:30Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "He posed as a French government official and invited scrap metal dealers to a secret meeting at a grand Paris hotel.",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412056s"
+  },
+  {
+   "ts": "2026-12-28T23:30:39Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, surely the scrap dealers took one look out the window and laughed him right back down to the hotel lobby?",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412065s"
+  },
+  {
+   "ts": "2026-12-28T23:30:45Z",
+   "segment_id": "20261228T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "One dealer paid him for the right to haul the tower away, and Lustig slipped out of the country with the money.",
+   "source_ids": [
+    "producer:omarchy-1798500600-1798499299",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "topic:5b5b9324d174"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2412071s"
   }
  ]
 }
