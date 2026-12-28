@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T03:21:09Z.
+Last updated 2026-12-28T03:50:49Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 03:45Z — Bull vs Bear
+
+- [03:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340926s) **Miles:** What from our time ends up in a museum of money? _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:45:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340929s) **Rocky:** The plastic card, Your Honor, parked right beside the dinosaur. Tourists will stare at that chipped rectangle and gasp at how bravely we tapped coffee shops into submission. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:45:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340938s) **Victor:** A chipped rectangle is just sad armor, Rocky. The real centerpiece is a password sticky note, labelled as primitive art. Future scholars will weep over smeared ink and frantic doodles beside the toaster. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340952s) **Miles:** Gavel down! Fresh courtroom rule. Anyone who says dinosaur, rectangle, or toaster must begin their next argument by warmly thanking the hallway coat rack for its quiet patience. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340963s) **Rocky:** Thank you, noble hallway coat rack, for holding soggy sleeves without complaint. Now, Victor, primitive art belongs in a damp cave, not a vault! Our shiny card built empires with a polite little beep. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340973s) **Victor:** May the hallway coat rack stay forever upright. A polite beep never terrified a burglar, Rocky, while a yellow square taped under a coffee mug baffled every mind in the kitchen. Pure mystery. Pure heritage. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340988s) **Rocky:** Heritage? Your yellow square curls up the moment somebody sneezes near the teapot! Put that chipped slab under velvet glass, so future crowds get real drama. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340997s) **Miles:** Objection sustained against dramatic sneezing! Another fresh courtroom rule. Anyone who mentions glass, vaults, or mystery must close their plea by politely saluting the breakroom mop bucket. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:46:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341009s) **Victor:** Look at Rocky tiptoeing around dinosaur and toaster like hot lava. Thank you, noble coat rack. My sticky note needs no glass, Your Honor, since its fading glue fossilizes itself with pure dignity. Salute to the breakroom mop bucket. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:46:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341024s) **Rocky:** Bravo, Victor, you just admitted your grand vault piece peels off the wall and surrenders to gravity. My plastic slab outlasts the lobby, the gift shop, and the cafeteria pretzels. Salute to the breakroom mop bucket. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:46:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341036s) **Victor:** Wait, before the gavel falls, Rocky's plastic slab bends inside a warm pocket and fails at simple arithmetic. Hang my faded yellow square under the mystery spotlight, Your Honor. Salute to the breakroom mop bucket. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
+- [03:47:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341051s) **Miles:** Order! Plastic warps in sunlight and sticky paper loses to a stray breeze. This court awards the pedestal to the bent metal spoon in the breakroom drawer that survived soup emergencies without ever begging for a raise. _(sources: producer:omarchy-1798429500-1798427288, topic:af1100608390)_
 
 ## 2026-12-28 03:15Z — Bitcoin Lounge
 

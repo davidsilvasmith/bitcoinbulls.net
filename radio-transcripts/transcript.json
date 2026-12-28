@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T03:21:09Z",
+ "generated": "2026-12-28T03:50:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -95188,6 +95188,150 @@
     "topic:6c12114fa3c2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339196s"
+  },
+  {
+   "ts": "2026-12-28T03:45:00Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "What from our time ends up in a museum of money?",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340926s"
+  },
+  {
+   "ts": "2026-12-28T03:45:03Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "The plastic card, Your Honor, parked right beside the dinosaur. Tourists will stare at that chipped rectangle and gasp at how bravely we tapped coffee shops into submission.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340929s"
+  },
+  {
+   "ts": "2026-12-28T03:45:12Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A chipped rectangle is just sad armor, Rocky. The real centerpiece is a password sticky note, labelled as primitive art. Future scholars will weep over smeared ink and frantic doodles beside the toaster.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340938s"
+  },
+  {
+   "ts": "2026-12-28T03:45:26Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Gavel down! Fresh courtroom rule. Anyone who says dinosaur, rectangle, or toaster must begin their next argument by warmly thanking the hallway coat rack for its quiet patience.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340952s"
+  },
+  {
+   "ts": "2026-12-28T03:45:37Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Thank you, noble hallway coat rack, for holding soggy sleeves without complaint. Now, Victor, primitive art belongs in a damp cave, not a vault! Our shiny card built empires with a polite little beep.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340963s"
+  },
+  {
+   "ts": "2026-12-28T03:45:47Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "May the hallway coat rack stay forever upright. A polite beep never terrified a burglar, Rocky, while a yellow square taped under a coffee mug baffled every mind in the kitchen. Pure mystery. Pure heritage.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340973s"
+  },
+  {
+   "ts": "2026-12-28T03:46:02Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Heritage? Your yellow square curls up the moment somebody sneezes near the teapot! Put that chipped slab under velvet glass, so future crowds get real drama.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340988s"
+  },
+  {
+   "ts": "2026-12-28T03:46:11Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Objection sustained against dramatic sneezing! Another fresh courtroom rule. Anyone who mentions glass, vaults, or mystery must close their plea by politely saluting the breakroom mop bucket.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2340997s"
+  },
+  {
+   "ts": "2026-12-28T03:46:23Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Look at Rocky tiptoeing around dinosaur and toaster like hot lava. Thank you, noble coat rack. My sticky note needs no glass, Your Honor, since its fading glue fossilizes itself with pure dignity. Salute to the breakroom mop bucket.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341009s"
+  },
+  {
+   "ts": "2026-12-28T03:46:38Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Bravo, Victor, you just admitted your grand vault piece peels off the wall and surrenders to gravity. My plastic slab outlasts the lobby, the gift shop, and the cafeteria pretzels. Salute to the breakroom mop bucket.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341024s"
+  },
+  {
+   "ts": "2026-12-28T03:46:50Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Wait, before the gavel falls, Rocky's plastic slab bends inside a warm pocket and fails at simple arithmetic. Hang my faded yellow square under the mystery spotlight, Your Honor. Salute to the breakroom mop bucket.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341036s"
+  },
+  {
+   "ts": "2026-12-28T03:47:05Z",
+   "segment_id": "20261228T034500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! Plastic warps in sunlight and sticky paper loses to a stray breeze. This court awards the pedestal to the bent metal spoon in the breakroom drawer that survived soup emergencies without ever begging for a raise.",
+   "source_ids": [
+    "producer:omarchy-1798429500-1798427288",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341051s"
   }
  ]
 }
