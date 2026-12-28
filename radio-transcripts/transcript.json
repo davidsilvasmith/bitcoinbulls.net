@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T12:01:26Z",
+ "generated": "2026-12-28T12:11:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -97416,6 +97416,21 @@
     "topic:a88c0f90124d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370701s"
+  },
+  {
+   "ts": "2026-12-28T12:01:26Z",
+   "segment_id": "20261228T120000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Works for me, Max. If the fee is low enough to ignore, I will let the coach worry about the hurdles while my toast burns in peace. Keep an eye on those remaining blocks.",
+   "source_ids": [
+    "producer:omarchy-1798459200-1798456086",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:a88c0f90124d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370712s"
   }
  ]
 }

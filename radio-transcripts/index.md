@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T12:01:26Z.
+Last updated 2026-12-28T12:11:26Z.
 
 ## Sources and Credits
 
@@ -27,6 +27,7 @@ Last updated 2026-12-28T12:01:26Z.
 - [12:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370681s) **Miles:** Hold on, track coach. Suppose I am just a normal holder eating cereal in pajamas. Why should I care whether the hurdles wiggle up or down before my toast pops? _(sources: producer:omarchy-1798459200-1798456086, network.difficulty, network.fees, network.hashrate, topic:a88c0f90124d)_
 - [12:01:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370691s) **Max:** Check the checkout lane, Miles. The fee for the next block is about one satoshis per virtual byte and about one for the next hour. That is what everyday senders actually feel. _(sources: producer:omarchy-1798459200-1798456086, network.difficulty, network.fees, network.hashrate, topic:a88c0f90124d)_
 - [12:01:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370701s) **Nova:** So the difficulty estimate keeps wobbling as blocks arrive, while normal senders look straight at the fee lane instead of panicking over the hurdles. I actually like that split. _(sources: producer:omarchy-1798459200-1798456086, network.difficulty, network.fees, network.hashrate, topic:a88c0f90124d)_
+- [12:01:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370712s) **Miles:** Works for me, Max. If the fee is low enough to ignore, I will let the coach worry about the hurdles while my toast burns in peace. Keep an eye on those remaining blocks. _(sources: producer:omarchy-1798459200-1798456086, network.difficulty, network.fees, network.hashrate, topic:a88c0f90124d)_
 
 ## 2026-12-28 11:30Z — Bull vs Bear
 
