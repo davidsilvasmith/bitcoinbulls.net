@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T00:01:05Z.
+Last updated 2026-12-28T00:10:44Z.
 
 ## Sources and Credits
 
@@ -24,6 +24,12 @@ Last updated 2026-12-28T00:01:05Z.
 - [00:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327460s) **Miles:** Order in the reception hall! Fresh rule, effective immediately. Any debater who mentions toast, appliances, or crumbs must open their next plea by flattering the nearest soup ladle. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
 - [00:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327472s) **Rocky:** You shine like royalty, faithful soup ladle, and your gravy work deserves applause. Now, Victor, marriages are built on trust, not dodging crumbs. A wedding registry piles up fragile plates that crack when Uncle Gary sneezes. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
 - [00:00:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327485s) **Victor:** Fine broth work as always, soup ladle. Uncle Gary's sneeze is tragic, Rocky, yet fragile plates do not force a couple to whisper secret words into a fireproof envelope on their honeymoon. Imagine stalling the photographer to check the basement safe. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:01:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327503s) **Miles:** Hold the bouquet! Brand new bench rule. Anyone who brings up romance, honeymoons, or envelopes must begin their next argument with a quiet pep talk for the cake topper. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:01:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327513s) **Rocky:** Keep standing tall, plastic cake topper, you are doing wonderful work under heavy frosting. Still, Victor, at least you can share a bold gift for years without tripping the circuit breaker while making brunch. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:01:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327524s) **Victor:** Stay brave, tiny plastic groom, the frosting looks heavy from here. Sharing brunch beats digging up the backyard rosebush looking for a laminated word list after somebody watered the petunias too aggressively. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:01:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327538s) **Rocky:** Your Honor, chrome rusts in the garage and crumb trays end up at yard sales next to haunted lamps. Give the happy couple a gift that carries a story instead of a burnt waffle smell. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:02:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327549s) **Victor:** And when that story requires late night flashlight searches beneath the floorboards, Your Honor, give me the burnt waffle smell. Warm bread has never asked a bride to memorize secret syllables before coffee. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:02:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327562s) **Miles:** The court has heard enough vows and kitchen threats. Neither Rocky nor Victor wins this gift table showdown. I award the bouquet and the victory to the wobbly folding chair in the parking lot holding the spare umbrella. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
 
 ## 2026-12-27 23:30Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T00:01:05Z",
+ "generated": "2026-12-28T00:10:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -93810,6 +93810,78 @@
     "topic:5d963da38ccc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327485s"
+  },
+  {
+   "ts": "2026-12-28T00:01:17Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold the bouquet! Brand new bench rule. Anyone who brings up romance, honeymoons, or envelopes must begin their next argument with a quiet pep talk for the cake topper.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327503s"
+  },
+  {
+   "ts": "2026-12-28T00:01:27Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Keep standing tall, plastic cake topper, you are doing wonderful work under heavy frosting. Still, Victor, at least you can share a bold gift for years without tripping the circuit breaker while making brunch.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327513s"
+  },
+  {
+   "ts": "2026-12-28T00:01:38Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Stay brave, tiny plastic groom, the frosting looks heavy from here. Sharing brunch beats digging up the backyard rosebush looking for a laminated word list after somebody watered the petunias too aggressively.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327524s"
+  },
+  {
+   "ts": "2026-12-28T00:01:52Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Your Honor, chrome rusts in the garage and crumb trays end up at yard sales next to haunted lamps. Give the happy couple a gift that carries a story instead of a burnt waffle smell.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327538s"
+  },
+  {
+   "ts": "2026-12-28T00:02:03Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "And when that story requires late night flashlight searches beneath the floorboards, Your Honor, give me the burnt waffle smell. Warm bread has never asked a bride to memorize secret syllables before coffee.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327549s"
+  },
+  {
+   "ts": "2026-12-28T00:02:16Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The court has heard enough vows and kitchen threats. Neither Rocky nor Victor wins this gift table showdown. I award the bouquet and the victory to the wobbly folding chair in the parking lot holding the spare umbrella.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327562s"
   }
  ]
 }
