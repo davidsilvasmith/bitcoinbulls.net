@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T03:50:49Z",
+ "generated": "2026-12-28T04:01:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -95332,6 +95332,110 @@
     "topic:af1100608390"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341051s"
+  },
+  {
+   "ts": "2026-12-28T04:00:01Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "How does a clumsy slip on a keyboard turn into a whole creed about patience?",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341827s"
+  },
+  {
+   "ts": "2026-12-28T04:00:05Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In December of two thousand thirteen a forum user posted a message titled I am hodling, a misspelling of holding, in a thread about a price crash.",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341831s"
+  },
+  {
+   "ts": "2026-12-28T04:00:16Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A price crash! Still, Victor, people laugh off typos and move on. Why did everybody turn a busted spelling job into a badge of honor instead?",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341842s"
+  },
+  {
+   "ts": "2026-12-28T04:00:25Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, holding is advice that sounds great only for the people who were right. After a rough drop, surviving feels like genius, Nova, even when you mostly just froze in the hallway.",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341851s"
+  },
+  {
+   "ts": "2026-12-28T04:00:38Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on. What if freezing in the hallway is the smart move? Fans swear holding through the drawdowns is the whole game, when frantic clicking wrecks your nerves.",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341864s"
+  },
+  {
+   "ts": "2026-12-28T04:00:47Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Maybe, or maybe gripping tight while everything drops looks like clutching a bus strap after the driver took the wrong highway. Bravery and stubbornness wear the same heavy coat.",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341873s"
+  },
+  {
+   "ts": "2026-12-28T04:00:59Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "For the record, Victor, I still spell my own middle name wrong under pressure, and nobody has named a lifelong philosophy after my grocery list yet.",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341885s"
+  },
+  {
+   "ts": "2026-12-28T04:01:08Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Miles makes it sound silly, yet people kept repeating it long after that thread cooled off. Could a messy human yell outlast polished speeches precisely when nerves crack, Victor?",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341894s"
   }
  ]
 }
