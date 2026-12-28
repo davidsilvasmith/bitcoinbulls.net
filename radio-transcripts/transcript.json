@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T11:21:10Z",
+ "generated": "2026-12-28T11:30:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -97113,6 +97113,54 @@
     "topic:46b4311430ef"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368122s"
+  },
+  {
+   "ts": "2026-12-28T11:30:01Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Buried treasure with a map, or coins with a password: which prize is more fun to inherit?",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368827s"
+  },
+  {
+   "ts": "2026-12-28T11:30:06Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "The password, Your Honor. It is a puzzle and a prize all rolled together. You sit in a velvet chair with hot tea, crack a clever riddle, and boom, instant legend. Nobody wants blisters from a backyard trench.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368832s"
+  },
+  {
+   "ts": "2026-12-28T11:30:18Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A velvet chair, Rocky? Thrilling. Give me the map. Digging is honest exercise. You smell fresh pine, dodge furious raccoons, blister your palms with dignity, and earn a shiny chest instead of squinting at a sweaty laptop.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368844s"
+  },
+  {
+   "ts": "2026-12-28T11:30:34Z",
+   "segment_id": "20261228T113000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Honest exercise? Victor, raccoons do not hand out treasure permits! And while you fight mud with a bent shovel, I am unlocking a secret vault in warm fuzzy socks. That beats wrestling a damp root.",
+   "source_ids": [
+    "producer:omarchy-1798457400-1798456086",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2368860s"
   }
  ]
 }
