@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T05:51:19Z",
+ "generated": "2026-12-28T07:50:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -95950,6 +95950,150 @@
     "topic:a8668904fb19"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2348291s"
+  },
+  {
+   "ts": "2026-12-28T07:45:01Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Should you skip your daily coffee and stash the spare change, or drink it hot before everyone turns feral?",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355327s"
+  },
+  {
+   "ts": "2026-12-28T07:45:07Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Stash it, Your Honor. Every cup of steamy foam is theft from future Rocky. Future me wakes up parched, rummages through empty pockets, and wonders why present me blew everything on warm bean soup.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355333s"
+  },
+  {
+   "ts": "2026-12-28T07:45:18Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Nobody is nice without coffee, Rocky. You skip that morning mug and I stop being a charming colleague and become a snarling porch troll. Society holds together on roasted beans, plain and simple.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355344s"
+  },
+  {
+   "ts": "2026-12-28T07:45:31Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A snarling porch troll? So future Victor deserves grumpy sighs while present Victor hoards all the manners?",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355357s"
+  },
+  {
+   "ts": "2026-12-28T07:45:37Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it, gavel down! New courtroom decree. Whoever says foam, manners, or future has to whisper a heartfelt apology to the nearest ceiling fan before pleading another syllable.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355363s"
+  },
+  {
+   "ts": "2026-12-28T07:45:48Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Deepest apologies, spinning ceiling fan, for doubting your breezy wisdom. Rocky, future Victor is grateful I stayed polite. Otherwise caffeine starved zombies bite the neighbors, and nobody enjoys a quiet afternoon covered in cranky bite marks.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355374s"
+  },
+  {
+   "ts": "2026-12-28T07:46:05Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, cranky bite marks? Please forgive my bold lungs, mighty ceiling fan, for future me stays calm on crisp tap water. Skip the jitter juice, let those sleepy nerves cool off, and leave the porch trolls out in the rain.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355391s"
+  },
+  {
+   "ts": "2026-12-28T07:46:18Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Calm on tap water? You call that noble, Rocky, I call it voluntary dampness. Deprive yourself long enough and your legendary wealthy future self just sits in a faded bathrobe, muttering at pigeons over a frosty glass of sink sadness.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355404s"
+  },
+  {
+   "ts": "2026-12-28T07:46:35Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Objection sustained against myself! Victor skipped the ceiling fan apology and dragged pigeons onto the record. New bench decree. Say bathrobe, pigeons, or sadness and you must stop and praise an outdoor mailbox like a proud grandparent.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355421s"
+  },
+  {
+   "ts": "2026-12-28T07:46:49Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Noble outdoor mailbox, shiny through sleet, always guarding flyers. Sorry, ceiling fan. Victor, bathrobe panic proves nothing. Skip the warm bean soup, stash the change, and future Rocky walks out smiling with dry shoes and full pockets.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355435s"
+  },
+  {
+   "ts": "2026-12-28T07:47:02Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "My apologies, ceiling fan, and stay strong, outdoor mailbox. Keep starving your mornings, Rocky, and future Rocky gets dry shoes, full pockets, and nobody willing to wave back. Drink the roast and spare us all.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355448s"
+  },
+  {
+   "ts": "2026-12-28T07:47:17Z",
+   "segment_id": "20261228T074500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Case closed! Neither coffee snobs nor thirsty misers earn this trophy. Victory belongs to the forgotten mint tin rattling inside a winter coat pocket, boosting morale through bitter frostbite without begging for foam or applause. Sorry, ceiling fan.",
+   "source_ids": [
+    "producer:omarchy-1798443900-1798441685",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355463s"
   }
  ]
 }

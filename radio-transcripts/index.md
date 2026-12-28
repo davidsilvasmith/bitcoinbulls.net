@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T05:51:19Z.
+Last updated 2026-12-28T07:50:35Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 07:45Z — Bull vs Bear
+
+- [07:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355327s) **Miles:** Should you skip your daily coffee and stash the spare change, or drink it hot before everyone turns feral? _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355333s) **Rocky:** Stash it, Your Honor. Every cup of steamy foam is theft from future Rocky. Future me wakes up parched, rummages through empty pockets, and wonders why present me blew everything on warm bean soup. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355344s) **Victor:** Nobody is nice without coffee, Rocky. You skip that morning mug and I stop being a charming colleague and become a snarling porch troll. Society holds together on roasted beans, plain and simple. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355357s) **Rocky:** A snarling porch troll? So future Victor deserves grumpy sighs while present Victor hoards all the manners? _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:45:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355363s) **Miles:** Hold it, gavel down! New courtroom decree. Whoever says foam, manners, or future has to whisper a heartfelt apology to the nearest ceiling fan before pleading another syllable. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355374s) **Victor:** Deepest apologies, spinning ceiling fan, for doubting your breezy wisdom. Rocky, future Victor is grateful I stayed polite. Otherwise caffeine starved zombies bite the neighbors, and nobody enjoys a quiet afternoon covered in cranky bite marks. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:46:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355391s) **Rocky:** Wait, cranky bite marks? Please forgive my bold lungs, mighty ceiling fan, for future me stays calm on crisp tap water. Skip the jitter juice, let those sleepy nerves cool off, and leave the porch trolls out in the rain. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355404s) **Victor:** Calm on tap water? You call that noble, Rocky, I call it voluntary dampness. Deprive yourself long enough and your legendary wealthy future self just sits in a faded bathrobe, muttering at pigeons over a frosty glass of sink sadness. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:46:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355421s) **Miles:** Objection sustained against myself! Victor skipped the ceiling fan apology and dragged pigeons onto the record. New bench decree. Say bathrobe, pigeons, or sadness and you must stop and praise an outdoor mailbox like a proud grandparent. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:46:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355435s) **Rocky:** Noble outdoor mailbox, shiny through sleet, always guarding flyers. Sorry, ceiling fan. Victor, bathrobe panic proves nothing. Skip the warm bean soup, stash the change, and future Rocky walks out smiling with dry shoes and full pockets. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:47:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355448s) **Victor:** My apologies, ceiling fan, and stay strong, outdoor mailbox. Keep starving your mornings, Rocky, and future Rocky gets dry shoes, full pockets, and nobody willing to wave back. Drink the roast and spare us all. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
+- [07:47:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2355463s) **Miles:** Case closed! Neither coffee snobs nor thirsty misers earn this trophy. Victory belongs to the forgotten mint tin rattling inside a winter coat pocket, boosting morale through bitter frostbite without begging for foam or applause. Sorry, ceiling fan. _(sources: producer:omarchy-1798443900-1798441685, topic:6e108fc1d677)_
 
 ## 2026-12-28 05:45Z — Bitcoin Lounge
 
