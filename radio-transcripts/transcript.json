@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T20:50:57Z",
+ "generated": "2026-12-28T21:31:18Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -99778,6 +99778,159 @@
     "topic:046dd0edd2f3"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2402311s"
+  },
+  {
+   "ts": "2026-12-28T21:30:01Z",
+   "segment_id": "20261228T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Can a court decide who invented Bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798493400-1798492091",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404827s"
+  },
+  {
+   "ts": "2026-12-28T21:30:03Z",
+   "segment_id": "20261228T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a real courtroom trying to solve Bitcoin's biggest mystery? Who even walked into that mess?",
+   "source_ids": [
+    "producer:omarchy-1798493400-1798492091",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404829s"
+  },
+  {
+   "ts": "2026-12-28T21:30:10Z",
+   "segment_id": "20261228T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Australian computer scientist Craig Wright claimed for years to be Satoshi Nakamoto.",
+   "source_ids": [
+    "producer:omarchy-1798493400-1798492091",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404836s"
+  },
+  {
+   "ts": "2026-12-28T21:30:16Z",
+   "segment_id": "20261228T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Claimed for years? How did that end up in court instead of staying online drama?",
+   "source_ids": [
+    "producer:omarchy-1798493400-1798492091",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404842s"
+  },
+  {
+   "ts": "2026-12-28T21:30:21Z",
+   "segment_id": "20261228T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The Crypto Open Patent Alliance took him to the High Court in London to stop him using that claim against developers.",
+   "source_ids": [
+    "producer:omarchy-1798493400-1798492091",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404847s"
+  },
+  {
+   "ts": "2026-12-28T21:30:27Z",
+   "segment_id": "20261228T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Going after developers? Now the stakes feel real. What happened when the gavel fell in London?",
+   "source_ids": [
+    "producer:omarchy-1798493400-1798492091",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404853s"
+  },
+  {
+   "ts": "2026-12-28T21:30:33Z",
+   "segment_id": "20261228T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In March two thousand twenty four, the judge ruled that Wright is not Satoshi and did not write the white paper. In the written judgment, the judge found that Wright had forged documents to support his claim.",
+   "source_ids": [
+    "producer:omarchy-1798493400-1798492091",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404859s"
+  },
+  {
+   "ts": "2026-12-28T21:30:44Z",
+   "segment_id": "20261228T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Forged documents? Ha! In my opinion, that ruling shows nobody gets to hijack open builders with loud claims and fake paper. Bitcoin keeps rolling without a crown on anyone's head.",
+   "source_ids": [
+    "producer:omarchy-1798493400-1798492091",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404870s"
+  },
+  {
+   "ts": "2026-12-28T21:30:55Z",
+   "segment_id": "20261228T213000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Forging paperwork to claim Satoshi is like photocopying a painting and asking for the museum keys, Rocky. The gavel dropped, and the fake legend evaporated.",
+   "source_ids": [
+    "producer:omarchy-1798493400-1798492091",
+    "story.craig_wright.0",
+    "story.craig_wright.1",
+    "story.craig_wright.2",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:47c368c96ece"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2404881s"
   }
  ]
 }
