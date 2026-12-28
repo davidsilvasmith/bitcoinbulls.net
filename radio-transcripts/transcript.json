@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T03:00:34Z",
+ "generated": "2026-12-28T03:11:05Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94774,6 +94774,186 @@
     "topic:5025193f9852"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338258s"
+  },
+  {
+   "ts": "2026-12-28T03:00:37Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Salad dressing trivia? Fine, I protest the garnish, Max. Move along before Victor starts bragging about croutons.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338263s"
+  },
+  {
+   "ts": "2026-12-28T03:00:45Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor pulls ahead. Next round. After Johan Palmstruch's Stockholm bank printed too many notes and people lined up for their giant copper plates, where did Palmstruch end up?",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338271s"
+  },
+  {
+   "ts": "2026-12-28T03:01:01Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Easy, Max. Smooth bankers always land on a sunny beach with a fruity drink and a fresh nameplate on a seaside villa.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338287s"
+  },
+  {
+   "ts": "2026-12-28T03:01:09Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Seaside villa? Please, Victor. When folks line up screaming for heavy copper back, the printer ends up behind bars in prison.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338295s"
+  },
+  {
+   "ts": "2026-12-28T03:01:16Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The bank printed too many notes, people lined up for their copper, and Palmstruch ended up in prison.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338302s"
+  },
+  {
+   "ts": "2026-12-28T03:01:22Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Enjoy your lucky guess, Rocky. You only picked prison out of stubborn optimism.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338308s"
+  },
+  {
+   "ts": "2026-12-28T03:01:27Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "All tied up! Tiebreaker round. After Chinese authorities cracked down on Bitcoin mining, which country did Cambridge researchers estimate became the largest mining country?",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338313s"
+  },
+  {
+   "ts": "2026-12-28T03:01:43Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Obviously Iceland, Max. Cheap chilly air, steaming volcanoes, and grumpy puffins guarding every blinking rack in the snow.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338329s"
+  },
+  {
+   "ts": "2026-12-28T03:01:51Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Save the puffin vacation brochure, Victor. I am locking in the United States, loud and proud, taking over the mining lead.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338337s"
+  },
+  {
+   "ts": "2026-12-28T03:01:58Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "By estimates from Cambridge researchers, the United States then became the largest mining country.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338344s"
+  },
+  {
+   "ts": "2026-12-28T03:02:03Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Iceland was robbed, Max, and I demand a recount of those copper plates too. Grumble away, Rocky, that buzzer clearly leaned in your favor.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338349s"
+  },
+  {
+   "ts": "2026-12-28T03:02:12Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky takes the crown, Victor files the complaint form, and the buzzer stays retired. Drop your own score in the live chat and see if you beat the bull.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338358s"
   }
  ]
 }
