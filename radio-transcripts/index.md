@@ -8,13 +8,29 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T03:11:05Z.
+Last updated 2026-12-28T03:21:09Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 03:15Z — Bitcoin Lounge
+
+- [03:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339127s) **Victor:** What do you do with money that loses value before lunch? _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339131s) **Nova:** Wait, Victor, wrap it in foil and stash it in the icebox until supper? _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339136s) **Victor:** In nineteen twenty three, Germany's prices rose so fast that some workers were paid twice a day. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339143s) **Rocky:** Twice a day! That is rough on the payroll clerk's wrist, Victor, yet honestly I respect the cardio. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339150s) **Victor:** Families rushed to the shops with their wages before prices went up again. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339155s) **Nova:** Surely the shops locked their doors and took a quiet nap until the math calmed down, Victor? _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339160s) **Victor:** By November, one American dollar was worth more than four trillion marks. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339165s) **Rocky:** Four trillion? Hold on, I am outraged for the ink bottles! Somebody save those poor pens before they melt. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339172s) **Victor:** Photographs show children building towers out of bundles of banknotes. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339177s) **Nova:** Paper towers on the floor! Tell me everybody gave up on money and started trading potatoes instead, Victor. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339184s) **Victor:** A new currency called the Rentenmark arrived that month, and the runaway prices stopped. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339189s) **Rocky:** In my opinion, that is the whole pitch for Bitcoin. Nobody gets to print fresh bricks until your paycheck turns into nursery blocks. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
+- [03:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339196s) **Victor:** In my view, people only look for steadier rules after paper breaks the trust. Bitcoin is no magic cure, Rocky, just money that stays out of the playroom. _(sources: producer:omarchy-1798427700-1798427288, money.weimar.0, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, topic:6c12114fa3c2)_
 
 ## 2026-12-28 03:00Z — Bitcoin Lounge
 

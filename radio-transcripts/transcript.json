@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T03:11:05Z",
+ "generated": "2026-12-28T03:21:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94954,6 +94954,240 @@
     "topic:5025193f9852"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338358s"
+  },
+  {
+   "ts": "2026-12-28T03:15:01Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What do you do with money that loses value before lunch?",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339127s"
+  },
+  {
+   "ts": "2026-12-28T03:15:05Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, wrap it in foil and stash it in the icebox until supper?",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339131s"
+  },
+  {
+   "ts": "2026-12-28T03:15:10Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In nineteen twenty three, Germany's prices rose so fast that some workers were paid twice a day.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339136s"
+  },
+  {
+   "ts": "2026-12-28T03:15:17Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Twice a day! That is rough on the payroll clerk's wrist, Victor, yet honestly I respect the cardio.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339143s"
+  },
+  {
+   "ts": "2026-12-28T03:15:24Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Families rushed to the shops with their wages before prices went up again.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339150s"
+  },
+  {
+   "ts": "2026-12-28T03:15:29Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Surely the shops locked their doors and took a quiet nap until the math calmed down, Victor?",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339155s"
+  },
+  {
+   "ts": "2026-12-28T03:15:34Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "By November, one American dollar was worth more than four trillion marks.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339160s"
+  },
+  {
+   "ts": "2026-12-28T03:15:39Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Four trillion? Hold on, I am outraged for the ink bottles! Somebody save those poor pens before they melt.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339165s"
+  },
+  {
+   "ts": "2026-12-28T03:15:46Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Photographs show children building towers out of bundles of banknotes.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339172s"
+  },
+  {
+   "ts": "2026-12-28T03:15:51Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Paper towers on the floor! Tell me everybody gave up on money and started trading potatoes instead, Victor.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339177s"
+  },
+  {
+   "ts": "2026-12-28T03:15:58Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A new currency called the Rentenmark arrived that month, and the runaway prices stopped.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339184s"
+  },
+  {
+   "ts": "2026-12-28T03:16:03Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, that is the whole pitch for Bitcoin. Nobody gets to print fresh bricks until your paycheck turns into nursery blocks.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339189s"
+  },
+  {
+   "ts": "2026-12-28T03:16:10Z",
+   "segment_id": "20261228T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, people only look for steadier rules after paper breaks the trust. Bitcoin is no magic cure, Rocky, just money that stays out of the playroom.",
+   "source_ids": [
+    "producer:omarchy-1798427700-1798427288",
+    "money.weimar.0",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "topic:6c12114fa3c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2339196s"
   }
  ]
 }
