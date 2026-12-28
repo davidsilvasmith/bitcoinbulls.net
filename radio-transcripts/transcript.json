@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T02:30:33Z",
+ "generated": "2026-12-28T02:40:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94666,6 +94666,54 @@
     "topic:291b22f8d381"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336458s"
+  },
+  {
+   "ts": "2026-12-28T02:30:39Z",
+   "segment_id": "20261228T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In May two thousand twenty one, it stopped, citing concerns about the energy used in mining.",
+   "source_ids": [
+    "producer:omarchy-1798425000-1798423700",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336465s"
+  },
+  {
+   "ts": "2026-12-28T02:30:45Z",
+   "segment_id": "20261228T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Fast turnaround, huh, Nova? Here is my opinion: a huge brand dropping in and walking right back out sounds dramatic, yet Bitcoin never needed a car showroom to keep ticking. It just shrugged and kept making blocks.",
+   "source_ids": [
+    "producer:omarchy-1798425000-1798423700",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336471s"
+  },
+  {
+   "ts": "2026-12-28T02:30:57Z",
+   "segment_id": "20261228T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Like buying a fancy tuxedo, inviting the whole block to dinner, and canceling before the bread basket hits the table. Tesla blinked, Nova, and Bitcoin did not even lose its seat.",
+   "source_ids": [
+    "producer:omarchy-1798425000-1798423700",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336483s"
   }
  ]
 }

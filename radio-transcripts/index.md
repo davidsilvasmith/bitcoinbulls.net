@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T02:30:33Z.
+Last updated 2026-12-28T02:40:41Z.
 
 ## Sources and Credits
 
@@ -24,6 +24,9 @@ Last updated 2026-12-28T02:30:33Z.
 - [02:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336445s) **Nova:** One point five billion dollars? That is not dipping a toe in the water, Miles, that is cannonballing straight off the high dive. _(sources: producer:omarchy-1798425000-1798423700, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
 - [02:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336452s) **Miles:** In March two thousand twenty one, it started accepting bitcoin as payment for cars. _(sources: producer:omarchy-1798425000-1798423700, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
 - [02:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336458s) **Nova:** Hold on, they bought a mountain of it, rolled out the welcome mat at the dealership, and then what? Did the cars just fly off the lot? _(sources: producer:omarchy-1798425000-1798423700, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [02:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336465s) **Miles:** In May two thousand twenty one, it stopped, citing concerns about the energy used in mining. _(sources: producer:omarchy-1798425000-1798423700, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [02:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336471s) **Rocky:** Fast turnaround, huh, Nova? Here is my opinion: a huge brand dropping in and walking right back out sounds dramatic, yet Bitcoin never needed a car showroom to keep ticking. It just shrugged and kept making blocks. _(sources: producer:omarchy-1798425000-1798423700, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [02:30:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336483s) **Miles:** Like buying a fancy tuxedo, inviting the whole block to dinner, and canceling before the bread basket hits the table. Tesla blinked, Nova, and Bitcoin did not even lose its seat. _(sources: producer:omarchy-1798425000-1798423700, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
 
 ## 2026-12-28 02:15Z — Bitcoin Lounge
 
