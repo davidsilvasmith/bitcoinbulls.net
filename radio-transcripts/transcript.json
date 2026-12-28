@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T02:40:41Z",
+ "generated": "2026-12-28T03:00:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94714,6 +94714,66 @@
     "topic:291b22f8d381"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336483s"
+  },
+  {
+   "ts": "2026-12-28T03:00:01Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "When Tino De Angelis fooled inspectors checking giant salad oil tanks in New Jersey, what was actually filling many of those tanks?",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338227s"
+  },
+  {
+   "ts": "2026-12-28T03:00:15Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Obviously melted butter and breadcrumbs, Max. You cannot tell me a slick New Jersey trader was not running a secret garlic bread empire.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338241s"
+  },
+  {
+   "ts": "2026-12-28T03:00:22Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Stop drooling on the podium, Rocky. Inspectors only skim the top, so my bet is plain water with a thin coat of oil floating above it.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338248s"
+  },
+  {
+   "ts": "2026-12-28T03:00:32Z",
+   "segment_id": "20261228T030000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Many of the tanks were mostly water, with a layer of oil floating on top to fool the inspectors.",
+   "source_ids": [
+    "producer:omarchy-1798426800-1798423700",
+    "money.copper_plates.4",
+    "money.salad_oil.2",
+    "story.china_ban.4",
+    "topic:5025193f9852"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2338258s"
   }
  ]
 }
