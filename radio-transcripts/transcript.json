@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T12:11:26Z",
+ "generated": "2026-12-28T12:50:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -97431,6 +97431,202 @@
     "topic:a88c0f90124d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2370712s"
+  },
+  {
+   "ts": "2026-12-28T12:45:01Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bitcoin wasn't the original attempt at digital cash. Why did every try before it collapse?",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373327s"
+  },
+  {
+   "ts": "2026-12-28T12:45:07Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Timing and regulation, Nova. That's my skeptic view. Early digital cash walked straight into rules it couldn't dodge and crowds that weren't ready. Maybe Bitcoin just got lucky on both.",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373333s"
+  },
+  {
+   "ts": "2026-12-28T12:45:19Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Lucky on both? Come on, Victor, you're letting the whole puzzle off easy. When you say earlier digital cash collapsed, what actually went under?",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373345s"
+  },
+  {
+   "ts": "2026-12-28T12:45:29Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "David Chaum's company DigiCash filed for bankruptcy in November of nineteen ninety eight.",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373355s"
+  },
+  {
+   "ts": "2026-12-28T12:45:35Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Bankruptcy? Wait, a real company went under? If a company sits in the middle holding the keys to your money, doesn't your money sink right along with the office?",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373361s"
+  },
+  {
+   "ts": "2026-12-28T12:45:45Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "That's the awkward arithmetic, Nova. Keep a company in the middle and you get a front door, a filing cabinet, and a boardroom that can run out of cash. Still, timing mattered too. Most people barely trusted typing a card number into a browser back then.",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373371s"
+  },
+  {
+   "ts": "2026-12-28T12:46:02Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Victor. You just moved the target. Was it nervous shoppers and regulators that sank digital cash, or did a company in the middle ruin it from the start? Did anyone try skipping the company altogether?",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373388s"
+  },
+  {
+   "ts": "2026-12-28T12:46:15Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Wei Dai proposed a digital money called b money in nineteen ninety eight.",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373401s"
+  },
+  {
+   "ts": "2026-12-28T12:46:20Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, proposed? In that same year DigiCash went bankrupt, Wei Dai was putting b money on the table? Then why aren't we all paying for coffee with b money?",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373406s"
+  },
+  {
+   "ts": "2026-12-28T12:46:30Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Sorry to crash the seminar, folks, but pitching money as a proposal is like reading a cookbook out loud and calling it dinner. Nobody eats. Victor would still ask to audit the silverware.",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373416s"
+  },
+  {
+   "ts": "2026-12-28T12:46:41Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Audit the silverware? Miles, focus. Alright, fine, I hate admitting this, Nova. Timing alone doesn't explain it. My grumbling verdict is that Bitcoin broke the pattern by solving double spending without a company in the middle.",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373427s"
+  },
+  {
+   "ts": "2026-12-28T12:46:56Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Look at Victor sounding almost impressed. Wait, don't stop there. If skipping the company is what cracked double spending, why does luck with timing still nag at you?",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373442s"
+  },
+  {
+   "ts": "2026-12-28T12:47:06Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Simple, Nova. No boss means nobody can file bankruptcy on the money itself. It also means nobody keeps the lights on unless stubborn people keep showing up. Clever code isn't enough on its own. You still need the crowd to be ready.",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373452s"
+  },
+  {
+   "ts": "2026-12-28T12:47:22Z",
+   "segment_id": "20261228T124500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So maybe the real mystery isn't why early digital cash died. It's whether Bitcoin lasts for having no company in the middle, or for catching enough stubborn people before a boss could show up.",
+   "source_ids": [
+    "producer:omarchy-1798461900-1798459683",
+    "question.digital_cash_ancestors.1",
+    "question.digital_cash_ancestors.2",
+    "topic:0958773fbe63"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2373468s"
   }
  ]
 }
