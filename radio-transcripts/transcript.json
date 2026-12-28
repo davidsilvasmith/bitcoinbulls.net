@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T19:00:39Z",
+ "generated": "2026-12-28T19:10:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -98998,6 +98998,66 @@
     "topic:2b55e002b608"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395860s"
+  },
+  {
+   "ts": "2026-12-28T19:00:43Z",
+   "segment_id": "20261228T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Okay, Max, neat bike talk. If someone is just relaxing on the couch, why should a normal holder care about a shifting gear?",
+   "source_ids": [
+    "producer:omarchy-1798484400-1798481285",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2b55e002b608"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395869s"
+  },
+  {
+   "ts": "2026-12-28T19:00:50Z",
+   "segment_id": "20261228T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "In everyday terms, that gear keeps the network on a steady rhythm instead of letting streaks run wild, and fees show if the lane feels open.",
+   "source_ids": [
+    "producer:omarchy-1798484400-1798481285",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2b55e002b608"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395876s"
+  },
+  {
+   "ts": "2026-12-28T19:00:59Z",
+   "segment_id": "20261228T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "The fee for the next block is about one satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798484400-1798481285",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2b55e002b608"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395885s"
+  },
+  {
+   "ts": "2026-12-28T19:01:05Z",
+   "segment_id": "20261228T190000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Steady rhythm and an open lane! My actual bike only shifts when I hit a curb, so hearing Bitcoin adjusts itself beats watching me try.",
+   "source_ids": [
+    "producer:omarchy-1798484400-1798481285",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2b55e002b608"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395891s"
   }
  ]
 }

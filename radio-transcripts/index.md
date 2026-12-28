@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T19:00:39Z.
+Last updated 2026-12-28T19:10:52Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,10 @@ Last updated 2026-12-28T19:00:39Z.
 - [19:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395840s) **Nova:** The next difficulty adjustment is estimated at an increase of about eight point four percent, with one thousand seven hundred sixty five blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798484400-1798481285, network.difficulty, network.fees, network.hashrate, topic:2b55e002b608)_
 - [19:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395851s) **Max:** Think of an automatic bike gear, Nova. It does not check how crowded the whole month looked; it checks recent pace and gets harder if blocks roll in fast, though the estimate keeps moving. _(sources: producer:omarchy-1798484400-1798481285, network.difficulty, network.fees, network.hashrate, topic:2b55e002b608)_
 - [19:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395860s) **Nova:** Wait, an automatic bike gear? So if recent pace shifts, that climb ahead can still slide around before the remaining blocks finish? _(sources: producer:omarchy-1798484400-1798481285, network.difficulty, network.fees, network.hashrate, topic:2b55e002b608)_
+- [19:00:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395869s) **Miles:** Okay, Max, neat bike talk. If someone is just relaxing on the couch, why should a normal holder care about a shifting gear? _(sources: producer:omarchy-1798484400-1798481285, network.difficulty, network.fees, network.hashrate, topic:2b55e002b608)_
+- [19:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395876s) **Max:** In everyday terms, that gear keeps the network on a steady rhythm instead of letting streaks run wild, and fees show if the lane feels open. _(sources: producer:omarchy-1798484400-1798481285, network.difficulty, network.fees, network.hashrate, topic:2b55e002b608)_
+- [19:00:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395885s) **Nova:** The fee for the next block is about one satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798484400-1798481285, network.difficulty, network.fees, network.hashrate, topic:2b55e002b608)_
+- [19:01:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2395891s) **Miles:** Steady rhythm and an open lane! My actual bike only shifts when I hit a curb, so hearing Bitcoin adjusts itself beats watching me try. _(sources: producer:omarchy-1798484400-1798481285, network.difficulty, network.fees, network.hashrate, topic:2b55e002b608)_
 
 ## 2026-12-28 18:30Z — Bitcoin Lounge
 
