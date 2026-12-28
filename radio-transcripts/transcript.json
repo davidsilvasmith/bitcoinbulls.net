@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-27T23:40:34Z",
+ "generated": "2026-12-28T00:01:05Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -93738,6 +93738,78 @@
     "topic:e120356c2a63"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2325757s"
+  },
+  {
+   "ts": "2026-12-28T00:00:01Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Is bitcoin a good wedding gift?",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327427s"
+  },
+  {
+   "ts": "2026-12-28T00:00:07Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Yes, Your Honor. It says forever far better than a chrome toaster. Nobody sobs happy tears while reading a marriage vow next to a crumb tray. Give newlyweds something bold that refuses to burn bagels in the kitchen.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327433s"
+  },
+  {
+   "ts": "2026-12-28T00:00:19Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Bold, Rocky? A toaster never needs a recovery phrase. Try explaining to heartbroken newlyweds why their romantic gift vanished behind the laundry basket. Appliances may drop crumbs, yet nobody ever locks themselves out of breakfast.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327445s"
+  },
+  {
+   "ts": "2026-12-28T00:00:34Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the reception hall! Fresh rule, effective immediately. Any debater who mentions toast, appliances, or crumbs must open their next plea by flattering the nearest soup ladle.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327460s"
+  },
+  {
+   "ts": "2026-12-28T00:00:46Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "You shine like royalty, faithful soup ladle, and your gravy work deserves applause. Now, Victor, marriages are built on trust, not dodging crumbs. A wedding registry piles up fragile plates that crack when Uncle Gary sneezes.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327472s"
+  },
+  {
+   "ts": "2026-12-28T00:00:59Z",
+   "segment_id": "20261228T000000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fine broth work as always, soup ladle. Uncle Gary's sneeze is tragic, Rocky, yet fragile plates do not force a couple to whisper secret words into a fireproof envelope on their honeymoon. Imagine stalling the photographer to check the basement safe.",
+   "source_ids": [
+    "producer:omarchy-1798416000-1798412885",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327485s"
   }
  ]
 }

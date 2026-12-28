@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-27T23:40:34Z.
+Last updated 2026-12-28T00:01:05Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 00:00Z — Bull vs Bear
+
+- [00:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327427s) **Miles:** Is bitcoin a good wedding gift? _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327433s) **Rocky:** Yes, Your Honor. It says forever far better than a chrome toaster. Nobody sobs happy tears while reading a marriage vow next to a crumb tray. Give newlyweds something bold that refuses to burn bagels in the kitchen. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327445s) **Victor:** Bold, Rocky? A toaster never needs a recovery phrase. Try explaining to heartbroken newlyweds why their romantic gift vanished behind the laundry basket. Appliances may drop crumbs, yet nobody ever locks themselves out of breakfast. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:00:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327460s) **Miles:** Order in the reception hall! Fresh rule, effective immediately. Any debater who mentions toast, appliances, or crumbs must open their next plea by flattering the nearest soup ladle. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327472s) **Rocky:** You shine like royalty, faithful soup ladle, and your gravy work deserves applause. Now, Victor, marriages are built on trust, not dodging crumbs. A wedding registry piles up fragile plates that crack when Uncle Gary sneezes. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
+- [00:00:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327485s) **Victor:** Fine broth work as always, soup ladle. Uncle Gary's sneeze is tragic, Rocky, yet fragile plates do not force a couple to whisper secret words into a fireproof envelope on their honeymoon. Imagine stalling the photographer to check the basement safe. _(sources: producer:omarchy-1798416000-1798412885, topic:5d963da38ccc)_
 
 ## 2026-12-27 23:30Z — Bitcoin Lounge
 
