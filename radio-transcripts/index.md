@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T18:11:01Z.
+Last updated 2026-12-28T18:31:08Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 18:30Z — Bitcoin Lounge
+
+- [18:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394027s) **Victor:** How does one of the smartest people who ever lived get wrecked by a stock? _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:30:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394032s) **Nova:** Wrecked by a stock? Wait, let me guess, Victor. Did he trade his wig for a suspiciously shiny turnip? _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394039s) **Victor:** In seventeen twenty, shares in Britain's South Sea Company soared and then collapsed. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394044s) **Rocky:** Soared? I love a bold climb already, Victor! Tell me the hero rode that wave all the way up. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394050s) **Victor:** Isaac Newton, who also ran the Royal Mint, owned shares, sold early and made a handsome profit. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:30:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394057s) **Nova:** Wait, Isaac Newton ran the Royal Mint and still grabbed a handsome profit? So he retired to a quiet cottage and laughed forever, right? _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394065s) **Victor:** Then he bought back in near the top, and he is widely reported to have lost around twenty thousand pounds, a fortune at the time. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394074s) **Rocky:** A fortune gone? Honestly, Victor, I am mostly outraged he sold early and missed the parade! _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394080s) **Victor:** He is often quoted as saying he could calculate the motions of the heavenly bodies but not the madness of people, though the quote was written down secondhand. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394090s) **Nova:** Madness of people, secondhand or not, that stings. In my view, Bitcoin brings out that same itch whenever clever folks try to time a crowd. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
 
 ## 2026-12-28 18:00Z — Bull vs Bear
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T18:11:01Z",
+ "generated": "2026-12-28T18:31:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -98719,6 +98719,176 @@
     "topic:fcb3cd5f6807"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392343s"
+  },
+  {
+   "ts": "2026-12-28T18:30:01Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How does one of the smartest people who ever lived get wrecked by a stock?",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394027s"
+  },
+  {
+   "ts": "2026-12-28T18:30:06Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wrecked by a stock? Wait, let me guess, Victor. Did he trade his wig for a suspiciously shiny turnip?",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394032s"
+  },
+  {
+   "ts": "2026-12-28T18:30:13Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In seventeen twenty, shares in Britain's South Sea Company soared and then collapsed.",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394039s"
+  },
+  {
+   "ts": "2026-12-28T18:30:18Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Soared? I love a bold climb already, Victor! Tell me the hero rode that wave all the way up.",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394044s"
+  },
+  {
+   "ts": "2026-12-28T18:30:24Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Isaac Newton, who also ran the Royal Mint, owned shares, sold early and made a handsome profit.",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394050s"
+  },
+  {
+   "ts": "2026-12-28T18:30:31Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Isaac Newton ran the Royal Mint and still grabbed a handsome profit? So he retired to a quiet cottage and laughed forever, right?",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394057s"
+  },
+  {
+   "ts": "2026-12-28T18:30:39Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Then he bought back in near the top, and he is widely reported to have lost around twenty thousand pounds, a fortune at the time.",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394065s"
+  },
+  {
+   "ts": "2026-12-28T18:30:48Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A fortune gone? Honestly, Victor, I am mostly outraged he sold early and missed the parade!",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394074s"
+  },
+  {
+   "ts": "2026-12-28T18:30:54Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "He is often quoted as saying he could calculate the motions of the heavenly bodies but not the madness of people, though the quote was written down secondhand.",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394080s"
+  },
+  {
+   "ts": "2026-12-28T18:31:04Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Madness of people, secondhand or not, that stings. In my view, Bitcoin brings out that same itch whenever clever folks try to time a crowd.",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394090s"
   }
  ]
 }
