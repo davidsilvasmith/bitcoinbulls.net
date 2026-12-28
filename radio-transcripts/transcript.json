@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T22:00:34Z",
+ "generated": "2026-12-28T22:11:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -100039,6 +100039,150 @@
     "topic:1635c9192a66"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406658s"
+  },
+  {
+   "ts": "2026-12-28T22:00:40Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No goats required. In February sixteen thirty seven, buyers failed to show up at an auction in Haarlem, and the trade fell apart within days.",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406666s"
+  },
+  {
+   "ts": "2026-12-28T22:00:50Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "They just failed to show up? That is outrageous! You sign a tavern promise for a flower, you show up and applaud the dirt.",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406676s"
+  },
+  {
+   "ts": "2026-12-28T22:00:56Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, so after Haarlem fell apart, did everyone lose everything and end up living inside giant wooden shoes?",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406682s"
+  },
+  {
+   "ts": "2026-12-28T22:01:03Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Easy with the wooden shoes, Nova. Modern historians say the famous tales of mass ruin were exaggerated by later writers.",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406689s"
+  },
+  {
+   "ts": "2026-12-28T22:01:12Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So the panic got blown up later, okay, but what made those petals so prized in the first place? Did someone paint stripes on them?",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406698s"
+  },
+  {
+   "ts": "2026-12-28T22:01:20Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Even better. The most prized petals had flame like streaks, and we now know a virus was making those patterns.",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406706s"
+  },
+  {
+   "ts": "2026-12-28T22:01:27Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A virus made the prized streaks? Wild! Still, in my opinion, comparing that to Bitcoin falls flat. Nobody can plant a patch of sick dirt and grow extra Bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406713s"
+  },
+  {
+   "ts": "2026-12-28T22:01:31Z",
+   "segment_id": "20261228T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, Bitcoin still owes Haarlem a nod: crowds love paying house money for a story before checking what lives inside the bulb. Step away from the tavern table.",
+   "source_ids": [
+    "producer:omarchy-1798495200-1798492091",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2406717s"
   }
  ]
 }
