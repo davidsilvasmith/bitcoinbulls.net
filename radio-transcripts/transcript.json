@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T14:40:31Z",
+ "generated": "2026-12-28T16:01:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -98148,6 +98148,71 @@
     "topic:c74093ed9ec0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2379770s"
+  },
+  {
+   "ts": "2026-12-28T16:00:03Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Is a market that never closes honest freedom, or just an open invitation to make your worst mistake before dawn? Bitcoin trades around the clock every day of the year, while most stock exchanges close at night and on weekends.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385029s"
+  },
+  {
+   "ts": "2026-12-28T16:00:14Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Pure feature, Max. In my opinion, always open means anyone on earth can act at any hour with nobody at the front door checking a badge. My money should not need a bedtime or permission from someone wearing shiny cufflinks.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385040s"
+  },
+  {
+   "ts": "2026-12-28T16:00:27Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Spare me the cufflinks speech, Rocky. Any hour sounds noble until you trade on a sleepy Sunday night. In my view, thin weekend and overnight crowds let tiny orders shove everything around while sensible people are asleep. That is not freedom, that is a prank.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385053s"
+  },
+  {
+   "ts": "2026-12-28T16:00:46Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A prank? Victor, calling an always open market a prank just means you miss waiting outside a locked lobby until Monday. You want people staring at a closed sign all weekend. Your sleepy Sunday is somebody else's busy afternoon.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385072s"
+  },
+  {
+   "ts": "2026-12-28T16:00:59Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Cute globe lecture, Rocky. Still, busy afternoon or not, when big desks shut off their lamps, fewer traders show up to catch a clumsy trade. A locked door is annoying, sure, yet a revolving door in a windstorm knocks folks flat before breakfast.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385085s"
   }
  ]
 }
