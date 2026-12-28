@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T02:20:58Z",
+ "generated": "2026-12-28T02:30:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94570,6 +94570,102 @@
     "topic:0bfa2bf7086e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335584s"
+  },
+  {
+   "ts": "2026-12-28T02:30:00Z",
+   "segment_id": "20261228T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happened when Tesla started taking bitcoin for cars?",
+   "source_ids": [
+    "producer:omarchy-1798425000-1798423700",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336426s"
+  },
+  {
+   "ts": "2026-12-28T02:30:04Z",
+   "segment_id": "20261228T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a giant electric car maker really let buyers drive off the lot paying in bitcoin? Did they go all in?",
+   "source_ids": [
+    "producer:omarchy-1798425000-1798423700",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336430s"
+  },
+  {
+   "ts": "2026-12-28T02:30:12Z",
+   "segment_id": "20261228T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In February two thousand twenty one, Tesla disclosed it had bought one point five billion dollars of bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798425000-1798423700",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336438s"
+  },
+  {
+   "ts": "2026-12-28T02:30:19Z",
+   "segment_id": "20261228T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "One point five billion dollars? That is not dipping a toe in the water, Miles, that is cannonballing straight off the high dive.",
+   "source_ids": [
+    "producer:omarchy-1798425000-1798423700",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336445s"
+  },
+  {
+   "ts": "2026-12-28T02:30:26Z",
+   "segment_id": "20261228T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In March two thousand twenty one, it started accepting bitcoin as payment for cars.",
+   "source_ids": [
+    "producer:omarchy-1798425000-1798423700",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336452s"
+  },
+  {
+   "ts": "2026-12-28T02:30:32Z",
+   "segment_id": "20261228T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, they bought a mountain of it, rolled out the welcome mat at the dealership, and then what? Did the cars just fly off the lot?",
+   "source_ids": [
+    "producer:omarchy-1798425000-1798423700",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2336458s"
   }
  ]
 }
