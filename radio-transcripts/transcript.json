@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T18:01:28Z",
+ "generated": "2026-12-28T18:11:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -98683,6 +98683,42 @@
     "topic:fcb3cd5f6807"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392307s"
+  },
+  {
+   "ts": "2026-12-28T18:01:31Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Forgive us, soggy kitchen warrior. Rocky, a search party for a shiny crown just attracts every jealous duke in town. Modem Peanuts hides in plain sight until even pirates shrug and sail past.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392317s"
+  },
+  {
+   "ts": "2026-12-28T18:01:46Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Deep apologies, damp sponge, you deserve sunny days. Victor, nobody wants pirates shrugging at their treasure! I demand dignity, lightning, and a name that echoes off canyon walls.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392332s"
+  },
+  {
+   "ts": "2026-12-28T18:01:57Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Canyon echoes are loud and peanuts get soggy. Court adjourned! Bitcoin is now named Mystery Lid, after the warped food container lid spinning behind your cupboard plates that fits absolutely nothing you own.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392343s"
   }
  ]
 }

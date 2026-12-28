@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T18:01:28Z.
+Last updated 2026-12-28T18:11:01Z.
 
 ## Sources and Credits
 
@@ -26,6 +26,9 @@ Last updated 2026-12-28T18:01:28Z.
 - [18:00:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392280s) **Victor:** Salute to that heroic crooked wire. Rocky, pedestals just attract pigeons and heavy dusting. Meanwhile, Modem Peanuts stays humble, travels inside a coat pocket, and never begs to be carved into a mountainside. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
 - [18:01:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392295s) **Rocky:** Brave little paperclip, take a bow. Victor, you are describing pocket lint with salt on it! If thunder rolls across the hills, people actually look up. If a peanut rolls under the sofa, nobody calls a search party. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
 - [18:01:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392307s) **Miles:** Sidebar! Another rule straight from my sleeve: before mocking any snack food, counsel must ask forgiveness from a damp kitchen sponge doing overtime near the sink. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:01:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392317s) **Victor:** Forgive us, soggy kitchen warrior. Rocky, a search party for a shiny crown just attracts every jealous duke in town. Modem Peanuts hides in plain sight until even pirates shrug and sail past. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:01:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392332s) **Rocky:** Deep apologies, damp sponge, you deserve sunny days. Victor, nobody wants pirates shrugging at their treasure! I demand dignity, lightning, and a name that echoes off canyon walls. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:01:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392343s) **Miles:** Canyon echoes are loud and peanuts get soggy. Court adjourned! Bitcoin is now named Mystery Lid, after the warped food container lid spinning behind your cupboard plates that fits absolutely nothing you own. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
 
 ## 2026-12-28 17:30Z — Bitcoin Lounge
 
