@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T16:01:12Z.
+Last updated 2026-12-28T16:11:08Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,11 @@ Last updated 2026-12-28T16:01:12Z.
 - [16:00:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385053s) **Victor:** Spare me the cufflinks speech, Rocky. Any hour sounds noble until you trade on a sleepy Sunday night. In my view, thin weekend and overnight crowds let tiny orders shove everything around while sensible people are asleep. That is not freedom, that is a prank. _(sources: producer:omarchy-1798473600-1798470491, question.always_on_markets.1, topic:5d2bc19a9edc)_
 - [16:00:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385072s) **Rocky:** A prank? Victor, calling an always open market a prank just means you miss waiting outside a locked lobby until Monday. You want people staring at a closed sign all weekend. Your sleepy Sunday is somebody else's busy afternoon. _(sources: producer:omarchy-1798473600-1798470491, question.always_on_markets.1, topic:5d2bc19a9edc)_
 - [16:00:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385085s) **Victor:** Cute globe lecture, Rocky. Still, busy afternoon or not, when big desks shut off their lamps, fewer traders show up to catch a clumsy trade. A locked door is annoying, sure, yet a revolving door in a windstorm knocks folks flat before breakfast. _(sources: producer:omarchy-1798473600-1798470491, question.always_on_markets.1, topic:5d2bc19a9edc)_
+- [16:01:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385102s) **Rocky:** Knocks folks flat? Victor, shutting the gate just bottles every nervous trade up until morning instead of letting people settle up when they want. Waiters and night shift drivers deserve the same exit button as a suit on a trading floor. _(sources: producer:omarchy-1798473600-1798470491, question.always_on_markets.1, topic:5d2bc19a9edc)_
+- [16:01:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385113s) **Max:** Hold the gloves, gents! Time for the honesty round. Before I pick a side, say what would actually flip your mind. Victor, you start. _(sources: producer:omarchy-1798473600-1798470491, question.always_on_markets.1, topic:5d2bc19a9edc)_
+- [16:01:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385121s) **Victor:** Fine, Max. Show me thick, steady crowds at odd hours so a bored sleeper cannot send trades flying off a cliff with pocket change. Until overnight trading feels calm and deep, I keep calling it a flaw. _(sources: producer:omarchy-1798473600-1798470491, question.always_on_markets.1, topic:5d2bc19a9edc)_
+- [16:01:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385134s) **Rocky:** And I will flip the day a locked gate protects regular folks better than the people holding the key. Victor loves a curfew, Max, I just trust adults to decide when to walk through the door. _(sources: producer:omarchy-1798473600-1798470491, question.always_on_markets.1, topic:5d2bc19a9edc)_
+- [16:01:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385144s) **Max:** My verdict? Always open wins for fairness, yet the smartest trade at dawn is usually going right back to sleep. _(sources: producer:omarchy-1798473600-1798470491, question.always_on_markets.1, topic:5d2bc19a9edc)_
 
 ## 2026-12-28 14:30Z — Bitcoin Lounge
 

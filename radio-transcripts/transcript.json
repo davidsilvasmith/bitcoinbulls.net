@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T16:01:12Z",
+ "generated": "2026-12-28T16:11:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -98213,6 +98213,71 @@
     "topic:5d2bc19a9edc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385085s"
+  },
+  {
+   "ts": "2026-12-28T16:01:16Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Knocks folks flat? Victor, shutting the gate just bottles every nervous trade up until morning instead of letting people settle up when they want. Waiters and night shift drivers deserve the same exit button as a suit on a trading floor.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385102s"
+  },
+  {
+   "ts": "2026-12-28T16:01:27Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Hold the gloves, gents! Time for the honesty round. Before I pick a side, say what would actually flip your mind. Victor, you start.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385113s"
+  },
+  {
+   "ts": "2026-12-28T16:01:35Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fine, Max. Show me thick, steady crowds at odd hours so a bored sleeper cannot send trades flying off a cliff with pocket change. Until overnight trading feels calm and deep, I keep calling it a flaw.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385121s"
+  },
+  {
+   "ts": "2026-12-28T16:01:48Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "And I will flip the day a locked gate protects regular folks better than the people holding the key. Victor loves a curfew, Max, I just trust adults to decide when to walk through the door.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385134s"
+  },
+  {
+   "ts": "2026-12-28T16:01:58Z",
+   "segment_id": "20261228T160000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "My verdict? Always open wins for fairness, yet the smartest trade at dawn is usually going right back to sleep.",
+   "source_ids": [
+    "producer:omarchy-1798473600-1798470491",
+    "question.always_on_markets.1",
+    "topic:5d2bc19a9edc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2385144s"
   }
  ]
 }
