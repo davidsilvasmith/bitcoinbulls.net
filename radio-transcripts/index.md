@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T01:50:29Z.
+Last updated 2026-12-28T02:20:58Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 02:15Z — Bitcoin Lounge
+
+- [02:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335527s) **Max:** Ready to face the board, gentlemen, or should I brace for another protest about rigged buzzers? _(sources: producer:omarchy-1798424100-1798423700, market.drift3h, market.price, topic:0bfa2bf7086e)_
+- [02:15:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335532s) **Rocky:** Hey, Max, Lightning Espresso still deserved partial credit, and my formal protest stays on the record until somebody checks those buzzers. _(sources: producer:omarchy-1798424100-1798423700, market.drift3h, market.price, topic:0bfa2bf7086e)_
+- [02:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335539s) **Victor:** Partial credit is for baking class, Rocky. The scoreboard still says I beat you at Stump the Bull, and I still stand by chrome toasters never needing a recovery phrase. _(sources: producer:omarchy-1798424100-1798423700, market.drift3h, market.price, topic:0bfa2bf7086e)_
+- [02:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335550s) **Max:** Bitcoin's on chain price is about forty eight thousand seven hundred five dollars, down one point four percent from about forty nine thousand three hundred eighty four dollars three hours ago. _(sources: producer:omarchy-1798424100-1798423700, market.drift3h, market.price, topic:0bfa2bf7086e)_
+- [02:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335560s) **Victor:** No price bets on file, Max, so I take my victory lap for steady rules, souvenir bookmarks, and writing my recovery phrase down like an adult. That is a slight dip, not a reason to panic. _(sources: producer:omarchy-1798424100-1798423700, market.drift3h, market.price, topic:0bfa2bf7086e)_
+- [02:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335573s) **Rocky:** I own the quiz loss with a smile, Victor, though losing a phrase still ghosts you forever. As for Bitcoin, my opinion has not budged after Taproot: open rules beat boardroom surprises, tiny dip or not. _(sources: producer:omarchy-1798424100-1798423700, market.drift3h, market.price, topic:0bfa2bf7086e)_
+- [02:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335584s) **Max:** Victor keeps the crown, Rocky keeps his optimism, and the scoreboard refuses to grant espresso rebates. Watch the next round before anyone drags another toaster into court. _(sources: producer:omarchy-1798424100-1798423700, market.drift3h, market.price, topic:0bfa2bf7086e)_
 
 ## 2026-12-28 01:45Z — Beyond the Price
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T01:50:29Z",
+ "generated": "2026-12-28T02:20:58Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94472,6 +94472,104 @@
     "topic:641c93724a5e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333788s"
+  },
+  {
+   "ts": "2026-12-28T02:15:01Z",
+   "segment_id": "20261228T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Ready to face the board, gentlemen, or should I brace for another protest about rigged buzzers?",
+   "source_ids": [
+    "producer:omarchy-1798424100-1798423700",
+    "market.drift3h",
+    "market.price",
+    "topic:0bfa2bf7086e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335527s"
+  },
+  {
+   "ts": "2026-12-28T02:15:06Z",
+   "segment_id": "20261228T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hey, Max, Lightning Espresso still deserved partial credit, and my formal protest stays on the record until somebody checks those buzzers.",
+   "source_ids": [
+    "producer:omarchy-1798424100-1798423700",
+    "market.drift3h",
+    "market.price",
+    "topic:0bfa2bf7086e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335532s"
+  },
+  {
+   "ts": "2026-12-28T02:15:13Z",
+   "segment_id": "20261228T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Partial credit is for baking class, Rocky. The scoreboard still says I beat you at Stump the Bull, and I still stand by chrome toasters never needing a recovery phrase.",
+   "source_ids": [
+    "producer:omarchy-1798424100-1798423700",
+    "market.drift3h",
+    "market.price",
+    "topic:0bfa2bf7086e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335539s"
+  },
+  {
+   "ts": "2026-12-28T02:15:24Z",
+   "segment_id": "20261228T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Bitcoin's on chain price is about forty eight thousand seven hundred five dollars, down one point four percent from about forty nine thousand three hundred eighty four dollars three hours ago.",
+   "source_ids": [
+    "producer:omarchy-1798424100-1798423700",
+    "market.drift3h",
+    "market.price",
+    "topic:0bfa2bf7086e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335550s"
+  },
+  {
+   "ts": "2026-12-28T02:15:34Z",
+   "segment_id": "20261228T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No price bets on file, Max, so I take my victory lap for steady rules, souvenir bookmarks, and writing my recovery phrase down like an adult. That is a slight dip, not a reason to panic.",
+   "source_ids": [
+    "producer:omarchy-1798424100-1798423700",
+    "market.drift3h",
+    "market.price",
+    "topic:0bfa2bf7086e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335560s"
+  },
+  {
+   "ts": "2026-12-28T02:15:47Z",
+   "segment_id": "20261228T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I own the quiz loss with a smile, Victor, though losing a phrase still ghosts you forever. As for Bitcoin, my opinion has not budged after Taproot: open rules beat boardroom surprises, tiny dip or not.",
+   "source_ids": [
+    "producer:omarchy-1798424100-1798423700",
+    "market.drift3h",
+    "market.price",
+    "topic:0bfa2bf7086e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335573s"
+  },
+  {
+   "ts": "2026-12-28T02:15:58Z",
+   "segment_id": "20261228T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor keeps the crown, Rocky keeps his optimism, and the scoreboard refuses to grant espresso rebates. Watch the next round before anyone drags another toaster into court.",
+   "source_ids": [
+    "producer:omarchy-1798424100-1798423700",
+    "market.drift3h",
+    "market.price",
+    "topic:0bfa2bf7086e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2335584s"
   }
  ]
 }
