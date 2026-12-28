@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T04:01:19Z",
+ "generated": "2026-12-28T04:10:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -95436,6 +95436,45 @@
     "topic:1868d9fc065f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341894s"
+  },
+  {
+   "ts": "2026-12-28T04:01:19Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Ugh, fine, I hate giving a sloppy typo credit. In my opinion, a panicked message felt honest where tidy slogans sound rehearsed. People trust a shaky voice in the storm over a calm brochure.",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341905s"
+  },
+  {
+   "ts": "2026-12-28T04:01:33Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So which is it now, Victor? Hard earned wisdom disguised as a joke, or a lucky chant that makes sitting still feel heroic?",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341919s"
+  },
+  {
+   "ts": "2026-12-28T04:01:41Z",
+   "segment_id": "20261228T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Still open, Nova. If patience pays, they call it conviction. If the floor stays missing, they call it spelling practice.",
+   "source_ids": [
+    "producer:omarchy-1798430400-1798427288",
+    "question.hodl_origin.1",
+    "topic:1868d9fc065f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341927s"
   }
  ]
 }

@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T04:01:19Z.
+Last updated 2026-12-28T04:10:46Z.
 
 ## Sources and Credits
 
@@ -26,6 +26,9 @@ Last updated 2026-12-28T04:01:19Z.
 - [04:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341873s) **Victor:** Maybe, or maybe gripping tight while everything drops looks like clutching a bus strap after the driver took the wrong highway. Bravery and stubbornness wear the same heavy coat. _(sources: producer:omarchy-1798430400-1798427288, question.hodl_origin.1, topic:1868d9fc065f)_
 - [04:00:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341885s) **Miles:** For the record, Victor, I still spell my own middle name wrong under pressure, and nobody has named a lifelong philosophy after my grocery list yet. _(sources: producer:omarchy-1798430400-1798427288, question.hodl_origin.1, topic:1868d9fc065f)_
 - [04:01:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341894s) **Nova:** Miles makes it sound silly, yet people kept repeating it long after that thread cooled off. Could a messy human yell outlast polished speeches precisely when nerves crack, Victor? _(sources: producer:omarchy-1798430400-1798427288, question.hodl_origin.1, topic:1868d9fc065f)_
+- [04:01:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341905s) **Victor:** Ugh, fine, I hate giving a sloppy typo credit. In my opinion, a panicked message felt honest where tidy slogans sound rehearsed. People trust a shaky voice in the storm over a calm brochure. _(sources: producer:omarchy-1798430400-1798427288, question.hodl_origin.1, topic:1868d9fc065f)_
+- [04:01:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341919s) **Nova:** So which is it now, Victor? Hard earned wisdom disguised as a joke, or a lucky chant that makes sitting still feel heroic? _(sources: producer:omarchy-1798430400-1798427288, question.hodl_origin.1, topic:1868d9fc065f)_
+- [04:01:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341927s) **Victor:** Still open, Nova. If patience pays, they call it conviction. If the floor stays missing, they call it spelling practice. _(sources: producer:omarchy-1798430400-1798427288, question.hodl_origin.1, topic:1868d9fc065f)_
 
 ## 2026-12-28 03:45Z — Bull vs Bear
 
