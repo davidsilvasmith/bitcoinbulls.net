@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T04:10:46Z",
+ "generated": "2026-12-28T04:50:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -95475,6 +95475,159 @@
     "topic:1868d9fc065f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2341927s"
+  },
+  {
+   "ts": "2026-12-28T04:45:01Z",
+   "segment_id": "20261228T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How did a nine page paper on a mailing list start a trillion dollar idea?",
+   "source_ids": [
+    "producer:omarchy-1798433100-1798430887",
+    "story.whitepaper.0",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:7588baa4c48c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344527s"
+  },
+  {
+   "ts": "2026-12-28T04:45:05Z",
+   "segment_id": "20261228T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a mailing list? Not a shiny book launch or a stage speech, just strangers trading inbox notes?",
+   "source_ids": [
+    "producer:omarchy-1798433100-1798430887",
+    "story.whitepaper.0",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:7588baa4c48c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344531s"
+  },
+  {
+   "ts": "2026-12-28T04:45:13Z",
+   "segment_id": "20261228T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The Bitcoin white paper was published by Satoshi Nakamoto on October thirty first, two thousand eight.",
+   "source_ids": [
+    "producer:omarchy-1798433100-1798430887",
+    "story.whitepaper.0",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:7588baa4c48c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344539s"
+  },
+  {
+   "ts": "2026-12-28T04:45:19Z",
+   "segment_id": "20261228T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "October thirty first? Bold to drop a new money idea on a spooky night. What did it even say on the cover?",
+   "source_ids": [
+    "producer:omarchy-1798433100-1798430887",
+    "story.whitepaper.0",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:7588baa4c48c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344545s"
+  },
+  {
+   "ts": "2026-12-28T04:45:26Z",
+   "segment_id": "20261228T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It was shared on a cryptography mailing list under the title Bitcoin: A Peer to Peer Electronic Cash System. The paper is nine pages long.",
+   "source_ids": [
+    "producer:omarchy-1798433100-1798430887",
+    "story.whitepaper.0",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:7588baa4c48c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344552s"
+  },
+  {
+   "ts": "2026-12-28T04:45:35Z",
+   "segment_id": "20261228T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Only nine pages to rework cash, Miles? Surely the cryptography crowd lost their minds right away?",
+   "source_ids": [
+    "producer:omarchy-1798433100-1798430887",
+    "story.whitepaper.0",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:7588baa4c48c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344561s"
+  },
+  {
+   "ts": "2026-12-28T04:45:42Z",
+   "segment_id": "20261228T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Early replies on the list were skeptical, including doubts that it could scale.",
+   "source_ids": [
+    "producer:omarchy-1798433100-1798430887",
+    "story.whitepaper.0",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:7588baa4c48c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344568s"
+  },
+  {
+   "ts": "2026-12-28T04:45:46Z",
+   "segment_id": "20261228T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that shrug is the whole comeback story. Picture a folded flyer pinned to a corkboard starting a whole railroad. Bitcoin walked past skeptical inbox replies and never needed a glossy keynote to stick.",
+   "source_ids": [
+    "producer:omarchy-1798433100-1798430887",
+    "story.whitepaper.0",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:7588baa4c48c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344572s"
+  },
+  {
+   "ts": "2026-12-28T04:45:59Z",
+   "segment_id": "20261228T044500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not a bad track record for an inbox drop, Rocky. My neighborhood newsletter can't even agree on who keeps borrowing the leaf blower.",
+   "source_ids": [
+    "producer:omarchy-1798433100-1798430887",
+    "story.whitepaper.0",
+    "story.whitepaper.1",
+    "story.whitepaper.2",
+    "story.whitepaper.3",
+    "story.whitepaper.4",
+    "topic:7588baa4c48c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344585s"
   }
  ]
 }

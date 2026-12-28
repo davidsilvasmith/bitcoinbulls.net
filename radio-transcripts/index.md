@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T04:10:46Z.
+Last updated 2026-12-28T04:50:33Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 04:45Z — Bitcoin Lounge
+
+- [04:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344527s) **Miles:** How did a nine page paper on a mailing list start a trillion dollar idea? _(sources: producer:omarchy-1798433100-1798430887, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [04:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344531s) **Nova:** Wait, Miles, a mailing list? Not a shiny book launch or a stage speech, just strangers trading inbox notes? _(sources: producer:omarchy-1798433100-1798430887, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [04:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344539s) **Miles:** The Bitcoin white paper was published by Satoshi Nakamoto on October thirty first, two thousand eight. _(sources: producer:omarchy-1798433100-1798430887, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [04:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344545s) **Nova:** October thirty first? Bold to drop a new money idea on a spooky night. What did it even say on the cover? _(sources: producer:omarchy-1798433100-1798430887, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [04:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344552s) **Miles:** It was shared on a cryptography mailing list under the title Bitcoin: A Peer to Peer Electronic Cash System. The paper is nine pages long. _(sources: producer:omarchy-1798433100-1798430887, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [04:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344561s) **Nova:** Only nine pages to rework cash, Miles? Surely the cryptography crowd lost their minds right away? _(sources: producer:omarchy-1798433100-1798430887, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [04:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344568s) **Miles:** Early replies on the list were skeptical, including doubts that it could scale. _(sources: producer:omarchy-1798433100-1798430887, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [04:45:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344572s) **Rocky:** In my opinion, Nova, that shrug is the whole comeback story. Picture a folded flyer pinned to a corkboard starting a whole railroad. Bitcoin walked past skeptical inbox replies and never needed a glossy keynote to stick. _(sources: producer:omarchy-1798433100-1798430887, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [04:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2344585s) **Miles:** Not a bad track record for an inbox drop, Rocky. My neighborhood newsletter can't even agree on who keeps borrowing the leaf blower. _(sources: producer:omarchy-1798433100-1798430887, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
 
 ## 2026-12-28 04:00Z — Bitcoin Lounge
 
