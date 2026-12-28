@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T01:21:20Z",
+ "generated": "2026-12-28T01:31:11Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94247,6 +94247,78 @@
     "topic:0bb2ce2d573e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332009s"
+  },
+  {
+   "ts": "2026-12-28T01:30:00Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Which is scarier, a haunted house or losing your recovery phrase?",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332826s"
+  },
+  {
+   "ts": "2026-12-28T01:30:05Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Losing the phrase, Your Honor, and it is not even close. A ghost at least shows up on time, rattles a chain, and respects the appointment. A missing phrase just ghosts you forever and never leaves a forwarding address.",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332831s"
+  },
+  {
+   "ts": "2026-12-28T01:30:16Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Bold speech from a man who probably stores passwords inside a cereal box, Rocky. The haunted house wins easily. I wrote my recovery phrase down like an adult and tucked it away safely. A drafty hallway whispering my name at midnight requires a flashlight and nerves of steel.",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332842s"
+  },
+  {
+   "ts": "2026-12-28T01:30:35Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Gavel slap! New courtroom rule. Anyone who mentions ghosts, hallways, or whispering must start their next plea by politely praising the bravery of a squeaky doorknob.",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332861s"
+  },
+  {
+   "ts": "2026-12-28T01:30:46Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Stand proud, squeaky doorknob, your courage holds the whole pantry together. Now, Victor, writing words down like an adult just means giving your own house a thrilling scavenger hunt. Wait until you forget which adult drawer looked smartest during spring cleaning.",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332872s"
+  },
+  {
+   "ts": "2026-12-28T01:31:00Z",
+   "segment_id": "20261228T013000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "An adult drawer stays put, Rocky. It never slams shut behind me, dims the lamp, or plays spooky organ music while I search for a pencil. You laugh until a cold breeze lifts your hat in a basement full of cobwebs and antique dolls.",
+   "source_ids": [
+    "producer:omarchy-1798421400-1798420087",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332886s"
   }
  ]
 }
