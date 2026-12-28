@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T01:40:52Z",
+ "generated": "2026-12-28T01:50:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94367,6 +94367,111 @@
     "topic:e9f85b8273bf"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332944s"
+  },
+  {
+   "ts": "2026-12-28T01:45:01Z",
+   "segment_id": "20261228T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Wait, Max, how does Bitcoin make its own mining puzzle easier when computing power eases off?",
+   "source_ids": [
+    "producer:omarchy-1798422300-1798420087",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:641c93724a5e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333727s"
+  },
+  {
+   "ts": "2026-12-28T01:45:07Z",
+   "segment_id": "20261228T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about eight hundred seventy four exahashes per second, down eight point one percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798422300-1798420087",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:641c93724a5e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333733s"
+  },
+  {
+   "ts": "2026-12-28T01:45:15Z",
+   "segment_id": "20261228T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Down over the past month? Does that mean the whole system drags its feet until somebody flips a switch?",
+   "source_ids": [
+    "producer:omarchy-1798422300-1798420087",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:641c93724a5e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333741s"
+  },
+  {
+   "ts": "2026-12-28T01:45:21Z",
+   "segment_id": "20261228T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The next difficulty adjustment is estimated at a decrease of about one point three percent, with one thousand eight hundred ninety five blocks to go. It is an estimate and will move. Picture an automatic treadmill incline, Nova. When runners step off, the belt eases the slope so the pace stays steady. When more runners hop on, it tilts steeper again. Nobody calls a meeting.",
+   "source_ids": [
+    "producer:omarchy-1798422300-1798420087",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:641c93724a5e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333747s"
+  },
+  {
+   "ts": "2026-12-28T01:45:41Z",
+   "segment_id": "20261228T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Treadmill inclines sound lovely for sweaty runners, Max. Why should a normal holder sitting on the couch care whether the slope gets gentler or steeper?",
+   "source_ids": [
+    "producer:omarchy-1798422300-1798420087",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:641c93724a5e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333767s"
+  },
+  {
+   "ts": "2026-12-28T01:45:50Z",
+   "segment_id": "20261228T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The fee for the next block is about one satoshis per virtual byte and about one for the next hour. That steady adjustment means the network keeps humming without a panic button, and checking fees shows whether block space feels open or crowded.",
+   "source_ids": [
+    "producer:omarchy-1798422300-1798420087",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:641c93724a5e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333776s"
+  },
+  {
+   "ts": "2026-12-28T01:46:02Z",
+   "segment_id": "20261228T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So Bitcoin quietly lowers the treadmill while my gym membership keeps daring me to cancel in person. I know which rulebook makes me sweat less.",
+   "source_ids": [
+    "producer:omarchy-1798422300-1798420087",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:641c93724a5e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333788s"
   }
  ]
 }

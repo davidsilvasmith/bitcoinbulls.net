@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T01:40:52Z.
+Last updated 2026-12-28T01:50:29Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 01:45Z — Beyond the Price
+
+- [01:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333727s) **Nova:** Wait, Max, how does Bitcoin make its own mining puzzle easier when computing power eases off? _(sources: producer:omarchy-1798422300-1798420087, network.difficulty, network.fees, network.hashrate, topic:641c93724a5e)_
+- [01:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333733s) **Max:** Bitcoin's mining hash rate is about eight hundred seventy four exahashes per second, down eight point one percent over the past month. _(sources: producer:omarchy-1798422300-1798420087, network.difficulty, network.fees, network.hashrate, topic:641c93724a5e)_
+- [01:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333741s) **Nova:** Down over the past month? Does that mean the whole system drags its feet until somebody flips a switch? _(sources: producer:omarchy-1798422300-1798420087, network.difficulty, network.fees, network.hashrate, topic:641c93724a5e)_
+- [01:45:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333747s) **Max:** The next difficulty adjustment is estimated at a decrease of about one point three percent, with one thousand eight hundred ninety five blocks to go. It is an estimate and will move. Picture an automatic treadmill incline, Nova. When runners step off, the belt eases the slope so the pace stays steady. When more runners hop on, it tilts steeper again. Nobody calls a meeting. _(sources: producer:omarchy-1798422300-1798420087, network.difficulty, network.fees, network.hashrate, topic:641c93724a5e)_
+- [01:45:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333767s) **Miles:** Treadmill inclines sound lovely for sweaty runners, Max. Why should a normal holder sitting on the couch care whether the slope gets gentler or steeper? _(sources: producer:omarchy-1798422300-1798420087, network.difficulty, network.fees, network.hashrate, topic:641c93724a5e)_
+- [01:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333776s) **Max:** The fee for the next block is about one satoshis per virtual byte and about one for the next hour. That steady adjustment means the network keeps humming without a panic button, and checking fees shows whether block space feels open or crowded. _(sources: producer:omarchy-1798422300-1798420087, network.difficulty, network.fees, network.hashrate, topic:641c93724a5e)_
+- [01:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2333788s) **Miles:** So Bitcoin quietly lowers the treadmill while my gym membership keeps daring me to cancel in person. I know which rulebook makes me sweat less. _(sources: producer:omarchy-1798422300-1798420087, network.difficulty, network.fees, network.hashrate, topic:641c93724a5e)_
 
 ## 2026-12-28 01:30Z — Bull vs Bear
 
