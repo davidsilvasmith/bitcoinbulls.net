@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T00:10:44Z",
+ "generated": "2026-12-28T00:50:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -93882,6 +93882,150 @@
     "topic:5d963da38ccc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2327562s"
+  },
+  {
+   "ts": "2026-12-28T00:45:00Z",
+   "segment_id": "20261228T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How does Bitcoin upgrade itself without a boss?",
+   "source_ids": [
+    "producer:omarchy-1798418700-1798416487",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330126s"
+  },
+  {
+   "ts": "2026-12-28T00:45:03Z",
+   "segment_id": "20261228T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, no boss at all? Who pushes the giant update button while everyone yells at the screen?",
+   "source_ids": [
+    "producer:omarchy-1798418700-1798416487",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330129s"
+  },
+  {
+   "ts": "2026-12-28T00:45:09Z",
+   "segment_id": "20261228T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Nobody gets a big red button, Nova. Imagine trying to swap the recipe at a giant potluck where nobody owns the kitchen and everybody brings their own fork. You cannot send a memo and hope folks behave.",
+   "source_ids": [
+    "producer:omarchy-1798418700-1798416487",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330135s"
+  },
+  {
+   "ts": "2026-12-28T00:45:22Z",
+   "segment_id": "20261228T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A giant potluck with no kitchen boss sounds like chaos. So what upgrade actually pulled that off?",
+   "source_ids": [
+    "producer:omarchy-1798418700-1798416487",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330148s"
+  },
+  {
+   "ts": "2026-12-28T00:45:28Z",
+   "segment_id": "20261228T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Taproot, an upgrade for privacy and more flexible scripts, activated in November two thousand twenty one. It was the first major soft fork upgrade since SegWit four years earlier.",
+   "source_ids": [
+    "producer:omarchy-1798418700-1798416487",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330154s"
+  },
+  {
+   "ts": "2026-12-28T00:45:40Z",
+   "segment_id": "20261228T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Four years between major upgrades? That takes real patience. How did anybody even get the green light without a boss signing off?",
+   "source_ids": [
+    "producer:omarchy-1798418700-1798416487",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330166s"
+  },
+  {
+   "ts": "2026-12-28T00:45:48Z",
+   "segment_id": "20261228T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Activation used a method called Speedy Trial, in which miners signaled that they were ready.",
+   "source_ids": [
+    "producer:omarchy-1798418700-1798416487",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330174s"
+  },
+  {
+   "ts": "2026-12-28T00:45:53Z",
+   "segment_id": "20261228T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Speedy Trial! Love the name. In my opinion, Taproot shows Bitcoin can grow out in the open without a boardroom dropping surprise rules on everybody.",
+   "source_ids": [
+    "producer:omarchy-1798418700-1798416487",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330179s"
+  },
+  {
+   "ts": "2026-12-28T00:46:00Z",
+   "segment_id": "20261228T004500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And somehow, Nova, nobody even flipped the potato salad table. Not bad for a kitchen with no manager and a whole crowd holding forks.",
+   "source_ids": [
+    "producer:omarchy-1798418700-1798416487",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330186s"
   }
  ]
 }
