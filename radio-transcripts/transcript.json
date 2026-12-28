@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T17:31:13Z",
+ "generated": "2026-12-28T18:01:28Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -98587,6 +98587,102 @@
     "topic:961bc44e96d4"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2390494s"
+  },
+  {
+   "ts": "2026-12-28T18:00:01Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "If you had to rename bitcoin, would folks proudly chant Thundercrown or politely scoop up Modem Peanuts?",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392227s"
+  },
+  {
+   "ts": "2026-12-28T18:00:07Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Thundercrown, Your Honor! Nobody whispers a legend at bedtime. When someone saves their paycheck, they want cymbals, storm clouds, and a velvet cape flapping in the wind, not a beige bowl of desk snacks.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392233s"
+  },
+  {
+   "ts": "2026-12-28T18:00:20Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Modem Peanuts, Your Honor. Cape energy is for parade floats and reckless uncles. Real money should sound boring enough to survive a rainy Tuesday without alarming the neighbors or flexing its jaw in the mirror.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392246s"
+  },
+  {
+   "ts": "2026-12-28T18:00:33Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Alarming the neighbors? Victor, Modem Peanuts sounds like the sad bowl left behind after a bowling banquet. Nobody puts a salted snack on a marble pedestal or writes anthems about crunchy shells.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392259s"
+  },
+  {
+   "ts": "2026-12-28T18:00:44Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the courtroom! New rule: before anyone mentions storm weather again, they must politely praise the courage of a bent paperclip holding together an entire tax folder.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392270s"
+  },
+  {
+   "ts": "2026-12-28T18:00:54Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Salute to that heroic crooked wire. Rocky, pedestals just attract pigeons and heavy dusting. Meanwhile, Modem Peanuts stays humble, travels inside a coat pocket, and never begs to be carved into a mountainside.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392280s"
+  },
+  {
+   "ts": "2026-12-28T18:01:09Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Brave little paperclip, take a bow. Victor, you are describing pocket lint with salt on it! If thunder rolls across the hills, people actually look up. If a peanut rolls under the sofa, nobody calls a search party.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392295s"
+  },
+  {
+   "ts": "2026-12-28T18:01:21Z",
+   "segment_id": "20261228T180000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Sidebar! Another rule straight from my sleeve: before mocking any snack food, counsel must ask forgiveness from a damp kitchen sponge doing overtime near the sink.",
+   "source_ids": [
+    "producer:omarchy-1798480800-1798477691",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392307s"
   }
  ]
 }

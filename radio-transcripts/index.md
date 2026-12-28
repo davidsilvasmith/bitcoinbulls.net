@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T17:31:13Z.
+Last updated 2026-12-28T18:01:28Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-28 18:00Z — Bull vs Bear
+
+- [18:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392227s) **Miles:** If you had to rename bitcoin, would folks proudly chant Thundercrown or politely scoop up Modem Peanuts? _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392233s) **Rocky:** Thundercrown, Your Honor! Nobody whispers a legend at bedtime. When someone saves their paycheck, they want cymbals, storm clouds, and a velvet cape flapping in the wind, not a beige bowl of desk snacks. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:00:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392246s) **Victor:** Modem Peanuts, Your Honor. Cape energy is for parade floats and reckless uncles. Real money should sound boring enough to survive a rainy Tuesday without alarming the neighbors or flexing its jaw in the mirror. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392259s) **Rocky:** Alarming the neighbors? Victor, Modem Peanuts sounds like the sad bowl left behind after a bowling banquet. Nobody puts a salted snack on a marble pedestal or writes anthems about crunchy shells. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:00:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392270s) **Miles:** Order in the courtroom! New rule: before anyone mentions storm weather again, they must politely praise the courage of a bent paperclip holding together an entire tax folder. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:00:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392280s) **Victor:** Salute to that heroic crooked wire. Rocky, pedestals just attract pigeons and heavy dusting. Meanwhile, Modem Peanuts stays humble, travels inside a coat pocket, and never begs to be carved into a mountainside. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:01:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392295s) **Rocky:** Brave little paperclip, take a bow. Victor, you are describing pocket lint with salt on it! If thunder rolls across the hills, people actually look up. If a peanut rolls under the sofa, nobody calls a search party. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
+- [18:01:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2392307s) **Miles:** Sidebar! Another rule straight from my sleeve: before mocking any snack food, counsel must ask forgiveness from a damp kitchen sponge doing overtime near the sink. _(sources: producer:omarchy-1798480800-1798477691, topic:fcb3cd5f6807)_
 
 ## 2026-12-28 17:30Z — Bitcoin Lounge
 
