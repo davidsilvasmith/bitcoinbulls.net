@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T18:31:08Z",
+ "generated": "2026-12-28T18:41:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -98889,6 +98889,40 @@
     "topic:9de6dcb98474"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394090s"
+  },
+  {
+   "ts": "2026-12-28T18:31:14Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Sure, Nova, try to time a crowd and you blink. In my opinion, Bitcoin puts that same spotlight on patience whenever everyone gets loud.",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394100s"
+  },
+  {
+   "ts": "2026-12-28T18:31:22Z",
+   "segment_id": "20261228T183000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Bitcoin serves up the same punchline. Genius measures the stars, not your nerve when everyone else loses theirs.",
+   "source_ids": [
+    "producer:omarchy-1798482600-1798481285",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394108s"
   }
  ]
 }

@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-28T18:31:08Z.
+Last updated 2026-12-28T18:41:27Z.
 
 ## Sources and Credits
 
@@ -28,6 +28,8 @@ Last updated 2026-12-28T18:31:08Z.
 - [18:30:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394074s) **Rocky:** A fortune gone? Honestly, Victor, I am mostly outraged he sold early and missed the parade! _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
 - [18:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394080s) **Victor:** He is often quoted as saying he could calculate the motions of the heavenly bodies but not the madness of people, though the quote was written down secondhand. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
 - [18:31:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394090s) **Nova:** Madness of people, secondhand or not, that stings. In my view, Bitcoin brings out that same itch whenever clever folks try to time a crowd. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394100s) **Rocky:** Sure, Nova, try to time a crowd and you blink. In my opinion, Bitcoin puts that same spotlight on patience whenever everyone gets loud. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [18:31:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2394108s) **Victor:** In my view, Bitcoin serves up the same punchline. Genius measures the stars, not your nerve when everyone else loses theirs. _(sources: producer:omarchy-1798482600-1798481285, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
 
 ## 2026-12-28 18:00Z — Bull vs Bear
 
