@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T00:50:57Z",
+ "generated": "2026-12-28T01:21:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -94026,6 +94026,227 @@
     "topic:5911f89f59b7"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2330186s"
+  },
+  {
+   "ts": "2026-12-28T01:15:01Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What can you buy with one hundred trillion dollars?",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331927s"
+  },
+  {
+   "ts": "2026-12-28T01:15:04Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, an island? A fleet of jets? Surely you buy a whole coastline and still tip generously.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331930s"
+  },
+  {
+   "ts": "2026-12-28T01:15:12Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A coastline, Nova? Think bigger! I am buying a mountain range and carving my grin straight into the granite.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331938s"
+  },
+  {
+   "ts": "2026-12-28T01:15:18Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In early two thousand nine, Zimbabwe issued a banknote for one hundred trillion dollars.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331944s"
+  },
+  {
+   "ts": "2026-12-28T01:15:24Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, a real bill? Did everybody retire that afternoon and stroll home in silk robes dragging trunks of cash?",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331950s"
+  },
+  {
+   "ts": "2026-12-28T01:15:32Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Silk robes and trunks! Honestly, Victor, you have to applaud the sheer confidence of printing that headline on paper.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331958s"
+  },
+  {
+   "ts": "2026-12-28T01:15:38Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Prices were rising so fast that shops could change them several times in one day.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331964s"
+  },
+  {
+   "ts": "2026-12-28T01:15:44Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Changing tags all day? Let me guess, shoppers stayed loyal and cheered every time the clerk grabbed a fresh marker.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331970s"
+  },
+  {
+   "ts": "2026-12-28T01:15:52Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Within weeks people were openly using foreign money, and the local currency was abandoned that year.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331978s"
+  },
+  {
+   "ts": "2026-12-28T01:15:58Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Abandoned that year? That is outrageously rude to the printers. You put all that pride into a giant pile of zeroes and folks just walk out?",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331984s"
+  },
+  {
+   "ts": "2026-12-28T01:16:06Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The notes became souvenirs, and collectors have paid far more for them than they could ever buy in a shop.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331992s"
+  },
+  {
+   "ts": "2026-12-28T01:16:13Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Souvenirs? I am laughing, and also, in my opinion, that makes me think of Bitcoin having a fixed rulebook nobody can just keep adding zeroes to.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2331999s"
+  },
+  {
+   "ts": "2026-12-28T01:16:23Z",
+   "segment_id": "20261228T011501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, when people lose patience with fast changing paper, they look for steadier rules. Still, Rocky, that bill makes a magnificent bookmark.",
+   "source_ids": [
+    "producer:omarchy-1798420500-1798420087",
+    "money.trillion_note.0",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "topic:0bb2ce2d573e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2332009s"
   }
  ]
 }
