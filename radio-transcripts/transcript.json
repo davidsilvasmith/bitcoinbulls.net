@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-28T20:00:45Z",
+ "generated": "2026-12-28T20:10:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -99284,6 +99284,84 @@
     "topic:83eb77a13e6b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399453s"
+  },
+  {
+   "ts": "2026-12-28T20:00:45Z",
+   "segment_id": "20261228T200000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Oh, wearing running shoes, Victor? Cute line, but you're judging a long race before the crowd even laces up. In my opinion, if you want a base layer that stays rock solid and secure, you never stuff every tiny coffee run straight into it. Building fast payments on top takes stubborn patience.",
+   "source_ids": [
+    "producer:omarchy-1798488000-1798484890",
+    "question.lightning.1",
+    "topic:83eb77a13e6b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399471s"
+  },
+  {
+   "ts": "2026-12-28T20:01:01Z",
+   "segment_id": "20261228T200000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Stubborn patience is what you call a project when the calendar won't cooperate, Rocky. I love good math and clean designs, truly, yet a payment future eventually has to show up where normal people actually spend money. Calling a quiet checkout aisle patience won't buy groceries.",
+   "source_ids": [
+    "producer:omarchy-1798488000-1798484890",
+    "question.lightning.1",
+    "topic:83eb77a13e6b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399487s"
+  },
+  {
+   "ts": "2026-12-28T20:01:19Z",
+   "segment_id": "20261228T200000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Alright, gloves down, gents. Rocky, what actually changes your mind? Victor, same question, give me the trigger that switches your vote.",
+   "source_ids": [
+    "producer:omarchy-1798488000-1798484890",
+    "question.lightning.1",
+    "topic:83eb77a13e6b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399505s"
+  },
+  {
+   "ts": "2026-12-28T20:01:26Z",
+   "segment_id": "20261228T200000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I'll shoot straight, Max. In my opinion, if years keep rolling by and simpler, cheaper payment options win out while Lightning stays mostly for tinkerers, I'd admit it was a clever detour. Don't frame that quote, Victor.",
+   "source_ids": [
+    "producer:omarchy-1798488000-1798484890",
+    "question.lightning.1",
+    "topic:83eb77a13e6b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399512s"
+  },
+  {
+   "ts": "2026-12-28T20:01:37Z",
+   "segment_id": "20261228T200000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Too late, it's already framed in my head, Rocky. As for me, if regular folks start paying for boring everyday errands on Lightning without fussing over the setup, I'll grumble, hand over the trophy, and call it the future.",
+   "source_ids": [
+    "producer:omarchy-1798488000-1798484890",
+    "question.lightning.1",
+    "topic:83eb77a13e6b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399523s"
+  },
+  {
+   "ts": "2026-12-28T20:01:52Z",
+   "segment_id": "20261228T200000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "My verdict? Lightning still reads like a brilliant blueprint waiting on everyday buyers, so Rocky keeps the vision and Victor keeps the receipts.",
+   "source_ids": [
+    "producer:omarchy-1798488000-1798484890",
+    "question.lightning.1",
+    "topic:83eb77a13e6b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2399538s"
   }
  ]
 }
