@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T22:10:48Z",
+ "generated": "2026-12-29T22:20:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -107056,6 +107056,171 @@
     "topic:af16cc3f1418"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493132s"
+  },
+  {
+   "ts": "2026-12-29T22:15:03Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Wait, how can a giant mining race lose speed over the past month and still look ready to make the track steeper?",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493929s"
+  },
+  {
+   "ts": "2026-12-29T22:15:10Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about nine hundred twenty four exahashes per second, down two percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493936s"
+  },
+  {
+   "ts": "2026-12-29T22:15:17Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hold on, down over the past month, so why isn't the course getting easier instead of tougher?",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493943s"
+  },
+  {
+   "ts": "2026-12-29T22:15:23Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The next difficulty adjustment is estimated at an increase of about ten point nine percent, with one thousand five hundred ninety four blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493949s"
+  },
+  {
+   "ts": "2026-12-29T22:15:33Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Will move, huh? That's my favorite phrase whenever someone asks when my laundry is getting folded.",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493959s"
+  },
+  {
+   "ts": "2026-12-29T22:15:38Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Picture a track coach with a stopwatch, Nova. She isn't reading the past month's sign in sheet. She watches how fast runners clear the current stretch and shifts the hurdles so the pace stays steady. Blocks can still run ahead of rhythm after a softer month, nudging the hurdle up.",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493964s"
+  },
+  {
+   "ts": "2026-12-29T22:15:54Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "So the hurdle might climb while the crowd thins a bit. What about me when I just want to send a coin without waiting long?",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493980s"
+  },
+  {
+   "ts": "2026-12-29T22:16:01Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The fee for the next block is about four satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493987s"
+  },
+  {
+   "ts": "2026-12-29T22:16:06Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Hold up, Max. Why should a normal holder on the couch care about satoshis per virtual byte or a rising hurdle?",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493992s"
+  },
+  {
+   "ts": "2026-12-29T22:16:13Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Nobody at a control desk has to call an emergency meeting, Miles. Difficulty adjusts on its own to keep the rhythm steady, and the fee split just shows you the gap between sprinting for the next block and strolling into the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493999s"
+  },
+  {
+   "ts": "2026-12-29T22:16:24Z",
+   "segment_id": "20261229T221501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Sprinting costs more than strolling, Nova, which is why my wallet prefers a lazy shuffle. Keep an eye on that hurdle estimate and see if the next hour fee stays sleepy.",
+   "source_ids": [
+    "producer:omarchy-1798582500-1798582085",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:639952e73413"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2494010s"
   }
  ]
 }
