@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T00:21:12Z.
+Last updated 2026-12-29T00:51:06Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-29 00:45Z — Beyond the Price
+
+- [00:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416527s) **Nova:** Max, how can the machines guarding Bitcoin drop down and yet the puzzle they solve is still gearing up to get harder? _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416533s) **Max:** Ooh, Nova brought a brain teaser! Lay the numbers on us so Miles cannot bluff his way out of this one. _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416539s) **Nova:** Bitcoin's mining hash rate is about eight hundred ninety five exahashes per second, down five point one percent over the past month. The next difficulty adjustment is estimated at an increase of about nine point two percent, with one thousand seven hundred twenty eight blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416558s) **Miles:** Less muscle plugging away and the math still wants a bigger sweat? Somebody who wrote the rulebook has zero chill, Max. _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:45:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416565s) **Max:** That is the beauty of the automatic adjustment, Miles. It reacts to how quickly blocks actually arrive, not just the raw power drop over the past month. That estimate can still shift before the countdown finishes. _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416577s) **Max:** Picture clicking into a heavier gear on a bicycle. When your legs spin too fast and the pace speeds up, you click up so your steady rhythm holds. Bitcoin does that with math so blocks keep their beat. _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:46:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416588s) **Nova:** So a dip over the past month can still sit next to a tighter gear when recent blocks come in brisk? Okay, what about the toll to actually send coins? _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:46:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416597s) **Max:** The fee for the next block is about one satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416603s) **Miles:** Alright, Max, I will bite for the folks who never want to touch a noisy machine. Why should a normal holder care about a heavier gear and a tiny fee line? _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:46:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416613s) **Max:** In my view, it shows the network running on schedule without a boss flicking a switch. A steady block beat keeps things predictable, and low fees mean you can actually use your coins without wincing. _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
+- [00:46:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416623s) **Miles:** I can live with cheap fees and predictable math, Max. If only the bicycle had told my calves that before I clicked into the heavy gear. _(sources: producer:omarchy-1798505100-1798502890, network.difficulty, network.fees, network.hashrate, topic:18ad5d2fe43c)_
 
 ## 2026-12-29 00:15Z — Bitcoin Lounge
 
