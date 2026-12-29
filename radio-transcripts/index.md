@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T11:20:34Z.
+Last updated 2026-12-29T11:30:54Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-29 11:30Z — Bitcoin Lounge
+
+- [11:30:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2455228s) **Max:** Which country printed a banknote so absurdly huge that shops changed prices several times in a day and folks switched to foreign money within weeks? _(sources: producer:omarchy-1798543800-1798542497, money.trillion_note.1, money.trillion_note.2, money.trillion_note.3, money.trillion_note.4, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, story.halvings.1, story.halvings.2, story.halvings.3, story.halvings.4, story.halvings.5, topic:80759ca85b48)_
+- [11:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2455244s) **Rocky:** Easy, Max! That has to be a flashy resort town printing giant novelty bills so tourists can pay for poolside umbrellas with poster board. _(sources: producer:omarchy-1798543800-1798542497, money.trillion_note.1, money.trillion_note.2, money.trillion_note.3, money.trillion_note.4, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, story.halvings.1, story.halvings.2, story.halvings.3, story.halvings.4, story.halvings.5, topic:80759ca85b48)_
+- [11:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2455251s) **Victor:** Put the umbrellas away, Rocky. That was Zimbabwe, turning a runaway banknote into a collector souvenir while everyone switched to foreign money. _(sources: producer:omarchy-1798543800-1798542497, money.trillion_note.1, money.trillion_note.2, money.trillion_note.3, money.trillion_note.4, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, story.halvings.1, story.halvings.2, story.halvings.3, story.halvings.4, story.halvings.5, topic:80759ca85b48)_
+- [11:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2455260s) **Max:** Victor pulls ahead! In early two thousand nine, Zimbabwe issued a banknote for one hundred trillion dollars. Prices jumped several times in a day. Within weeks people used foreign money and abandoned the local currency that year, and collectors paid far more for those souvenir notes than any shop would. _(sources: producer:omarchy-1798543800-1798542497, money.trillion_note.1, money.trillion_note.2, money.trillion_note.3, money.trillion_note.4, money.weimar.1, money.weimar.2, money.weimar.3, money.weimar.4, money.weimar.5, story.halvings.1, story.halvings.2, story.halvings.3, story.halvings.4, story.halvings.5, topic:80759ca85b48)_
 
 ## 2026-12-29 11:15Z — Bitcoin Lounge
 

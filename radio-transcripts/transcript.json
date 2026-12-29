@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T11:20:34Z",
+ "generated": "2026-12-29T11:30:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -102975,6 +102975,110 @@
     "topic:231493a0c220"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454387s"
+  },
+  {
+   "ts": "2026-12-29T11:30:02Z",
+   "segment_id": "20261229T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Which country printed a banknote so absurdly huge that shops changed prices several times in a day and folks switched to foreign money within weeks?",
+   "source_ids": [
+    "producer:omarchy-1798543800-1798542497",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:80759ca85b48"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2455228s"
+  },
+  {
+   "ts": "2026-12-29T11:30:18Z",
+   "segment_id": "20261229T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! That has to be a flashy resort town printing giant novelty bills so tourists can pay for poolside umbrellas with poster board.",
+   "source_ids": [
+    "producer:omarchy-1798543800-1798542497",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:80759ca85b48"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2455244s"
+  },
+  {
+   "ts": "2026-12-29T11:30:25Z",
+   "segment_id": "20261229T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Put the umbrellas away, Rocky. That was Zimbabwe, turning a runaway banknote into a collector souvenir while everyone switched to foreign money.",
+   "source_ids": [
+    "producer:omarchy-1798543800-1798542497",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:80759ca85b48"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2455251s"
+  },
+  {
+   "ts": "2026-12-29T11:30:34Z",
+   "segment_id": "20261229T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor pulls ahead! In early two thousand nine, Zimbabwe issued a banknote for one hundred trillion dollars. Prices jumped several times in a day. Within weeks people used foreign money and abandoned the local currency that year, and collectors paid far more for those souvenir notes than any shop would.",
+   "source_ids": [
+    "producer:omarchy-1798543800-1798542497",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:80759ca85b48"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2455260s"
   }
  ]
 }
