@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T17:00:49Z",
+ "generated": "2026-12-29T17:10:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -105108,6 +105108,123 @@
     "topic:5b4c1a79d1ae"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475064s"
+  },
+  {
+   "ts": "2026-12-29T17:00:50Z",
+   "segment_id": "20261229T170000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Properly? You say hiding seed words under a mattress like learning to lock your own front door is a crime! When a fund holds the keys, you depend on their hours, their rules, and their paperwork. That looks just like everything else on the shelf.",
+   "source_ids": [
+    "producer:omarchy-1798563600-1798560496",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475076s"
+  },
+  {
+   "ts": "2026-12-29T17:01:07Z",
+   "segment_id": "20261229T170000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Hold the ropes, gentlemen! Rocky is swinging for bigger doors and patient crowds, Victor is guarding the cabin keys. Rocky, answer his hit. If a fund holds the keys, why isn't Bitcoin just another ticker on the shelf?",
+   "source_ids": [
+    "producer:omarchy-1798563600-1798560496",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475093s"
+  },
+  {
+   "ts": "2026-12-29T17:01:19Z",
+   "segment_id": "20261229T170000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Come off the porch with the padlock collection, Victor! Nobody took self custody away. People who want their own keys still hold them. In my opinion, spot funds just add a wider ramp so long term buyers stop treating Bitcoin like a risky backyard hobby.",
+   "source_ids": [
+    "producer:omarchy-1798563600-1798560496",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475105s"
+  },
+  {
+   "ts": "2026-12-29T17:01:33Z",
+   "segment_id": "20261229T170000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A wider ramp that opens on business hours and shuts for holidays, Rocky. And in my view, when a whole crowd parks inside the same big funds, you invite the same mood swings, panic headlines, and urge to bail at the worst moment.",
+   "source_ids": [
+    "producer:omarchy-1798563600-1798560496",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475119s"
+  },
+  {
+   "ts": "2026-12-29T17:01:49Z",
+   "segment_id": "20261229T170000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Final round, nobody gets to dodge this one. What would actually make you change your mind? Rocky, you go first.",
+   "source_ids": [
+    "producer:omarchy-1798563600-1798560496",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475135s"
+  },
+  {
+   "ts": "2026-12-29T17:01:56Z",
+   "segment_id": "20261229T170000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Alright, Max. I'd change my mind if fund giants started rewriting how people verify Bitcoin or if self custody turned into something ordinary folks couldn't even use anymore.",
+   "source_ids": [
+    "producer:omarchy-1798563600-1798560496",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475142s"
+  },
+  {
+   "ts": "2026-12-29T17:02:05Z",
+   "segment_id": "20261229T170000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Victor, your turn. What flips the skeptic?",
+   "source_ids": [
+    "producer:omarchy-1798563600-1798560496",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475151s"
+  },
+  {
+   "ts": "2026-12-29T17:02:08Z",
+   "segment_id": "20261229T170000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Give me fund holders who demand independent checks and stay calm through ugly drops while self custody stays easy and thriving. Then I'll stop grumbling about the hotel lobby.",
+   "source_ids": [
+    "producer:omarchy-1798563600-1798560496",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475154s"
+  },
+  {
+   "ts": "2026-12-29T17:02:20Z",
+   "segment_id": "20261229T170000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Wall Street built a wider porch, just make sure nobody forgets where the actual cabin keys live.",
+   "source_ids": [
+    "producer:omarchy-1798563600-1798560496",
+    "question.etf_era.1",
+    "topic:5b4c1a79d1ae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2475166s"
   }
  ]
 }
