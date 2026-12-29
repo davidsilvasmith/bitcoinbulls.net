@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T14:01:14Z.
+Last updated 2026-12-29T14:10:27Z.
 
 ## Sources and Credits
 
@@ -26,6 +26,12 @@ Last updated 2026-12-29T14:01:14Z.
 - [14:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464274s) **Victor:** Sure, the schedule is real, Rocky. Nobody argues with the clock. What I'm poking holes in is calling traders obeying the clock a law of nature. If everyone circles April on the wall and braces early, you're watching a crowd react to itself. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
 - [14:01:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464291s) **Max:** Ooh, Victor just called your law a crowd circling April on the wall, Rocky. Don't dodge it, swing back! _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
 - [14:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464297s) **Rocky:** I'm not dodging anything, Max! Even if traders stare at the wall, the reward cut is real arithmetic. In my opinion, when fresh mining rewards shrink, who's selling genuinely changes. Calling real scarcity just gossip misses the whole shift. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:01:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464311s) **Victor:** You said calling real scarcity just gossip misses the whole shift, Rocky. Nobody doubts the reward shrinks. My arithmetic brain simply refuses to crown a four time coincidence a law. You can't prove nature obeys a pattern from four examples. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:01:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464327s) **Rocky:** You always want a giant spreadsheet before you admit a comeback story is real, Victor. Four straight halvings scheduled right in the code isn't a coin flip. If that's just a bedtime story, why does everyone stay up late watching the clock? _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:01:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464339s) **Max:** Alright, both of you stop staring at the calendar! Same question for each corner: what would actually change your mind? Rocky, you're up first. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:02:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464347s) **Rocky:** Easy, Max. In my opinion, if future halvings come and go while who's selling barely budges and traders shrug right past the schedule, I'll admit the cycle faded into a story. Not before then. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:02:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464358s) **Victor:** And for me, Max? Show me a much longer track record where halving shocks still steer sellers even when nobody hypes the dates beforehand. Do that, and I'll grumble, grab my chalk, and admit Rocky had something. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:02:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464371s) **Max:** My verdict: the halving schedule is written in stone, the cycle hype is written in pencil, and the next date decides who keeps the chalk. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
 
 ## 2026-12-29 13:15Z — Bitcoin Lounge
 

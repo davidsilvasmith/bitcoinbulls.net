@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T14:01:14Z",
+ "generated": "2026-12-29T14:10:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -103913,6 +103913,84 @@
     "topic:d6dc6ec3eb75"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464297s"
+  },
+  {
+   "ts": "2026-12-29T14:01:25Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "You said calling real scarcity just gossip misses the whole shift, Rocky. Nobody doubts the reward shrinks. My arithmetic brain simply refuses to crown a four time coincidence a law. You can't prove nature obeys a pattern from four examples.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464311s"
+  },
+  {
+   "ts": "2026-12-29T14:01:41Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "You always want a giant spreadsheet before you admit a comeback story is real, Victor. Four straight halvings scheduled right in the code isn't a coin flip. If that's just a bedtime story, why does everyone stay up late watching the clock?",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464327s"
+  },
+  {
+   "ts": "2026-12-29T14:01:53Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Alright, both of you stop staring at the calendar! Same question for each corner: what would actually change your mind? Rocky, you're up first.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464339s"
+  },
+  {
+   "ts": "2026-12-29T14:02:01Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Easy, Max. In my opinion, if future halvings come and go while who's selling barely budges and traders shrug right past the schedule, I'll admit the cycle faded into a story. Not before then.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464347s"
+  },
+  {
+   "ts": "2026-12-29T14:02:12Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "And for me, Max? Show me a much longer track record where halving shocks still steer sellers even when nobody hypes the dates beforehand. Do that, and I'll grumble, grab my chalk, and admit Rocky had something.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464358s"
+  },
+  {
+   "ts": "2026-12-29T14:02:25Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "My verdict: the halving schedule is written in stone, the cycle hype is written in pencil, and the next date decides who keeps the chalk.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464371s"
   }
  ]
 }
