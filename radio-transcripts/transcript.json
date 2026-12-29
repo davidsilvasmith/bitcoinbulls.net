@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T15:51:04Z",
+ "generated": "2026-12-29T16:20:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -104809,6 +104809,240 @@
     "topic:d86c6efc74fc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470595s"
+  },
+  {
+   "ts": "2026-12-29T16:15:04Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How do you make rich rivals save each other? Lock the door.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472330s"
+  },
+  {
+   "ts": "2026-12-29T16:15:08Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Lock the door, Victor? Wait, who are these rivals, and are we talking about refusing to hand over the dinner check until somebody pays?",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472334s"
+  },
+  {
+   "ts": "2026-12-29T16:15:16Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Bigger than dinner, Nova. In the autumn of nineteen hundred seven, panicked depositors were pulling their money out of New York trust companies.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472342s"
+  },
+  {
+   "ts": "2026-12-29T16:15:25Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh no. Let me guess, everybody calmed down and the central bank sent a soothing memo with extra stamps.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472351s"
+  },
+  {
+   "ts": "2026-12-29T16:15:32Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Nice guess, wrong toolbox, Nova. America had no central bank, so the banker J P Morgan took charge himself.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472358s"
+  },
+  {
+   "ts": "2026-12-29T16:15:39Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hey, I respect the hustle! Skip the endless committee, drop the banker straight into the spotlight, and watch the fireworks!",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472365s"
+  },
+  {
+   "ts": "2026-12-29T16:15:46Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "There were fireworks, Rocky. One night in November he gathered the city's top financiers in his private library and had the doors locked.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472372s"
+  },
+  {
+   "ts": "2026-12-29T16:15:55Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "His private library? Please tell me the punishment was forcing rival bankers to read dusty encyclopedias out loud until sunrise.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472381s"
+  },
+  {
+   "ts": "2026-12-29T16:16:03Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Close, minus the reading. Near dawn, they signed up to a rescue worth twenty five million dollars, and he let them go home.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472389s"
+  },
+  {
+   "ts": "2026-12-29T16:16:12Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Twenty five million dollars at dawn? Forget the rescue, Victor, I'm outraged nobody got a gold watch for surviving the world's tensest sleepover.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472398s"
+  },
+  {
+   "ts": "2026-12-29T16:16:20Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No sleepover gift bags, just paperwork. The scare helped lead to the creation of the Federal Reserve a few years later.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472406s"
+  },
+  {
+   "ts": "2026-12-29T16:16:28Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Whoa, hold on. In my opinion, that locked room is everything Bitcoin tries to leave behind, where nobody gets trapped behind a mahogany door waiting for a banker's signature.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472414s"
+  },
+  {
+   "ts": "2026-12-29T16:16:37Z",
+   "segment_id": "20261229T161502Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, Bitcoin traded the locked library for an open ledger. Nobody hides the key, though people still stay up arguing past dawn.",
+   "source_ids": [
+    "producer:omarchy-1798560900-1798560496",
+    "money.morgan_library.0",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "topic:2517d020483d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2472423s"
   }
  ]
 }
