@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T08:50:28Z.
+Last updated 2026-12-29T09:51:13Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-29 09:45Z — Bitcoin Lounge
+
+- [09:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448926s) **Miles:** What happens when an upgrade accidentally splits the network? _(sources: producer:omarchy-1798537500-1798535283, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [09:45:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448930s) **Nova:** Wait, Miles, splits the network? Tell me nobody leaned on a big shiny red button marked do not touch. _(sources: producer:omarchy-1798537500-1798535283, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [09:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448937s) **Miles:** In March two thousand thirteen, a software upgrade accidentally split the Bitcoin chain in two. _(sources: producer:omarchy-1798537500-1798535283, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [09:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448943s) **Nova:** In two? Hold on, Miles, how do computers even fall out with each other? Did somebody skip the group chat? _(sources: producer:omarchy-1798537500-1798535283, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [09:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448950s) **Miles:** Computers running the new version and the old version disagreed about one unusually large block. Picture showing up to a potluck with a casserole dish so massive it barely clears the doorway, and suddenly the whole dining room argues over whether it counts as dinner. Nova, I guess you could say nobody wanted to pass the fork. _(sources: producer:omarchy-1798537500-1798535283, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [09:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448969s) **Nova:** Oh, I groaned out loud at that pun, Miles. Still, if the chain is stuck in a potluck standoff, who actually stepped in to fix it? _(sources: producer:omarchy-1798537500-1798535283, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [09:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448977s) **Miles:** Developers and the largest mining pools agreed to fall back to the old version, and the split was resolved within hours. _(sources: producer:omarchy-1798537500-1798535283, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [09:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448984s) **Rocky:** In my opinion, Nova, that is what keeps me upbeat about Bitcoin even now. A stumble like that could have shaken everything, yet agreeing to roll back kept the comeback alive. I love a story where cool heads save the night. _(sources: producer:omarchy-1798537500-1798535283, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
+- [09:46:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448996s) **Miles:** Not bad for a crisis, Rocky. Sometimes the bravest upgrade in the room is just admitting the old recipe worked, hitting undo, and eating before the casserole gets cold. _(sources: producer:omarchy-1798537500-1798535283, story.fork_2013.0, story.fork_2013.1, story.fork_2013.2, story.fork_2013.3, topic:bf8ed9c55434)_
 
 ## 2026-12-29 08:45Z — Bitcoin Lounge
 

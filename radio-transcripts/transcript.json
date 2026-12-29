@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T08:50:28Z",
+ "generated": "2026-12-29T09:51:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -102457,6 +102457,150 @@
     "topic:8bb6640cbd54"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2445419s"
+  },
+  {
+   "ts": "2026-12-29T09:45:00Z",
+   "segment_id": "20261229T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happens when an upgrade accidentally splits the network?",
+   "source_ids": [
+    "producer:omarchy-1798537500-1798535283",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448926s"
+  },
+  {
+   "ts": "2026-12-29T09:45:04Z",
+   "segment_id": "20261229T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, splits the network? Tell me nobody leaned on a big shiny red button marked do not touch.",
+   "source_ids": [
+    "producer:omarchy-1798537500-1798535283",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448930s"
+  },
+  {
+   "ts": "2026-12-29T09:45:11Z",
+   "segment_id": "20261229T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In March two thousand thirteen, a software upgrade accidentally split the Bitcoin chain in two.",
+   "source_ids": [
+    "producer:omarchy-1798537500-1798535283",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448937s"
+  },
+  {
+   "ts": "2026-12-29T09:45:17Z",
+   "segment_id": "20261229T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In two? Hold on, Miles, how do computers even fall out with each other? Did somebody skip the group chat?",
+   "source_ids": [
+    "producer:omarchy-1798537500-1798535283",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448943s"
+  },
+  {
+   "ts": "2026-12-29T09:45:24Z",
+   "segment_id": "20261229T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Computers running the new version and the old version disagreed about one unusually large block. Picture showing up to a potluck with a casserole dish so massive it barely clears the doorway, and suddenly the whole dining room argues over whether it counts as dinner. Nova, I guess you could say nobody wanted to pass the fork.",
+   "source_ids": [
+    "producer:omarchy-1798537500-1798535283",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448950s"
+  },
+  {
+   "ts": "2026-12-29T09:45:43Z",
+   "segment_id": "20261229T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh, I groaned out loud at that pun, Miles. Still, if the chain is stuck in a potluck standoff, who actually stepped in to fix it?",
+   "source_ids": [
+    "producer:omarchy-1798537500-1798535283",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448969s"
+  },
+  {
+   "ts": "2026-12-29T09:45:51Z",
+   "segment_id": "20261229T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Developers and the largest mining pools agreed to fall back to the old version, and the split was resolved within hours.",
+   "source_ids": [
+    "producer:omarchy-1798537500-1798535283",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448977s"
+  },
+  {
+   "ts": "2026-12-29T09:45:58Z",
+   "segment_id": "20261229T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that is what keeps me upbeat about Bitcoin even now. A stumble like that could have shaken everything, yet agreeing to roll back kept the comeback alive. I love a story where cool heads save the night.",
+   "source_ids": [
+    "producer:omarchy-1798537500-1798535283",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448984s"
+  },
+  {
+   "ts": "2026-12-29T09:46:10Z",
+   "segment_id": "20261229T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not bad for a crisis, Rocky. Sometimes the bravest upgrade in the room is just admitting the old recipe worked, hitting undo, and eating before the casserole gets cold.",
+   "source_ids": [
+    "producer:omarchy-1798537500-1798535283",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2448996s"
   }
  ]
 }
