@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T11:41:21Z",
+ "generated": "2026-12-29T12:31:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -103391,6 +103391,193 @@
     "topic:80759ca85b48"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2455406s"
+  },
+  {
+   "ts": "2026-12-29T12:30:01Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What do people use for money when there is no money?",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458827s"
+  },
+  {
+   "ts": "2026-12-29T12:30:04Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Shiny pebbles and aggressive eye contact, Victor. Or maybe whoever runs the soup ladle writes IOUs on napkins and calls himself a banker.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458830s"
+  },
+  {
+   "ts": "2026-12-29T12:30:12Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "During the Second World War, prisoners in German camps received Red Cross parcels with food and cigarettes.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458838s"
+  },
+  {
+   "ts": "2026-12-29T12:30:20Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Now that is a supply drop, Nova! I'm already rooting for whoever talked their way into extra cookies.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458846s"
+  },
+  {
+   "ts": "2026-12-29T12:30:25Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So they swapped jam back and forth until somebody scribbled a diner menu on the wall, Victor?",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458851s"
+  },
+  {
+   "ts": "2026-12-29T12:30:31Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Cigarettes turned into money, and even prisoners who did not smoke used them to trade for bread, jam and shirts.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458857s"
+  },
+  {
+   "ts": "2026-12-29T12:30:39Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Even nonsmokers kept them in their pockets? I'm honestly outraged for the laundry, Victor. Imagine buying a clean shirt with something you hate smelling.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458865s"
+  },
+  {
+   "ts": "2026-12-29T12:30:47Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, if people stash them to trade instead of smoking them, prices finally stay calm forever, right?",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458873s"
+  },
+  {
+   "ts": "2026-12-29T12:30:54Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Prices rose when a fresh delivery of cigarettes arrived and fell as they were smoked.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458880s"
+  },
+  {
+   "ts": "2026-12-29T12:30:59Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Their money literally went up in smoke, Victor! You take a break to relax and accidentally burn through your own savings plan.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458885s"
+  },
+  {
+   "ts": "2026-12-29T12:31:07Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I'm actually impressed, Nova! No printer needed, just a nervous guy lighting his wallet on fire after a long day.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458893s"
   }
  ]
 }
