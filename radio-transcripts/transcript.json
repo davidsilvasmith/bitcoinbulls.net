@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T10:51:09Z",
+ "generated": "2026-12-29T11:20:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -102822,6 +102822,159 @@
     "topic:365607abbe37"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2452611s"
+  },
+  {
+   "ts": "2026-12-29T11:15:01Z",
+   "segment_id": "20261229T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How does a giant crypto exchange collapse in about a week?",
+   "source_ids": [
+    "producer:omarchy-1798542900-1798542497",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454327s"
+  },
+  {
+   "ts": "2026-12-29T11:15:05Z",
+   "segment_id": "20261229T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "In about a week, Miles? I have leftovers in my fridge that outlasted that. Who built it up so fast only to watch it vanish?",
+   "source_ids": [
+    "producer:omarchy-1798542900-1798542497",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454331s"
+  },
+  {
+   "ts": "2026-12-29T11:15:13Z",
+   "segment_id": "20261229T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In November two thousand twenty two, the exchange FTX collapsed within about a week and filed for bankruptcy.",
+   "source_ids": [
+    "producer:omarchy-1798542900-1798542497",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454339s"
+  },
+  {
+   "ts": "2026-12-29T11:15:20Z",
+   "segment_id": "20261229T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Collapsed and filed for bankruptcy, just like that? Wait, what happened to the founder after the dust cleared?",
+   "source_ids": [
+    "producer:omarchy-1798542900-1798542497",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454346s"
+  },
+  {
+   "ts": "2026-12-29T11:15:27Z",
+   "segment_id": "20261229T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Founder Sam Bankman Fried was convicted of fraud in November two thousand twenty three. In March two thousand twenty four, he was sentenced to twenty five years in prison.",
+   "source_ids": [
+    "producer:omarchy-1798542900-1798542497",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454353s"
+  },
+  {
+   "ts": "2026-12-29T11:15:37Z",
+   "segment_id": "20261229T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Twenty five years? Miles, that hits hard. Does a mess like that drag Bitcoin down with it, or are they completely separate?",
+   "source_ids": [
+    "producer:omarchy-1798542900-1798542497",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454363s"
+  },
+  {
+   "ts": "2026-12-29T11:15:45Z",
+   "segment_id": "20261229T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "FTX traded many cryptocurrencies and was not part of the Bitcoin network itself.",
+   "source_ids": [
+    "producer:omarchy-1798542900-1798542497",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454371s"
+  },
+  {
+   "ts": "2026-12-29T11:15:50Z",
+   "segment_id": "20261229T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that separation is what makes Bitcoin worth watching. Exchanges come and go, and loud founders make headlines, while Bitcoin itself keeps running on its own rules.",
+   "source_ids": [
+    "producer:omarchy-1798542900-1798542497",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454376s"
+  },
+  {
+   "ts": "2026-12-29T11:16:01Z",
+   "segment_id": "20261229T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It was like watching a magician yank the tablecloth and accidentally haul the whole dining room down the street. Turns out the courtroom gavel hits a lot harder than the hype.",
+   "source_ids": [
+    "producer:omarchy-1798542900-1798542497",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454387s"
   }
  ]
 }

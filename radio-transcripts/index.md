@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T10:51:09Z.
+Last updated 2026-12-29T11:20:34Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-29 11:15Z — Bitcoin Lounge
+
+- [11:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454327s) **Miles:** How does a giant crypto exchange collapse in about a week? _(sources: producer:omarchy-1798542900-1798542497, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [11:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454331s) **Nova:** In about a week, Miles? I have leftovers in my fridge that outlasted that. Who built it up so fast only to watch it vanish? _(sources: producer:omarchy-1798542900-1798542497, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [11:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454339s) **Miles:** In November two thousand twenty two, the exchange FTX collapsed within about a week and filed for bankruptcy. _(sources: producer:omarchy-1798542900-1798542497, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [11:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454346s) **Nova:** Collapsed and filed for bankruptcy, just like that? Wait, what happened to the founder after the dust cleared? _(sources: producer:omarchy-1798542900-1798542497, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [11:15:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454353s) **Miles:** Founder Sam Bankman Fried was convicted of fraud in November two thousand twenty three. In March two thousand twenty four, he was sentenced to twenty five years in prison. _(sources: producer:omarchy-1798542900-1798542497, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [11:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454363s) **Nova:** Twenty five years? Miles, that hits hard. Does a mess like that drag Bitcoin down with it, or are they completely separate? _(sources: producer:omarchy-1798542900-1798542497, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [11:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454371s) **Miles:** FTX traded many cryptocurrencies and was not part of the Bitcoin network itself. _(sources: producer:omarchy-1798542900-1798542497, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [11:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454376s) **Rocky:** In my opinion, Nova, that separation is what makes Bitcoin worth watching. Exchanges come and go, and loud founders make headlines, while Bitcoin itself keeps running on its own rules. _(sources: producer:omarchy-1798542900-1798542497, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [11:16:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2454387s) **Miles:** It was like watching a magician yank the tablecloth and accidentally haul the whole dining room down the street. Turns out the courtroom gavel hits a lot harder than the hype. _(sources: producer:omarchy-1798542900-1798542497, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
 
 ## 2026-12-29 10:45Z — Bitcoin Lounge
 
