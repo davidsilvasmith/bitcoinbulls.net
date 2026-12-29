@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T00:51:06Z",
+ "generated": "2026-12-29T01:20:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -101163,6 +101163,210 @@
     "topic:18ad5d2fe43c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2416623s"
+  },
+  {
+   "ts": "2026-12-29T01:15:01Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Who was the actual Ponzi in Ponzi scheme?",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418327s"
+  },
+  {
+   "ts": "2026-12-29T01:15:04Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, an actual guy named Ponzi? Let me guess, he was a crooked baker who sold empty pie tins?",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418330s"
+  },
+  {
+   "ts": "2026-12-29T01:15:12Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In nineteen twenty, Charles Ponzi of Boston promised investors a fifty percent profit in forty five days.",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418338s"
+  },
+  {
+   "ts": "2026-12-29T01:15:19Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Fifty percent in forty five days? Oh, he definitely found buried treasure under the post office or started selling sunshine by the jar.",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418345s"
+  },
+  {
+   "ts": "2026-12-29T01:15:28Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "He said he was trading international postal reply coupons, buying them cheap overseas and cashing them in for more.",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418354s"
+  },
+  {
+   "ts": "2026-12-29T01:15:35Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Postal reply coupons? I am genuinely outraged the post office never told me envelopes had that kind of swagger. Give that guy a cape!",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418361s"
+  },
+  {
+   "ts": "2026-12-29T01:15:43Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, envelopes really did it? Wait, Victor, what finally sank him, did he forget to lick the corners?",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418369s"
+  },
+  {
+   "ts": "2026-12-29T01:15:50Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In reality he was paying early investors with money from new ones.",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418376s"
+  },
+  {
+   "ts": "2026-12-29T01:15:55Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "He just handed the coat check ticket to the next guy walking in the door? Bold logistics, terrible ending, Victor!",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418381s"
+  },
+  {
+   "ts": "2026-12-29T01:16:02Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The Boston Post investigated him, the scheme collapsed that August, and the paper won a Pulitzer Prize for its reporting.",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418388s"
+  },
+  {
+   "ts": "2026-12-29T01:16:10Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A Pulitzer! Honestly, I still respect the postal audacity. In my opinion, it reminds me why Bitcoin is better when nobody has to believe a smooth salesman holding an envelope.",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418396s"
+  },
+  {
+   "ts": "2026-12-29T01:16:20Z",
+   "segment_id": "20261229T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, Bitcoin trims away the fancy pitch, yet people still love a shortcut. Next time somebody waves magic coupons, count the stamps.",
+   "source_ids": [
+    "producer:omarchy-1798506900-1798506488",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2418406s"
   }
  ]
 }
