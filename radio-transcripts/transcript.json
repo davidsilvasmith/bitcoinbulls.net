@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T17:50:47Z",
+ "generated": "2026-12-29T18:50:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -105823,6 +105823,150 @@
     "topic:f56be39422a0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2477905s"
+  },
+  {
+   "ts": "2026-12-29T18:45:01Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Here is the motion: would you rather be paid in pizza or in bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481327s"
+  },
+  {
+   "ts": "2026-12-29T18:45:06Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Bitcoin, Miles! My pitch is simple: take the bitcoin, keep your patience, and still grab the pizza later. You trade a tiny crumb when you're hungry and keep the rest for dessert. Pizza paydays just turn your paycheck into cardboard and regret.",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481332s"
+  },
+  {
+   "ts": "2026-12-29T18:45:18Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Regret tastes wonderful with extra mozzarella, Rocky. In my view, pizza's the only payroll system that tells you its true worth when the doorbell rings. Hot, cheesy, unmistakable. Arrive cold, and you argue with the delivery guy. Try yelling at a computer screen for a refund.",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481344s"
+  },
+  {
+   "ts": "2026-12-29T18:45:37Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, your retirement plan depends on the delivery guy beating the crust to drywall? What do you slide under your landlord's door, Victor, a lukewarm pepperoni pie?",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481363s"
+  },
+  {
+   "ts": "2026-12-29T18:45:46Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it! New courtroom rule, effective immediately: neither of you may mention stuffed crust without declaring your tax status, and calling dinner drywall counts as contempt of oven.",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481372s"
+  },
+  {
+   "ts": "2026-12-29T18:45:57Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Noted, Judge Miles. Landlords get hungry too, Rocky. Hand over fresh thin crust and every leaky faucet gets fixed before sundown. At least pizza gives you a clear expiration date. Bitcoin makes you wait in suspense while my stomach files formal complaints.",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481383s"
+  },
+  {
+   "ts": "2026-12-29T18:46:15Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "An expiration date isn't a bragging right, Victor! Eat your savings and you're broke with marinara on your shirt. Pay me in bitcoin, I buy a pie from the corner shop, and my leftover lunch still fits inside a wallet without attracting raccoons.",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481401s"
+  },
+  {
+   "ts": "2026-12-29T18:46:28Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Bold claim for a guy defending invisible coins. Nobody trips over a raccoon chasing a spreadsheet, Rocky, and I can actually divide a pie evenly among hungry coworkers without lecturing about cryptography by the office fridge.",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481414s"
+  },
+  {
+   "ts": "2026-12-29T18:46:42Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Gavel down! Another brand new rule from the bench: office fridge lectures are strictly banned, and whoever mentions leftovers must prove the dipping sauce survived the night.",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481428s"
+  },
+  {
+   "ts": "2026-12-29T18:46:53Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "My dipping sauce is safely locked in cold storage, Miles! And Victor, your fridge payroll collapses the moment a sneaky coworker eats your bonus. Nobody can accidentally microwave my bitcoin or claim the box looked unlabeled.",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481439s"
+  },
+  {
+   "ts": "2026-12-29T18:47:05Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Grumble all I want, I'll admit nobody microwaves a ledger. Fine. Still, Rocky, if you get paid in bitcoin and immediately hunt down a pizza anyway, didn't you just admit pizza's the real payday with extra homework?",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481451s"
+  },
+  {
+   "ts": "2026-12-29T18:47:20Z",
+   "segment_id": "20261229T184500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Closing arguments complete! Victor proved pizza holds its taste, Rocky proved lunch should survive the break room, so the court rules you both lose. Your paycheck now arrives in loose garlic knots, payable exclusively to the bench.",
+   "source_ids": [
+    "producer:omarchy-1798569900-1798567684",
+    "topic:68cbb7b3e16b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481466s"
   }
  ]
 }
