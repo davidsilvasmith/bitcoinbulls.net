@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T21:51:22Z.
+Last updated 2026-12-29T22:01:33Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-29 22:00Z — Bull vs Bear
+
+- [22:00:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493026s) **Miles:** Here is the motion: would a dragon hoard gold or bitcoin? _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
+- [22:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493032s) **Rocky:** Bitcoin, Miles! Think practically! No knight in shiny armor can haul off a seed phrase strapped to a mule. A rogue sneaks into the cave, fills a sack with nothing, and trips straight over a stalagmite. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
+- [22:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493043s) **Victor:** You cannot nap on a password, Rocky. A dragon needs heavy, gleaming metal that warms nicely under a scaly belly. Try curling up on a sticky note and tell me your lower back feels majestic. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
+- [22:00:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493056s) **Rocky:** A dragon breathes fire, Victor! Leaving shiny coins lying around just melts your own mattress into soup. Besides, gold needs caves, guards, and heavy locks, whereas bitcoin rides calmly inside that big scaly brain. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
+- [22:00:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493069s) **Miles:** Order in the cavern! New courtroom rule: anyone who argues lumbar support for reptiles must present a chiropractor's note, and blaming stalagmites counts as witness tampering. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
+- [22:00:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493079s) **Victor:** Forget the spine then, Miles. What happens when your brilliant fire-breathing genius sneezes, torches the backup paper, and forgets the passphrase? You just made a giant lizard cry into an empty volcano, Rocky. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
+- [22:01:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493093s) **Rocky:** Oh, and a dragon never forgets where he buried gold? Try sorting gleaming coins with claws bigger than canoes, Victor! Your mighty beast spends every rainy weekend sweeping soot off forks and tarnished goblets while knights laugh at his ankles. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
+- [22:01:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493106s) **Miles:** Silence! Another bench rule, effective now: insults about reptilian ankles are banned unless backed by claw etiquette, and weeping into magma requires a fireproof tissue permit. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
+- [22:01:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493117s) **Victor:** Then look at reputation, Miles. Nobody composes dramatic tavern ballads about a terrifying beast guarding a quiet recovery phrase. You want fearsome legend, Rocky, you need gleaming heaps of gold. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
 
 ## 2026-12-29 21:45Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T21:51:22Z",
+ "generated": "2026-12-29T22:01:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -106936,6 +106936,114 @@
     "topic:b0dbd984342e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2492218s"
+  },
+  {
+   "ts": "2026-12-29T22:00:00Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Here is the motion: would a dragon hoard gold or bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493026s"
+  },
+  {
+   "ts": "2026-12-29T22:00:06Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Bitcoin, Miles! Think practically! No knight in shiny armor can haul off a seed phrase strapped to a mule. A rogue sneaks into the cave, fills a sack with nothing, and trips straight over a stalagmite.",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493032s"
+  },
+  {
+   "ts": "2026-12-29T22:00:17Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "You cannot nap on a password, Rocky. A dragon needs heavy, gleaming metal that warms nicely under a scaly belly. Try curling up on a sticky note and tell me your lower back feels majestic.",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493043s"
+  },
+  {
+   "ts": "2026-12-29T22:00:30Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A dragon breathes fire, Victor! Leaving shiny coins lying around just melts your own mattress into soup. Besides, gold needs caves, guards, and heavy locks, whereas bitcoin rides calmly inside that big scaly brain.",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493056s"
+  },
+  {
+   "ts": "2026-12-29T22:00:43Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the cavern! New courtroom rule: anyone who argues lumbar support for reptiles must present a chiropractor's note, and blaming stalagmites counts as witness tampering.",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493069s"
+  },
+  {
+   "ts": "2026-12-29T22:00:53Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Forget the spine then, Miles. What happens when your brilliant fire-breathing genius sneezes, torches the backup paper, and forgets the passphrase? You just made a giant lizard cry into an empty volcano, Rocky.",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493079s"
+  },
+  {
+   "ts": "2026-12-29T22:01:07Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Oh, and a dragon never forgets where he buried gold? Try sorting gleaming coins with claws bigger than canoes, Victor! Your mighty beast spends every rainy weekend sweeping soot off forks and tarnished goblets while knights laugh at his ankles.",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493093s"
+  },
+  {
+   "ts": "2026-12-29T22:01:20Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Silence! Another bench rule, effective now: insults about reptilian ankles are banned unless backed by claw etiquette, and weeping into magma requires a fireproof tissue permit.",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493106s"
+  },
+  {
+   "ts": "2026-12-29T22:01:31Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Then look at reputation, Miles. Nobody composes dramatic tavern ballads about a terrifying beast guarding a quiet recovery phrase. You want fearsome legend, Rocky, you need gleaming heaps of gold.",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493117s"
   }
  ]
 }
