@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T06:51:26Z",
+ "generated": "2026-12-29T07:50:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -101995,6 +101995,230 @@
     "topic:6ddcf83ebda7"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2438201s"
+  },
+  {
+   "ts": "2026-12-29T07:45:00Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What was bitcoin worth before anyone traded it?",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441726s"
+  },
+  {
+   "ts": "2026-12-29T07:45:03Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Before anyone traded it, Miles? You can't just leave a shiny new mystery sitting on the porch with no sticker. Somebody has to guess a price.",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441729s"
+  },
+  {
+   "ts": "2026-12-29T07:45:11Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Pretty close, Nova. No trading floor, no shouting crowd, no shiny brochure. Just somebody willing to hang a first price tag on something brand new.",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441737s"
+  },
+  {
+   "ts": "2026-12-29T07:45:20Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, somebody actually went first? Who hung that tag?",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441746s"
+  },
+  {
+   "ts": "2026-12-29T07:45:25Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In October two thousand nine, a site called New Liberty Standard published one of the first exchange rates for bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441751s"
+  },
+  {
+   "ts": "2026-12-29T07:45:31Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "New Liberty Standard? Sounds terribly official, Miles. Quit stalling and tell me what they put on the tag.",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441757s"
+  },
+  {
+   "ts": "2026-12-29T07:45:38Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It valued one dollar at about one thousand three hundred nine bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441764s"
+  },
+  {
+   "ts": "2026-12-29T07:45:42Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, read that again! About one thousand three hundred nine bitcoin for one dollar? That's pocket lint territory, Miles. How'd anyone land on that?",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441768s"
+  },
+  {
+   "ts": "2026-12-29T07:45:52Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The rate was based on the cost of the electricity needed to mine the coins.",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441778s"
+  },
+  {
+   "ts": "2026-12-29T07:45:56Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The electricity bill? They just checked the meter on the wall and called it a day?",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441782s"
+  },
+  {
+   "ts": "2026-12-29T07:46:01Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Think of it like pricing a homemade sandwich by adding up what it took to run the toaster. It's not glamorous, Nova, yet I find it weirdly charming. Plain math and an honest wall outlet.",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441787s"
+  },
+  {
+   "ts": "2026-12-29T07:46:12Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I love it, Miles. In my opinion, that origin story still says everything about Bitcoin. No boardroom blessing, no slick pitch, just work boots and an honest power bill.",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441798s"
+  },
+  {
+   "ts": "2026-12-29T07:46:17Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Rocky, you're actually cheering for a start straight out of the bargain bin?",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441803s"
+  },
+  {
+   "ts": "2026-12-29T07:46:22Z",
+   "segment_id": "20261229T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Bargain bin? Nova, in my opinion, the best comeback stories don't start on a velvet cushion. Give me the humble toaster budget.",
+   "source_ids": [
+    "producer:omarchy-1798530300-1798528097",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2441808s"
   }
  ]
 }
