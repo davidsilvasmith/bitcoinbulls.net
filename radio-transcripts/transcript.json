@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T19:50:59Z",
+ "generated": "2026-12-29T21:00:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -106154,6 +106154,106 @@
     "topic:a571f51a2aae"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2485000s"
+  },
+  {
+   "ts": "2026-12-29T21:00:03Z",
+   "segment_id": "20261229T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "How do you split a fortune in stuffed animals? In a Las Vegas divorce courtroom, how did the judge make a feuding couple divide their Beanie Babies?",
+   "source_ids": [
+    "producer:omarchy-1798578000-1798574897",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:1d3552c24df2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2489429s"
+  },
+  {
+   "ts": "2026-12-29T21:00:18Z",
+   "segment_id": "20261229T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! The bailiff tossed the plushies off the balcony and whoever caught the purple hippo kept the whole pile. Lock in the plushie scramble!",
+   "source_ids": [
+    "producer:omarchy-1798578000-1798574897",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:1d3552c24df2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2489444s"
+  },
+  {
+   "ts": "2026-12-29T21:00:25Z",
+   "segment_id": "20261229T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Spare us the balcony circus, Rocky. A sensible judge spreads the toys across the courtroom floor and makes the adults pick them turn by turn like gym captains.",
+   "source_ids": [
+    "producer:omarchy-1798578000-1798574897",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:1d3552c24df2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2489451s"
+  },
+  {
+   "ts": "2026-12-29T21:00:35Z",
+   "segment_id": "20261229T210000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In nineteen ninety nine, a divorcing couple in Las Vegas could not agree on how to divide their collection. The judge had them spread the toys on the courtroom floor and take turns picking them one at a time. The craze faded soon after, and most Beanie Babies are now worth very little. Victor grabs the early lead while Rocky is still eyeing purple hippos. Ready for the banks taking a long nap?",
+   "source_ids": [
+    "producer:omarchy-1798578000-1798574897",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "story.lightning_torch.0",
+    "story.lightning_torch.1",
+    "story.lightning_torch.2",
+    "story.lightning_torch.3",
+    "topic:1d3552c24df2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2489461s"
   }
  ]
 }
