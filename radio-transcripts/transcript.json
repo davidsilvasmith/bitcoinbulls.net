@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T13:20:51Z",
+ "generated": "2026-12-29T14:01:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -103809,6 +103809,110 @@
     "topic:698e63c7b865"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2461601s"
+  },
+  {
+   "ts": "2026-12-29T14:00:01Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Is Bitcoin's halving cycle a law of nature, or just a bedtime story traders whisper to each other?",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464227s"
+  },
+  {
+   "ts": "2026-12-29T14:00:06Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Neither, Max! In my opinion, scarcity shocks every four years really do change who's selling. When fresh supply shrinks, you feel the shift.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464232s"
+  },
+  {
+   "ts": "2026-12-29T14:00:14Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Bitcoin's rewards were halved in November of two thousand twelve, July of two thousand sixteen, May of two thousand twenty and April of two thousand twenty four.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464240s"
+  },
+  {
+   "ts": "2026-12-29T14:00:24Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Four dates, Rocky. Four. You hear four dates and start carving a statue. Four data points is a pattern a human brain invents, not a law. You can't call a calendar habit physics.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464250s"
+  },
+  {
+   "ts": "2026-12-29T14:00:38Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A calendar habit, Victor? Put the chalkboard down! The dates didn't drop out of a horoscope. The code itself schedules every halving, right on schedule, whether anybody believes the story or not.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464264s"
+  },
+  {
+   "ts": "2026-12-29T14:00:48Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sure, the schedule is real, Rocky. Nobody argues with the clock. What I'm poking holes in is calling traders obeying the clock a law of nature. If everyone circles April on the wall and braces early, you're watching a crowd react to itself.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464274s"
+  },
+  {
+   "ts": "2026-12-29T14:01:05Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Ooh, Victor just called your law a crowd circling April on the wall, Rocky. Don't dodge it, swing back!",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464291s"
+  },
+  {
+   "ts": "2026-12-29T14:01:11Z",
+   "segment_id": "20261229T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "I'm not dodging anything, Max! Even if traders stare at the wall, the reward cut is real arithmetic. In my opinion, when fresh mining rewards shrink, who's selling genuinely changes. Calling real scarcity just gossip misses the whole shift.",
+   "source_ids": [
+    "producer:omarchy-1798552800-1798549687",
+    "question.four_year_cycle.1",
+    "topic:d6dc6ec3eb75"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464297s"
   }
  ]
 }

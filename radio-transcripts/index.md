@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T13:20:51Z.
+Last updated 2026-12-29T14:01:14Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-29 14:00Z — Bull vs Bear
+
+- [14:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464227s) **Max:** Is Bitcoin's halving cycle a law of nature, or just a bedtime story traders whisper to each other? _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:00:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464232s) **Rocky:** Neither, Max! In my opinion, scarcity shocks every four years really do change who's selling. When fresh supply shrinks, you feel the shift. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464240s) **Max:** Bitcoin's rewards were halved in November of two thousand twelve, July of two thousand sixteen, May of two thousand twenty and April of two thousand twenty four. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:00:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464250s) **Victor:** Four dates, Rocky. Four. You hear four dates and start carving a statue. Four data points is a pattern a human brain invents, not a law. You can't call a calendar habit physics. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:00:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464264s) **Rocky:** A calendar habit, Victor? Put the chalkboard down! The dates didn't drop out of a horoscope. The code itself schedules every halving, right on schedule, whether anybody believes the story or not. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:00:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464274s) **Victor:** Sure, the schedule is real, Rocky. Nobody argues with the clock. What I'm poking holes in is calling traders obeying the clock a law of nature. If everyone circles April on the wall and braces early, you're watching a crowd react to itself. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:01:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464291s) **Max:** Ooh, Victor just called your law a crowd circling April on the wall, Rocky. Don't dodge it, swing back! _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
+- [14:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464297s) **Rocky:** I'm not dodging anything, Max! Even if traders stare at the wall, the reward cut is real arithmetic. In my opinion, when fresh mining rewards shrink, who's selling genuinely changes. Calling real scarcity just gossip misses the whole shift. _(sources: producer:omarchy-1798552800-1798549687, question.four_year_cycle.1, topic:d6dc6ec3eb75)_
 
 ## 2026-12-29 13:15Z — Bitcoin Lounge
 
