@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T22:01:33Z",
+ "generated": "2026-12-29T22:10:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -107044,6 +107044,18 @@
     "topic:af16cc3f1418"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493117s"
+  },
+  {
+   "ts": "2026-12-29T22:01:46Z",
+   "segment_id": "20261229T220000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The court rules neither side wins the cavern. From here on, dragons hoard giant plush marshmallows and lease the volcano as a heated sauna. Case dismissed.",
+   "source_ids": [
+    "producer:omarchy-1798581600-1798578496",
+    "topic:af16cc3f1418"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493132s"
   }
  ]
 }

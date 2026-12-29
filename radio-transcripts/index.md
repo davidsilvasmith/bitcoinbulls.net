@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T22:01:33Z.
+Last updated 2026-12-29T22:10:48Z.
 
 ## Sources and Credits
 
@@ -27,6 +27,7 @@ Last updated 2026-12-29T22:01:33Z.
 - [22:01:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493093s) **Rocky:** Oh, and a dragon never forgets where he buried gold? Try sorting gleaming coins with claws bigger than canoes, Victor! Your mighty beast spends every rainy weekend sweeping soot off forks and tarnished goblets while knights laugh at his ankles. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
 - [22:01:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493106s) **Miles:** Silence! Another bench rule, effective now: insults about reptilian ankles are banned unless backed by claw etiquette, and weeping into magma requires a fireproof tissue permit. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
 - [22:01:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493117s) **Victor:** Then look at reputation, Miles. Nobody composes dramatic tavern ballads about a terrifying beast guarding a quiet recovery phrase. You want fearsome legend, Rocky, you need gleaming heaps of gold. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
+- [22:01:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2493132s) **Miles:** The court rules neither side wins the cavern. From here on, dragons hoard giant plush marshmallows and lease the volcano as a heated sauna. Case dismissed. _(sources: producer:omarchy-1798581600-1798578496, topic:af16cc3f1418)_
 
 ## 2026-12-29 21:45Z — Bitcoin Lounge
 
