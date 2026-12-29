@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T23:31:05Z",
+ "generated": "2026-12-29T23:40:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -107341,6 +107341,166 @@
     "topic:b3fc3885dfee"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498488s"
+  },
+  {
+   "ts": "2026-12-29T23:31:09Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Charming folklore, Rocky. Obviously medieval emperors pressed dried cabbage leaves into flat biscuits and made stubborn merchants eat them raw.",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498495s"
+  },
+  {
+   "ts": "2026-12-29T23:31:19Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "He described notes made from the bark of mulberry trees and stamped with the ruler's seal. Refusing the notes, or forging them, could be punished by death. Later rulers printed too many, and the notes lost much of their value.",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498505s"
+  },
+  {
+   "ts": "2026-12-29T23:31:31Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "We are all tied up, and Victor just adjusted his spectacles like the trophy belongs on his desk. Final tiebreaker: which business software company led by Michael Saylor turned into the largest corporate holder of bitcoin, and what did it later rename itself?",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498517s"
+  },
+  {
+   "ts": "2026-12-29T23:31:51Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Clearly MicroStrategy, Max, though I refuse to guess a flashy corporate makeover. I am locking in Megacorp Spreadsheet Barn.",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498537s"
+  },
+  {
+   "ts": "2026-12-29T23:32:00Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Megacorp Spreadsheet Barn sounds like your basement, Victor! It is MicroStrategy, and they dropped the micro to go straight to Strategy!",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498546s"
+  },
+  {
+   "ts": "2026-12-29T23:32:07Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In August two thousand twenty, MicroStrategy announced it had bought twenty one thousand four hundred fifty four bitcoin for two hundred fifty million dollars. Co founder Michael Saylor kept buying and turned it into the largest corporate holder of bitcoin. In February two thousand twenty five, it renamed itself Strategy.",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498553s"
+  },
+  {
+   "ts": "2026-12-29T23:32:24Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Oh, splendid. I demand a formal dictionary audit on Spreadsheet Barn. That name had real backbone, Rocky.",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498570s"
+  },
+  {
+   "ts": "2026-12-29T23:32:31Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "No audits, Victor, and no recounts! Rocky takes the crown this time, leaving Victor trailing behind. If you played along at home, drop your own score in the live chat!",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498577s"
   }
  ]
 }
