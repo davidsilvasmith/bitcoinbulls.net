@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T14:21:27Z",
+ "generated": "2026-12-29T14:30:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -104144,6 +104144,98 @@
     "topic:b49ce5a8c7b6"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465206s"
+  },
+  {
+   "ts": "2026-12-29T14:30:03Z",
+   "segment_id": "20261229T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Which unlucky governor had soldiers march on his house after trying to take rum money away, and which famous mutiny ship had he already survived?",
+   "source_ids": [
+    "producer:omarchy-1798554600-1798553292",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:a4e93f9166d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2466029s"
+  },
+  {
+   "ts": "2026-12-29T14:30:17Z",
+   "segment_id": "20261229T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! That's Admiral Coconut from the Good Ship Lemonade, getting tossed overboard for taxing umbrella drinks.",
+   "source_ids": [
+    "producer:omarchy-1798554600-1798553292",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:a4e93f9166d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2466043s"
+  },
+  {
+   "ts": "2026-12-29T14:30:24Z",
+   "segment_id": "20261229T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Save the sunscreen, Rocky. That was Captain William Bligh, the very same guy who already got cast adrift from the Bounty.",
+   "source_ids": [
+    "producer:omarchy-1798554600-1798553292",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:a4e93f9166d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2466050s"
+  },
+  {
+   "ts": "2026-12-29T14:30:32Z",
+   "segment_id": "20261229T143000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the lead! Governor William Bligh tried to stop it, and in eighteen hundred eight the soldiers marched on his house and overthrew him. It was his second famous mutiny: the same Captain Bligh who had been cast adrift from the Bounty.",
+   "source_ids": [
+    "producer:omarchy-1798554600-1798553292",
+    "money.morgan_library.1",
+    "money.morgan_library.2",
+    "money.morgan_library.3",
+    "money.morgan_library.4",
+    "money.morgan_library.5",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:a4e93f9166d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2466058s"
   }
  ]
 }

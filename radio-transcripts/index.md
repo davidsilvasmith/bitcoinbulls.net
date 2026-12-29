@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T14:21:27Z.
+Last updated 2026-12-29T14:30:46Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-29 14:30Z — Bitcoin Lounge
+
+- [14:30:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2466029s) **Max:** Which unlucky governor had soldiers march on his house after trying to take rum money away, and which famous mutiny ship had he already survived? _(sources: producer:omarchy-1798554600-1798553292, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, money.rum_rebellion.3, money.rum_rebellion.4, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:a4e93f9166d2)_
+- [14:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2466043s) **Rocky:** Easy, Max! That's Admiral Coconut from the Good Ship Lemonade, getting tossed overboard for taxing umbrella drinks. _(sources: producer:omarchy-1798554600-1798553292, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, money.rum_rebellion.3, money.rum_rebellion.4, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:a4e93f9166d2)_
+- [14:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2466050s) **Victor:** Save the sunscreen, Rocky. That was Captain William Bligh, the very same guy who already got cast adrift from the Bounty. _(sources: producer:omarchy-1798554600-1798553292, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, money.rum_rebellion.3, money.rum_rebellion.4, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:a4e93f9166d2)_
+- [14:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2466058s) **Max:** Victor takes the lead! Governor William Bligh tried to stop it, and in eighteen hundred eight the soldiers marched on his house and overthrew him. It was his second famous mutiny: the same Captain Bligh who had been cast adrift from the Bounty. _(sources: producer:omarchy-1798554600-1798553292, money.morgan_library.1, money.morgan_library.2, money.morgan_library.3, money.morgan_library.4, money.morgan_library.5, money.rum_rebellion.3, money.rum_rebellion.4, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:a4e93f9166d2)_
 
 ## 2026-12-29 14:15Z — Bitcoin Lounge
 
