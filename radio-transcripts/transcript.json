@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T12:31:12Z",
+ "generated": "2026-12-29T12:41:00Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -103578,6 +103578,57 @@
     "topic:756beb6e3006"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458893s"
+  },
+  {
+   "ts": "2026-12-29T12:31:13Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A former prisoner named R A Radford, an economist, described it all in a famous paper in nineteen forty five.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458899s"
+  },
+  {
+   "ts": "2026-12-29T12:31:21Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Radford's story reminds me of Bitcoin. People didn't wait for a committee to bless it. They just settled on something scarce, even if this version smelled like an ashtray.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458907s"
+  },
+  {
+   "ts": "2026-12-29T12:31:31Z",
+   "segment_id": "20261229T123000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Bitcoin wins cleanly over camp rations. I already refused to haul copper slabs or brush cheese vaults, and I'm definitely not storing my savings next to a matchbox.",
+   "source_ids": [
+    "producer:omarchy-1798547400-1798546081",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458917s"
   }
  ]
 }

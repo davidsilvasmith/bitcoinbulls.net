@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T12:31:12Z.
+Last updated 2026-12-29T12:41:00Z.
 
 ## Sources and Credits
 
@@ -29,6 +29,9 @@ Last updated 2026-12-29T12:31:12Z.
 - [12:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458880s) **Victor:** Prices rose when a fresh delivery of cigarettes arrived and fell as they were smoked. _(sources: producer:omarchy-1798547400-1798546081, money.cigarette_money.0, money.cigarette_money.1, money.cigarette_money.2, money.cigarette_money.3, money.cigarette_money.4, topic:756beb6e3006)_
 - [12:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458885s) **Nova:** Their money literally went up in smoke, Victor! You take a break to relax and accidentally burn through your own savings plan. _(sources: producer:omarchy-1798547400-1798546081, money.cigarette_money.0, money.cigarette_money.1, money.cigarette_money.2, money.cigarette_money.3, money.cigarette_money.4, topic:756beb6e3006)_
 - [12:31:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458893s) **Rocky:** I'm actually impressed, Nova! No printer needed, just a nervous guy lighting his wallet on fire after a long day. _(sources: producer:omarchy-1798547400-1798546081, money.cigarette_money.0, money.cigarette_money.1, money.cigarette_money.2, money.cigarette_money.3, money.cigarette_money.4, topic:756beb6e3006)_
+- [12:31:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458899s) **Victor:** A former prisoner named R A Radford, an economist, described it all in a famous paper in nineteen forty five. _(sources: producer:omarchy-1798547400-1798546081, money.cigarette_money.0, money.cigarette_money.1, money.cigarette_money.2, money.cigarette_money.3, money.cigarette_money.4, topic:756beb6e3006)_
+- [12:31:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458907s) **Rocky:** In my opinion, Radford's story reminds me of Bitcoin. People didn't wait for a committee to bless it. They just settled on something scarce, even if this version smelled like an ashtray. _(sources: producer:omarchy-1798547400-1798546081, money.cigarette_money.0, money.cigarette_money.1, money.cigarette_money.2, money.cigarette_money.3, money.cigarette_money.4, topic:756beb6e3006)_
+- [12:31:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2458917s) **Victor:** In my view, Bitcoin wins cleanly over camp rations. I already refused to haul copper slabs or brush cheese vaults, and I'm definitely not storing my savings next to a matchbox. _(sources: producer:omarchy-1798547400-1798546081, money.cigarette_money.0, money.cigarette_money.1, money.cigarette_money.2, money.cigarette_money.3, money.cigarette_money.4, topic:756beb6e3006)_
 
 ## 2026-12-29 11:30Z — Bitcoin Lounge
 
