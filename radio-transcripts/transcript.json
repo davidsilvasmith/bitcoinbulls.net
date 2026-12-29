@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T14:10:27Z",
+ "generated": "2026-12-29T14:21:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -103991,6 +103991,159 @@
     "topic:d6dc6ec3eb75"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2464371s"
+  },
+  {
+   "ts": "2026-12-29T14:15:01Z",
+   "segment_id": "20261229T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What happens when the governor tries to take away the money, and the money is rum?",
+   "source_ids": [
+    "producer:omarchy-1798553700-1798553292",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465127s"
+  },
+  {
+   "ts": "2026-12-29T14:15:07Z",
+   "segment_id": "20261229T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, somebody tried to ban liquid cash? Let me guess, everyone opened a polite complaint box and switched to wooden tokens by lunch.",
+   "source_ids": [
+    "producer:omarchy-1798553700-1798553292",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465133s"
+  },
+  {
+   "ts": "2026-12-29T14:15:15Z",
+   "segment_id": "20261229T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite, Nova. In the early years of the British colony in New South Wales, coins were scarce, so rum was widely used for payment.",
+   "source_ids": [
+    "producer:omarchy-1798553700-1798553292",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465141s"
+  },
+  {
+   "ts": "2026-12-29T14:15:24Z",
+   "segment_id": "20261229T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A colony where you buy groceries with rum? Forget the scarcity, Victor, I'm outraged nobody handed out tiny paper umbrellas with change.",
+   "source_ids": [
+    "producer:omarchy-1798553700-1798553292",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465150s"
+  },
+  {
+   "ts": "2026-12-29T14:15:32Z",
+   "segment_id": "20261229T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Settle down, Rocky. Officers of the local army corps controlled so much of that trade that people called them the Rum Corps.",
+   "source_ids": [
+    "producer:omarchy-1798553700-1798553292",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465158s"
+  },
+  {
+   "ts": "2026-12-29T14:15:40Z",
+   "segment_id": "20261229T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The Rum Corps? Okay, I know how this ends. A new governor arrives, holds a firm meeting, and they sheepishly hand over the keys to the cellar.",
+   "source_ids": [
+    "producer:omarchy-1798553700-1798553292",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465166s"
+  },
+  {
+   "ts": "2026-12-29T14:15:49Z",
+   "segment_id": "20261229T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Close, if you replace cellar keys with a coup. Governor William Bligh tried to stop it, and in eighteen hundred eight the soldiers marched on his house and overthrew him. And here's my favorite part, Nova. It was his second famous mutiny: this was the same Captain Bligh who had been cast adrift from the Bounty.",
+   "source_ids": [
+    "producer:omarchy-1798553700-1798553292",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465175s"
+  },
+  {
+   "ts": "2026-12-29T14:16:10Z",
+   "segment_id": "20261229T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "The Bounty captain got mutinied again? I'm impressed by the commitment! In my opinion, it reminds me of Bitcoin: once a crowd settles on money, a governor with a pen can't just wish it away.",
+   "source_ids": [
+    "producer:omarchy-1798553700-1798553292",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465196s"
+  },
+  {
+   "ts": "2026-12-29T14:16:20Z",
+   "segment_id": "20261229T141500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "My view is simpler, Rocky. Bitcoin fixes the biggest flaw in rum money: nobody drinks your savings on the night shift, and you don't need a governor to check the ledger.",
+   "source_ids": [
+    "producer:omarchy-1798553700-1798553292",
+    "money.rum_rebellion.0",
+    "money.rum_rebellion.1",
+    "money.rum_rebellion.2",
+    "money.rum_rebellion.3",
+    "money.rum_rebellion.4",
+    "topic:b49ce5a8c7b6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2465206s"
   }
  ]
 }
