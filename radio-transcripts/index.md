@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T22:20:47Z.
+Last updated 2026-12-29T23:31:05Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-29 23:30Z — Bitcoin Lounge
+
+- [23:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498427s) **Max:** Who owed the Knights Templar a fortune, then had them arrested in France instead of paying up? Play along, Rocky and Victor! _(sources: producer:omarchy-1798587000-1798585687, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, money.templars.3, money.templars.4, story.microstrategy.1, story.microstrategy.2, story.microstrategy.3, topic:b3fc3885dfee)_
+- [23:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498440s) **Rocky:** Easy, Max! King Louis, obviously. He probably caught them borrowing his royal slippers and throwing loud castle banquets without him. _(sources: producer:omarchy-1798587000-1798585687, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, money.templars.3, money.templars.4, story.microstrategy.1, story.microstrategy.2, story.microstrategy.3, topic:b3fc3885dfee)_
+- [23:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498447s) **Victor:** Please, Rocky. It was Philip of France, the most pragmatic debtor in royal history. Why repay a ledger when you own the dungeon keys? _(sources: producer:omarchy-1798587000-1798585687, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, money.templars.3, money.templars.4, story.microstrategy.1, story.microstrategy.2, story.microstrategy.3, topic:b3fc3885dfee)_
+- [23:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498456s) **Max:** King Philip the Fourth of France owed them a great deal of money. On Friday, October thirteenth, thirteen hundred seven, he had the Templars in France arrested, and within a few years the order was dissolved. _(sources: producer:omarchy-1798587000-1798585687, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, money.templars.3, money.templars.4, story.microstrategy.1, story.microstrategy.2, story.microstrategy.3, topic:b3fc3885dfee)_
+- [23:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498467s) **Max:** Victor is ahead and Rocky is already squinting like he wants another Zap Taco Express tasting panel. Next up: when Marco Polo visited Kublai Khan's court, what strange material were the paper notes made from, and what happened if merchants refused them? _(sources: producer:omarchy-1798587000-1798585687, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, money.templars.3, money.templars.4, story.microstrategy.1, story.microstrategy.2, story.microstrategy.3, topic:b3fc3885dfee)_
+- [23:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498488s) **Rocky:** Easy, Max! Mulberry tree bark stamped with the ruler's seal, and if you turned it down at the market counter, your neck was on the line! _(sources: producer:omarchy-1798587000-1798585687, money.khan_paper.2, money.khan_paper.3, money.khan_paper.4, money.templars.3, money.templars.4, story.microstrategy.1, story.microstrategy.2, story.microstrategy.3, topic:b3fc3885dfee)_
 
 ## 2026-12-29 22:15Z — Beyond the Price
 

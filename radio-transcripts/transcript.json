@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T22:20:47Z",
+ "generated": "2026-12-29T23:31:05Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -107221,6 +107221,126 @@
     "topic:639952e73413"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2494010s"
+  },
+  {
+   "ts": "2026-12-29T23:30:01Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Who owed the Knights Templar a fortune, then had them arrested in France instead of paying up? Play along, Rocky and Victor!",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498427s"
+  },
+  {
+   "ts": "2026-12-29T23:30:14Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! King Louis, obviously. He probably caught them borrowing his royal slippers and throwing loud castle banquets without him.",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498440s"
+  },
+  {
+   "ts": "2026-12-29T23:30:21Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Please, Rocky. It was Philip of France, the most pragmatic debtor in royal history. Why repay a ledger when you own the dungeon keys?",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498447s"
+  },
+  {
+   "ts": "2026-12-29T23:30:30Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "King Philip the Fourth of France owed them a great deal of money. On Friday, October thirteenth, thirteen hundred seven, he had the Templars in France arrested, and within a few years the order was dissolved.",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498456s"
+  },
+  {
+   "ts": "2026-12-29T23:30:41Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor is ahead and Rocky is already squinting like he wants another Zap Taco Express tasting panel. Next up: when Marco Polo visited Kublai Khan's court, what strange material were the paper notes made from, and what happened if merchants refused them?",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498467s"
+  },
+  {
+   "ts": "2026-12-29T23:31:02Z",
+   "segment_id": "20261229T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! Mulberry tree bark stamped with the ruler's seal, and if you turned it down at the market counter, your neck was on the line!",
+   "source_ids": [
+    "producer:omarchy-1798587000-1798585687",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "money.templars.3",
+    "money.templars.4",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "topic:b3fc3885dfee"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498488s"
   }
  ]
 }
