@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T21:11:00Z",
+ "generated": "2026-12-29T21:21:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -106504,6 +106504,222 @@
     "topic:1d3552c24df2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2489595s"
+  },
+  {
+   "ts": "2026-12-29T21:15:00Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why would a money system lock itself to a strict shrinking paycheck?",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490326s"
+  },
+  {
+   "ts": "2026-12-29T21:15:04Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, why does the amount of new bitcoin get cut in half every four years?",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490330s"
+  },
+  {
+   "ts": "2026-12-29T21:15:09Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490335s"
+  },
+  {
+   "ts": "2026-12-29T21:15:16Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Every two hundred ten thousand blocks? No emergency meeting, no late night vote, just the clock hitting the mark?",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490342s"
+  },
+  {
+   "ts": "2026-12-29T21:15:24Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Picture a generous uncle who keeps handing out allowance, then shrinks the envelope every time the kitchen timer dings. No speeches, Nova. He just resets the dial. The first halving was in November two thousand twelve, cutting the block reward from fifty to twenty five bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490350s"
+  },
+  {
+   "ts": "2026-12-29T21:15:40Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "From fifty to twenty five! Whoever watched those machines definitely spilled their coffee in November two thousand twelve.",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490366s"
+  },
+  {
+   "ts": "2026-12-29T21:15:47Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The fourth halving, in April two thousand twenty four, cut it to three point one two five bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490373s"
+  },
+  {
+   "ts": "2026-12-29T21:15:53Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Three point one two five? Hang on, Miles, does that drop keep shrinking forever?",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490379s"
+  },
+  {
+   "ts": "2026-12-29T21:15:58Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The next halving is expected around two thousand twenty eight. The schedule ends with a total supply of twenty one million coins, with the last ones expected around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490384s"
+  },
+  {
+   "ts": "2026-12-29T21:16:09Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "The year twenty one forty? Nobody in this room is making it to that birthday cake.",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490395s"
+  },
+  {
+   "ts": "2026-12-29T21:16:14Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That's the beauty of it, Nova! In my opinion, that fixed clock keeps the rules honest. Nobody slips into a quiet back room and prints extra coins later.",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490400s"
+  },
+  {
+   "ts": "2026-12-29T21:16:23Z",
+   "segment_id": "20261229T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Laugh all you want, Rocky, the uncle still won't budge on the dial. Come twenty one forty, the timer wins.",
+   "source_ids": [
+    "producer:omarchy-1798578900-1798578496",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2490409s"
   }
  ]
 }
