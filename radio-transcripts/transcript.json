@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T18:50:30Z",
+ "generated": "2026-12-29T19:50:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -105967,6 +105967,193 @@
     "topic:68cbb7b3e16b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2481466s"
+  },
+  {
+   "ts": "2026-12-29T19:45:01Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What do you do when you have to change the world's money, but a hit cowboy show is on?",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484927s"
+  },
+  {
+   "ts": "2026-12-29T19:45:06Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy, Victor. You wait for the commercials, slip in a fast update, and pray nobody throws a boot at the television.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484932s"
+  },
+  {
+   "ts": "2026-12-29T19:45:14Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite, Nova. On Sunday, August fifteenth, nineteen seventy one, President Richard Nixon went on television to announce that foreign governments could no longer swap dollars for gold.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484940s"
+  },
+  {
+   "ts": "2026-12-29T19:45:26Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, he dropped that on a Sunday? Honestly, I'm mostly impressed they got politicians to work on a day off.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484952s"
+  },
+  {
+   "ts": "2026-12-29T19:45:32Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Oh, they planned it quietly. His team had worked it out over a secret weekend at Camp David.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484958s"
+  },
+  {
+   "ts": "2026-12-29T19:45:39Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Let me guess, the panic at Camp David was drafting polite apologies to every banker on Earth.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484965s"
+  },
+  {
+   "ts": "2026-12-29T19:45:45Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Wrong room, Nova. One worry was that the speech would interrupt Bonanza, one of the most popular shows on television.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484971s"
+  },
+  {
+   "ts": "2026-12-29T19:45:52Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Now that's real leadership! You can rewrite global money, Victor, just don't mess with prime time cowboys.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484978s"
+  },
+  {
+   "ts": "2026-12-29T19:45:58Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Here's the real twist. He called the change temporary, and the dollar has not been convertible to gold since.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484984s"
+  },
+  {
+   "ts": "2026-12-29T19:46:05Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, that word temporary is why people look at Bitcoin. Nobody gets to sneak off to a cabin and rewrite its supply rules between cowboy reruns.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2484991s"
+  },
+  {
+   "ts": "2026-12-29T19:46:14Z",
+   "segment_id": "20261229T194500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, temporary is the funniest word in politics. I'm still skeptical of plenty in Bitcoin, though a rulebook nobody can pause during Bonanza has a certain charm.",
+   "source_ids": [
+    "producer:omarchy-1798573500-1798571296",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2485000s"
   }
  ]
 }
