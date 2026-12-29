@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T15:00:59Z.
+Last updated 2026-12-29T15:10:31Z.
 
 ## Sources and Credits
 
@@ -24,6 +24,9 @@ Last updated 2026-12-29T15:00:59Z.
 - [15:00:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467861s) **Max:** Think of a gym treadmill with a stubborn pace setting. The month snapshot looks back wider, while the next adjustment tracks recent block speed against the target rhythm. When blocks keep arriving early, the treadmill bumps the incline up. _(sources: producer:omarchy-1798556400-1798553292, network.difficulty, network.fees, network.hashrate, topic:6706564ab644)_
 - [15:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467873s) **Miles:** Max, put the sweatband down. If I'm just a normal holder sitting on my couch, why should I care if Bitcoin cranks up the treadmill? _(sources: producer:omarchy-1798556400-1798553292, network.difficulty, network.fees, network.hashrate, topic:6706564ab644)_
 - [15:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467881s) **Max:** Here's why it matters, Miles. It keeps block production steady without anybody picking up a phone, and right alongside it, the fee for the next block is about three satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798556400-1798553292, network.difficulty, network.fees, network.hashrate, topic:6706564ab644)_
+- [15:01:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467892s) **Nova:** So the network grades its own homework, the estimate still has plenty of room to shift, and nobody needs a frantic hallway meeting to change the line. _(sources: producer:omarchy-1798556400-1798553292, network.difficulty, network.fees, network.hashrate, topic:6706564ab644)_
+- [15:01:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467901s) **Miles:** Love it. For a normal holder, those fees feel like watching the gym runners sweat on a steeper treadmill while you stroll straight through the lobby with your snacks. _(sources: producer:omarchy-1798556400-1798553292, network.difficulty, network.fees, network.hashrate, topic:6706564ab644)_
+- [15:01:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467910s) **Max:** Snacks in the lobby, Miles? Let's watch whether that estimated climb sticks or drifts as the rest of those blocks roll in. _(sources: producer:omarchy-1798556400-1798553292, network.difficulty, network.fees, network.hashrate, topic:6706564ab644)_
 
 ## 2026-12-29 14:30Z — Bitcoin Lounge
 

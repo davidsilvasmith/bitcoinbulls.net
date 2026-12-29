@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T15:00:59Z",
+ "generated": "2026-12-29T15:10:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -104602,6 +104602,51 @@
     "topic:6706564ab644"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467881s"
+  },
+  {
+   "ts": "2026-12-29T15:01:06Z",
+   "segment_id": "20261229T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "So the network grades its own homework, the estimate still has plenty of room to shift, and nobody needs a frantic hallway meeting to change the line.",
+   "source_ids": [
+    "producer:omarchy-1798556400-1798553292",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:6706564ab644"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467892s"
+  },
+  {
+   "ts": "2026-12-29T15:01:15Z",
+   "segment_id": "20261229T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Love it. For a normal holder, those fees feel like watching the gym runners sweat on a steeper treadmill while you stroll straight through the lobby with your snacks.",
+   "source_ids": [
+    "producer:omarchy-1798556400-1798553292",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:6706564ab644"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467901s"
+  },
+  {
+   "ts": "2026-12-29T15:01:24Z",
+   "segment_id": "20261229T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Snacks in the lobby, Miles? Let's watch whether that estimated climb sticks or drifts as the rest of those blocks roll in.",
+   "source_ids": [
+    "producer:omarchy-1798556400-1798553292",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:6706564ab644"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467910s"
   }
  ]
 }
