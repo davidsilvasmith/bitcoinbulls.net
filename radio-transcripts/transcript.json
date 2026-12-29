@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T15:10:31Z",
+ "generated": "2026-12-29T15:51:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -104647,6 +104647,168 @@
     "topic:6706564ab644"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467910s"
+  },
+  {
+   "ts": "2026-12-29T15:45:00Z",
+   "segment_id": "20261229T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Who was the first person to get bitcoin from Satoshi?",
+   "source_ids": [
+    "producer:omarchy-1798559100-1798556899",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470526s"
+  },
+  {
+   "ts": "2026-12-29T15:45:04Z",
+   "segment_id": "20261229T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Please tell me it was somebody in a shiny corner office throwing a loud press conference, Miles.",
+   "source_ids": [
+    "producer:omarchy-1798559100-1798556899",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470530s"
+  },
+  {
+   "ts": "2026-12-29T15:45:09Z",
+   "segment_id": "20261229T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Hal Finney was a veteran cryptographer who had worked on the encryption program P G P. On January tenth, two thousand nine, he posted two words on Twitter: Running bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798559100-1798556899",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470535s"
+  },
+  {
+   "ts": "2026-12-29T15:45:20Z",
+   "segment_id": "20261229T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Running bitcoin? That's the entire announcement? No speech, no fireworks, just two words?",
+   "source_ids": [
+    "producer:omarchy-1798559100-1798556899",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470546s"
+  },
+  {
+   "ts": "2026-12-29T15:45:27Z",
+   "segment_id": "20261229T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "He announced the whole thing like a mechanic tapping a stubborn carburetor and muttering, yep, she idles. On January twelfth, two thousand nine, Satoshi Nakamoto sent him ten bitcoin, in the first known Bitcoin transaction between two people.",
+   "source_ids": [
+    "producer:omarchy-1798559100-1798556899",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470553s"
+  },
+  {
+   "ts": "2026-12-29T15:45:41Z",
+   "segment_id": "20261229T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Ten bitcoin? Straight from Satoshi? That's the quietest piece of history I've ever heard, Miles.",
+   "source_ids": [
+    "producer:omarchy-1798559100-1798556899",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470567s"
+  },
+  {
+   "ts": "2026-12-29T15:45:47Z",
+   "segment_id": "20261229T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Finney was later diagnosed with A L S and kept writing code using eye tracking software. He died in August two thousand fourteen, and his body was cryopreserved by the Alcor Life Extension Foundation.",
+   "source_ids": [
+    "producer:omarchy-1798559100-1798556899",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470573s"
+  },
+  {
+   "ts": "2026-12-29T15:45:59Z",
+   "segment_id": "20261229T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That hits hard, Miles. In my opinion, that story says everything about Bitcoin now: no corner office, no loud hype, just builders who keep showing up and keep running the code.",
+   "source_ids": [
+    "producer:omarchy-1798559100-1798556899",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470585s"
+  },
+  {
+   "ts": "2026-12-29T15:46:09Z",
+   "segment_id": "20261229T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And if Alcor ever wakes him up, Rocky, you just know he'll check his screen, nod, and post the shortest status update imaginable.",
+   "source_ids": [
+    "producer:omarchy-1798559100-1798556899",
+    "story.hal_finney.0",
+    "story.hal_finney.1",
+    "story.hal_finney.2",
+    "story.hal_finney.3",
+    "story.hal_finney.4",
+    "story.hal_finney.5",
+    "topic:d86c6efc74fc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2470595s"
   }
  ]
 }
