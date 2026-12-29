@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T14:40:50Z",
+ "generated": "2026-12-29T15:00:59Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -104512,6 +104512,96 @@
     "topic:a4e93f9166d2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2466194s"
+  },
+  {
+   "ts": "2026-12-29T15:00:01Z",
+   "segment_id": "20261229T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hold on, Max. How can mining power slip over the past month while the network braces to make the puzzle even harder?",
+   "source_ids": [
+    "producer:omarchy-1798556400-1798553292",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:6706564ab644"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467827s"
+  },
+  {
+   "ts": "2026-12-29T15:00:08Z",
+   "segment_id": "20261229T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Let's lay the puzzle out, Nova. Bitcoin's mining hash rate is about nine hundred thirty one exahashes per second, down one point three percent over the past month. Yet the next difficulty adjustment is estimated at an increase of about twelve point four percent, with one thousand six hundred thirty blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798556400-1798553292",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:6706564ab644"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467834s"
+  },
+  {
+   "ts": "2026-12-29T15:00:27Z",
+   "segment_id": "20261229T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Wait, fewer machines hammering away over the past month, yet a tougher climb estimated ahead? That feels completely backwards, Max.",
+   "source_ids": [
+    "producer:omarchy-1798556400-1798553292",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:6706564ab644"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467853s"
+  },
+  {
+   "ts": "2026-12-29T15:00:35Z",
+   "segment_id": "20261229T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Think of a gym treadmill with a stubborn pace setting. The month snapshot looks back wider, while the next adjustment tracks recent block speed against the target rhythm. When blocks keep arriving early, the treadmill bumps the incline up.",
+   "source_ids": [
+    "producer:omarchy-1798556400-1798553292",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:6706564ab644"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467861s"
+  },
+  {
+   "ts": "2026-12-29T15:00:47Z",
+   "segment_id": "20261229T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Max, put the sweatband down. If I'm just a normal holder sitting on my couch, why should I care if Bitcoin cranks up the treadmill?",
+   "source_ids": [
+    "producer:omarchy-1798556400-1798553292",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:6706564ab644"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467873s"
+  },
+  {
+   "ts": "2026-12-29T15:00:55Z",
+   "segment_id": "20261229T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Here's why it matters, Miles. It keeps block production steady without anybody picking up a phone, and right alongside it, the fee for the next block is about three satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798556400-1798553292",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:6706564ab644"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2467881s"
   }
  ]
 }
