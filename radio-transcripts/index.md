@@ -8,13 +8,28 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T12:20:39Z.
+Last updated 2026-12-30T12:50:58Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 12:45Z — Beyond the Price
+
+- [12:45:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546128s) **Nova:** Hold on, Max, why would a network deliberately make its own puzzle tougher just as more computing power shows up? That feels completely backwards. _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546136s) **Max:** Bitcoin's mining hash rate is about nine hundred nineteen exahashes per second, up one point seven percent over the past month. _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546143s) **Nova:** Wait, exahashes? That sounds less like math and more like a breakfast cereal nobody finishes. So more muscle showed up on the network? _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546152s) **Max:** The next difficulty adjustment is estimated at an increase of about seven point eight percent, with one thousand five hundred six blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546162s) **Nova:** Slow down, Max. If the muscle only nudged up a little over the past month, why is the bar jumping so much higher? _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546169s) **Max:** Think of a strength coach at the gym, Nova. When the lifters start throwing the weights around too easily, the coach slides heavier plates onto the bar to keep the workout honest. Bitcoin adjusts automatically so blocks keep coming at a steady pace. _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546182s) **Miles:** Okay, Coach Max, impressive gym routine. Now tell a regular person sitting on the couch why they should care about sweaty servers lifting heavier iron. _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:46:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546191s) **Max:** A regular holder cares for steady rules, Miles. Faster machines cannot speed up the schedule whenever they please, and the everyday checkout line stays readable. _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:46:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546199s) **Nova:** Speaking of that checkout line, Max, how crowded is the lane if a regular person wants to send coins? _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:46:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546206s) **Max:** The fee for the next block is about two satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:46:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546211s) **Miles:** Waiting a bit costs less than rushing? Finally, a system that rewards my finest talent, procrastinating. Keep adding plates, miners, I am taking the slow lane. _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
+- [12:46:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546222s) **Max:** Enjoy the slow lane, Miles. Just keep watching that estimated adjustment as the remaining blocks count down, since estimates love to shift. _(sources: producer:omarchy-1798634700-1798632491, network.difficulty, network.fees, network.hashrate, topic:3d1ee58a93de)_
 
 ## 2026-12-30 12:15Z — Bitcoin Lounge
 

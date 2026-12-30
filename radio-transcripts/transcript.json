@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T12:20:39Z",
+ "generated": "2026-12-30T12:50:58Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -110810,6 +110810,186 @@
     "topic:897826df456a"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544389s"
+  },
+  {
+   "ts": "2026-12-30T12:45:02Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hold on, Max, why would a network deliberately make its own puzzle tougher just as more computing power shows up? That feels completely backwards.",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546128s"
+  },
+  {
+   "ts": "2026-12-30T12:45:10Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about nine hundred nineteen exahashes per second, up one point seven percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546136s"
+  },
+  {
+   "ts": "2026-12-30T12:45:17Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Wait, exahashes? That sounds less like math and more like a breakfast cereal nobody finishes. So more muscle showed up on the network?",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546143s"
+  },
+  {
+   "ts": "2026-12-30T12:45:26Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The next difficulty adjustment is estimated at an increase of about seven point eight percent, with one thousand five hundred six blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546152s"
+  },
+  {
+   "ts": "2026-12-30T12:45:36Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Slow down, Max. If the muscle only nudged up a little over the past month, why is the bar jumping so much higher?",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546162s"
+  },
+  {
+   "ts": "2026-12-30T12:45:43Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Think of a strength coach at the gym, Nova. When the lifters start throwing the weights around too easily, the coach slides heavier plates onto the bar to keep the workout honest. Bitcoin adjusts automatically so blocks keep coming at a steady pace.",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546169s"
+  },
+  {
+   "ts": "2026-12-30T12:45:56Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Okay, Coach Max, impressive gym routine. Now tell a regular person sitting on the couch why they should care about sweaty servers lifting heavier iron.",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546182s"
+  },
+  {
+   "ts": "2026-12-30T12:46:05Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "A regular holder cares for steady rules, Miles. Faster machines cannot speed up the schedule whenever they please, and the everyday checkout line stays readable.",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546191s"
+  },
+  {
+   "ts": "2026-12-30T12:46:13Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Speaking of that checkout line, Max, how crowded is the lane if a regular person wants to send coins?",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546199s"
+  },
+  {
+   "ts": "2026-12-30T12:46:20Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The fee for the next block is about two satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546206s"
+  },
+  {
+   "ts": "2026-12-30T12:46:25Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Waiting a bit costs less than rushing? Finally, a system that rewards my finest talent, procrastinating. Keep adding plates, miners, I am taking the slow lane.",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546211s"
+  },
+  {
+   "ts": "2026-12-30T12:46:36Z",
+   "segment_id": "20261230T124500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Enjoy the slow lane, Miles. Just keep watching that estimated adjustment as the remaining blocks count down, since estimates love to shift.",
+   "source_ids": [
+    "producer:omarchy-1798634700-1798632491",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:3d1ee58a93de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546222s"
   }
  ]
 }
