@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T20:40:56Z",
+ "generated": "2026-12-30T21:20:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -114244,6 +114244,193 @@
     "topic:5c0f07c5c715"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574164s"
+  },
+  {
+   "ts": "2026-12-30T21:15:02Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Can you become emperor of the United States just by saying so?",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576728s"
+  },
+  {
+   "ts": "2026-12-30T21:15:06Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, did someone march into Congress wearing a bedsheet toga and demand the throne?",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576732s"
+  },
+  {
+   "ts": "2026-12-30T21:15:12Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No toga, Nova. Joshua Norton lost his fortune in San Francisco trying to corner the market in rice.",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576738s"
+  },
+  {
+   "ts": "2026-12-30T21:15:19Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Corner the market in rice? I love the nerve! Everyone else gets wiped out chasing shiny hype, and Joshua went down swinging over a pantry staple.",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576745s"
+  },
+  {
+   "ts": "2026-12-30T21:15:27Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Here is where it goes sideways. In eighteen fifty nine, he sent a notice to a newspaper declaring himself Emperor of the United States.",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576753s"
+  },
+  {
+   "ts": "2026-12-30T21:15:36Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A newspaper notice? Okay, surely the whole town rolled its eyes, tossed him in a jail cell, and forgot his name by lunch?",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576762s"
+  },
+  {
+   "ts": "2026-12-30T21:15:44Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The opposite, Nova. He printed his own small banknotes, and some shops and restaurants in the city accepted them.",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576770s"
+  },
+  {
+   "ts": "2026-12-30T21:15:51Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Shops took Emperor cash? That is the gutsiest customer loyalty move I ever heard. Put that man in the hall of fame!",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576777s"
+  },
+  {
+   "ts": "2026-12-30T21:15:59Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hold your applause, Rocky. When he died in eighteen eighty, thousands of people turned out for his funeral, and collectors now prize his notes.",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576785s"
+  },
+  {
+   "ts": "2026-12-30T21:16:08Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Norton stumbled on the wildest truth about money. People decide what holds value, not some royal mint. Bitcoin just skips the funny hat and hands the ledger to math, where nobody spins up fresh notes with fancy paper.",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576794s"
+  },
+  {
+   "ts": "2026-12-30T21:16:21Z",
+   "segment_id": "20261230T211500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "My view, Rocky? At least Norton had charm. You can run a whole network on math, sure, yet good luck getting thousands of folks to show up to your funeral with tears in their eyes over a block height.",
+   "source_ids": [
+    "producer:omarchy-1798665300-1798664890",
+    "money.emperor_norton.0",
+    "money.emperor_norton.1",
+    "money.emperor_norton.2",
+    "money.emperor_norton.3",
+    "money.emperor_norton.4",
+    "topic:67105ab2c51c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2576807s"
   }
  ]
 }
