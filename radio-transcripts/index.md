@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T20:31:14Z.
+Last updated 2026-12-30T20:40:56Z.
 
 ## Sources and Credits
 
@@ -24,6 +24,12 @@ Last updated 2026-12-30T20:31:14Z.
 - [20:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574061s) **Rocky:** Aha, Victor admits it! Ice cream vanishes down your shirt and leaves nothing but sticky elbows and regret. Wait it out with bitcoin and suddenly your kid understands delayed gratification better than most grownups. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
 - [20:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574073s) **Victor:** Sticky elbows teach physics, Rocky! Heat melts fudge swirl, sunlight wins, and crying does not pause gravity. Put allowance into imaginary magic beans and watch a tired child stare at a glowing screen begging for a lemonade stand refund. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
 - [20:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574091s) **Miles:** Order! Fresh court rule. Nobody may praise household chores or lecture about lemonade stands without saluting an empty cereal bowl and whispering thank you to the toaster. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:31:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574101s) **Rocky:** My deepest gratitude to the chrome toaster, Your Honor. Now listen, Victor: if the neighborhood kid learns to guard a secret phrase before mastering crayons, that household raises a legend instead of a puddle victim. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574112s) **Victor:** A legend who loses the secret phrase inside a backpack next to a bruised banana and gym socks? Thank you, toaster, yet I prefer my financial lessons sticky, honest, and rescued quickly with a napkin. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:31:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574127s) **Miles:** Hold it! New bench rule. Every frozen dessert defense now owes solemn tribute to the forgotten wooden popsicle stick living peacefully under the living room couch. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:31:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574137s) **Rocky:** Long live the couch popsicle stick! Victor, you just admitted kids drop stuff everywhere. That proves my argument! Better they learn responsibility early than spend childhood chasing melted sprinkles down the sidewalk. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:32:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574149s) **Victor:** Saluting a dusty popsicle stick while Rocky turns spilled sprinkles into a parenting thesis is peak courtroom chaos. My closing plea: let children learn sticky reality now, and save hardware anxiety for adulthood. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:32:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574164s) **Miles:** Verdict reached! Neither Rocky nor Victor wins allowance custody. This court awards the full allowance budget to the squeaky hallway doorknob, since it keeps everyone honest, announces every snack raid, and never drops a waffle cone. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
 
 ## 2026-12-30 20:15Z — Bitcoin Lounge
 

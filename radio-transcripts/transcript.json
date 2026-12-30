@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T20:31:14Z",
+ "generated": "2026-12-30T20:40:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -114172,6 +114172,78 @@
     "topic:5c0f07c5c715"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574091s"
+  },
+  {
+   "ts": "2026-12-30T20:31:15Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "My deepest gratitude to the chrome toaster, Your Honor. Now listen, Victor: if the neighborhood kid learns to guard a secret phrase before mastering crayons, that household raises a legend instead of a puddle victim.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574101s"
+  },
+  {
+   "ts": "2026-12-30T20:31:26Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A legend who loses the secret phrase inside a backpack next to a bruised banana and gym socks? Thank you, toaster, yet I prefer my financial lessons sticky, honest, and rescued quickly with a napkin.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574112s"
+  },
+  {
+   "ts": "2026-12-30T20:31:41Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it! New bench rule. Every frozen dessert defense now owes solemn tribute to the forgotten wooden popsicle stick living peacefully under the living room couch.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574127s"
+  },
+  {
+   "ts": "2026-12-30T20:31:51Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Long live the couch popsicle stick! Victor, you just admitted kids drop stuff everywhere. That proves my argument! Better they learn responsibility early than spend childhood chasing melted sprinkles down the sidewalk.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574137s"
+  },
+  {
+   "ts": "2026-12-30T20:32:03Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Saluting a dusty popsicle stick while Rocky turns spilled sprinkles into a parenting thesis is peak courtroom chaos. My closing plea: let children learn sticky reality now, and save hardware anxiety for adulthood.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574149s"
+  },
+  {
+   "ts": "2026-12-30T20:32:18Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict reached! Neither Rocky nor Victor wins allowance custody. This court awards the full allowance budget to the squeaky hallway doorknob, since it keeps everyone honest, announces every snack raid, and never drops a waffle cone.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574164s"
   }
  ]
 }
