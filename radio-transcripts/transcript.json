@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T11:30:56Z",
+ "generated": "2026-12-30T11:40:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -110395,6 +110395,121 @@
     "topic:2fc5db253463"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541676s"
+  },
+  {
+   "ts": "2026-12-30T11:31:07Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Clearly he forgot to sign the back of the receipt and got busted for bad penmanship at the post office.",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541693s"
+  },
+  {
+   "ts": "2026-12-30T11:31:14Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "No way, Victor! A slick scammer trips over himself when the serial numbers start repeating. Somebody had to spot matching serial numbers!",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541700s"
+  },
+  {
+   "ts": "2026-12-30T11:31:21Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky ties it up! In the nineteen twenties, Portuguese man Artur Alves dos Reis forged papers saying he acted for the Bank of Portugal, and in December nineteen twenty five, investigators noticed notes with duplicate serial numbers and arrested him.",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541707s"
+  },
+  {
+   "ts": "2026-12-30T11:31:35Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Final round, tied up! What is the most expensive meal anyone has ever ordered? On Bitcoin Pizza Day, which chain delivered the food, and which forum hosted the deal?",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541721s"
+  },
+  {
+   "ts": "2026-12-30T11:31:51Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Obviously Crusty Baron's Bistro, booked inside a dusty message board run by sarcastic raccoons.",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541737s"
   }
  ]
 }
