@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T12:10:41Z.
+Last updated 2026-12-30T12:20:39Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 12:15Z — Bitcoin Lounge
+
+- [12:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544327s) **Miles:** Should people be allowed to put pictures on the Bitcoin blockchain? _(sources: producer:omarchy-1798632900-1798632491, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [12:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544331s) **Nova:** Pictures, Miles? Wait, like on a serious money network? I thought people only tracked payments on there, not doodles and vacation snapshots. _(sources: producer:omarchy-1798632900-1798632491, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [12:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544340s) **Miles:** In January two thousand twenty three, developer Casey Rodarmor launched Ordinals, a way to inscribe images and text onto individual satoshis. _(sources: producer:omarchy-1798632900-1798632491, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [12:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544349s) **Nova:** Hold on, stop right there. What even is a satoshi? Sounds like a tiny noodle or something you order at a fancy lunch counter. _(sources: producer:omarchy-1798632900-1798632491, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [12:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544357s) **Miles:** Close, Nova, if the lunch counter served math. A satoshi is one hundred millionth of a bitcoin. _(sources: producer:omarchy-1798632900-1798632491, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [12:15:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544363s) **Nova:** Wait, a speck that tiny? That sounds like taping a postcard onto a single crumb of bread. Why would anybody lose sleep over notes on crumbs? _(sources: producer:omarchy-1798632900-1798632491, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [12:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544372s) **Miles:** Ordinals set off a heated debate about what Bitcoin block space should be used for. _(sources: producer:omarchy-1798632900-1798632491, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [12:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544377s) **Rocky:** In my opinion, Nova, this whole ruckus proves nobody runs a front desk at Bitcoin. You do not ask a clerk for permission before using open software, even if some folks grumble about crumbs on the ledger. _(sources: producer:omarchy-1798632900-1798632491, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
+- [12:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544389s) **Miles:** So an open network built for money has no velvet rope and no gallery bouncer, leaving everyone arguing over the world's tiniest art exhibit. _(sources: producer:omarchy-1798632900-1798632491, story.ordinals.0, story.ordinals.1, story.ordinals.2, story.ordinals.3, topic:897826df456a)_
 
 ## 2026-12-30 12:00Z — Bull vs Bear
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T12:10:41Z",
+ "generated": "2026-12-30T12:20:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -110666,6 +110666,150 @@
     "topic:8b9e81cfec3f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543571s"
+  },
+  {
+   "ts": "2026-12-30T12:15:01Z",
+   "segment_id": "20261230T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Should people be allowed to put pictures on the Bitcoin blockchain?",
+   "source_ids": [
+    "producer:omarchy-1798632900-1798632491",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544327s"
+  },
+  {
+   "ts": "2026-12-30T12:15:05Z",
+   "segment_id": "20261230T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Pictures, Miles? Wait, like on a serious money network? I thought people only tracked payments on there, not doodles and vacation snapshots.",
+   "source_ids": [
+    "producer:omarchy-1798632900-1798632491",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544331s"
+  },
+  {
+   "ts": "2026-12-30T12:15:14Z",
+   "segment_id": "20261230T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In January two thousand twenty three, developer Casey Rodarmor launched Ordinals, a way to inscribe images and text onto individual satoshis.",
+   "source_ids": [
+    "producer:omarchy-1798632900-1798632491",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544340s"
+  },
+  {
+   "ts": "2026-12-30T12:15:23Z",
+   "segment_id": "20261230T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, stop right there. What even is a satoshi? Sounds like a tiny noodle or something you order at a fancy lunch counter.",
+   "source_ids": [
+    "producer:omarchy-1798632900-1798632491",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544349s"
+  },
+  {
+   "ts": "2026-12-30T12:15:31Z",
+   "segment_id": "20261230T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Close, Nova, if the lunch counter served math. A satoshi is one hundred millionth of a bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798632900-1798632491",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544357s"
+  },
+  {
+   "ts": "2026-12-30T12:15:37Z",
+   "segment_id": "20261230T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, a speck that tiny? That sounds like taping a postcard onto a single crumb of bread. Why would anybody lose sleep over notes on crumbs?",
+   "source_ids": [
+    "producer:omarchy-1798632900-1798632491",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544363s"
+  },
+  {
+   "ts": "2026-12-30T12:15:46Z",
+   "segment_id": "20261230T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Ordinals set off a heated debate about what Bitcoin block space should be used for.",
+   "source_ids": [
+    "producer:omarchy-1798632900-1798632491",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544372s"
+  },
+  {
+   "ts": "2026-12-30T12:15:51Z",
+   "segment_id": "20261230T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, this whole ruckus proves nobody runs a front desk at Bitcoin. You do not ask a clerk for permission before using open software, even if some folks grumble about crumbs on the ledger.",
+   "source_ids": [
+    "producer:omarchy-1798632900-1798632491",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544377s"
+  },
+  {
+   "ts": "2026-12-30T12:16:03Z",
+   "segment_id": "20261230T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "So an open network built for money has no velvet rope and no gallery bouncer, leaving everyone arguing over the world's tiniest art exhibit.",
+   "source_ids": [
+    "producer:omarchy-1798632900-1798632491",
+    "story.ordinals.0",
+    "story.ordinals.1",
+    "story.ordinals.2",
+    "story.ordinals.3",
+    "topic:897826df456a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2544389s"
   }
  ]
 }
