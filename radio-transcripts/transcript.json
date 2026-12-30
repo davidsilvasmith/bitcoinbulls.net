@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T14:41:16Z",
+ "generated": "2026-12-30T15:01:17Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -112004,6 +112004,78 @@
     "topic:4d33c260cdee"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2552600s"
+  },
+  {
+   "ts": "2026-12-30T15:00:00Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Is gold just a shiny rock with a great publicist?",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554226s"
+  },
+  {
+   "ts": "2026-12-30T15:00:06Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Yes, Your Honor, and that publicist deserves a giant raise! Gold cannot feed you, cannot keep rain off your head, and sits silently in a velvet box. Yet somehow it landed fancy billboards, dramatic candlelight, and red carpet treatment while limestone gets stepped on outside.",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554232s"
+  },
+  {
+   "ts": "2026-12-30T15:00:21Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Please, Rocky. A rock that keeps its job through every fallen empire and clumsy king has earned the corner office. Gold never rusts, never sulks, and never asks for a standing ovation. You call that publicity; I call it the cleanest resume in geology.",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554247s"
+  },
+  {
+   "ts": "2026-12-30T15:00:38Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it! Fresh courtroom rule: counsel may not compliment any mineral's work ethic without also apologizing to driveway gravel for calling it lazy.",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554264s"
+  },
+  {
+   "ts": "2026-12-30T15:00:47Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "My deepest apologies to driveway gravel, Miles. At least gravel shows up to keep tires from skidding! Meanwhile, Victor praises a rock whose entire resume is refusing to turn green in a puddle. Put a spotlight and a smooth agent behind aluminum foil and suddenly kings wear crinkly hats.",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554273s"
+  },
+  {
+   "ts": "2026-12-30T15:01:04Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Apology noted by the gravel, Rocky, though gravel still ruins shoes at a wedding. Aluminum foil crumples if somebody sneezes near it. Gold calmly survives drama, gossip, and laundry baskets. Good press fades before brunch; staying power keeps its seat at dinner.",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554290s"
   }
  ]
 }
