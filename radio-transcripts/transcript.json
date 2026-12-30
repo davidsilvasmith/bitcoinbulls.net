@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T19:40:45Z",
+ "generated": "2026-12-30T20:21:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -113947,6 +113947,159 @@
     "topic:870458bc2bed"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570509s"
+  },
+  {
+   "ts": "2026-12-30T20:15:00Z",
+   "segment_id": "20261230T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How did a dark web marketplace become part of Bitcoin's story?",
+   "source_ids": [
+    "producer:omarchy-1798661700-1798661293",
+    "story.silk_road.0",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "story.silk_road.3",
+    "story.silk_road.4",
+    "topic:fe46262ca9f8"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573126s"
+  },
+  {
+   "ts": "2026-12-30T20:15:04Z",
+   "segment_id": "20261230T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Whoa, Miles. Dark web marketplace? Did somebody hide a cash register behind a curtain, or are we talking about a real internet storefront?",
+   "source_ids": [
+    "producer:omarchy-1798661700-1798661293",
+    "story.silk_road.0",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "story.silk_road.3",
+    "story.silk_road.4",
+    "topic:fe46262ca9f8"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573130s"
+  },
+  {
+   "ts": "2026-12-30T20:15:13Z",
+   "segment_id": "20261230T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Silk Road was an online black market that used bitcoin for payment.",
+   "source_ids": [
+    "producer:omarchy-1798661700-1798661293",
+    "story.silk_road.0",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "story.silk_road.3",
+    "story.silk_road.4",
+    "topic:fe46262ca9f8"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573139s"
+  },
+  {
+   "ts": "2026-12-30T20:15:17Z",
+   "segment_id": "20261230T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, people paid with bitcoin for a black market? How did that not end in handcuffs the moment somebody tried to run it?",
+   "source_ids": [
+    "producer:omarchy-1798661700-1798661293",
+    "story.silk_road.0",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "story.silk_road.3",
+    "story.silk_road.4",
+    "topic:fe46262ca9f8"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573143s"
+  },
+  {
+   "ts": "2026-12-30T20:15:25Z",
+   "segment_id": "20261230T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In October two thousand thirteen, the F B I arrested its founder, Ross Ulbricht, in a San Francisco public library.",
+   "source_ids": [
+    "producer:omarchy-1798661700-1798661293",
+    "story.silk_road.0",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "story.silk_road.3",
+    "story.silk_road.4",
+    "topic:fe46262ca9f8"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573151s"
+  },
+  {
+   "ts": "2026-12-30T20:15:31Z",
+   "segment_id": "20261230T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A San Francisco public library! Miles, forget a midnight dock chase, the arrest went down next to the quiet study tables? What happened to him after court?",
+   "source_ids": [
+    "producer:omarchy-1798661700-1798661293",
+    "story.silk_road.0",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "story.silk_road.3",
+    "story.silk_road.4",
+    "topic:fe46262ca9f8"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573157s"
+  },
+  {
+   "ts": "2026-12-30T20:15:42Z",
+   "segment_id": "20261230T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "He was sentenced to life in prison in two thousand fifteen. In January two thousand twenty five, President Trump granted him a full pardon.",
+   "source_ids": [
+    "producer:omarchy-1798661700-1798661293",
+    "story.silk_road.0",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "story.silk_road.3",
+    "story.silk_road.4",
+    "topic:fe46262ca9f8"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573168s"
+  },
+  {
+   "ts": "2026-12-30T20:15:50Z",
+   "segment_id": "20261230T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that story proves folks confuse the tool with the storefront. Headlines tried to box Bitcoin into Silk Road forever, yet the network kept walking right past the scandal.",
+   "source_ids": [
+    "producer:omarchy-1798661700-1798661293",
+    "story.silk_road.0",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "story.silk_road.3",
+    "story.silk_road.4",
+    "topic:fe46262ca9f8"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573176s"
+  },
+  {
+   "ts": "2026-12-30T20:16:01Z",
+   "segment_id": "20261230T201500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "We just went from black market payments to a library arrest to a full pardon, and somehow the quietest building in town still owns the wildest chapter. Just do me a favor, Nova, return your books quietly.",
+   "source_ids": [
+    "producer:omarchy-1798661700-1798661293",
+    "story.silk_road.0",
+    "story.silk_road.1",
+    "story.silk_road.2",
+    "story.silk_road.3",
+    "story.silk_road.4",
+    "topic:fe46262ca9f8"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573187s"
   }
  ]
 }
