@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T19:00:39Z.
+Last updated 2026-12-30T19:10:42Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,15 @@ Last updated 2026-12-30T19:00:39Z.
 - [19:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568640s) **Victor:** Conviction, Rocky? Please. My message is pure mercy: sell the drum kit, and call your mother. Nothing drains a budget or irritates a whole zip code faster than garage cymbal solos. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
 - [19:00:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568654s) **Rocky:** Bold talk from a man afraid of a snare drum, Victor. Selling my passion leaves younger me holding nothing but quiet hallways and polite regrets. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
 - [19:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568662s) **Victor:** Polite regrets are completely free, Rocky, whereas cracked drumsticks and furious neighbors leave smoking craters in your budget. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
+- [19:00:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568671s) **Miles:** Order! Fresh courtroom rule: counsel may not flex smug future wisdom without naming the worst impulse kitchen gadget still lurking behind their toaster. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
+- [19:00:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568679s) **Rocky:** Fine, Miles. It is a tiny waffle iron shaped like a dinosaur. Still, my smug note saves younger me from sweating every scary headline while Victor writes greeting cards. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
+- [19:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568689s) **Victor:** A dinosaur waffle iron! Your Honor, case closed. This man wants to mail bravery to a kid who cannot resist a reptile breakfast press. Sell the waffle iron right beside the drum kit. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
+- [19:01:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568702s) **Rocky:** Mock my waffles all you want, Victor, at least nobody begs me to quiet down during brunch. My younger self would read your note, laugh out loud, and buy a louder cymbal. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
+- [19:01:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568711s) **Victor:** Which proves why calling his mother matters, Rocky. Only a mother can look at a loud cymbal, sigh deeply, and guilt a grown adult into learning basic household budgeting. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
+- [19:01:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568722s) **Miles:** Hold it! Fresh courtroom rule: nobody may invoke a loving mother without confessing whether they still owe her a borrowed plastic food container from last winter. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
+- [19:01:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568731s) **Victor:** It is clean, Miles, sitting neatly beside my toaster, and it currently stores loose rubber bands. Do not change the subject from reckless drumming. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
+- [19:01:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568741s) **Rocky:** Aha! Caught hoarding stolen cookware! Forget the drum kit, Your Honor, Victor should mail himself an apology letter and a stamp for that missing lid. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
+- [19:02:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568749s) **Miles:** Verdict! Both slips get shredded. The precious message goes straight to the lonely treadmill in the corner, warning it to quit its career as a winter coat rack. _(sources: producer:omarchy-1798657200-1798654085, topic:caceb482d9b2)_
 
 ## 2026-12-30 18:45Z — Bitcoin Lounge
 

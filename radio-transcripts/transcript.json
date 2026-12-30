@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T19:00:39Z",
+ "generated": "2026-12-30T19:10:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -113487,6 +113487,114 @@
     "topic:caceb482d9b2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568662s"
+  },
+  {
+   "ts": "2026-12-30T19:00:45Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! Fresh courtroom rule: counsel may not flex smug future wisdom without naming the worst impulse kitchen gadget still lurking behind their toaster.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568671s"
+  },
+  {
+   "ts": "2026-12-30T19:00:53Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fine, Miles. It is a tiny waffle iron shaped like a dinosaur. Still, my smug note saves younger me from sweating every scary headline while Victor writes greeting cards.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568679s"
+  },
+  {
+   "ts": "2026-12-30T19:01:03Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A dinosaur waffle iron! Your Honor, case closed. This man wants to mail bravery to a kid who cannot resist a reptile breakfast press. Sell the waffle iron right beside the drum kit.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568689s"
+  },
+  {
+   "ts": "2026-12-30T19:01:16Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Mock my waffles all you want, Victor, at least nobody begs me to quiet down during brunch. My younger self would read your note, laugh out loud, and buy a louder cymbal.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568702s"
+  },
+  {
+   "ts": "2026-12-30T19:01:25Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Which proves why calling his mother matters, Rocky. Only a mother can look at a loud cymbal, sigh deeply, and guilt a grown adult into learning basic household budgeting.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568711s"
+  },
+  {
+   "ts": "2026-12-30T19:01:36Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it! Fresh courtroom rule: nobody may invoke a loving mother without confessing whether they still owe her a borrowed plastic food container from last winter.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568722s"
+  },
+  {
+   "ts": "2026-12-30T19:01:45Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "It is clean, Miles, sitting neatly beside my toaster, and it currently stores loose rubber bands. Do not change the subject from reckless drumming.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568731s"
+  },
+  {
+   "ts": "2026-12-30T19:01:55Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Aha! Caught hoarding stolen cookware! Forget the drum kit, Your Honor, Victor should mail himself an apology letter and a stamp for that missing lid.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568741s"
+  },
+  {
+   "ts": "2026-12-30T19:02:03Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict! Both slips get shredded. The precious message goes straight to the lonely treadmill in the corner, warning it to quit its career as a winter coat rack.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568749s"
   }
  ]
 }
