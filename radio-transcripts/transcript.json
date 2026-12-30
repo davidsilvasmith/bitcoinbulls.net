@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T04:31:21Z",
+ "generated": "2026-12-30T04:50:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -108939,6 +108939,174 @@
     "topic:177b861dd66b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2516491s"
+  },
+  {
+   "ts": "2026-12-30T04:45:00Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "What is ruder at dinner: checking the bitcoin price, or salting the food before you taste it?",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517326s"
+  },
+  {
+   "ts": "2026-12-30T04:45:07Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Salting before you taste is pure culinary sabotage, Miles. Somebody stood over a hot stove tasting every spoonful, and you dump white gravel onto the plate like you just assumed they failed lunch.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517333s"
+  },
+  {
+   "ts": "2026-12-30T04:45:17Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Please, Rocky, salt vanishes quietly onto potatoes. Checking the bitcoin price turns the whole dining room into a haunted trading pit where you stare into your lap glow and ignore actual humans passing the bread.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517343s"
+  },
+  {
+   "ts": "2026-12-30T04:45:31Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Ignored humans? Victor, my phone glow at least flatters my cheekbones! Watching a guest shake salt before taking a bite is like rejecting a love letter without even tearing open the envelope.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517357s"
+  },
+  {
+   "ts": "2026-12-30T04:45:42Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Oh, dramatic love letter talk from the guy refreshing his screen between peas! At least the salter still looks the cook in the eye instead of whispering excuses to a glowing rectangle under the tablecloth.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517368s"
+  },
+  {
+   "ts": "2026-12-30T04:45:54Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order near the gravy boat! Fresh dinner court rule: anyone caught praising their own cheekbones under phone light must pass the mashed potatoes with salad tongs while singing a polite apology to the butter dish.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517380s"
+  },
+  {
+   "ts": "2026-12-30T04:46:06Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fine, judge, hand me the tongs! Still, Victor admits the salter makes eye contact. That makes it worse! Looking right at grandma while burying her soup in ocean dust is stone cold betrayal.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517392s"
+  },
+  {
+   "ts": "2026-12-30T04:46:17Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Stone cold betrayal? Grandma survives seasoning, Rocky. Nobody survives sharing heartfelt stories while their cousin squints at a glowing screen under the napkin and lets the rolls go cold.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517403s"
+  },
+  {
+   "ts": "2026-12-30T04:46:30Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Cold rolls beat a weeping chef, Victor! If you do not trust the kitchen, stay home and lick a pretzel rod instead of attacking a masterpiece with a shaker.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517416s"
+  },
+  {
+   "ts": "2026-12-30T04:46:38Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "And if you cannot pause the bitcoin price ticker for supper, pull your chair into the pantry and dine with the canned beans. At least beans do not mind when you ghost them mid sentence.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517424s"
+  },
+  {
+   "ts": "2026-12-30T04:46:49Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold the breadbasket! Fresh dinner court rule: invoking pantry beans requires both contestants to swap napkins for paper menus and formally address the salt shaker as Deputy Crunchy.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517435s"
+  },
+  {
+   "ts": "2026-12-30T04:47:01Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Deputy Crunchy is clearly in your pocket, Victor, letting you sabotage dinner with reckless wrist flicks while I merely glanced at my screen for polite moral support!",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517447s"
+  },
+  {
+   "ts": "2026-12-30T04:47:09Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Moral support does not require hiding your wrist below the soup bowl like a raccoon guarding shiny foil, Rocky. Confess that Deputy Crunchy wins this table.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517455s"
+  },
+  {
+   "ts": "2026-12-30T04:47:20Z",
+   "segment_id": "20261230T044500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict time. Both of you lose the dining room. Grandma takes the seat, Victor has to explain bitcoin to the dishwasher, and Rocky must ask Deputy Crunchy for permission before touching pepper ever again.",
+   "source_ids": [
+    "producer:omarchy-1798605900-1798603690",
+    "topic:0a49b8d0c696"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517466s"
   }
  ]
 }

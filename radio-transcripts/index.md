@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T04:31:21Z.
+Last updated 2026-12-30T04:50:41Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 04:45Z — Bull vs Bear
+
+- [04:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517326s) **Miles:** What is ruder at dinner: checking the bitcoin price, or salting the food before you taste it? _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517333s) **Rocky:** Salting before you taste is pure culinary sabotage, Miles. Somebody stood over a hot stove tasting every spoonful, and you dump white gravel onto the plate like you just assumed they failed lunch. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:45:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517343s) **Victor:** Please, Rocky, salt vanishes quietly onto potatoes. Checking the bitcoin price turns the whole dining room into a haunted trading pit where you stare into your lap glow and ignore actual humans passing the bread. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517357s) **Rocky:** Ignored humans? Victor, my phone glow at least flatters my cheekbones! Watching a guest shake salt before taking a bite is like rejecting a love letter without even tearing open the envelope. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517368s) **Victor:** Oh, dramatic love letter talk from the guy refreshing his screen between peas! At least the salter still looks the cook in the eye instead of whispering excuses to a glowing rectangle under the tablecloth. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517380s) **Miles:** Order near the gravy boat! Fresh dinner court rule: anyone caught praising their own cheekbones under phone light must pass the mashed potatoes with salad tongs while singing a polite apology to the butter dish. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517392s) **Rocky:** Fine, judge, hand me the tongs! Still, Victor admits the salter makes eye contact. That makes it worse! Looking right at grandma while burying her soup in ocean dust is stone cold betrayal. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517403s) **Victor:** Stone cold betrayal? Grandma survives seasoning, Rocky. Nobody survives sharing heartfelt stories while their cousin squints at a glowing screen under the napkin and lets the rolls go cold. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:46:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517416s) **Rocky:** Cold rolls beat a weeping chef, Victor! If you do not trust the kitchen, stay home and lick a pretzel rod instead of attacking a masterpiece with a shaker. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:46:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517424s) **Victor:** And if you cannot pause the bitcoin price ticker for supper, pull your chair into the pantry and dine with the canned beans. At least beans do not mind when you ghost them mid sentence. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:46:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517435s) **Miles:** Hold the breadbasket! Fresh dinner court rule: invoking pantry beans requires both contestants to swap napkins for paper menus and formally address the salt shaker as Deputy Crunchy. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:47:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517447s) **Rocky:** Deputy Crunchy is clearly in your pocket, Victor, letting you sabotage dinner with reckless wrist flicks while I merely glanced at my screen for polite moral support! _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:47:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517455s) **Victor:** Moral support does not require hiding your wrist below the soup bowl like a raccoon guarding shiny foil, Rocky. Confess that Deputy Crunchy wins this table. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
+- [04:47:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2517466s) **Miles:** Verdict time. Both of you lose the dining room. Grandma takes the seat, Victor has to explain bitcoin to the dishwasher, and Rocky must ask Deputy Crunchy for permission before touching pepper ever again. _(sources: producer:omarchy-1798605900-1798603690, topic:0a49b8d0c696)_
 
 ## 2026-12-30 04:30Z — Bitcoin Lounge
 
