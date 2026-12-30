@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T02:20:42Z",
+ "generated": "2026-12-30T02:31:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -107975,6 +107975,153 @@
     "topic:68ab6821cd5c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508383s"
+  },
+  {
+   "ts": "2026-12-30T02:30:01Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Which famous mind who ran the Royal Mint sold South Sea Company shares early for a handsome profit, then jumped back in near the top?",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509227s"
+  },
+  {
+   "ts": "2026-12-30T02:30:15Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! That had to be Baron Von Gravity, diving back into the crowd after knocking his powdered wig into the punch bowl.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509241s"
+  },
+  {
+   "ts": "2026-12-30T02:30:22Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Please, Rocky. That was Isaac Newton. Turns out even the man who explained gravity could not predict his own panic.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509248s"
+  },
+  {
+   "ts": "2026-12-30T02:30:29Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In seventeen twenty, shares in Britain's South Sea Company soared and then collapsed. Isaac Newton, who also ran the Royal Mint, owned shares, sold early and made a handsome profit. Then he bought back in near the top, and he is widely reported to have lost around twenty thousand pounds, a fortune at the time.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509255s"
+  },
+  {
+   "ts": "2026-12-30T02:30:47Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor moves ahead while Rocky stares blankly at his chalkboard. Newton clearly needed someone to hide his buy button. Over nutmeg in the spice era, which tiny island did the English let the Dutch keep under the Treaty of Breda in exchange for a colony that included Manhattan?",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509273s"
+  },
+  {
+   "ts": "2026-12-30T02:31:09Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Confidence says Cinnamon Bluff, Max. Sounds respectable, quiet, and blissfully far away from loud spice merchants.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509295s"
+  },
+  {
+   "ts": "2026-12-30T02:31:18Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wrong bluff, Victor! That speck of land is Run. Give me Manhattan over a pantry jar of spice anytime.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509304s"
   }
  ]
 }
