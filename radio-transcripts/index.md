@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T16:30:48Z.
+Last updated 2026-12-30T16:41:24Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,10 @@ Last updated 2026-12-30T16:30:48Z.
 - [16:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559656s) **Miles:** It gets quieter. In April two thousand eleven, Satoshi wrote to a developer that they had moved on to other things. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
 - [16:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559663s) **Nova:** Moved on to other things! That's what you text when you quit a bad bowling league, not when you invent a whole new kind of money. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
 - [16:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559671s) **Miles:** Now for the real twist. Researchers estimate the early coins linked to Satoshi at around one million bitcoin, and those coins have never moved. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:30:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559679s) **Nova:** Around one million bitcoin, completely untouched? I can't leave loose change in a couch cushion without tearing the sofa apart. Miles, who pulled this off? _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559689s) **Miles:** That's the sting at the end of the trail, Nova. Nobody has proven who Satoshi is. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:31:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559694s) **Rocky:** In my opinion, that empty chair tells you what Bitcoin is all about. Like a chef leaving a classic recipe on the counter and slipping out the back door, no founder sticks around to rewrite the menu. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:31:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559704s) **Miles:** And for the rest of us, saying we moved on to other things while leaving the tip jar completely untouched sets an unfairly high bar for leaving a group chat. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
 
 ## 2026-12-30 15:45Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T16:30:48Z",
+ "generated": "2026-12-30T16:41:24Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -112447,6 +112447,74 @@
     "topic:3326aeb565e0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559671s"
+  },
+  {
+   "ts": "2026-12-30T16:30:53Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Around one million bitcoin, completely untouched? I can't leave loose change in a couch cushion without tearing the sofa apart. Miles, who pulled this off?",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559679s"
+  },
+  {
+   "ts": "2026-12-30T16:31:03Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "That's the sting at the end of the trail, Nova. Nobody has proven who Satoshi is.",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559689s"
+  },
+  {
+   "ts": "2026-12-30T16:31:08Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, that empty chair tells you what Bitcoin is all about. Like a chef leaving a classic recipe on the counter and slipping out the back door, no founder sticks around to rewrite the menu.",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559694s"
+  },
+  {
+   "ts": "2026-12-30T16:31:18Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And for the rest of us, saying we moved on to other things while leaving the tip jar completely untouched sets an unfairly high bar for leaving a group chat.",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559704s"
   }
  ]
 }
