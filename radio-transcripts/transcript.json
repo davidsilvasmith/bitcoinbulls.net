@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T12:50:58Z",
+ "generated": "2026-12-30T13:20:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -110990,6 +110990,244 @@
     "topic:3d1ee58a93de"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2546222s"
+  },
+  {
+   "ts": "2026-12-30T13:15:01Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How would you convince a medieval merchant that paper is as good as gold?",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547927s"
+  },
+  {
+   "ts": "2026-12-30T13:15:05Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy, Victor. Draw a sheep on it, sign your cousin's name, and run before the merchant checks his glasses.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547931s"
+  },
+  {
+   "ts": "2026-12-30T13:15:12Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "When Marco Polo wrote about the court of Kublai Khan, one of the things that amazed him was paper money.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547938s"
+  },
+  {
+   "ts": "2026-12-30T13:15:19Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Paper cash in a medieval court? I respect the hustle! Carrying heavy gold coins ruins a good tunic.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547945s"
+  },
+  {
+   "ts": "2026-12-30T13:15:26Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Marco Polo himself? I figured paper money showed up way later. What did they even press it from, old tablecloths?",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547952s"
+  },
+  {
+   "ts": "2026-12-30T13:15:34Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "He described notes made from the bark of mulberry trees and stamped with the ruler's seal.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547960s"
+  },
+  {
+   "ts": "2026-12-30T13:15:40Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Mulberry bark? That is outrageous! Think of the splinters in your coin purse, Victor. Where is the respect for silk?",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547966s"
+  },
+  {
+   "ts": "2026-12-30T13:15:47Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Okay, I know the twist. The bark smelled awful, so merchants tossed it in the river and Kublai Khan handed out free pies.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547973s"
+  },
+  {
+   "ts": "2026-12-30T13:15:55Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Refusing the notes, or forging them, could be punished by death.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547981s"
+  },
+  {
+   "ts": "2026-12-30T13:16:00Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Whoa, hold on. You have to admire that kind of confidence! Nobody lingered at the stall arguing over pocket change.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547986s"
+  },
+  {
+   "ts": "2026-12-30T13:16:06Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Death, Victor? Okay, suddenly my sheep drawing feels calm. Wait, did they actually keep that whole scheme running?",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2547992s"
+  },
+  {
+   "ts": "2026-12-30T13:16:14Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Later rulers printed too many, and the notes lost much of their value.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2548000s"
+  },
+  {
+   "ts": "2026-12-30T13:16:19Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that is the whole lesson with Bitcoin. Nobody gets to peel extra bark off the tree whenever the royal purse feels light.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2548005s"
+  },
+  {
+   "ts": "2026-12-30T13:16:27Z",
+   "segment_id": "20261230T131500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, rulers and ink always outlive a fancy seal. At least Bitcoin saves you from explaining your purse to the guard.",
+   "source_ids": [
+    "producer:omarchy-1798636500-1798636081",
+    "money.khan_paper.0",
+    "money.khan_paper.1",
+    "money.khan_paper.2",
+    "money.khan_paper.3",
+    "money.khan_paper.4",
+    "topic:9fb0925b85a0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2548013s"
   }
  ]
 }
