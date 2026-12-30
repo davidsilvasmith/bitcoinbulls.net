@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T18:51:30Z",
+ "generated": "2026-12-30T19:00:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -113427,6 +113427,66 @@
     "topic:55774c7dc1d9"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2567890s"
+  },
+  {
+   "ts": "2026-12-30T19:00:01Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "If you could send a short money message back to your younger self a decade ago, what do you say?",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568627s"
+  },
+  {
+   "ts": "2026-12-30T19:00:06Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Easy, Your Honor. Keep it bold and smug: ignore every nervous cousin, tighten your belt, and stack up conviction before the rest of the room wakes up.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568632s"
+  },
+  {
+   "ts": "2026-12-30T19:00:14Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Conviction, Rocky? Please. My message is pure mercy: sell the drum kit, and call your mother. Nothing drains a budget or irritates a whole zip code faster than garage cymbal solos.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568640s"
+  },
+  {
+   "ts": "2026-12-30T19:00:28Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Bold talk from a man afraid of a snare drum, Victor. Selling my passion leaves younger me holding nothing but quiet hallways and polite regrets.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568654s"
+  },
+  {
+   "ts": "2026-12-30T19:00:36Z",
+   "segment_id": "20261230T190000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Polite regrets are completely free, Rocky, whereas cracked drumsticks and furious neighbors leave smoking craters in your budget.",
+   "source_ids": [
+    "producer:omarchy-1798657200-1798654085",
+    "topic:caceb482d9b2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2568662s"
   }
  ]
 }
