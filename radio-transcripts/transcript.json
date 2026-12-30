@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T12:00:37Z",
+ "generated": "2026-12-30T12:10:41Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -110558,6 +110558,114 @@
     "topic:8b9e81cfec3f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543457s"
+  },
+  {
+   "ts": "2026-12-30T12:00:42Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Cardigans aside, Miles, Rocky says Victor misunderstands the bribe! A visit buys you mashed potatoes and a polite forehead pat, not her savings envelope hidden beneath the spare floral curtains. Meanwhile a burglar cracks a bank vault wearing sunglasses and a polite suit.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543468s"
+  },
+  {
+   "ts": "2026-12-30T12:00:57Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A suit? Oh, marvelous defense, Rocky! Bank vaults have spinning locks, alarm bells, and sleepy security guards who hate surprises. Your grandmother's vault unlocks whenever a toddler cries near the biscuit jar or a neighbor brings fresh gossip about the mailbox.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543483s"
+  },
+  {
+   "ts": "2026-12-30T12:01:15Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, Victor thinks gossip weakens security? Gossip is her surveillance network! Every porch on the street reports suspicious sneakers straight back to her rocking chair before the vault clerk even finishes adjusting his tie.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543501s"
+  },
+  {
+   "ts": "2026-12-30T12:01:28Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sure, a porch rumor mill sounds terrifying until your own grandmother deposits your emergency fund into a birthday card for the mailman just for trimming her crooked hedge. Vaults never tip anybody in crisp bills for polite lawn work.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543514s"
+  },
+  {
+   "ts": "2026-12-30T12:01:44Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold the gavel! Another fresh rule from the bench: all hypothetical mailmen must remain strictly unbribed, and counsel must spell out whether crispy edges belong on the spare curtain biscuits.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543530s"
+  },
+  {
+   "ts": "2026-12-30T12:01:55Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Your Honor, Rocky rests on plain family honor: a vault locks you out over long weekends, while a grandmother stays open through blizzards and still sends you home wrapped in extra soup.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543541s"
+  },
+  {
+   "ts": "2026-12-30T12:02:06Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Wrapped in soup is lovely until you ask for a withdrawal receipt, Rocky! Try auditing a grandmother and she flips the wooden spoon, declares your posture terrible, and locks your entire case inside a guilt closet forever.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543552s"
+  },
+  {
+   "ts": "2026-12-30T12:02:21Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "And that, Victor, is unbreakable encryption! Nobody cracks a guilt closet!",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543567s"
+  },
+  {
+   "ts": "2026-12-30T12:02:25Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Silence in the parlor! Neither the steel vault nor the grandmother wins this round. I hereby award full custody of your savings to the mailman, provided he wears a tidy sweater, trims every hedge, and delivers crunchy onion casseroles straight to the porch.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543571s"
   }
  ]
 }
