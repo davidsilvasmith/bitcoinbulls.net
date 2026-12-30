@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T21:51:19Z.
+Last updated 2026-12-30T23:20:44Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 23:15Z — Bitcoin Lounge
+
+- [23:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2583927s) **Max:** Who leaves the scoreboard grinning when the ice cream melts and the salad oil recount is still missing? _(sources: producer:omarchy-1798672500-1798672090, market.drift3h, market.price, topic:63a8d553eacb)_
+- [23:15:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2583932s) **Victor:** Careful, Max. I demanded a copper weight audit and a salad oil recount after Stump the Bull, and I still stand by every drop. _(sources: producer:omarchy-1798672500-1798672090, market.drift3h, market.price, topic:63a8d553eacb)_
+- [23:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2583941s) **Rocky:** Save the clipboard, Victor! I walked away with the quiz crown on Swedish copper plate banknotes and the Winklevoss twins, and my patience pitch is looking awfully sharp. _(sources: producer:omarchy-1798672500-1798672090, market.drift3h, market.price, topic:63a8d553eacb)_
+- [23:15:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2583950s) **Max:** Step up to the big board, fellas. Three hours ago it was about forty eight thousand three hundred fifty four dollars, and Bitcoin's on chain price is about forty nine thousand seven hundred seventy five dollars, so it is up two point nine percent since then. _(sources: producer:omarchy-1798672500-1798672090, market.drift3h, market.price, topic:63a8d553eacb)_
+- [23:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2583964s) **Rocky:** Boom! Hear that bell, Max? I said people confuse the tool with the storefront and Bitcoin keeps moving, and I said allowance in bitcoin teaches patience. Victor handed kids a melting cone! _(sources: producer:omarchy-1798672500-1798672090, market.drift3h, market.price, topic:63a8d553eacb)_
+- [23:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2583975s) **Victor:** Alright, Rocky, take your tiny victory lap. I tipped my cap to Norton drawing a crowd to his funeral, which a block height still cannot pull off. Still, in my view, patience looked loud on the scoreboard. _(sources: producer:omarchy-1798672500-1798672090, market.drift3h, market.price, topic:63a8d553eacb)_
+- [23:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2583989s) **Max:** The bell rings for Rocky on the scoreboard! Do we finally stamp Victor's salad oil recount closed, or keep the ledger open? _(sources: producer:omarchy-1798672500-1798672090, market.drift3h, market.price, topic:63a8d553eacb)_
+- [23:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2583996s) **Victor:** Keep the audit stamp warm, Max. Forged papers only work until somebody checks the serial numbers. _(sources: producer:omarchy-1798672500-1798672090, market.drift3h, market.price, topic:63a8d553eacb)_
 
 ## 2026-12-30 21:45Z — Bitcoin Lounge
 
