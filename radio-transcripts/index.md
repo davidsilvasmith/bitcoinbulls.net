@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T15:01:17Z.
+Last updated 2026-12-30T15:11:08Z.
 
 ## Sources and Credits
 
@@ -24,6 +24,10 @@ Last updated 2026-12-30T15:01:17Z.
 - [15:00:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554264s) **Miles:** Hold it! Fresh courtroom rule: counsel may not compliment any mineral's work ethic without also apologizing to driveway gravel for calling it lazy. _(sources: producer:omarchy-1798642800-1798639697, topic:033ea3813c1b)_
 - [15:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554273s) **Rocky:** My deepest apologies to driveway gravel, Miles. At least gravel shows up to keep tires from skidding! Meanwhile, Victor praises a rock whose entire resume is refusing to turn green in a puddle. Put a spotlight and a smooth agent behind aluminum foil and suddenly kings wear crinkly hats. _(sources: producer:omarchy-1798642800-1798639697, topic:033ea3813c1b)_
 - [15:01:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554290s) **Victor:** Apology noted by the gravel, Rocky, though gravel still ruins shoes at a wedding. Aluminum foil crumples if somebody sneezes near it. Gold calmly survives drama, gossip, and laundry baskets. Good press fades before brunch; staying power keeps its seat at dinner. _(sources: producer:omarchy-1798642800-1798639697, topic:033ea3813c1b)_
+- [15:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554308s) **Miles:** Bang! New bench rule: any mention of wedding shoes or dinner invitations requires an immediate ruling on whether quartz counts as an unpaid intern. _(sources: producer:omarchy-1798642800-1798639697, topic:033ea3813c1b)_
+- [15:01:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554317s) **Rocky:** Quartz is clearly the unpaid intern, Your Honor! It sparkles all day, keeps watches ticking, and still gets tossed in the bargain bin while gold pays a glossy agent to whisper that yellow means royalty. Give that rock a megaphone and it would try to charge admission to sunlight. _(sources: producer:omarchy-1798642800-1798639697, topic:033ea3813c1b)_
+- [15:01:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554332s) **Victor:** Quartz pulls honest shifts, Rocky, and I respect the hustle. Still, blaming an agent when generations keep staring at gleaming metal insults the crowd. Nobody survives this much courtroom gossip unless the rock backs up the hype. _(sources: producer:omarchy-1798642800-1798639697, topic:033ea3813c1b)_
+- [15:02:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554347s) **Miles:** Court adjourned! Gold loses the case for diva behavior, the publicist gets fired for ignoring granite, and full glory goes to driveway gravel. Humble, dependable, stops a rolling sedan, and never begs for candlelight. _(sources: producer:omarchy-1798642800-1798639697, topic:033ea3813c1b)_
 
 ## 2026-12-30 14:30Z — Bitcoin Lounge
 

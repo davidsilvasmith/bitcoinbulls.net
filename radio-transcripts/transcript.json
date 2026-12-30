@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T15:01:17Z",
+ "generated": "2026-12-30T15:11:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -112076,6 +112076,54 @@
     "topic:033ea3813c1b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554290s"
+  },
+  {
+   "ts": "2026-12-30T15:01:22Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Bang! New bench rule: any mention of wedding shoes or dinner invitations requires an immediate ruling on whether quartz counts as an unpaid intern.",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554308s"
+  },
+  {
+   "ts": "2026-12-30T15:01:31Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Quartz is clearly the unpaid intern, Your Honor! It sparkles all day, keeps watches ticking, and still gets tossed in the bargain bin while gold pays a glossy agent to whisper that yellow means royalty. Give that rock a megaphone and it would try to charge admission to sunlight.",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554317s"
+  },
+  {
+   "ts": "2026-12-30T15:01:46Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Quartz pulls honest shifts, Rocky, and I respect the hustle. Still, blaming an agent when generations keep staring at gleaming metal insults the crowd. Nobody survives this much courtroom gossip unless the rock backs up the hype.",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554332s"
+  },
+  {
+   "ts": "2026-12-30T15:02:01Z",
+   "segment_id": "20261230T150000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court adjourned! Gold loses the case for diva behavior, the publicist gets fired for ignoring granite, and full glory goes to driveway gravel. Humble, dependable, stops a rolling sedan, and never begs for candlelight.",
+   "source_ids": [
+    "producer:omarchy-1798642800-1798639697",
+    "topic:033ea3813c1b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554347s"
   }
  ]
 }
