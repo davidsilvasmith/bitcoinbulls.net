@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T00:51:05Z",
+ "generated": "2026-12-30T02:20:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -107822,6 +107822,159 @@
     "topic:9a2d9e3e6388"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2503074s"
+  },
+  {
+   "ts": "2026-12-30T02:15:01Z",
+   "segment_id": "20261230T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What would you do if your fortune was buried in a city dump?",
+   "source_ids": [
+    "producer:omarchy-1798596900-1798596489",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508327s"
+  },
+  {
+   "ts": "2026-12-30T02:15:05Z",
+   "segment_id": "20261230T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Grab a shovel, a flashlight, and a clothespin for my nose, Miles. Who on earth loses a fortune in the trash?",
+   "source_ids": [
+    "producer:omarchy-1798596900-1798596489",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508331s"
+  },
+  {
+   "ts": "2026-12-30T02:15:12Z",
+   "segment_id": "20261230T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "James Howells, an I T worker in Newport, Wales, says a hard drive holding about eight thousand bitcoin was thrown out in two thousand thirteen.",
+   "source_ids": [
+    "producer:omarchy-1798596900-1798596489",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508338s"
+  },
+  {
+   "ts": "2026-12-30T02:15:21Z",
+   "segment_id": "20261230T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, thrown out in the garbage? Did the city at least let him go digging through the pile?",
+   "source_ids": [
+    "producer:omarchy-1798596900-1798596489",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508347s"
+  },
+  {
+   "ts": "2026-12-30T02:15:26Z",
+   "segment_id": "20261230T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "He spent more than a decade asking the city council to let him dig through the landfill. The council refused, citing environmental risks.",
+   "source_ids": [
+    "producer:omarchy-1798596900-1798596489",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508352s"
+  },
+  {
+   "ts": "2026-12-30T02:15:34Z",
+   "segment_id": "20261230T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Over a decade of begging the council and they just shut the gate? Surely he tried taking it to court!",
+   "source_ids": [
+    "producer:omarchy-1798596900-1798596489",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508360s"
+  },
+  {
+   "ts": "2026-12-30T02:15:40Z",
+   "segment_id": "20261230T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In January two thousand twenty five, a court threw out his legal case.",
+   "source_ids": [
+    "producer:omarchy-1798596900-1798596489",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508366s"
+  },
+  {
+   "ts": "2026-12-30T02:15:45Z",
+   "segment_id": "20261230T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that sting shows what makes Bitcoin tick. Nobody can dial a manager and reverse a lost drive. Brutal for Howells, yet guarding your own keys is the whole bargain, with no favors and no do overs.",
+   "source_ids": [
+    "producer:omarchy-1798596900-1798596489",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508371s"
+  },
+  {
+   "ts": "2026-12-30T02:15:57Z",
+   "segment_id": "20261230T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It is like dropping a house key inside a mountain of soggy tea bags and waiting for the clerk to sign a treasure map. Somewhere in Newport, a seagull is probably guarding the richest tin of baked beans in Wales.",
+   "source_ids": [
+    "producer:omarchy-1798596900-1798596489",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2508383s"
   }
  ]
 }
