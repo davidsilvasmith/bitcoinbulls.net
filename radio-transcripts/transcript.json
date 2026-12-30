@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T15:11:08Z",
+ "generated": "2026-12-30T15:50:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -112124,6 +112124,210 @@
     "topic:033ea3813c1b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2554347s"
+  },
+  {
+   "ts": "2026-12-30T15:45:00Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Would you trade Manhattan for a cooking spice?",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556926s"
+  },
+  {
+   "ts": "2026-12-30T15:45:04Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Depends on the spice, Victor. If it fixes bad office soup, maybe. Wait, did someone really lose a whole city over a kitchen shelf?",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556930s"
+  },
+  {
+   "ts": "2026-12-30T15:45:12Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the sixteen hundreds, nutmeg was so prized in Europe that countries fought over the tiny islands where it grew.",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556938s"
+  },
+  {
+   "ts": "2026-12-30T15:45:20Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Nutmeg? Respect! You can keep fancy palaces, Nova, I admire folks who go all out for top tier pie flavor.",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556946s"
+  },
+  {
+   "ts": "2026-12-30T15:45:27Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "England claimed a speck of land called Run, in what is now Indonesia, and the Dutch wanted it badly.",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556953s"
+  },
+  {
+   "ts": "2026-12-30T15:45:34Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Victor. A speck called Run? Let me guess, the Dutch challenged England to a bake off and ran away with the whole spice jar?",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556960s"
+  },
+  {
+   "ts": "2026-12-30T15:45:42Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In sixteen sixty seven, the Treaty of Breda let the Dutch keep Run and let the English keep a colony that included Manhattan.",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556968s"
+  },
+  {
+   "ts": "2026-12-30T15:45:51Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, the Dutch actually walked away with Run? Bravo! Give me the prized spice island over some mystery colony, Victor, that sounds like a total steal!",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556977s"
+  },
+  {
+   "ts": "2026-12-30T15:45:59Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Run is still a quiet island with very few people, and Manhattan turned out rather differently.",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556985s"
+  },
+  {
+   "ts": "2026-12-30T15:46:06Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh no, Rocky, your grin just evaporated. Honestly, it reminds me of Bitcoin arguments over chasing the loudest craze versus holding steady.",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2556992s"
+  },
+  {
+   "ts": "2026-12-30T15:46:15Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Okay, sting noted. In my opinion, Bitcoin is a reminder not to hand over real staying power just to grab whatever seasoning is fashionable.",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2557001s"
+  },
+  {
+   "ts": "2026-12-30T15:46:22Z",
+   "segment_id": "20261230T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "My view on Bitcoin is simpler, Rocky. When everyone fights over the spice rack, I would rather read the deed to Manhattan.",
+   "source_ids": [
+    "producer:omarchy-1798645500-1798643282",
+    "money.nutmeg_manhattan.0",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "topic:456758b05c00"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2557008s"
   }
  ]
 }
