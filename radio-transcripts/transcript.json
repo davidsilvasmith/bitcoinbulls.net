@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T14:00:53Z",
+ "generated": "2026-12-30T14:11:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -111326,6 +111326,90 @@
     "topic:c43f476d44d5"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550675s"
+  },
+  {
+   "ts": "2026-12-30T14:00:54Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Slot machine van? Please, Victor! Even a famous carmaker walked onto this stage. Cash sitting quietly on a shelf is no safety blanket when rulers print freely.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550680s"
+  },
+  {
+   "ts": "2026-12-30T14:01:04Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Oh, when rulers print freely? You deliver boardroom lectures like you wear a cape, Rocky. In my book, folks buy a carmaker to build cars, not ride wild mood swings.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550690s"
+  },
+  {
+   "ts": "2026-12-30T14:01:17Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Pause the cape jokes! Before the buzzer hits, give me your switch. Rocky, what makes you drop the bitcoin balance sheet? Victor, what flips you in?",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550703s"
+  },
+  {
+   "ts": "2026-12-30T14:01:25Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Easy, Max. If the currency stops losing value and governments run spotless budgets, or if companies gamble the payroll cash needed to survive, I back right off.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550711s"
+  },
+  {
+   "ts": "2026-12-30T14:01:34Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Grumble noted, Max. Give me boring steady pricing, clear accounting, and a cash reserve kept strictly apart from operating bills, and maybe I stop glaring at the spreadsheet.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550720s"
+  },
+  {
+   "ts": "2026-12-30T14:01:45Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Verdict: boring cash keeps the lights on and fixed supply chases the horizon, so boards owe shareholders plain honesty about which bet they are actually running.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550731s"
   }
  ]
 }

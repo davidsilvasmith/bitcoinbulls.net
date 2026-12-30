@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T14:00:53Z.
+Last updated 2026-12-30T14:11:19Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,12 @@ Last updated 2026-12-30T14:00:53Z.
 - [14:00:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550656s) **Rocky:** See, Victor? Strategy jumped in headfirst. Calling that a thriller just sounds like you hate holding anything that fights back. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
 - [14:00:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550664s) **Victor:** Fights back? Rocky, a treasury is supposed to keep the lights on, not test the chief accountant's pulse. It is like a plumber bolting a slot machine onto the van. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
 - [14:00:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550675s) **Max:** Tesla disclosed a bitcoin purchase of about one and a half billion dollars in February of two thousand twenty one. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:00:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550680s) **Rocky:** Slot machine van? Please, Victor! Even a famous carmaker walked onto this stage. Cash sitting quietly on a shelf is no safety blanket when rulers print freely. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:01:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550690s) **Victor:** Oh, when rulers print freely? You deliver boardroom lectures like you wear a cape, Rocky. In my book, folks buy a carmaker to build cars, not ride wild mood swings. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:01:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550703s) **Max:** Pause the cape jokes! Before the buzzer hits, give me your switch. Rocky, what makes you drop the bitcoin balance sheet? Victor, what flips you in? _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:01:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550711s) **Rocky:** Easy, Max. If the currency stops losing value and governments run spotless budgets, or if companies gamble the payroll cash needed to survive, I back right off. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:01:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550720s) **Victor:** Grumble noted, Max. Give me boring steady pricing, clear accounting, and a cash reserve kept strictly apart from operating bills, and maybe I stop glaring at the spreadsheet. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:01:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550731s) **Max:** Verdict: boring cash keeps the lights on and fixed supply chases the horizon, so boards owe shareholders plain honesty about which bet they are actually running. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
 
 ## 2026-12-30 13:15Z — Bitcoin Lounge
 
