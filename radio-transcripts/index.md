@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T15:50:56Z.
+Last updated 2026-12-30T16:30:48Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 16:30Z — Bitcoin Lounge
+
+- [16:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559627s) **Miles:** Why would the creator of Bitcoin just disappear? _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:30:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559631s) **Nova:** Wait, disappear? If I built something that big, I'd want a statue, a jacket, and my face on every mug in the break room. Who just walks away? _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559641s) **Miles:** Someone who hates mugs, Nova. Satoshi Nakamoto's last widely accepted public forum post was in December two thousand ten. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559650s) **Nova:** Hold on, Miles. No dramatic farewell speech? Just logged off like someone finishing a shift and grabbing dinner? _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559656s) **Miles:** It gets quieter. In April two thousand eleven, Satoshi wrote to a developer that they had moved on to other things. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:30:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559663s) **Nova:** Moved on to other things! That's what you text when you quit a bad bowling league, not when you invent a whole new kind of money. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
+- [16:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559671s) **Miles:** Now for the real twist. Researchers estimate the early coins linked to Satoshi at around one million bitcoin, and those coins have never moved. _(sources: producer:omarchy-1798648200-1798646887, story.satoshi_vanishes.0, story.satoshi_vanishes.1, story.satoshi_vanishes.2, story.satoshi_vanishes.3, story.satoshi_vanishes.4, topic:3326aeb565e0)_
 
 ## 2026-12-30 15:45Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T15:50:56Z",
+ "generated": "2026-12-30T16:30:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -112328,6 +112328,125 @@
     "topic:456758b05c00"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2557008s"
+  },
+  {
+   "ts": "2026-12-30T16:30:01Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why would the creator of Bitcoin just disappear?",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559627s"
+  },
+  {
+   "ts": "2026-12-30T16:30:05Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, disappear? If I built something that big, I'd want a statue, a jacket, and my face on every mug in the break room. Who just walks away?",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559631s"
+  },
+  {
+   "ts": "2026-12-30T16:30:15Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Someone who hates mugs, Nova. Satoshi Nakamoto's last widely accepted public forum post was in December two thousand ten.",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559641s"
+  },
+  {
+   "ts": "2026-12-30T16:30:24Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Miles. No dramatic farewell speech? Just logged off like someone finishing a shift and grabbing dinner?",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559650s"
+  },
+  {
+   "ts": "2026-12-30T16:30:30Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It gets quieter. In April two thousand eleven, Satoshi wrote to a developer that they had moved on to other things.",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559656s"
+  },
+  {
+   "ts": "2026-12-30T16:30:37Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Moved on to other things! That's what you text when you quit a bad bowling league, not when you invent a whole new kind of money.",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559663s"
+  },
+  {
+   "ts": "2026-12-30T16:30:45Z",
+   "segment_id": "20261230T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Now for the real twist. Researchers estimate the early coins linked to Satoshi at around one million bitcoin, and those coins have never moved.",
+   "source_ids": [
+    "producer:omarchy-1798648200-1798646887",
+    "story.satoshi_vanishes.0",
+    "story.satoshi_vanishes.1",
+    "story.satoshi_vanishes.2",
+    "story.satoshi_vanishes.3",
+    "story.satoshi_vanishes.4",
+    "topic:3326aeb565e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2559671s"
   }
  ]
 }
