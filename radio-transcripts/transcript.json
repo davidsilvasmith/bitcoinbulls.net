@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T13:20:29Z",
+ "generated": "2026-12-30T14:00:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -111228,6 +111228,104 @@
     "topic:9fb0925b85a0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2548013s"
+  },
+  {
+   "ts": "2026-12-30T14:00:01Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Should a company put bitcoin on its balance sheet, or should the finance team stick to boring cash and call it a day?",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550627s"
+  },
+  {
+   "ts": "2026-12-30T14:00:07Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Put it on the balance sheet, Max! In my opinion, a fixed supply asset is a rational hedge against a currency that never stops growing.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550633s"
+  },
+  {
+   "ts": "2026-12-30T14:00:15Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A rational hedge, Rocky? In my view, that turns a software company into a leveraged volatility fund. Customers bought code, not a thriller.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550641s"
+  },
+  {
+   "ts": "2026-12-30T14:00:25Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "The software company Strategy first bought bitcoin for its treasury in August of two thousand twenty.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550651s"
+  },
+  {
+   "ts": "2026-12-30T14:00:30Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "See, Victor? Strategy jumped in headfirst. Calling that a thriller just sounds like you hate holding anything that fights back.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550656s"
+  },
+  {
+   "ts": "2026-12-30T14:00:38Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fights back? Rocky, a treasury is supposed to keep the lights on, not test the chief accountant's pulse. It is like a plumber bolting a slot machine onto the van.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550664s"
+  },
+  {
+   "ts": "2026-12-30T14:00:49Z",
+   "segment_id": "20261230T140000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "max",
+   "text": "Tesla disclosed a bitcoin purchase of about one and a half billion dollars in February of two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1798639200-1798636081",
+    "question.corporate_treasuries.1",
+    "question.corporate_treasuries.2",
+    "topic:c43f476d44d5"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550675s"
   }
  ]
 }

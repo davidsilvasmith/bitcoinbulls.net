@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T13:20:29Z.
+Last updated 2026-12-30T14:00:53Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 14:00Z — Bull vs Bear
+
+- [14:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550627s) **Max:** Should a company put bitcoin on its balance sheet, or should the finance team stick to boring cash and call it a day? _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550633s) **Rocky:** Put it on the balance sheet, Max! In my opinion, a fixed supply asset is a rational hedge against a currency that never stops growing. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:00:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550641s) **Victor:** A rational hedge, Rocky? In my view, that turns a software company into a leveraged volatility fund. Customers bought code, not a thriller. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:00:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550651s) **Max:** The software company Strategy first bought bitcoin for its treasury in August of two thousand twenty. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:00:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550656s) **Rocky:** See, Victor? Strategy jumped in headfirst. Calling that a thriller just sounds like you hate holding anything that fights back. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:00:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550664s) **Victor:** Fights back? Rocky, a treasury is supposed to keep the lights on, not test the chief accountant's pulse. It is like a plumber bolting a slot machine onto the van. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
+- [14:00:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550675s) **Max:** Tesla disclosed a bitcoin purchase of about one and a half billion dollars in February of two thousand twenty one. _(sources: producer:omarchy-1798639200-1798636081, question.corporate_treasuries.1, question.corporate_treasuries.2, topic:c43f476d44d5)_
 
 ## 2026-12-30 13:15Z — Bitcoin Lounge
 
