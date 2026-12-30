@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T07:50:52Z",
+ "generated": "2026-12-30T09:21:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -109750,6 +109750,132 @@
     "topic:eb16b2d4cd36"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2528131s"
+  },
+  {
+   "ts": "2026-12-30T09:15:02Z",
+   "segment_id": "20261230T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Time to open the scoreboard, gentlemen: whose old talk aged better, and who owes the mirror an apology?",
+   "source_ids": [
+    "producer:omarchy-1798622100-1798621685",
+    "market.drift3h",
+    "market.price",
+    "topic:aeb14e51707a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533528s"
+  },
+  {
+   "ts": "2026-12-30T09:15:07Z",
+   "segment_id": "20261230T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Oh, Victor's mirror, Max! He told Bitcoin fans to tape that courtroom floor story on the glass since hype fades faster than the stuffing.",
+   "source_ids": [
+    "producer:omarchy-1798622100-1798621685",
+    "market.drift3h",
+    "market.price",
+    "topic:aeb14e51707a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533533s"
+  },
+  {
+   "ts": "2026-12-30T09:15:13Z",
+   "segment_id": "20261230T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "My mirror still looks dignified, Rocky. Read the board before you start renaming your kitchen cabinet Vault and giving up soup.",
+   "source_ids": [
+    "producer:omarchy-1798622100-1798621685",
+    "market.drift3h",
+    "market.price",
+    "topic:aeb14e51707a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533539s"
+  },
+  {
+   "ts": "2026-12-30T09:15:21Z",
+   "segment_id": "20261230T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Buzzers down. Bitcoin's on chain price is about forty eight thousand seven hundred seventy six dollars. Three hours ago it was about forty eight thousand seven hundred six dollars, so it is up zero point one percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798622100-1798621685",
+    "market.drift3h",
+    "market.price",
+    "topic:aeb14e51707a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533547s"
+  },
+  {
+   "ts": "2026-12-30T09:15:34Z",
+   "segment_id": "20261230T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Ding, ding! In my opinion, that looks nothing like fading stuffing. Nobody can crank out extra coins when a craze catches fire, and public companies even copied the idea of holding it. Give me the confetti, Max!",
+   "source_ids": [
+    "producer:omarchy-1798622100-1798621685",
+    "market.drift3h",
+    "market.price",
+    "topic:aeb14e51707a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533560s"
+  },
+  {
+   "ts": "2026-12-30T09:15:46Z",
+   "segment_id": "20261230T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hold the confetti, Rocky. A nudge that tiny is barely a stroll, though fine, my mirror tape can stay in the drawer for now. Still, in my view, code cannot know a customer's face across the counter.",
+   "source_ids": [
+    "producer:omarchy-1798622100-1798621685",
+    "market.drift3h",
+    "market.price",
+    "topic:aeb14e51707a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533572s"
+  },
+  {
+   "ts": "2026-12-30T09:15:59Z",
+   "segment_id": "20261230T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Ooh, the mirror tape goes back in the drawer! Bonus round from dinner court. Victor warned checking the price turns the dining room into a trading pit, while Rocky called salting before tasting sabotage. Victor, concede or swing?",
+   "source_ids": [
+    "producer:omarchy-1798622100-1798621685",
+    "market.drift3h",
+    "market.price",
+    "topic:aeb14e51707a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533585s"
+  },
+  {
+   "ts": "2026-12-30T09:16:12Z",
+   "segment_id": "20261230T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Swing, Max. Ignoring the whole table to peek at a wiggle that tiny is pure tragedy. Look, I lost the courtroom floor round, I own it. Just keep your phone out of the mashed potatoes.",
+   "source_ids": [
+    "producer:omarchy-1798622100-1798621685",
+    "market.drift3h",
+    "market.price",
+    "topic:aeb14e51707a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533598s"
+  },
+  {
+   "ts": "2026-12-30T09:16:25Z",
+   "segment_id": "20261230T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Deal, Victor! The phone stays out of the potatoes, the salt stays off the steak, and I am still not renaming the soup cabinet Vault.",
+   "source_ids": [
+    "producer:omarchy-1798622100-1798621685",
+    "market.drift3h",
+    "market.price",
+    "topic:aeb14e51707a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533611s"
   }
  ]
 }

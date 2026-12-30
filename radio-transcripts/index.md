@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T07:50:52Z.
+Last updated 2026-12-30T09:21:22Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 09:15Z — Bitcoin Lounge
+
+- [09:15:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533528s) **Max:** Time to open the scoreboard, gentlemen: whose old talk aged better, and who owes the mirror an apology? _(sources: producer:omarchy-1798622100-1798621685, market.drift3h, market.price, topic:aeb14e51707a)_
+- [09:15:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533533s) **Rocky:** Oh, Victor's mirror, Max! He told Bitcoin fans to tape that courtroom floor story on the glass since hype fades faster than the stuffing. _(sources: producer:omarchy-1798622100-1798621685, market.drift3h, market.price, topic:aeb14e51707a)_
+- [09:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533539s) **Victor:** My mirror still looks dignified, Rocky. Read the board before you start renaming your kitchen cabinet Vault and giving up soup. _(sources: producer:omarchy-1798622100-1798621685, market.drift3h, market.price, topic:aeb14e51707a)_
+- [09:15:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533547s) **Max:** Buzzers down. Bitcoin's on chain price is about forty eight thousand seven hundred seventy six dollars. Three hours ago it was about forty eight thousand seven hundred six dollars, so it is up zero point one percent since then. _(sources: producer:omarchy-1798622100-1798621685, market.drift3h, market.price, topic:aeb14e51707a)_
+- [09:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533560s) **Rocky:** Ding, ding! In my opinion, that looks nothing like fading stuffing. Nobody can crank out extra coins when a craze catches fire, and public companies even copied the idea of holding it. Give me the confetti, Max! _(sources: producer:omarchy-1798622100-1798621685, market.drift3h, market.price, topic:aeb14e51707a)_
+- [09:15:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533572s) **Victor:** Hold the confetti, Rocky. A nudge that tiny is barely a stroll, though fine, my mirror tape can stay in the drawer for now. Still, in my view, code cannot know a customer's face across the counter. _(sources: producer:omarchy-1798622100-1798621685, market.drift3h, market.price, topic:aeb14e51707a)_
+- [09:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533585s) **Max:** Ooh, the mirror tape goes back in the drawer! Bonus round from dinner court. Victor warned checking the price turns the dining room into a trading pit, while Rocky called salting before tasting sabotage. Victor, concede or swing? _(sources: producer:omarchy-1798622100-1798621685, market.drift3h, market.price, topic:aeb14e51707a)_
+- [09:16:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533598s) **Victor:** Swing, Max. Ignoring the whole table to peek at a wiggle that tiny is pure tragedy. Look, I lost the courtroom floor round, I own it. Just keep your phone out of the mashed potatoes. _(sources: producer:omarchy-1798622100-1798621685, market.drift3h, market.price, topic:aeb14e51707a)_
+- [09:16:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2533611s) **Rocky:** Deal, Victor! The phone stays out of the potatoes, the salt stays off the steak, and I am still not renaming the soup cabinet Vault. _(sources: producer:omarchy-1798622100-1798621685, market.drift3h, market.price, topic:aeb14e51707a)_
 
 ## 2026-12-30 07:45Z — Bitcoin Lounge
 
