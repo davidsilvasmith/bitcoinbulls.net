@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T20:21:21Z",
+ "generated": "2026-12-30T20:31:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -114100,6 +114100,78 @@
     "topic:fe46262ca9f8"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2573187s"
+  },
+  {
+   "ts": "2026-12-30T20:30:01Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court is open, and the motion asks a solemn question: should children receive their allowance in bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574027s"
+  },
+  {
+   "ts": "2026-12-30T20:30:07Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Yes, Your Honor! Handing kids bitcoin for taking out the trash is the finest lesson in patience ever invented. No candy impulse traps, no shiny plastic junk falling apart in the driveway, just pure long view discipline!",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574033s"
+  },
+  {
+   "ts": "2026-12-30T20:30:20Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Patience, Rocky? Please. Before kids memorize cryptography, they should learn that ice cream melts. Try explaining a soggy waffle cone during a hot July afternoon while their allowance refuses to negotiate with the ice cream truck.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574046s"
+  },
+  {
+   "ts": "2026-12-30T20:30:35Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Aha, Victor admits it! Ice cream vanishes down your shirt and leaves nothing but sticky elbows and regret. Wait it out with bitcoin and suddenly your kid understands delayed gratification better than most grownups.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574061s"
+  },
+  {
+   "ts": "2026-12-30T20:30:47Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sticky elbows teach physics, Rocky! Heat melts fudge swirl, sunlight wins, and crying does not pause gravity. Put allowance into imaginary magic beans and watch a tired child stare at a glowing screen begging for a lemonade stand refund.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574073s"
+  },
+  {
+   "ts": "2026-12-30T20:31:05Z",
+   "segment_id": "20261230T203000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! Fresh court rule. Nobody may praise household chores or lecture about lemonade stands without saluting an empty cereal bowl and whispering thank you to the toaster.",
+   "source_ids": [
+    "producer:omarchy-1798662600-1798661293",
+    "topic:5c0f07c5c715"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574091s"
   }
  ]
 }

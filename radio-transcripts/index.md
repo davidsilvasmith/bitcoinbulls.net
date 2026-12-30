@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T20:21:21Z.
+Last updated 2026-12-30T20:31:14Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 20:30Z — Bull vs Bear
+
+- [20:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574027s) **Miles:** Court is open, and the motion asks a solemn question: should children receive their allowance in bitcoin? _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:30:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574033s) **Rocky:** Yes, Your Honor! Handing kids bitcoin for taking out the trash is the finest lesson in patience ever invented. No candy impulse traps, no shiny plastic junk falling apart in the driveway, just pure long view discipline! _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574046s) **Victor:** Patience, Rocky? Please. Before kids memorize cryptography, they should learn that ice cream melts. Try explaining a soggy waffle cone during a hot July afternoon while their allowance refuses to negotiate with the ice cream truck. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574061s) **Rocky:** Aha, Victor admits it! Ice cream vanishes down your shirt and leaves nothing but sticky elbows and regret. Wait it out with bitcoin and suddenly your kid understands delayed gratification better than most grownups. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574073s) **Victor:** Sticky elbows teach physics, Rocky! Heat melts fudge swirl, sunlight wins, and crying does not pause gravity. Put allowance into imaginary magic beans and watch a tired child stare at a glowing screen begging for a lemonade stand refund. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
+- [20:31:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2574091s) **Miles:** Order! Fresh court rule. Nobody may praise household chores or lecture about lemonade stands without saluting an empty cereal bowl and whispering thank you to the toaster. _(sources: producer:omarchy-1798662600-1798661293, topic:5c0f07c5c715)_
 
 ## 2026-12-30 20:15Z — Bitcoin Lounge
 
