@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-29T23:40:50Z.
+Last updated 2026-12-30T00:20:50Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 00:15Z — Bitcoin Lounge
+
+- [00:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501127s) **Miles:** Where did the word hodl actually come from? _(sources: producer:omarchy-1798589700-1798589285, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [00:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501130s) **Nova:** Wait, Miles, I always assumed some committee of finance nerds invented a clever acronym for it. Hold on for dear life, or something cheesy like that? _(sources: producer:omarchy-1798589700-1798589285, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [00:15:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501139s) **Miles:** People love pretending it started as a clever acronym, Nova. The real origin is way funnier and a lot more honest than any boardroom slogan. On December eighteenth, two thousand thirteen, during a sharp price drop, a BitcoinTalk user posted a rant titled I AM HODLING. _(sources: producer:omarchy-1798589700-1798589285, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [00:15:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501156s) **Nova:** I am hodling? Did he just mash the keyboard during the drop and forget to hit backspace? _(sources: producer:omarchy-1798589700-1798589285, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [00:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501162s) **Miles:** He admitted in the post that he had been drinking whisky and that he was a bad trader. _(sources: producer:omarchy-1798589700-1798589285, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [00:15:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501167s) **Nova:** Oh, I love this guy already! Glass of whisky nearby, typing straight through a sharp price drop, and totally honest about being a bad trader. _(sources: producer:omarchy-1798589700-1798589285, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [00:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501177s) **Miles:** His point was simple: he was not going to sell in a panic. Picture carving a typo onto a wooden fence post during a storm, then watching the whole town copy your spelling and print it on banners. He owned the goof and kept going. The misspelling caught on, and hodl became one of the best known words in crypto. _(sources: producer:omarchy-1798589700-1798589285, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [00:16:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501195s) **Nova:** So an entire rally cry grew out of a guy confessing over whisky that he was bad at trading? _(sources: producer:omarchy-1798589700-1798589285, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
+- [00:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501200s) **Rocky:** In my opinion, Nova, that story explains why Bitcoin still feels different now. People skip the polished suits and cheer for the honest believer who admits flaws and refuses to flinch during a sharp drop. Besides, in my view, stubborn thumbs still beat frantic button mashing every time. Whisky optional, backbone required! _(sources: producer:omarchy-1798589700-1798589285, story.hodl.0, story.hodl.1, story.hodl.2, story.hodl.3, story.hodl.4, topic:0040815b1dc4)_
 
 ## 2026-12-29 23:30Z — Bitcoin Lounge
 

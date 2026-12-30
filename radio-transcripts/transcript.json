@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-29T23:40:50Z",
+ "generated": "2026-12-30T00:20:50Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -107501,6 +107501,159 @@
     "topic:b3fc3885dfee"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2498577s"
+  },
+  {
+   "ts": "2026-12-30T00:15:01Z",
+   "segment_id": "20261230T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Where did the word hodl actually come from?",
+   "source_ids": [
+    "producer:omarchy-1798589700-1798589285",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501127s"
+  },
+  {
+   "ts": "2026-12-30T00:15:04Z",
+   "segment_id": "20261230T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, I always assumed some committee of finance nerds invented a clever acronym for it. Hold on for dear life, or something cheesy like that?",
+   "source_ids": [
+    "producer:omarchy-1798589700-1798589285",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501130s"
+  },
+  {
+   "ts": "2026-12-30T00:15:13Z",
+   "segment_id": "20261230T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "People love pretending it started as a clever acronym, Nova. The real origin is way funnier and a lot more honest than any boardroom slogan. On December eighteenth, two thousand thirteen, during a sharp price drop, a BitcoinTalk user posted a rant titled I AM HODLING.",
+   "source_ids": [
+    "producer:omarchy-1798589700-1798589285",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501139s"
+  },
+  {
+   "ts": "2026-12-30T00:15:30Z",
+   "segment_id": "20261230T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "I am hodling? Did he just mash the keyboard during the drop and forget to hit backspace?",
+   "source_ids": [
+    "producer:omarchy-1798589700-1798589285",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501156s"
+  },
+  {
+   "ts": "2026-12-30T00:15:36Z",
+   "segment_id": "20261230T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "He admitted in the post that he had been drinking whisky and that he was a bad trader.",
+   "source_ids": [
+    "producer:omarchy-1798589700-1798589285",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501162s"
+  },
+  {
+   "ts": "2026-12-30T00:15:41Z",
+   "segment_id": "20261230T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh, I love this guy already! Glass of whisky nearby, typing straight through a sharp price drop, and totally honest about being a bad trader.",
+   "source_ids": [
+    "producer:omarchy-1798589700-1798589285",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501167s"
+  },
+  {
+   "ts": "2026-12-30T00:15:51Z",
+   "segment_id": "20261230T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "His point was simple: he was not going to sell in a panic. Picture carving a typo onto a wooden fence post during a storm, then watching the whole town copy your spelling and print it on banners. He owned the goof and kept going. The misspelling caught on, and hodl became one of the best known words in crypto.",
+   "source_ids": [
+    "producer:omarchy-1798589700-1798589285",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501177s"
+  },
+  {
+   "ts": "2026-12-30T00:16:09Z",
+   "segment_id": "20261230T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So an entire rally cry grew out of a guy confessing over whisky that he was bad at trading?",
+   "source_ids": [
+    "producer:omarchy-1798589700-1798589285",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501195s"
+  },
+  {
+   "ts": "2026-12-30T00:16:14Z",
+   "segment_id": "20261230T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that story explains why Bitcoin still feels different now. People skip the polished suits and cheer for the honest believer who admits flaws and refuses to flinch during a sharp drop. Besides, in my view, stubborn thumbs still beat frantic button mashing every time. Whisky optional, backbone required!",
+   "source_ids": [
+    "producer:omarchy-1798589700-1798589285",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2501200s"
   }
  ]
 }
