@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T03:11:13Z",
+ "generated": "2026-12-30T03:51:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -108410,6 +108410,156 @@
     "topic:7dfce7c375bf"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511147s"
+  },
+  {
+   "ts": "2026-12-30T03:45:03Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Wait, here is a head scratcher. If mining muscle only crept up a bit over the past month, why is Bitcoin bracing for a much steeper climb while fees stay calm?",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513729s"
+  },
+  {
+   "ts": "2026-12-30T03:45:14Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Put the readings on the board, Nova. Bitcoin's mining hash rate is about nine hundred fourteen exahashes per second, up one point one percent over the past month. Look right beside it, though. The next difficulty adjustment is estimated at an increase of about nine percent, with one thousand five hundred sixty two blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513740s"
+  },
+  {
+   "ts": "2026-12-30T03:45:34Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "A second, Max! Barely a nudge in power, yet a much bigger climb ahead? What are folks paying to catch a seat in line?",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513760s"
+  },
+  {
+   "ts": "2026-12-30T03:45:42Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Calmest board in town. The fee for the next block is about one satoshi per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513768s"
+  },
+  {
+   "ts": "2026-12-30T03:45:49Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Hold on, Max. Miners are humming away, the climb ahead looks steep, and nobody is even elbowing for the next block? Sounds suspiciously polite for money.",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513775s"
+  },
+  {
+   "ts": "2026-12-30T03:45:58Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Think of the network like a smart treadmill, Miles. Whenever runners hit a hot streak and finish laps ahead of schedule, the belt tilts steeper to keep the beat steady. Whenever they slow down, it eases back flat.",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513784s"
+  },
+  {
+   "ts": "2026-12-30T03:46:10Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Oh! So hash rate just tracks total horsepower running on the belt, while difficulty is how steep the ramp tilts back?",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513796s"
+  },
+  {
+   "ts": "2026-12-30T03:46:17Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Alright, Max, translate that for a normal holder standing in kitchen slippers. Why should anybody care if the gym belt gets steeper?",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513803s"
+  },
+  {
+   "ts": "2026-12-30T03:46:25Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Gentle fees keep sending coins easy on the wallet, while a shifting ramp protects the steady beat of new blocks without needing a boss. Just watch that estimated climb wiggle as those remaining blocks finish.",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513811s"
+  },
+  {
+   "ts": "2026-12-30T03:46:36Z",
+   "segment_id": "20261230T034500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So miners laced up fancier sneakers, and the treadmill got petty and tilted steeper. My kind of sport, honestly. Machines sweating uphill while I lounge in slippers eyeing gentle fees.",
+   "source_ids": [
+    "producer:omarchy-1798602300-1798600092",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:09895101c7fa"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2513822s"
   }
  ]
 }
