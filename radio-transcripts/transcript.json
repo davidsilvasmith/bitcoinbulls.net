@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T17:21:04Z",
+ "generated": "2026-12-30T18:20:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -112921,6 +112921,176 @@
     "topic:4e8a1dee5f1d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562422s"
+  },
+  {
+   "ts": "2026-12-30T18:15:02Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Can a scarce currency suddenly drown in impossible extra coins?",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2565928s"
+  },
+  {
+   "ts": "2026-12-30T18:15:06Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, drown, Miles? Are we talking about somebody knocking over a piggy bank, or did the ledger really break?",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2565932s"
+  },
+  {
+   "ts": "2026-12-30T18:15:13Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happens when a currency capped at twenty one million suddenly has billions of extra coins? On August fifteenth, two thousand ten, a bug let someone create more than one hundred eighty four billion bitcoin in a single transaction.",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2565939s"
+  },
+  {
+   "ts": "2026-12-30T18:15:27Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold everything. More than one hundred eighty four billion? In a single transaction? I would need a bigger wallet and a fainting couch.",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2565953s"
+  },
+  {
+   "ts": "2026-12-30T18:15:35Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Picture opening the seating chart for a cozy neighborhood diner and spotting someone who reserved the entire galaxy for brunch. Nobody blinks past that. The supply is supposed to stop at twenty one million coins, so the error was obvious to anyone who looked at the block.",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2565961s"
+  },
+  {
+   "ts": "2026-12-30T18:15:50Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So nobody tried to quietly spend it at the corner store? Wait, if the mistake sat right there in plain sight, how did they clean up that mess?",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2565976s"
+  },
+  {
+   "ts": "2026-12-30T18:15:59Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Developers released a fix within hours, and miners rebuilt the chain without the bad transaction. It is still remembered as the most serious bug in Bitcoin's history.",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2565985s"
+  },
+  {
+   "ts": "2026-12-30T18:16:09Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Miles, that is a comeback story worth framing. Catching a monster flaw in plain sight and rebuilding cleanly tells you plenty about how tough the network really is.",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2565995s"
+  },
+  {
+   "ts": "2026-12-30T18:16:19Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So your pitch for the most serious bug ever is that it was basically a stress test in sweatpants?",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2566005s"
+  },
+  {
+   "ts": "2026-12-30T18:16:25Z",
+   "segment_id": "20261230T181500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Careful, Nova. If Rocky spins that any harder, he will start calling the bug a free software upgrade and sending it a birthday card.",
+   "source_ids": [
+    "producer:omarchy-1798654500-1798654085",
+    "story.overflow_bug.0",
+    "story.overflow_bug.1",
+    "story.overflow_bug.2",
+    "story.overflow_bug.3",
+    "story.overflow_bug.4",
+    "topic:b835a9f51268"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2566011s"
   }
  ]
 }
