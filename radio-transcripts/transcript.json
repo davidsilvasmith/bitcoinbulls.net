@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T06:51:16Z",
+ "generated": "2026-12-30T07:50:52Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -109716,6 +109716,40 @@
     "topic:9e2c2d8e3a98"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2524625s"
+  },
+  {
+   "ts": "2026-12-30T07:45:00Z",
+   "segment_id": "20261230T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What happens when every big bank in the country closes for half a year?",
+   "source_ids": [
+    "producer:omarchy-1798616700-1798614487",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2528126s"
+  },
+  {
+   "ts": "2026-12-30T07:45:05Z",
+   "segment_id": "20261230T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, closes? Victor, did everyone panic, hoard soup cans, and trade couch cushions for bread?",
+   "source_ids": [
+    "producer:omarchy-1798616700-1798614487",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2528131s"
   }
  ]
 }

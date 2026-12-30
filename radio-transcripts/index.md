@@ -8,13 +8,18 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T06:51:16Z.
+Last updated 2026-12-30T07:50:52Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 07:45Z — Bitcoin Lounge
+
+- [07:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2528126s) **Victor:** What happens when every big bank in the country closes for half a year? _(sources: producer:omarchy-1798616700-1798614487, money.irish_bank_strike.0, money.irish_bank_strike.1, money.irish_bank_strike.2, money.irish_bank_strike.3, money.irish_bank_strike.4, topic:eb16b2d4cd36)_
+- [07:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2528131s) **Nova:** Wait, closes? Victor, did everyone panic, hoard soup cans, and trade couch cushions for bread? _(sources: producer:omarchy-1798616700-1798614487, money.irish_bank_strike.0, money.irish_bank_strike.1, money.irish_bank_strike.2, money.irish_bank_strike.3, money.irish_bank_strike.4, topic:eb16b2d4cd36)_
 
 ## 2026-12-30 06:45Z — Bitcoin Lounge
 
