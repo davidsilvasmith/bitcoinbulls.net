@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T16:50:53Z",
+ "generated": "2026-12-30T17:21:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -112683,6 +112683,244 @@
     "topic:75260142d94f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2560683s"
+  },
+  {
+   "ts": "2026-12-30T17:15:01Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Has bookkeeping ever burned down a palace?",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562327s"
+  },
+  {
+   "ts": "2026-12-30T17:15:04Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, a palace? Did somebody get so furious over a lunch receipt that they tossed a candle at the tax office?",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562330s"
+  },
+  {
+   "ts": "2026-12-30T17:15:12Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I respect the passion, Nova! Never underestimate an accountant running low on patience and out of spare ink.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562338s"
+  },
+  {
+   "ts": "2026-12-30T17:15:18Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No ink at all, Rocky. For centuries, England's treasury kept track of debts by cutting notches into wooden sticks and splitting each stick in two, leaving one half for each side.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562344s"
+  },
+  {
+   "ts": "2026-12-30T17:15:30Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, wooden sticks? Like fancy firewood? Were they afraid somebody would grab a pocketknife and carve in a bigger refund?",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562356s"
+  },
+  {
+   "ts": "2026-12-30T17:15:38Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Clever guess, Nova, except the split had to match, which made a tally stick very hard to fake.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562364s"
+  },
+  {
+   "ts": "2026-12-30T17:15:44Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Genius! Honestly, I'm impressed. Good luck forging a matching wood split without turning into a carpenter first.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562370s"
+  },
+  {
+   "ts": "2026-12-30T17:15:51Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Okay, so England's sitting on a pile of tamper proof twigs. Do they build a giant museum shelf, or start selling them as souvenirs?",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562377s"
+  },
+  {
+   "ts": "2026-12-30T17:15:59Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Neither. In October eighteen thirty four, workers were told to burn cartloads of the old sticks in furnaces tucked under the House of Lords.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562385s"
+  },
+  {
+   "ts": "2026-12-30T17:16:09Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hey, I love decisive cleanup! Out with the clutter, keep the basement toasty! What a bold move in efficiency.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562395s"
+  },
+  {
+   "ts": "2026-12-30T17:16:16Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Victor, please tell me somebody just ended up with smoky curtains and a grumpy landlord.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562402s"
+  },
+  {
+   "ts": "2026-12-30T17:16:21Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Far worse, Nova. The furnaces overheated, and the fire destroyed most of the Palace of Westminster.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562407s"
+  },
+  {
+   "ts": "2026-12-30T17:16:28Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "My opinion? That's why I like Bitcoin. Nobody can shovel an open ledger into a basement furnace to tidy up the office.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562414s"
+  },
+  {
+   "ts": "2026-12-30T17:16:36Z",
+   "segment_id": "20261230T171500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, people always trust the tidying plan right up until the paperwork burns the building down.",
+   "source_ids": [
+    "producer:omarchy-1798650900-1798650491",
+    "money.tally_fire.0",
+    "money.tally_fire.1",
+    "money.tally_fire.2",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "topic:4e8a1dee5f1d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2562422s"
   }
  ]
 }
