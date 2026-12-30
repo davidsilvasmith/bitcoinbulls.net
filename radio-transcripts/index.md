@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T11:21:19Z.
+Last updated 2026-12-30T11:30:56Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 11:30Z — Bitcoin Lounge
+
+- [11:30:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541628s) **Max:** How do you sell something you do not own, that everyone in the world can see? Which famous Paris landmark did a smooth talker actually sell as scrap metal? _(sources: producer:omarchy-1798630200-1798628889, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.4, story.pizza_day.0, story.pizza_day.1, story.pizza_day.2, topic:2fc5db253463)_
+- [11:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541643s) **Rocky:** That has to be the giant downtown clock tower, Max! No way anybody pulls off a scam like that with something bigger than a flagpole. _(sources: producer:omarchy-1798630200-1798628889, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.4, story.pizza_day.0, story.pizza_day.1, story.pizza_day.2, topic:2fc5db253463)_
+- [11:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541650s) **Victor:** A flagpole, Rocky? Please. It was obviously the Eiffel Tower, bought by an eager scrap dealer who forgot to check the paperwork. _(sources: producer:omarchy-1798630200-1798628889, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.4, story.pizza_day.0, story.pizza_day.1, story.pizza_day.2, topic:2fc5db253463)_
+- [11:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541659s) **Max:** Victor pulls ahead! In nineteen twenty five, con man Victor Lustig read the Eiffel Tower was expensive to maintain, posed as a French government official, invited scrap metal dealers to a secret meeting at a grand Paris hotel, and one paid to haul it away before he slipped out of the country with the money. _(sources: producer:omarchy-1798630200-1798628889, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.4, story.pizza_day.0, story.pizza_day.1, story.pizza_day.2, topic:2fc5db253463)_
+- [11:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541676s) **Max:** Next round. Is it counterfeit if the real printer made it? After a man convinced respected London printer Waterlow and Sons to print genuine Portuguese banknotes, how did investigators finally catch him? _(sources: producer:omarchy-1798630200-1798628889, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.2, money.eiffel_tower.3, money.portugal_notes.0, money.portugal_notes.1, money.portugal_notes.2, money.portugal_notes.4, story.pizza_day.0, story.pizza_day.1, story.pizza_day.2, topic:2fc5db253463)_
 
 ## 2026-12-30 11:15Z — Bitcoin Lounge
 

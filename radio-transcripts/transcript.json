@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T11:21:19Z",
+ "generated": "2026-12-30T11:30:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -110280,6 +110280,121 @@
     "topic:87f5f4013e23"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540802s"
+  },
+  {
+   "ts": "2026-12-30T11:30:02Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "How do you sell something you do not own, that everyone in the world can see? Which famous Paris landmark did a smooth talker actually sell as scrap metal?",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541628s"
+  },
+  {
+   "ts": "2026-12-30T11:30:17Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That has to be the giant downtown clock tower, Max! No way anybody pulls off a scam like that with something bigger than a flagpole.",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541643s"
+  },
+  {
+   "ts": "2026-12-30T11:30:24Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A flagpole, Rocky? Please. It was obviously the Eiffel Tower, bought by an eager scrap dealer who forgot to check the paperwork.",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541650s"
+  },
+  {
+   "ts": "2026-12-30T11:30:33Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor pulls ahead! In nineteen twenty five, con man Victor Lustig read the Eiffel Tower was expensive to maintain, posed as a French government official, invited scrap metal dealers to a secret meeting at a grand Paris hotel, and one paid to haul it away before he slipped out of the country with the money.",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541659s"
+  },
+  {
+   "ts": "2026-12-30T11:30:50Z",
+   "segment_id": "20261230T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Next round. Is it counterfeit if the real printer made it? After a man convinced respected London printer Waterlow and Sons to print genuine Portuguese banknotes, how did investigators finally catch him?",
+   "source_ids": [
+    "producer:omarchy-1798630200-1798628889",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.2",
+    "money.eiffel_tower.3",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.2",
+    "money.portugal_notes.4",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "topic:2fc5db253463"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541676s"
   }
  ]
 }
