@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T03:01:07Z.
+Last updated 2026-12-30T03:11:13Z.
 
 ## Sources and Credits
 
@@ -24,6 +24,10 @@ Last updated 2026-12-30T03:01:07Z.
 - [03:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511063s) **Rocky:** Sea shanties do not keep the barnacles off your hull, Victor! And good luck burying heavy brass doubloons when the tide rises and washes your mark right off the beach. With bitcoin, the whole loot rides safely inside a captain's stubborn memory. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
 - [03:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511076s) **Miles:** Hold the anchors! New maritime court rule: any mention of stubborn pirate memory requires proof that the captain did not forget his own ship's name after cannon practice. Proceed with nautical dignity. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
 - [03:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511089s) **Victor:** Thank you, judge. And Rocky forgets the parrot factor! Squawking birds repeat everything they hear. Whisper your secret words near the crow's nest, and by sunset the whole harbor knows the password, even before the anchor drops. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
+- [03:01:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511104s) **Rocky:** Wait, Victor, you just handed me the trophy! Train the parrot to stay silent until the ransom arrives, and teach him to mock rival ships with fake gibberish! Meanwhile, your precious gold coins sink straight to the bottom every time a cannonball snaps the mast. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
+- [03:01:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511118s) **Miles:** Order in the bilge! Another fresh rule from the bench: no weaponizing parrots as security guards without offering crackers, shade, and full witness protection on a quiet barge. Now wrap up these closing arguments before the seagulls take over. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
+- [03:01:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511132s) **Victor:** Gladly, judge. Pirates want drama, clinking goblets, and shiny hats, not quiet hardware locked away from salt spray. A crew that cannot dump its booty on a tavern table and roar is just a book club wearing eyepatches. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
+- [03:02:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511147s) **Miles:** Verdict handed down: the parrot wins the captain's hat, pirates are ordered to keep all loot in mismatched wooden clogs, and Rocky must compose a roaring tavern ballad praising quiet alphabetical order. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
 
 ## 2026-12-30 02:30Z — Bitcoin Lounge
 

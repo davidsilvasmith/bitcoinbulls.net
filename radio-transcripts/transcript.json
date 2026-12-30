@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T03:01:07Z",
+ "generated": "2026-12-30T03:11:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -108362,6 +108362,54 @@
     "topic:7dfce7c375bf"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511089s"
+  },
+  {
+   "ts": "2026-12-30T03:01:18Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, Victor, you just handed me the trophy! Train the parrot to stay silent until the ransom arrives, and teach him to mock rival ships with fake gibberish! Meanwhile, your precious gold coins sink straight to the bottom every time a cannonball snaps the mast.",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511104s"
+  },
+  {
+   "ts": "2026-12-30T03:01:32Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the bilge! Another fresh rule from the bench: no weaponizing parrots as security guards without offering crackers, shade, and full witness protection on a quiet barge. Now wrap up these closing arguments before the seagulls take over.",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511118s"
+  },
+  {
+   "ts": "2026-12-30T03:01:46Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Gladly, judge. Pirates want drama, clinking goblets, and shiny hats, not quiet hardware locked away from salt spray. A crew that cannot dump its booty on a tavern table and roar is just a book club wearing eyepatches.",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511132s"
+  },
+  {
+   "ts": "2026-12-30T03:02:01Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict handed down: the parrot wins the captain's hat, pirates are ordered to keep all loot in mismatched wooden clogs, and Rocky must compose a roaring tavern ballad praising quiet alphabetical order.",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511147s"
   }
  ]
 }
