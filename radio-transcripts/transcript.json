@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T19:30:52Z",
+ "generated": "2026-12-30T19:40:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -113887,6 +113887,66 @@
     "topic:870458bc2bed"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570476s"
+  },
+  {
+   "ts": "2026-12-30T19:30:59Z",
+   "segment_id": "20261230T193000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Okay, Max, fun turf war. Still, if I just hold coins in my wallet and never touch a mining machine, why should I care? What does it cost to move a payment?",
+   "source_ids": [
+    "producer:omarchy-1798659000-1798657695",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:870458bc2bed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570485s"
+  },
+  {
+   "ts": "2026-12-30T19:31:09Z",
+   "segment_id": "20261230T193000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Check the lanes, Miles. The fee for the next block is about three satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798659000-1798657695",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:870458bc2bed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570495s"
+  },
+  {
+   "ts": "2026-12-30T19:31:16Z",
+   "segment_id": "20261230T193000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hold on, so all that muscle hums behind the curtain locking the rhythm steady, while sending a payment still feels wide open?",
+   "source_ids": [
+    "producer:omarchy-1798659000-1798657695",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:870458bc2bed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570502s"
+  },
+  {
+   "ts": "2026-12-30T19:31:23Z",
+   "segment_id": "20261230T193000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "That's the best kind of math, Nova. In my opinion, a normal holder gets to relax in the clubhouse sipping lukewarm coffee while the groundskeeper sweats outside keeping the line moving cheap.",
+   "source_ids": [
+    "producer:omarchy-1798659000-1798657695",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:870458bc2bed"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570509s"
   }
  ]
 }

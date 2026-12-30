@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T19:30:52Z.
+Last updated 2026-12-30T19:40:45Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,10 @@ Last updated 2026-12-30T19:30:52Z.
 - [19:30:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570455s) **Max:** Not for long! The next difficulty adjustment is estimated at an increase of about six point four percent, with one thousand four hundred sixty eight blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798659000-1798657695, network.difficulty, network.fees, network.hashrate, topic:870458bc2bed)_
 - [19:30:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570466s) **Miles:** Picture a stubborn groundskeeper on a golf course watching players sink easy shots, so he grows the rough taller and tucks the flag behind a sand trap. _(sources: producer:omarchy-1798659000-1798657695, network.difficulty, network.fees, network.hashrate, topic:870458bc2bed)_
 - [19:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570476s) **Max:** Spot on, Miles! Whenever extra computing power piles in to guess the winning code, the network tightens the puzzle so blocks keep landing on a steady rhythm instead of flooding in early. _(sources: producer:omarchy-1798659000-1798657695, network.difficulty, network.fees, network.hashrate, topic:870458bc2bed)_
+- [19:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570485s) **Miles:** Okay, Max, fun turf war. Still, if I just hold coins in my wallet and never touch a mining machine, why should I care? What does it cost to move a payment? _(sources: producer:omarchy-1798659000-1798657695, network.difficulty, network.fees, network.hashrate, topic:870458bc2bed)_
+- [19:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570495s) **Max:** Check the lanes, Miles. The fee for the next block is about three satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798659000-1798657695, network.difficulty, network.fees, network.hashrate, topic:870458bc2bed)_
+- [19:31:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570502s) **Nova:** Hold on, so all that muscle hums behind the curtain locking the rhythm steady, while sending a payment still feels wide open? _(sources: producer:omarchy-1798659000-1798657695, network.difficulty, network.fees, network.hashrate, topic:870458bc2bed)_
+- [19:31:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2570509s) **Miles:** That's the best kind of math, Nova. In my opinion, a normal holder gets to relax in the clubhouse sipping lukewarm coffee while the groundskeeper sweats outside keeping the line moving cheap. _(sources: producer:omarchy-1798659000-1798657695, network.difficulty, network.fees, network.hashrate, topic:870458bc2bed)_
 
 ## 2026-12-30 19:15Z — Bitcoin Lounge
 
