@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T14:11:19Z",
+ "generated": "2026-12-30T14:20:53Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -111410,6 +111410,222 @@
     "topic:c43f476d44d5"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2550731s"
+  },
+  {
+   "ts": "2026-12-30T14:15:02Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What is the most expensive meal anyone has ever ordered?",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551528s"
+  },
+  {
+   "ts": "2026-12-30T14:15:06Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, are we talking golden truffles in Paris, Miles, or did somebody accidentally leave their credit card open at a steakhouse?",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551532s"
+  },
+  {
+   "ts": "2026-12-30T14:15:14Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not even close, Nova. On May twenty second, two thousand ten, a Florida programmer named Laszlo Hanyecz paid ten thousand bitcoin for two Papa John's pizzas.",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551540s"
+  },
+  {
+   "ts": "2026-12-30T14:15:24Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Miles. Ten thousand bitcoin? For two pizzas? Please tell me someone handed him a crown and a parade with that order.",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551550s"
+  },
+  {
+   "ts": "2026-12-30T14:15:32Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "No crown, just a forum thread. He had posted the offer on the BitcoinTalk forum days earlier, and a nineteen year old in California named Jeremy Sturdivant took the deal.",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551558s"
+  },
+  {
+   "ts": "2026-12-30T14:15:41Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A nineteen year old in California? So the whole future of internet cash hinged on a teenager spotting a dinner deal on a message board.",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551567s"
+  },
+  {
+   "ts": "2026-12-30T14:15:49Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Sturdivant ordered the pizzas to Hanyecz's house and kept the coins, which were worth roughly forty dollars at the time.",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551575s"
+  },
+  {
+   "ts": "2026-12-30T14:15:56Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Roughly forty dollars? My stomach just dropped. Does Hanyecz wake up staring at the ceiling regretting that order?",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551582s"
+  },
+  {
+   "ts": "2026-12-30T14:16:04Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It is widely remembered as one of the first purchases of a physical good with bitcoin, and fans now call May twenty second Bitcoin Pizza Day. The twist? Hanyecz has said he does not regret it, because someone had to show that bitcoin could actually buy something.",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551590s"
+  },
+  {
+   "ts": "2026-12-30T14:16:19Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "No regrets at all? That man has nerves stronger than a day old pizza box.",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551605s"
+  },
+  {
+   "ts": "2026-12-30T14:16:24Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that dinner still sums up Bitcoin. Before it, coins lived strictly on screens; after it, people saw they could buy real food, like lighting the first match so everyone trusts the camp stove actually works.",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551610s"
+  },
+  {
+   "ts": "2026-12-30T14:16:36Z",
+   "segment_id": "20261230T141501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Funny how history keeps receipts, Rocky. Most folks frame a diploma on the wall; Bitcoin framed an empty cardboard box.",
+   "source_ids": [
+    "producer:omarchy-1798640100-1798639697",
+    "story.pizza_day.0",
+    "story.pizza_day.1",
+    "story.pizza_day.2",
+    "story.pizza_day.3",
+    "story.pizza_day.4",
+    "story.pizza_day.5",
+    "topic:ce15f75e5578"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2551622s"
   }
  ]
 }
