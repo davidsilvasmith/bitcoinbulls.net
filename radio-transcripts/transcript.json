@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T02:31:23Z",
+ "generated": "2026-12-30T02:41:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -108122,6 +108122,174 @@
     "topic:45fd03e0d46d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509304s"
+  },
+  {
+   "ts": "2026-12-30T02:31:25Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "England claimed a speck of land called Run, in what is now Indonesia, and the Dutch wanted it badly. In sixteen sixty seven, the Treaty of Breda let the Dutch keep Run and let the English keep a colony that included Manhattan. Run is still a quiet island with very few people, and Manhattan turned out rather differently.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509311s"
+  },
+  {
+   "ts": "2026-12-30T02:31:42Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky nails Run, so we are tied right down the middle heading into the final question. Before handling the majority of worldwide Bitcoin trading, what did the Tokyo based exchange Mount Gox originally stand for?",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509328s"
+  },
+  {
+   "ts": "2026-12-30T02:31:59Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! Monthly Gophers Online, obviously. Clearly started by folks trading shiny rocks in Tokyo.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509345s"
+  },
+  {
+   "ts": "2026-12-30T02:32:05Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hardly, Rocky. It stood for Magic The Gathering Online Exchange, a site for trading game cards. Imagine parking coins at a card shop.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509351s"
+  },
+  {
+   "ts": "2026-12-30T02:32:15Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The name Mount Gox came from Magic The Gathering Online Exchange, because the domain started as a site for trading game cards. By two thousand thirteen, the Tokyo based exchange handled the majority of Bitcoin trading worldwide.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509361s"
+  },
+  {
+   "ts": "2026-12-30T02:32:27Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Finally, balance returns to this desk. No dictionary audit needed when you actually know your trading card trivia.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509373s"
+  },
+  {
+   "ts": "2026-12-30T02:32:35Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold everything, Max! I demand a full recount on Monthly Gophers Online and a spice rack inspection! Cinnamon Bluff sounded way more official than Run!",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509381s"
+  },
+  {
+   "ts": "2026-12-30T02:32:44Z",
+   "segment_id": "20261230T023000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Recount denied, Rocky! Victor takes the crown, Rocky gets the consolation broom, and people at home, put your own score in the live chat.",
+   "source_ids": [
+    "producer:omarchy-1798597800-1798596489",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.nutmeg_manhattan.1",
+    "money.nutmeg_manhattan.2",
+    "money.nutmeg_manhattan.3",
+    "money.nutmeg_manhattan.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:45fd03e0d46d"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509390s"
   }
  ]
 }
