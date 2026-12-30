@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T11:40:32Z",
+ "generated": "2026-12-30T12:00:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -110510,6 +110510,54 @@
     "topic:2fc5db253463"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2541737s"
+  },
+  {
+   "ts": "2026-12-30T12:00:01Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Who guards your savings better: a bank vault or a grandmother?",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543427s"
+  },
+  {
+   "ts": "2026-12-30T12:00:07Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Your Honor, this case closes immediately. Nobody gets past a grandmother! Try sneaking near her cookie tin treasury and she spots your guilty elbows from the kitchen hallway before you even touch the latch.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543433s"
+  },
+  {
+   "ts": "2026-12-30T12:00:17Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Guilty elbows? Rocky, please. A grandmother folds instantly if you show up wearing a tidy sweater and ask about her garden. Steel bank vaults never melt when a nephew finally brings a warm casserole.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543443s"
+  },
+  {
+   "ts": "2026-12-30T12:00:31Z",
+   "segment_id": "20261230T120000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! Fresh courtroom rule: anyone mentioning casseroles must declare whether crunchy onions ride on top, and counsel may not weaponize cardigan compliments as financial evidence.",
+   "source_ids": [
+    "producer:omarchy-1798632000-1798628889",
+    "topic:8b9e81cfec3f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543457s"
   }
  ]
 }

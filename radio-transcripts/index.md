@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T11:40:32Z.
+Last updated 2026-12-30T12:00:37Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 12:00Z — Bull vs Bear
+
+- [12:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543427s) **Miles:** Who guards your savings better: a bank vault or a grandmother? _(sources: producer:omarchy-1798632000-1798628889, topic:8b9e81cfec3f)_
+- [12:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543433s) **Rocky:** Your Honor, this case closes immediately. Nobody gets past a grandmother! Try sneaking near her cookie tin treasury and she spots your guilty elbows from the kitchen hallway before you even touch the latch. _(sources: producer:omarchy-1798632000-1798628889, topic:8b9e81cfec3f)_
+- [12:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543443s) **Victor:** Guilty elbows? Rocky, please. A grandmother folds instantly if you show up wearing a tidy sweater and ask about her garden. Steel bank vaults never melt when a nephew finally brings a warm casserole. _(sources: producer:omarchy-1798632000-1798628889, topic:8b9e81cfec3f)_
+- [12:00:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2543457s) **Miles:** Order! Fresh courtroom rule: anyone mentioning casseroles must declare whether crunchy onions ride on top, and counsel may not weaponize cardigan compliments as financial evidence. _(sources: producer:omarchy-1798632000-1798628889, topic:8b9e81cfec3f)_
 
 ## 2026-12-30 11:30Z — Bitcoin Lounge
 
