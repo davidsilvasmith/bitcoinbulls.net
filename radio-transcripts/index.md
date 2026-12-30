@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T02:41:25Z.
+Last updated 2026-12-30T03:01:07Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-30 03:00Z — Bull vs Bear
+
+- [03:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511027s) **Miles:** Here is the motion before the galley: would pirates have loved bitcoin or hated it? _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
+- [03:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511034s) **Rocky:** Loved it, Miles! Think about the relief on a pirate's face. No heavy wooden chest to drag through jungle mud, no soggy parchment map to lose overboard, and no chance a sneaky crewmate goes digging behind your favorite palm tree. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
+- [03:00:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511047s) **Victor:** Completely hated it, Rocky. Nobody sings hearty sea shanties about a recovery phrase! Picture a full crew rowing through thunder, belting out dramatic verses about checking alphabetical order on a laminated card. Pure musical tragedy. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
+- [03:00:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511063s) **Rocky:** Sea shanties do not keep the barnacles off your hull, Victor! And good luck burying heavy brass doubloons when the tide rises and washes your mark right off the beach. With bitcoin, the whole loot rides safely inside a captain's stubborn memory. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
+- [03:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511076s) **Miles:** Hold the anchors! New maritime court rule: any mention of stubborn pirate memory requires proof that the captain did not forget his own ship's name after cannon practice. Proceed with nautical dignity. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
+- [03:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511089s) **Victor:** Thank you, judge. And Rocky forgets the parrot factor! Squawking birds repeat everything they hear. Whisper your secret words near the crow's nest, and by sunset the whole harbor knows the password, even before the anchor drops. _(sources: producer:omarchy-1798599600-1798596489, topic:7dfce7c375bf)_
 
 ## 2026-12-30 02:30Z — Bitcoin Lounge
 

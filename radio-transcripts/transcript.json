@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T02:41:25Z",
+ "generated": "2026-12-30T03:01:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -108290,6 +108290,78 @@
     "topic:45fd03e0d46d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2509390s"
+  },
+  {
+   "ts": "2026-12-30T03:00:01Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Here is the motion before the galley: would pirates have loved bitcoin or hated it?",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511027s"
+  },
+  {
+   "ts": "2026-12-30T03:00:08Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Loved it, Miles! Think about the relief on a pirate's face. No heavy wooden chest to drag through jungle mud, no soggy parchment map to lose overboard, and no chance a sneaky crewmate goes digging behind your favorite palm tree.",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511034s"
+  },
+  {
+   "ts": "2026-12-30T03:00:21Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Completely hated it, Rocky. Nobody sings hearty sea shanties about a recovery phrase! Picture a full crew rowing through thunder, belting out dramatic verses about checking alphabetical order on a laminated card. Pure musical tragedy.",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511047s"
+  },
+  {
+   "ts": "2026-12-30T03:00:37Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Sea shanties do not keep the barnacles off your hull, Victor! And good luck burying heavy brass doubloons when the tide rises and washes your mark right off the beach. With bitcoin, the whole loot rides safely inside a captain's stubborn memory.",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511063s"
+  },
+  {
+   "ts": "2026-12-30T03:00:50Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold the anchors! New maritime court rule: any mention of stubborn pirate memory requires proof that the captain did not forget his own ship's name after cannon practice. Proceed with nautical dignity.",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511076s"
+  },
+  {
+   "ts": "2026-12-30T03:01:03Z",
+   "segment_id": "20261230T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Thank you, judge. And Rocky forgets the parrot factor! Squawking birds repeat everything they hear. Whisper your secret words near the crow's nest, and by sunset the whole harbor knows the password, even before the anchor drops.",
+   "source_ids": [
+    "producer:omarchy-1798599600-1798596489",
+    "topic:7dfce7c375bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2511089s"
   }
  ]
 }
