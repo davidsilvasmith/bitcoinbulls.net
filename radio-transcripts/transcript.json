@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T10:50:38Z",
+ "generated": "2026-12-30T11:21:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -110110,6 +110110,176 @@
     "topic:d9f8761380c3"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2539031s"
+  },
+  {
+   "ts": "2026-12-30T11:15:02Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Why would a king arrest his own bankers on a Friday the thirteenth?",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540728s"
+  },
+  {
+   "ts": "2026-12-30T11:15:06Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, did they lose his crown behind the vault sofa? Or charge him an overdraft fee on a moat?",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540732s"
+  },
+  {
+   "ts": "2026-12-30T11:15:13Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No sofa involved, Nova. The Knights Templar let pilgrims leave money in one place and collect it in another, using written letters of credit. Their network of castles and houses made them bankers to nobles and kings.",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540739s"
+  },
+  {
+   "ts": "2026-12-30T11:15:27Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Travel notes and castle branches? Forget kings, I am jealous of the architecture! Did those knights hand out little free lollipops with every sword deposit?",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540753s"
+  },
+  {
+   "ts": "2026-12-30T11:15:36Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Okay, I know the twist. A rival knight cheated at jousting and ran off with the branch ledgers, right?",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540762s"
+  },
+  {
+   "ts": "2026-12-30T11:15:42Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Much simpler than jousting. King Philip the Fourth of France owed them a great deal of money.",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540768s"
+  },
+  {
+   "ts": "2026-12-30T11:15:48Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "They let a king run a giant tab and never demanded a receipt? Rocky is outraged at the customer service here. Even my barber wants cash up front!",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540774s"
+  },
+  {
+   "ts": "2026-12-30T11:15:57Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "On Friday, October thirteenth, thirteen hundred seven, he had the Templars in France arrested, and within a few years the order was dissolved.",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540783s"
+  },
+  {
+   "ts": "2026-12-30T11:16:06Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, that reminds me straight away of Bitcoin. A king can raid a castle vault and arrest every banker inside. Nobody can march into a software network and cancel the debt.",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540792s"
+  },
+  {
+   "ts": "2026-12-30T11:16:16Z",
+   "segment_id": "20261230T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, code keeps the royal guards out, Rocky. Still, no knight ever got locked out of a castle for tossing his written letter of credit in the trash.",
+   "source_ids": [
+    "producer:omarchy-1798629300-1798628889",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2540802s"
   }
  ]
 }
