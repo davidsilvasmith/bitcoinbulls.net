@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T01:11:15Z.
+Last updated 2026-12-31T01:21:33Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 01:15Z — Market Pulse
+
+- [01:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2591131s) **Max:** Who left the rally cap on the broadcast desk and forgot to warn Victor? Three hours ago it was about forty nine thousand fifty four dollars, and Bitcoin's on chain price is about fifty one thousand four hundred thirty dollars, up four point eight percent since then. _(sources: producer:omarchy-1798679700-1798679300, market.drift3h, market.price, topic:3b77e3509862)_
+- [01:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2591145s) **Rocky:** Rally cap? Max, I never took it off! I said patience looks sharp when the scoreboard climbs, and that climb is loud enough to wake the nosebleed seats. In my view, Victor's clipboard just ran out of ink. _(sources: producer:omarchy-1798679700-1798679300, market.drift3h, market.price, topic:3b77e3509862)_
+- [01:15:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2591156s) **Victor:** Ink is fine, Rocky. My grumble is official: the board moved up, sure, and you earned this inning. Still, in my view, I warned that a single brisk sprint does not prove a dynasty, so keep the champagne on ice until I finish my Parmesan weight audit. _(sources: producer:omarchy-1798679700-1798679300, market.drift3h, market.price, topic:3b77e3509862)_
+- [01:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2591174s) **Max:** Bragging rights on the board go to Rocky for calling patience sharp on a climbing scoreboard, while Victor keeps his eyebrow raised in the penalty box. Watch whether Rocky buys a louder whistle before the next bell rings. _(sources: producer:omarchy-1798679700-1798679300, market.drift3h, market.price, topic:3b77e3509862)_
 
 ## 2026-12-31 01:00Z — Bull vs Bear
 

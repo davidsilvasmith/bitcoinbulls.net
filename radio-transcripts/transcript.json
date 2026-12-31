@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T01:11:15Z",
+ "generated": "2026-12-31T01:21:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -115956,6 +115956,62 @@
     "topic:0691c41c85a2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590330s"
+  },
+  {
+   "ts": "2026-12-31T01:15:05Z",
+   "segment_id": "20261231T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Who left the rally cap on the broadcast desk and forgot to warn Victor? Three hours ago it was about forty nine thousand fifty four dollars, and Bitcoin's on chain price is about fifty one thousand four hundred thirty dollars, up four point eight percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798679700-1798679300",
+    "market.drift3h",
+    "market.price",
+    "topic:3b77e3509862"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2591131s"
+  },
+  {
+   "ts": "2026-12-31T01:15:19Z",
+   "segment_id": "20261231T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Rally cap? Max, I never took it off! I said patience looks sharp when the scoreboard climbs, and that climb is loud enough to wake the nosebleed seats. In my view, Victor's clipboard just ran out of ink.",
+   "source_ids": [
+    "producer:omarchy-1798679700-1798679300",
+    "market.drift3h",
+    "market.price",
+    "topic:3b77e3509862"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2591145s"
+  },
+  {
+   "ts": "2026-12-31T01:15:30Z",
+   "segment_id": "20261231T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Ink is fine, Rocky. My grumble is official: the board moved up, sure, and you earned this inning. Still, in my view, I warned that a single brisk sprint does not prove a dynasty, so keep the champagne on ice until I finish my Parmesan weight audit.",
+   "source_ids": [
+    "producer:omarchy-1798679700-1798679300",
+    "market.drift3h",
+    "market.price",
+    "topic:3b77e3509862"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2591156s"
+  },
+  {
+   "ts": "2026-12-31T01:15:48Z",
+   "segment_id": "20261231T011500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bragging rights on the board go to Rocky for calling patience sharp on a climbing scoreboard, while Victor keeps his eyebrow raised in the penalty box. Watch whether Rocky buys a louder whistle before the next bell rings.",
+   "source_ids": [
+    "producer:omarchy-1798679700-1798679300",
+    "market.drift3h",
+    "market.price",
+    "topic:3b77e3509862"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2591174s"
   }
  ]
 }
