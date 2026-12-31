@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T13:20:56Z",
+ "generated": "2026-12-31T16:21:11Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -119186,6 +119186,76 @@
     "topic:e3cc86bf6a9e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2634542s"
+  },
+  {
+   "ts": "2026-12-31T16:15:04Z",
+   "segment_id": "20261231T161500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Who left the stadium trapdoor wide open under the scoreboard? Bitcoin's on chain price is about forty nine thousand three hundred seventy one dollars. Three hours ago it was about fifty thousand eight hundred ninety five dollars, so it is down three percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798733700-1798733287",
+    "market.drift3h",
+    "market.price",
+    "topic:6513c4233b98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2645130s"
+  },
+  {
+   "ts": "2026-12-31T16:15:18Z",
+   "segment_id": "20261231T161500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Stop the stadium clock, Max. Red ink just hit the big board, and I didn't even need my windshield wiper audit or my SegWit spelling audit to watch the scoreboard tilt south.",
+   "source_ids": [
+    "producer:omarchy-1798733700-1798733287",
+    "market.drift3h",
+    "market.price",
+    "topic:6513c4233b98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2645144s"
+  },
+  {
+   "ts": "2026-12-31T16:15:30Z",
+   "segment_id": "20261231T161500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Catch your breath, Victor. A dip on the screen never dents my spirits, and nobody tacked extra zeros onto Bitcoin's supply while the whistles blew. In my view, that scoreboard always invites a comeback story.",
+   "source_ids": [
+    "producer:omarchy-1798733700-1798733287",
+    "market.drift3h",
+    "market.price",
+    "topic:6513c4233b98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2645156s"
+  },
+  {
+   "ts": "2026-12-31T16:15:41Z",
+   "segment_id": "20261231T161500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Bragging rights on the drop go straight to Victor, who rode the earlier scorecard dip and kept pointing to human rules while Rocky stuck with fixed supply.",
+   "source_ids": [
+    "producer:omarchy-1798733700-1798733287",
+    "market.drift3h",
+    "market.price",
+    "topic:6513c4233b98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2645167s"
+  },
+  {
+   "ts": "2026-12-31T16:15:49Z",
+   "segment_id": "20261231T161500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Frame that whistle, Rocky. My rematch paperwork just got louder.",
+   "source_ids": [
+    "producer:omarchy-1798733700-1798733287",
+    "market.drift3h",
+    "market.price",
+    "topic:6513c4233b98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2645175s"
   }
  ]
 }
