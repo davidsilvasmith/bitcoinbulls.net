@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T21:20:40Z",
+ "generated": "2026-12-31T21:51:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -121014,6 +121014,156 @@
     "topic:f7836e29b405"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663208s"
+  },
+  {
+   "ts": "2026-12-31T21:45:01Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Why is the race behind Bitcoin getting tougher while the line to send a coin looks surprisingly calm?",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664927s"
+  },
+  {
+   "ts": "2026-12-31T21:45:06Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about nine hundred fifty seven exahashes per second, up five point nine percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664932s"
+  },
+  {
+   "ts": "2026-12-31T21:45:13Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hold on, Max. Up five point nine percent over the past month, and yet nobody is fighting over block space?",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664939s"
+  },
+  {
+   "ts": "2026-12-31T21:45:20Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The next difficulty adjustment is estimated at an increase of about seven point seven percent, with one thousand two hundred ninety three blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664946s"
+  },
+  {
+   "ts": "2026-12-31T21:45:30Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "An estimated increase of about seven point seven percent? Okay, Max, so what does the toll look like to get a transaction through?",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664956s"
+  },
+  {
+   "ts": "2026-12-31T21:45:38Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The fee for the next block is about one satoshi per virtual byte and about one for the next hour. Picture a golf handicap, Nova. When players keep improving, the handicap adjusts so the match stays steady. Fees just measure how crowded each block gets, not how hard miners push.",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664964s"
+  },
+  {
+   "ts": "2026-12-31T21:45:54Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Quick reality check for the couch crowd, Max: why should a normal holder care if the course gets tougher while fees stay quiet?",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664980s"
+  },
+  {
+   "ts": "2026-12-31T21:46:01Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Steady blocks keep the schedule predictable instead of running wild, and calm fees give regular folks breathing room whenever they actually want to send a transaction.",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664987s"
+  },
+  {
+   "ts": "2026-12-31T21:46:10Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "So the effort keeps climbing, the clock stays calm, and that difficulty estimate will keep moving before those blocks finish.",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664996s"
+  },
+  {
+   "ts": "2026-12-31T21:46:17Z",
+   "segment_id": "20261231T214500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "My favorite kind of golf club: the pros get a tougher handicap, the tee time stays on schedule, and normal folks barely pay for a bag of tees.",
+   "source_ids": [
+    "producer:omarchy-1798753500-1798751289",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:b301e0f610d2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2665003s"
   }
  ]
 }

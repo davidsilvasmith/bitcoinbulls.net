@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T21:20:40Z.
+Last updated 2026-12-31T21:51:10Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 21:45Z — Beyond the Price
+
+- [21:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664927s) **Nova:** Why is the race behind Bitcoin getting tougher while the line to send a coin looks surprisingly calm? _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
+- [21:45:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664932s) **Max:** Bitcoin's mining hash rate is about nine hundred fifty seven exahashes per second, up five point nine percent over the past month. _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
+- [21:45:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664939s) **Nova:** Hold on, Max. Up five point nine percent over the past month, and yet nobody is fighting over block space? _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
+- [21:45:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664946s) **Max:** The next difficulty adjustment is estimated at an increase of about seven point seven percent, with one thousand two hundred ninety three blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
+- [21:45:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664956s) **Nova:** An estimated increase of about seven point seven percent? Okay, Max, so what does the toll look like to get a transaction through? _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
+- [21:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664964s) **Max:** The fee for the next block is about one satoshi per virtual byte and about one for the next hour. Picture a golf handicap, Nova. When players keep improving, the handicap adjusts so the match stays steady. Fees just measure how crowded each block gets, not how hard miners push. _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
+- [21:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664980s) **Miles:** Quick reality check for the couch crowd, Max: why should a normal holder care if the course gets tougher while fees stay quiet? _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
+- [21:46:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664987s) **Max:** Steady blocks keep the schedule predictable instead of running wild, and calm fees give regular folks breathing room whenever they actually want to send a transaction. _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
+- [21:46:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2664996s) **Nova:** So the effort keeps climbing, the clock stays calm, and that difficulty estimate will keep moving before those blocks finish. _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
+- [21:46:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2665003s) **Miles:** My favorite kind of golf club: the pros get a tougher handicap, the tee time stays on schedule, and normal folks barely pay for a bag of tees. _(sources: producer:omarchy-1798753500-1798751289, network.difficulty, network.fees, network.hashrate, topic:b301e0f610d2)_
 
 ## 2026-12-31 21:15Z — Bitcoin Lounge
 
