@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T20:41:08Z.
+Last updated 2026-12-31T21:01:25Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 21:00Z — Bull vs Bear
+
+- [21:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662227s) **Miles:** Aliens land on the lawn and want to trade: do you offer them Bitcoin or a steaming mug of coffee first? _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:00:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662234s) **Rocky:** Bitcoin, Judge Miles! Math works on every planet, every asteroid, every glowing nebula out there. You really think interstellar pilots navigate across galaxies on roasted beans? _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:00:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662243s) **Victor:** Roasted beans beat a spreadsheet, Rocky. Nobody crosses a galaxy while fighting off warp fatigue just to stare at a ledger. Hand tired visitors a dark roast before they vaporize the driveway. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:00:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662256s) **Rocky:** Vaporize the driveway? Victor, if they have warp drives, they probably brew hotter plasma before breakfast. Offer them an unbreakable rulebook instead of burnt office water. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:00:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662266s) **Victor:** Burnt office water? Watch your tone, Rocky. Try offering pure math to an exhausted alien commander who spent centuries trapped inside a metal tin can with noisy coworkers. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:00:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662278s) **Miles:** Order in the court! New courtroom rule, effective immediately: before your next argument, you must sincerely salute the humble paperclip keeping every crooked stack of papers from sliding into chaos. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:01:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662291s) **Rocky:** All hail the bent wire hero, clamping stubborn folders together without ever asking for applause! Now listen, Victor: a coffee mug breaks during takeoff, while pure math survives gravity and bad turbulence. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:01:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662303s) **Victor:** Bless the mighty paperclip, unsung backbone of shaky binders everywhere. Yet Rocky forgets that pure math cannot warm cold tentacles on a chilly Monday morning. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
 
 ## 2026-12-31 20:30Z — Bitcoin Lounge
 

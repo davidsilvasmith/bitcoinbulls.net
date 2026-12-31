@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T20:41:08Z",
+ "generated": "2026-12-31T21:01:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -120642,6 +120642,102 @@
     "topic:5a07af3ca9d6"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2660596s"
+  },
+  {
+   "ts": "2026-12-31T21:00:01Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Aliens land on the lawn and want to trade: do you offer them Bitcoin or a steaming mug of coffee first?",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662227s"
+  },
+  {
+   "ts": "2026-12-31T21:00:08Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Bitcoin, Judge Miles! Math works on every planet, every asteroid, every glowing nebula out there. You really think interstellar pilots navigate across galaxies on roasted beans?",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662234s"
+  },
+  {
+   "ts": "2026-12-31T21:00:17Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Roasted beans beat a spreadsheet, Rocky. Nobody crosses a galaxy while fighting off warp fatigue just to stare at a ledger. Hand tired visitors a dark roast before they vaporize the driveway.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662243s"
+  },
+  {
+   "ts": "2026-12-31T21:00:30Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Vaporize the driveway? Victor, if they have warp drives, they probably brew hotter plasma before breakfast. Offer them an unbreakable rulebook instead of burnt office water.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662256s"
+  },
+  {
+   "ts": "2026-12-31T21:00:40Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Burnt office water? Watch your tone, Rocky. Try offering pure math to an exhausted alien commander who spent centuries trapped inside a metal tin can with noisy coworkers.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662266s"
+  },
+  {
+   "ts": "2026-12-31T21:00:52Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the court! New courtroom rule, effective immediately: before your next argument, you must sincerely salute the humble paperclip keeping every crooked stack of papers from sliding into chaos.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662278s"
+  },
+  {
+   "ts": "2026-12-31T21:01:05Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "All hail the bent wire hero, clamping stubborn folders together without ever asking for applause! Now listen, Victor: a coffee mug breaks during takeoff, while pure math survives gravity and bad turbulence.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662291s"
+  },
+  {
+   "ts": "2026-12-31T21:01:17Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Bless the mighty paperclip, unsung backbone of shaky binders everywhere. Yet Rocky forgets that pure math cannot warm cold tentacles on a chilly Monday morning.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662303s"
   }
  ]
 }
