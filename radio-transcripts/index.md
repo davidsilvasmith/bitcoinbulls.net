@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T21:01:25Z.
+Last updated 2026-12-31T21:10:31Z.
 
 ## Sources and Credits
 
@@ -26,6 +26,12 @@ Last updated 2026-12-31T21:01:25Z.
 - [21:00:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662278s) **Miles:** Order in the court! New courtroom rule, effective immediately: before your next argument, you must sincerely salute the humble paperclip keeping every crooked stack of papers from sliding into chaos. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
 - [21:01:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662291s) **Rocky:** All hail the bent wire hero, clamping stubborn folders together without ever asking for applause! Now listen, Victor: a coffee mug breaks during takeoff, while pure math survives gravity and bad turbulence. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
 - [21:01:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662303s) **Victor:** Bless the mighty paperclip, unsung backbone of shaky binders everywhere. Yet Rocky forgets that pure math cannot warm cold tentacles on a chilly Monday morning. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:01:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662314s) **Rocky:** Cold tentacles? What if these visitors breathe methane and hate hot liquids? You just started an intergalactic incident over a spilled saucer, coffee salesman! _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:01:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662323s) **Victor:** Better a spilled saucer than handing aliens an open spreadsheet and lecturing them about hash power while they are jet lagged. My beans start friendships; your lecture starts a blockade. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:01:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662335s) **Miles:** Hold everything! Fresh emergency rule from the bench: before closing arguments, you must pay a heartfelt tribute to the brave lone sock living permanently behind the washing machine. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:01:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662345s) **Rocky:** Farewell, fearless sock, vanishing into linty exile so dryers may thrive. Judge, coffee fades before bedtime; only pure math earns cosmic respect. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:02:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662354s) **Victor:** Rest peacefully, missing sock, wandering the cardboard frontier behind the spin cycle. Judge, hand the spaceship crew warm caffeine before Rocky bores the mothership back into orbit. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
+- [21:02:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662367s) **Miles:** Both offers are denied! I am handing our visitors a giant roll of bubble wrap. Nothing prevents an interstellar invasion faster than watching fierce alien admirals giggle and pop plastic bubbles until dawn. _(sources: producer:omarchy-1798750800-1798747698, topic:20a3aa2490c2)_
 
 ## 2026-12-31 20:30Z — Bitcoin Lounge
 

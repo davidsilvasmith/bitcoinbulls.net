@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T21:01:25Z",
+ "generated": "2026-12-31T21:10:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -120738,6 +120738,78 @@
     "topic:20a3aa2490c2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662303s"
+  },
+  {
+   "ts": "2026-12-31T21:01:28Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Cold tentacles? What if these visitors breathe methane and hate hot liquids? You just started an intergalactic incident over a spilled saucer, coffee salesman!",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662314s"
+  },
+  {
+   "ts": "2026-12-31T21:01:37Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Better a spilled saucer than handing aliens an open spreadsheet and lecturing them about hash power while they are jet lagged. My beans start friendships; your lecture starts a blockade.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662323s"
+  },
+  {
+   "ts": "2026-12-31T21:01:49Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold everything! Fresh emergency rule from the bench: before closing arguments, you must pay a heartfelt tribute to the brave lone sock living permanently behind the washing machine.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662335s"
+  },
+  {
+   "ts": "2026-12-31T21:01:59Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Farewell, fearless sock, vanishing into linty exile so dryers may thrive. Judge, coffee fades before bedtime; only pure math earns cosmic respect.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662345s"
+  },
+  {
+   "ts": "2026-12-31T21:02:08Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Rest peacefully, missing sock, wandering the cardboard frontier behind the spin cycle. Judge, hand the spaceship crew warm caffeine before Rocky bores the mothership back into orbit.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662354s"
+  },
+  {
+   "ts": "2026-12-31T21:02:21Z",
+   "segment_id": "20261231T210000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Both offers are denied! I am handing our visitors a giant roll of bubble wrap. Nothing prevents an interstellar invasion faster than watching fierce alien admirals giggle and pop plastic bubbles until dawn.",
+   "source_ids": [
+    "producer:omarchy-1798750800-1798747698",
+    "topic:20a3aa2490c2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662367s"
   }
  ]
 }
