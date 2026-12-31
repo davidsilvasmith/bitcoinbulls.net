@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T22:20:43Z",
+ "generated": "2026-12-31T22:31:17Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -121362,6 +121362,114 @@
     "topic:1635c9192a66"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666817s"
+  },
+  {
+   "ts": "2026-12-31T22:30:01Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court is in session on a grave question: is a piggy bank better than a real bank?",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667627s"
+  },
+  {
+   "ts": "2026-12-31T22:30:05Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Obviously yes, Judge Miles! A piggy bank charges no sneaky fees, never locks the lobby early, and greets you with a friendly ceramic face every morning.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667631s"
+  },
+  {
+   "ts": "2026-12-31T22:30:14Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A friendly ceramic face, Rocky? Any bank you have to smash open with a hammer has a serious design problem. Are you saving money or staging a kitchen crime scene?",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667640s"
+  },
+  {
+   "ts": "2026-12-31T22:30:25Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Most pigs have a rubber stopper on the belly, Victor! The hammer is strictly for dramatic emergencies, unlike your marble vault that quizzes me about my childhood goldfish.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667651s"
+  },
+  {
+   "ts": "2026-12-31T22:30:35Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Calling a rubber plug high security is bold. Any toddler with a butter knife can raid your entire treasury before breakfast while humming a cartoon tune.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667661s"
+  },
+  {
+   "ts": "2026-12-31T22:30:45Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it! Fresh bench rule just dropped. Anyone who mocks a piggy bank in my courtroom must also praise the hallway doormat for its quiet bravery.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667671s"
+  },
+  {
+   "ts": "2026-12-31T22:30:54Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fine, Judge. The hallway doormat handles muddy boots without complaining, which already shows more poise than a hollow porcelain pig guarding loose change.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667680s"
+  },
+  {
+   "ts": "2026-12-31T22:31:03Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Keep teasing Captain Snort, Victor, and you ignore his greatest triumph: a piggy bank never leaves me trapped on hold with elevator jazz while I ask where my lunch vanished.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667689s"
+  },
+  {
+   "ts": "2026-12-31T22:31:14Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "No elevator jazz, Rocky, just the cheerful rattle of your life savings rolling under the refrigerator whenever the cat sprints down the hall.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667700s"
   }
  ]
 }

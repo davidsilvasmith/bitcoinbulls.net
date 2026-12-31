@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T22:20:43Z.
+Last updated 2026-12-31T22:31:17Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 22:30Z — Bull vs Bear
+
+- [22:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667627s) **Miles:** Court is in session on a grave question: is a piggy bank better than a real bank? _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:30:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667631s) **Rocky:** Obviously yes, Judge Miles! A piggy bank charges no sneaky fees, never locks the lobby early, and greets you with a friendly ceramic face every morning. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667640s) **Victor:** A friendly ceramic face, Rocky? Any bank you have to smash open with a hammer has a serious design problem. Are you saving money or staging a kitchen crime scene? _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667651s) **Rocky:** Most pigs have a rubber stopper on the belly, Victor! The hammer is strictly for dramatic emergencies, unlike your marble vault that quizzes me about my childhood goldfish. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667661s) **Victor:** Calling a rubber plug high security is bold. Any toddler with a butter knife can raid your entire treasury before breakfast while humming a cartoon tune. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667671s) **Miles:** Hold it! Fresh bench rule just dropped. Anyone who mocks a piggy bank in my courtroom must also praise the hallway doormat for its quiet bravery. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667680s) **Victor:** Fine, Judge. The hallway doormat handles muddy boots without complaining, which already shows more poise than a hollow porcelain pig guarding loose change. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667689s) **Rocky:** Keep teasing Captain Snort, Victor, and you ignore his greatest triumph: a piggy bank never leaves me trapped on hold with elevator jazz while I ask where my lunch vanished. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667700s) **Victor:** No elevator jazz, Rocky, just the cheerful rattle of your life savings rolling under the refrigerator whenever the cat sprints down the hall. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
 
 ## 2026-12-31 22:15Z — Bitcoin Lounge
 
