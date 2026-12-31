@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T03:20:48Z",
+ "generated": "2026-12-31T03:51:15Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -116672,6 +116672,300 @@
     "topic:291b22f8d381"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598426s"
+  },
+  {
+   "ts": "2026-12-31T03:45:02Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "What do you do with money that loses value before lunch? In Germany's runaway price crisis, what did photographs show children building out of bundles of banknotes, and which new currency stopped the runaway prices?",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600128s"
+  },
+  {
+   "ts": "2026-12-31T03:45:21Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I am defending my quiz crown right here, Max! Those kids built giant castle moats, and the new rescue currency was obviously the Pretzelmark. Victor, keep your salad oil recount clipboard warm.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600147s"
+  },
+  {
+   "ts": "2026-12-31T03:45:31Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Delightful bakery fiction, Rocky. My dry arithmetic guess says photographs show children building towers out of those bundles, and the Rentenmark arrived to stop the runaway prices.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600157s"
+  },
+  {
+   "ts": "2026-12-31T03:45:44Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "By November, one American dollar was worth more than four trillion marks. Photographs show children building towers out of bundles of banknotes. A new currency called the Rentenmark arrived that month, and the runaway prices stopped. Victor pulls ahead early with no mercy. Rocky, shake off that Pretzelmark dust and step up to the buzzer, as we head straight into the next round.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600170s"
+  },
+  {
+   "ts": "2026-12-31T03:46:04Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "What do people use for money when there is no money? Inside German prisoner camps during the war, which parcel item turned into money even for folks who never used it, and who wrote the famous paper describing it?",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600190s"
+  },
+  {
+   "ts": "2026-12-31T03:46:22Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Easy, Max. Prisoners clearly traded fancy moustache wax and lukewarm beet soup, documented later by a brooding novelist named Baron Von Ledger.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600208s"
+  },
+  {
+   "ts": "2026-12-31T03:46:33Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Moustache wax? Victor, nobody trades bread for moustache wax! They used cigarettes, and an economist named R A Radford wrote it up. Comeback season is open!",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600219s"
+  },
+  {
+   "ts": "2026-12-31T03:46:43Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Cigarettes turned into money, and even prisoners who did not smoke used them to trade for bread, jam and shirts. A former prisoner named R A Radford, an economist, described it all in a famous paper in nineteen forty five. Boom! Rocky storms right back and we are all tied up heading into the finale. Time for the tiebreaker.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600229s"
+  },
+  {
+   "ts": "2026-12-31T03:47:01Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Tiebreaker! What happened when Tesla started taking bitcoin for cars? Tell me when Tesla stopped accepting bitcoin for cars, and what concern it cited.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600247s"
+  },
+  {
+   "ts": "2026-12-31T03:47:16Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Oh, Victor is sweating! Tesla stopped taking bitcoin in May, citing concerns about the energy used in mining. Hand over the trophy, Max, I am taking the crown right back!",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600262s"
+  },
+  {
+   "ts": "2026-12-31T03:47:25Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Bold guess, Rocky. My clipboard disagrees: they stopped in August, citing a shortage of glittery windshield wipers and squeaky leather seats. Pure corporate drama.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600271s"
+  },
+  {
+   "ts": "2026-12-31T03:47:37Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In May two thousand twenty one, it stopped, citing concerns about the energy used in mining. Rocky nails the tiebreaker and steals the night! That makes Rocky the winner and leaves Victor trailing behind in the scoreboard dust.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600283s"
+  },
+  {
+   "ts": "2026-12-31T03:47:49Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Outrageous. I demand a windshield wiper audit right behind my Parmesan weight audit and my salad oil recount. Somebody definitely hid a shiny wrench under Rocky's buzzer.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600295s"
+  },
+  {
+   "ts": "2026-12-31T03:48:01Z",
+   "segment_id": "20261231T034500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Put that audit clipboard down, Victor, and congratulations to Rocky. Folks at home, drop your own score in the live chat and tell us if you beat the bull or joined Victor in the recount line.",
+   "source_ids": [
+    "producer:omarchy-1798688700-1798686480",
+    "money.cigarette_money.0",
+    "money.cigarette_money.2",
+    "money.cigarette_money.4",
+    "money.weimar.0",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.tesla.0",
+    "story.tesla.3",
+    "topic:2557798ab021"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2600307s"
   }
  ]
 }
