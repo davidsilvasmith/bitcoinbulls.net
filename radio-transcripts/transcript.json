@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T21:10:31Z",
+ "generated": "2026-12-31T21:20:40Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -120810,6 +120810,210 @@
     "topic:20a3aa2490c2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2662367s"
+  },
+  {
+   "ts": "2026-12-31T21:15:02Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happens to Bitcoin when half the miners switch off at once?",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663128s"
+  },
+  {
+   "ts": "2026-12-31T21:15:06Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, half of them? That sounds like somebody yanked the master breaker and left everyone squinting in the dark.",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663132s"
+  },
+  {
+   "ts": "2026-12-31T21:15:13Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In May two thousand twenty one, Chinese authorities announced a crackdown on Bitcoin mining.",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663139s"
+  },
+  {
+   "ts": "2026-12-31T21:15:18Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on. A whole country announced a crackdown on mining? Did the entire network slam straight into a wall?",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663144s"
+  },
+  {
+   "ts": "2026-12-31T21:15:25Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Within weeks, the network's estimated hash rate fell by roughly half as miners shut down or moved abroad.",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663151s"
+  },
+  {
+   "ts": "2026-12-31T21:15:32Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Roughly half in weeks? That sounds brutal. I'm picturing everything freezing solid while folks stare at stuck screens.",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663158s"
+  },
+  {
+   "ts": "2026-12-31T21:15:39Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Oh, plenty of folks braced for dead silence, Nova. Picture pulling the plug on a jukebox in a packed bowling alley and waiting for the gasp. Blocks kept coming, and the difficulty adjustment brought block times back toward ten minutes.",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663165s"
+  },
+  {
+   "ts": "2026-12-31T21:15:53Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Blocks just kept coming and the math steered itself back to ten minutes? Nobody called an emergency meeting to save it?",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663179s"
+  },
+  {
+   "ts": "2026-12-31T21:16:00Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "By estimates from Cambridge researchers, the United States then became the largest mining country.",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663186s"
+  },
+  {
+   "ts": "2026-12-31T21:16:06Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So the mining crown basically packed a suitcase and hopped across the ocean? Now that is a plot twist.",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663192s"
+  },
+  {
+   "ts": "2026-12-31T21:16:13Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "My opinion, Nova? That is why I still love Bitcoin's comeback story. It is not glued to a map, so a huge shock can shuffle the chairs without stopping the game.",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663199s"
+  },
+  {
+   "ts": "2026-12-31T21:16:22Z",
+   "segment_id": "20261231T211501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Funny twist to a scary tale: try unplugging a jukebox when it doesn't care which bowling alley holds the outlet.",
+   "source_ids": [
+    "producer:omarchy-1798751700-1798751289",
+    "story.china_ban.0",
+    "story.china_ban.1",
+    "story.china_ban.2",
+    "story.china_ban.3",
+    "story.china_ban.4",
+    "topic:f7836e29b405"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2663208s"
   }
  ]
 }
