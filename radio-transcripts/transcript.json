@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T17:21:14Z",
+ "generated": "2026-12-31T18:21:15Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -119921,6 +119921,76 @@
     "topic:1e5dec5e1131"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648855s"
+  },
+  {
+   "ts": "2026-12-31T18:15:05Z",
+   "segment_id": "20261231T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Did someone pull the handbrake on the scoreboard, or did the price just trip over its own shoelaces? Bitcoin's on chain price is about forty nine thousand ninety one dollars. Three hours ago it was about fifty thousand five hundred eighty two dollars, so it is down two point nine percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798740900-1798740498",
+    "market.drift3h",
+    "market.price",
+    "topic:522ef55c6775"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2652331s"
+  },
+  {
+   "ts": "2026-12-31T18:15:20Z",
+   "segment_id": "20261231T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Shoelaces, Max? That is just gravity doing light cardio. I keep telling you both, red numbers don't need a speech.",
+   "source_ids": [
+    "producer:omarchy-1798740900-1798740498",
+    "market.drift3h",
+    "market.price",
+    "topic:522ef55c6775"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2652346s"
+  },
+  {
+   "ts": "2026-12-31T18:15:29Z",
+   "segment_id": "20261231T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Light cardio? Please, Victor. Even a heavyweight catches his breath between rounds. You know me, I'll take a comeback story over a quiet victory lap.",
+   "source_ids": [
+    "producer:omarchy-1798740900-1798740498",
+    "market.drift3h",
+    "market.price",
+    "topic:522ef55c6775"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2652355s"
+  },
+  {
+   "ts": "2026-12-31T18:15:37Z",
+   "segment_id": "20261231T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Victor keeps the bragging rights, matching his earlier pullback claim, while Rocky waits for his comeback story.",
+   "source_ids": [
+    "producer:omarchy-1798740900-1798740498",
+    "market.drift3h",
+    "market.price",
+    "topic:522ef55c6775"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2652363s"
+  },
+  {
+   "ts": "2026-12-31T18:15:43Z",
+   "segment_id": "20261231T181500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Keep your gloves up, Rocky. I'm going back to my stamp album and a hot mug of tea while the red ink dries.",
+   "source_ids": [
+    "producer:omarchy-1798740900-1798740498",
+    "market.drift3h",
+    "market.price",
+    "topic:522ef55c6775"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2652369s"
   }
  ]
 }
