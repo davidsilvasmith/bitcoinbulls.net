@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T19:00:37Z",
+ "generated": "2026-12-31T19:10:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -120063,6 +120063,114 @@
     "topic:0f24b3d066c9"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655058s"
+  },
+  {
+   "ts": "2026-12-31T19:00:39Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "On August first, two thousand seventeen, a group that wanted bigger blocks split off and created Bitcoin Cash.",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655065s"
+  },
+  {
+   "ts": "2026-12-31T19:00:46Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "August first, two thousand seventeen? They really split off and created Bitcoin Cash? And I thought my family argued on vacation.",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655072s"
+  },
+  {
+   "ts": "2026-12-31T19:00:55Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Later that month, Bitcoin activated an upgrade called Segregated Witness, or SegWit. A follow up plan called SegWit two X, backed by many large companies, was called off in November two thousand seventeen.",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655081s"
+  },
+  {
+   "ts": "2026-12-31T19:01:08Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, backed by many large companies and still called off in November two thousand seventeen? How did that not win?",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655094s"
+  },
+  {
+   "ts": "2026-12-31T19:01:16Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Many people still describe it as the moment users, not companies, showed who decides Bitcoin's rules.",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655102s"
+  },
+  {
+   "ts": "2026-12-31T19:01:22Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, that's the lesson that still matters. Users kept the final word over Bitcoin's rules. Just don't say SegWit around Victor unless you want to sit through his spelling audit.",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655108s"
   }
  ]
 }
