@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T05:20:48Z.
+Last updated 2026-12-31T07:50:55Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 07:45Z — Bitcoin Lounge
+
+- [07:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2614527s) **Miles:** Ever watch a quiet mailing list message kick off an argument about money that still refuses to cool down? _(sources: producer:omarchy-1798703100-1798700891, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [07:45:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2614533s) **Nova:** Wait, Miles, a mailing list? Not a grand stage, not flashing cameras, just people firing off messages inside an inbox? _(sources: producer:omarchy-1798703100-1798700891, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [07:45:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2614541s) **Miles:** How did a nine page paper on a mailing list start a trillion dollar idea? The Bitcoin white paper was published by Satoshi Nakamoto on October thirty first, two thousand eight. _(sources: producer:omarchy-1798703100-1798700891, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [07:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2614552s) **Nova:** Satoshi Nakamoto on October thirty first, two thousand eight? That sounds like a thriller novel, Miles. Where did it even show up? _(sources: producer:omarchy-1798703100-1798700891, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [07:45:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2614561s) **Miles:** It was shared on a cryptography mailing list under the title Bitcoin: A Peer to Peer Electronic Cash System. The paper is nine pages long. _(sources: producer:omarchy-1798703100-1798700891, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [07:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2614570s) **Nova:** Nine pages? Hold on, Miles, my phone warranty card feels thicker than that! Everybody on that list must have cheered, right? _(sources: producer:omarchy-1798703100-1798700891, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [07:45:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2614578s) **Miles:** Early replies on the list were skeptical, including doubts that it could scale. _(sources: producer:omarchy-1798703100-1798700891, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [07:45:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2614582s) **Rocky:** Oh, I love those skeptical replies, Nova! In my opinion, that is the classic comeback story. Nine pages, doubts that it could scale, and Bitcoin still runs on code nobody can toss in a furnace and never begs any giant company to stay. _(sources: producer:omarchy-1798703100-1798700891, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
+- [07:46:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2614595s) **Miles:** Think of it like slipping a folded flyer into a cranky book club inbox and watching it outgrow the whole library, Rocky. Somewhere out there, a skeptical reply is probably still stuck in drafts. _(sources: producer:omarchy-1798703100-1798700891, story.whitepaper.0, story.whitepaper.1, story.whitepaper.2, story.whitepaper.3, story.whitepaper.4, topic:7588baa4c48c)_
 
 ## 2026-12-31 05:15Z — Bitcoin Lounge
 
