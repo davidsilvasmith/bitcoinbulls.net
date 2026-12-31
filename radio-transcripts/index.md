@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-30T23:31:15Z.
+Last updated 2026-12-31T00:01:02Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 00:00Z — Bitcoin Lounge
+
+- [00:00:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586631s) **Miles:** Why did it take a decade to get a Bitcoin fund on the stock market? _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
+- [00:00:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586635s) **Nova:** Wait, Miles, a whole decade? Did somebody tuck the folder behind a radiator and forget the doorbell? _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
+- [00:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586642s) **Miles:** The Winklevoss twins first filed for a Bitcoin exchange traded fund in two thousand thirteen. _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
+- [00:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586649s) **Nova:** Hold on, that long back? Most of my favorite shows got canceled, rebooted, and canceled again while that application sat in line. _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
+- [00:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586659s) **Miles:** Picture sitting in a dentist waiting room so long the magazines turn yellow and the receptionist retires. You hear the door creak, everybody leans forward, and then comes the wildest plot twist in financial hallway history. On January ninth, two thousand twenty four, the S E C's account on X was hacked and falsely announced that Bitcoin funds were approved. _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
+- [00:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586676s) **Nova:** No way! Hacked and falsely announced? Miles, tell me nobody actually bought champagne over a fake post from the referee's own account! _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
+- [00:00:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586684s) **Miles:** The real approval came the next day, January tenth, two thousand twenty four, for the first spot Bitcoin exchange traded funds in the United States. Eleven funds began trading on January eleventh. _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
 
 ## 2026-12-30 23:30Z — Market Pulse
 

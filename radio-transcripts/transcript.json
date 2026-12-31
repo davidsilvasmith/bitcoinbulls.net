@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-30T23:31:15Z",
+ "generated": "2026-12-31T00:01:02Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -115086,6 +115086,125 @@
     "topic:b04fd5149b98"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2584885s"
+  },
+  {
+   "ts": "2026-12-31T00:00:05Z",
+   "segment_id": "20261231T000000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why did it take a decade to get a Bitcoin fund on the stock market?",
+   "source_ids": [
+    "producer:omarchy-1798675200-1798672090",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586631s"
+  },
+  {
+   "ts": "2026-12-31T00:00:09Z",
+   "segment_id": "20261231T000000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a whole decade? Did somebody tuck the folder behind a radiator and forget the doorbell?",
+   "source_ids": [
+    "producer:omarchy-1798675200-1798672090",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586635s"
+  },
+  {
+   "ts": "2026-12-31T00:00:16Z",
+   "segment_id": "20261231T000000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The Winklevoss twins first filed for a Bitcoin exchange traded fund in two thousand thirteen.",
+   "source_ids": [
+    "producer:omarchy-1798675200-1798672090",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586642s"
+  },
+  {
+   "ts": "2026-12-31T00:00:23Z",
+   "segment_id": "20261231T000000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, that long back? Most of my favorite shows got canceled, rebooted, and canceled again while that application sat in line.",
+   "source_ids": [
+    "producer:omarchy-1798675200-1798672090",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586649s"
+  },
+  {
+   "ts": "2026-12-31T00:00:33Z",
+   "segment_id": "20261231T000000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Picture sitting in a dentist waiting room so long the magazines turn yellow and the receptionist retires. You hear the door creak, everybody leans forward, and then comes the wildest plot twist in financial hallway history. On January ninth, two thousand twenty four, the S E C's account on X was hacked and falsely announced that Bitcoin funds were approved.",
+   "source_ids": [
+    "producer:omarchy-1798675200-1798672090",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586659s"
+  },
+  {
+   "ts": "2026-12-31T00:00:50Z",
+   "segment_id": "20261231T000000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "No way! Hacked and falsely announced? Miles, tell me nobody actually bought champagne over a fake post from the referee's own account!",
+   "source_ids": [
+    "producer:omarchy-1798675200-1798672090",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586676s"
+  },
+  {
+   "ts": "2026-12-31T00:00:58Z",
+   "segment_id": "20261231T000000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The real approval came the next day, January tenth, two thousand twenty four, for the first spot Bitcoin exchange traded funds in the United States. Eleven funds began trading on January eleventh.",
+   "source_ids": [
+    "producer:omarchy-1798675200-1798672090",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586684s"
   }
  ]
 }
