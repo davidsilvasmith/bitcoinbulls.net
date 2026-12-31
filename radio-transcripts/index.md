@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T02:21:23Z.
+Last updated 2026-12-31T03:20:48Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 03:15Z — Bitcoin Lounge
+
+- [03:15:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598329s) **Miles:** What happened when Tesla started taking bitcoin for cars? _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:15:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598333s) **Nova:** Wait, Miles, a real carmaker took bitcoin at checkout? That sounds like buying a spaceship from a laptop. _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598340s) **Miles:** Picture the spotlight swinging onto a corporate boardroom, Nova. Loud headlines, driveway dreams, everyone watching a famous brand test out a bold new payment button. It opened with the headline purchase. In February two thousand twenty one, Tesla disclosed it had bought one point five billion dollars of bitcoin. _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:15:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598359s) **Nova:** Hold on, Tesla bought one point five billion dollars of bitcoin? That is not dipping a toe in the water, Miles. That is cannonballing off the high dive. _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598368s) **Miles:** Cannonballing in a shiny suit. Suddenly nobody could look away. And before the splash even settled, the plot took a sharp turn straight toward the showroom. In March two thousand twenty one, it started accepting bitcoin as payment for cars. _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598383s) **Nova:** From a giant stash to an open checkout lane in the very next month? Wait, how long did that victory lap last? _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598390s) **Miles:** In May two thousand twenty one, it stopped, citing concerns about the energy used in mining. _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:16:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598396s) **Nova:** Stopped in May? They barely finished taping the welcome sign to the window before scraping it right back off! _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598402s) **Miles:** It was like returning the wedding toaster before the thank-you cards even hit the mailbox. A giant toast, a loud celebration, then everybody squinting at the receipt wondering where the silverware went. _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:16:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598414s) **Rocky:** Tease the corporate detour all you want, Miles. In my opinion, that fast exit tells us something sturdy about Bitcoin now: a giant company can walk in, walk right out, and the network never begs anyone to stay. _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
+- [03:16:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598426s) **Miles:** Fair warning to the next corporate romance, Rocky: keep the receipt on the toaster, and maybe check the power bill before printing the bumper stickers. _(sources: producer:omarchy-1798686900-1798686480, story.tesla.0, story.tesla.1, story.tesla.2, story.tesla.3, topic:291b22f8d381)_
 
 ## 2026-12-31 02:15Z — Bitcoin Lounge
 

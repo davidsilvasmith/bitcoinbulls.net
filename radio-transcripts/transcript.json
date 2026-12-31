@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T02:21:23Z",
+ "generated": "2026-12-31T03:20:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -116496,6 +116496,182 @@
     "topic:96125ab8623d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2594804s"
+  },
+  {
+   "ts": "2026-12-31T03:15:03Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happened when Tesla started taking bitcoin for cars?",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598329s"
+  },
+  {
+   "ts": "2026-12-31T03:15:07Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a real carmaker took bitcoin at checkout? That sounds like buying a spaceship from a laptop.",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598333s"
+  },
+  {
+   "ts": "2026-12-31T03:15:14Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Picture the spotlight swinging onto a corporate boardroom, Nova. Loud headlines, driveway dreams, everyone watching a famous brand test out a bold new payment button. It opened with the headline purchase. In February two thousand twenty one, Tesla disclosed it had bought one point five billion dollars of bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598340s"
+  },
+  {
+   "ts": "2026-12-31T03:15:33Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Tesla bought one point five billion dollars of bitcoin? That is not dipping a toe in the water, Miles. That is cannonballing off the high dive.",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598359s"
+  },
+  {
+   "ts": "2026-12-31T03:15:42Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Cannonballing in a shiny suit. Suddenly nobody could look away. And before the splash even settled, the plot took a sharp turn straight toward the showroom. In March two thousand twenty one, it started accepting bitcoin as payment for cars.",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598368s"
+  },
+  {
+   "ts": "2026-12-31T03:15:57Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "From a giant stash to an open checkout lane in the very next month? Wait, how long did that victory lap last?",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598383s"
+  },
+  {
+   "ts": "2026-12-31T03:16:04Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In May two thousand twenty one, it stopped, citing concerns about the energy used in mining.",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598390s"
+  },
+  {
+   "ts": "2026-12-31T03:16:10Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Stopped in May? They barely finished taping the welcome sign to the window before scraping it right back off!",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598396s"
+  },
+  {
+   "ts": "2026-12-31T03:16:16Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It was like returning the wedding toaster before the thank-you cards even hit the mailbox. A giant toast, a loud celebration, then everybody squinting at the receipt wondering where the silverware went.",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598402s"
+  },
+  {
+   "ts": "2026-12-31T03:16:28Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Tease the corporate detour all you want, Miles. In my opinion, that fast exit tells us something sturdy about Bitcoin now: a giant company can walk in, walk right out, and the network never begs anyone to stay.",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598414s"
+  },
+  {
+   "ts": "2026-12-31T03:16:40Z",
+   "segment_id": "20261231T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Fair warning to the next corporate romance, Rocky: keep the receipt on the toaster, and maybe check the power bill before printing the bumper stickers.",
+   "source_ids": [
+    "producer:omarchy-1798686900-1798686480",
+    "story.tesla.0",
+    "story.tesla.1",
+    "story.tesla.2",
+    "story.tesla.3",
+    "topic:291b22f8d381"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2598426s"
   }
  ]
 }
