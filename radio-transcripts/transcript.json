@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T11:21:12Z",
+ "generated": "2026-12-31T12:20:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -118472,6 +118472,132 @@
     "topic:2609708e574a"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627214s"
+  },
+  {
+   "ts": "2026-12-31T12:15:01Z",
+   "segment_id": "20261231T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Who put sudden death overtime on the marquee when nobody even moved the needle?",
+   "source_ids": [
+    "producer:omarchy-1798719300-1798718891",
+    "market.drift3h",
+    "market.price",
+    "topic:a2d3d53c2789"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630727s"
+  },
+  {
+   "ts": "2026-12-31T12:15:05Z",
+   "segment_id": "20261231T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That was me, Max! I still want my lyric sheet audit and my microphone recount after that Razzlekhan tiebreaker. Roll the big board!",
+   "source_ids": [
+    "producer:omarchy-1798719300-1798718891",
+    "market.drift3h",
+    "market.price",
+    "topic:a2d3d53c2789"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630731s"
+  },
+  {
+   "ts": "2026-12-31T12:15:12Z",
+   "segment_id": "20261231T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Keep the velvet rope back, Rocky. I claimed the Stump the Bull crown and stamped my Parmesan weight audit and windshield wiper audit officially closed.",
+   "source_ids": [
+    "producer:omarchy-1798719300-1798718891",
+    "market.drift3h",
+    "market.price",
+    "topic:a2d3d53c2789"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630738s"
+  },
+  {
+   "ts": "2026-12-31T12:15:23Z",
+   "segment_id": "20261231T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Drumroll, gentlemen. Bitcoin's on chain price is about fifty thousand nine hundred fifty six dollars. Three hours ago it was about fifty thousand nine hundred ninety three dollars, so it is down zero point one percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798719300-1798718891",
+    "market.drift3h",
+    "market.price",
+    "topic:a2d3d53c2789"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630749s"
+  },
+  {
+   "ts": "2026-12-31T12:15:35Z",
+   "segment_id": "20261231T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Stop the presses, Max. A paper cut in slow motion. Still, red ink leans my way, so I am taking my microscopic victory lap after conceding the previous scorecard round to Rocky.",
+   "source_ids": [
+    "producer:omarchy-1798719300-1798718891",
+    "market.drift3h",
+    "market.price",
+    "topic:a2d3d53c2789"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630761s"
+  },
+  {
+   "ts": "2026-12-31T12:15:48Z",
+   "segment_id": "20261231T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "You call that a red ink slide, Victor? That barely rustled the confetti! Fine, take the shiny coaster for this round, I own the scratch.",
+   "source_ids": [
+    "producer:omarchy-1798719300-1798718891",
+    "market.drift3h",
+    "market.price",
+    "topic:a2d3d53c2789"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630774s"
+  },
+  {
+   "ts": "2026-12-31T12:15:52Z",
+   "segment_id": "20261231T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Ladies and gentlemen, the tiniest trophy ceremony ever staged! Victor, you said the Rentenmark proved human trust can stop runaway prices, though stacked banknotes made fixed rules look weirdly polite. Still sticking to it?",
+   "source_ids": [
+    "producer:omarchy-1798719300-1798718891",
+    "market.drift3h",
+    "market.price",
+    "topic:a2d3d53c2789"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630778s"
+  },
+  {
+   "ts": "2026-12-31T12:16:05Z",
+   "segment_id": "20261231T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Still sticking to it, Max. Lawyers and human rules always tag along, even when Rocky dreams of furnace proof code keeping wages off toy blocks.",
+   "source_ids": [
+    "producer:omarchy-1798719300-1798718891",
+    "market.drift3h",
+    "market.price",
+    "topic:a2d3d53c2789"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630791s"
+  },
+  {
+   "ts": "2026-12-31T12:16:15Z",
+   "segment_id": "20261231T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Keep your coaster, Victor. Nobody tacks extra zeros onto Bitcoin's supply, and my sudden death overtime bell is already warming up!",
+   "source_ids": [
+    "producer:omarchy-1798719300-1798718891",
+    "market.drift3h",
+    "market.price",
+    "topic:a2d3d53c2789"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630801s"
   }
  ]
 }

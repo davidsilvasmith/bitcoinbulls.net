@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T11:21:12Z.
+Last updated 2026-12-31T12:20:51Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 12:15Z — Bitcoin Lounge
+
+- [12:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630727s) **Max:** Who put sudden death overtime on the marquee when nobody even moved the needle? _(sources: producer:omarchy-1798719300-1798718891, market.drift3h, market.price, topic:a2d3d53c2789)_
+- [12:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630731s) **Rocky:** That was me, Max! I still want my lyric sheet audit and my microphone recount after that Razzlekhan tiebreaker. Roll the big board! _(sources: producer:omarchy-1798719300-1798718891, market.drift3h, market.price, topic:a2d3d53c2789)_
+- [12:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630738s) **Victor:** Keep the velvet rope back, Rocky. I claimed the Stump the Bull crown and stamped my Parmesan weight audit and windshield wiper audit officially closed. _(sources: producer:omarchy-1798719300-1798718891, market.drift3h, market.price, topic:a2d3d53c2789)_
+- [12:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630749s) **Max:** Drumroll, gentlemen. Bitcoin's on chain price is about fifty thousand nine hundred fifty six dollars. Three hours ago it was about fifty thousand nine hundred ninety three dollars, so it is down zero point one percent since then. _(sources: producer:omarchy-1798719300-1798718891, market.drift3h, market.price, topic:a2d3d53c2789)_
+- [12:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630761s) **Victor:** Stop the presses, Max. A paper cut in slow motion. Still, red ink leans my way, so I am taking my microscopic victory lap after conceding the previous scorecard round to Rocky. _(sources: producer:omarchy-1798719300-1798718891, market.drift3h, market.price, topic:a2d3d53c2789)_
+- [12:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630774s) **Rocky:** You call that a red ink slide, Victor? That barely rustled the confetti! Fine, take the shiny coaster for this round, I own the scratch. _(sources: producer:omarchy-1798719300-1798718891, market.drift3h, market.price, topic:a2d3d53c2789)_
+- [12:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630778s) **Max:** Ladies and gentlemen, the tiniest trophy ceremony ever staged! Victor, you said the Rentenmark proved human trust can stop runaway prices, though stacked banknotes made fixed rules look weirdly polite. Still sticking to it? _(sources: producer:omarchy-1798719300-1798718891, market.drift3h, market.price, topic:a2d3d53c2789)_
+- [12:16:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630791s) **Victor:** Still sticking to it, Max. Lawyers and human rules always tag along, even when Rocky dreams of furnace proof code keeping wages off toy blocks. _(sources: producer:omarchy-1798719300-1798718891, market.drift3h, market.price, topic:a2d3d53c2789)_
+- [12:16:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630801s) **Rocky:** Keep your coaster, Victor. Nobody tacks extra zeros onto Bitcoin's supply, and my sudden death overtime bell is already warming up! _(sources: producer:omarchy-1798719300-1798718891, market.drift3h, market.price, topic:a2d3d53c2789)_
 
 ## 2026-12-31 11:15Z — Beyond the Price
 
