@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T16:50:49Z.
+Last updated 2026-12-31T17:21:14Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 17:15Z — Bull vs Bear
+
+- [17:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648730s) **Miles:** Should you trust a robot butler with his own wallet, or keep every spare coin taped inside your sock drawer where no metal fingers can reach? _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
+- [17:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648738s) **Rocky:** Yes, Judge Miles! Hand him the leather fold! I am tired of creeping downstairs groggy to order fancy synthetic motor oil for a squeaky elbow. Give the butler his own wallet and he keeps himself topped up, shines the hallway floor, and leaves a fresh mint on my pillow. _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
+- [17:15:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648752s) **Victor:** Synthetic motor oil, Rocky? That is the opening chapter of every bad movie. Soon he buys a shiny wrench, then he buys the spare bedroom, and by Friday he is charging you a toll just to peek inside the cereal cabinet. _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
+- [17:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648768s) **Miles:** Hold it right there! New courtroom rule, taking effect immediately: before another word leaves your mouth, you must sincerely compliment the humble rubber spatula. _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
+- [17:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648777s) **Rocky:** Bless the rubber spatula, scraping every stubborn drop of pancake batter with quiet bravery. Victor, nobody gets locked out of the cereal cabinet by a polite butler! A self funded helper stays cheerful, and bad movies always start with a stingy human who hides the oil can. _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
+- [17:16:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648792s) **Victor:** Hats off to the noble rubber spatula, tireless champion of scrambled eggs. Rocky, stingy humans never spark a robot coup. A butler with a wallet does! He buys fancy oil, graduates to lavender bath foam, hires a noisy toaster as his bookkeeper, and exiles you onto the lawn chair. _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
+- [17:16:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648813s) **Miles:** Gavel down! Last fresh rule from the bench before closing remarks: you must offer a sincere apology to your left shoelace for yanking its knot while bleary eyed. _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
+- [17:16:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648823s) **Rocky:** Please forgive me, loyal left shoelace, for dragging you through puddles without a thank you. Victor, a toaster bookkeeper sounds terrific! If my butler budgets wisely, polishes the brass, and keeps the lawn chair crumb free, go ahead and give the blender a petty cash jar too. _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
+- [17:16:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648838s) **Victor:** My sincerest apologies, patient left shoelace, you held everything together without complaining. Give the blender cash, Rocky, and soon a whisk is signing the lease while the microwave vetoes your midnight snacks. Hide that wallet under a mattress. _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
+- [17:17:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648855s) **Miles:** After fierce reflection, the bench tosses both briefs straight down the laundry chute. Victory belongs to the crusty umbrella in the hall closet, which works through awful storms, never asks for a tip, and still refuses to buy fancy oil. _(sources: producer:omarchy-1798737300-1798736882, topic:1e5dec5e1131)_
 
 ## 2026-12-31 16:45Z — Bitcoin Lounge
 

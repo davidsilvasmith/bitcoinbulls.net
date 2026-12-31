@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T16:50:49Z",
+ "generated": "2026-12-31T17:21:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -119801,6 +119801,126 @@
     "topic:22a5e26fa10b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2647107s"
+  },
+  {
+   "ts": "2026-12-31T17:15:04Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Should you trust a robot butler with his own wallet, or keep every spare coin taped inside your sock drawer where no metal fingers can reach?",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648730s"
+  },
+  {
+   "ts": "2026-12-31T17:15:12Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Yes, Judge Miles! Hand him the leather fold! I am tired of creeping downstairs groggy to order fancy synthetic motor oil for a squeaky elbow. Give the butler his own wallet and he keeps himself topped up, shines the hallway floor, and leaves a fresh mint on my pillow.",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648738s"
+  },
+  {
+   "ts": "2026-12-31T17:15:26Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Synthetic motor oil, Rocky? That is the opening chapter of every bad movie. Soon he buys a shiny wrench, then he buys the spare bedroom, and by Friday he is charging you a toll just to peek inside the cereal cabinet.",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648752s"
+  },
+  {
+   "ts": "2026-12-31T17:15:42Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it right there! New courtroom rule, taking effect immediately: before another word leaves your mouth, you must sincerely compliment the humble rubber spatula.",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648768s"
+  },
+  {
+   "ts": "2026-12-31T17:15:51Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Bless the rubber spatula, scraping every stubborn drop of pancake batter with quiet bravery. Victor, nobody gets locked out of the cereal cabinet by a polite butler! A self funded helper stays cheerful, and bad movies always start with a stingy human who hides the oil can.",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648777s"
+  },
+  {
+   "ts": "2026-12-31T17:16:06Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hats off to the noble rubber spatula, tireless champion of scrambled eggs. Rocky, stingy humans never spark a robot coup. A butler with a wallet does! He buys fancy oil, graduates to lavender bath foam, hires a noisy toaster as his bookkeeper, and exiles you onto the lawn chair.",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648792s"
+  },
+  {
+   "ts": "2026-12-31T17:16:27Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Gavel down! Last fresh rule from the bench before closing remarks: you must offer a sincere apology to your left shoelace for yanking its knot while bleary eyed.",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648813s"
+  },
+  {
+   "ts": "2026-12-31T17:16:37Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Please forgive me, loyal left shoelace, for dragging you through puddles without a thank you. Victor, a toaster bookkeeper sounds terrific! If my butler budgets wisely, polishes the brass, and keeps the lawn chair crumb free, go ahead and give the blender a petty cash jar too.",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648823s"
+  },
+  {
+   "ts": "2026-12-31T17:16:52Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "My sincerest apologies, patient left shoelace, you held everything together without complaining. Give the blender cash, Rocky, and soon a whisk is signing the lease while the microwave vetoes your midnight snacks. Hide that wallet under a mattress.",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648838s"
+  },
+  {
+   "ts": "2026-12-31T17:17:09Z",
+   "segment_id": "20261231T171501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "After fierce reflection, the bench tosses both briefs straight down the laundry chute. Victory belongs to the crusty umbrella in the hall closet, which works through awful storms, never asks for a tip, and still refuses to buy fancy oil.",
+   "source_ids": [
+    "producer:omarchy-1798737300-1798736882",
+    "topic:1e5dec5e1131"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2648855s"
   }
  ]
 }
