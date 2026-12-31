@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T16:31:07Z.
+Last updated 2026-12-31T16:41:22Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,9 @@ Last updated 2026-12-31T16:31:07Z.
 - [16:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646061s) **Miles:** Quiet is a generous word, Nova. Nobody expected the trail to keep dragging forward until investigators finally showed up with a jaw dropper. In February two thousand twenty two, the Justice Department announced it had seized about ninety four thousand of those coins, then worth around three point six billion dollars. _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
 - [16:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646080s) **Nova:** Hold on, Miles! About ninety four thousand coins, around three point six billion dollars? My brain just dropped its coffee mug. _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
 - [16:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646088s) **Miles:** A New York couple, Ilya Lichtenstein and Heather Morgan, were arrested, and Morgan had a side career as a rapper called Razzlekhan. _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [16:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646095s) **Nova:** Stop everything! Razzlekhan? Are you telling me the trail ran straight through New York and into a rap career? What happened to them after the arrest? _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [16:31:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646104s) **Miles:** Both later pleaded guilty. Keeping a low profile while performing as Razzlekhan is like hiding a neon yacht behind a plastic lawn chair. Honestly, a movie writer would get told to tone it down. _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [16:31:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646116s) **Rocky:** Here is my take, Miles. Exchanges can take a bruise, wild characters can grab headlines, and in my view the seizure still proves stolen bitcoin never truly disappears into thin air. And Miles, if I ever demand another Razzlekhan lyric sheet audit, just remind me to stick to reading the ledger instead of the chorus. _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
 
 ## 2026-12-31 16:15Z — Market Pulse
 

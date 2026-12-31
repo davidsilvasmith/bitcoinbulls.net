@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T16:31:07Z",
+ "generated": "2026-12-31T16:41:22Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -119375,6 +119375,57 @@
     "topic:924738271b73"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646088s"
+  },
+  {
+   "ts": "2026-12-31T16:31:09Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Stop everything! Razzlekhan? Are you telling me the trail ran straight through New York and into a rap career? What happened to them after the arrest?",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646095s"
+  },
+  {
+   "ts": "2026-12-31T16:31:18Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Both later pleaded guilty. Keeping a low profile while performing as Razzlekhan is like hiding a neon yacht behind a plastic lawn chair. Honestly, a movie writer would get told to tone it down.",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646104s"
+  },
+  {
+   "ts": "2026-12-31T16:31:30Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Here is my take, Miles. Exchanges can take a bruise, wild characters can grab headlines, and in my view the seizure still proves stolen bitcoin never truly disappears into thin air. And Miles, if I ever demand another Razzlekhan lyric sheet audit, just remind me to stick to reading the ledger instead of the chorus.",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646116s"
   }
  ]
 }
