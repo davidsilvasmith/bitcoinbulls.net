@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T10:51:05Z",
+ "generated": "2026-12-31T11:21:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -118337,6 +118337,141 @@
     "topic:c08cae335231"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2625539s"
+  },
+  {
+   "ts": "2026-12-31T11:15:03Z",
+   "segment_id": "20261231T111501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hold on. Why does Bitcoin make the job harder whenever miners bring stronger machines, while somehow keeping the fee lane dirt cheap?",
+   "source_ids": [
+    "producer:omarchy-1798715700-1798715281",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2609708e574a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627129s"
+  },
+  {
+   "ts": "2026-12-31T11:15:11Z",
+   "segment_id": "20261231T111501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Step up to the board, Nova. Bitcoin's mining hash rate is about nine hundred twenty three exahashes per second, up two point two percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798715700-1798715281",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2609708e574a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627137s"
+  },
+  {
+   "ts": "2026-12-31T11:15:19Z",
+   "segment_id": "20261231T111501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Wait, nine hundred twenty three exahashes per second? That sounds like serious firepower, Max. Shouldn't more muscle make the whole thing stampede ahead?",
+   "source_ids": [
+    "producer:omarchy-1798715700-1798715281",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2609708e574a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627145s"
+  },
+  {
+   "ts": "2026-12-31T11:15:29Z",
+   "segment_id": "20261231T111501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The next difficulty adjustment is estimated at an increase of about four point nine percent, with one thousand three hundred seventy five blocks to go. It is an estimate and will move. The fee for the next block is about one satoshi per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798715700-1798715281",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2609708e574a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627155s"
+  },
+  {
+   "ts": "2026-12-31T11:15:43Z",
+   "segment_id": "20261231T111501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Nova, it actually pushes upward? All that heavy computing muscle, an uphill estimate, and getting into the next block still barely costs pocket lint. Somebody built a very calm tollbooth.",
+   "source_ids": [
+    "producer:omarchy-1798715700-1798715281",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2609708e574a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627169s"
+  },
+  {
+   "ts": "2026-12-31T11:15:55Z",
+   "segment_id": "20261231T111501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Think of a carnival basketball game where the operator raises the hoop whenever the crowd keeps sinking shots. That way the game keeps its steady rhythm instead of turning into a runaway blowout, even when stronger shooters show up.",
+   "source_ids": [
+    "producer:omarchy-1798715700-1798715281",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2609708e574a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627181s"
+  },
+  {
+   "ts": "2026-12-31T11:16:06Z",
+   "segment_id": "20261231T111501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Alright, Max, translate that for somebody folding socks on the couch. No roaring rig in the closet, no hard hat. Why should a normal holder care if the hoop drifts higher?",
+   "source_ids": [
+    "producer:omarchy-1798715700-1798715281",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2609708e574a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627192s"
+  },
+  {
+   "ts": "2026-12-31T11:16:16Z",
+   "segment_id": "20261231T111501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Picture peace of mind, Miles. That shifting hoop keeps the network's steady pace intact even when extra hardware piles in. Meanwhile, calm fees mean a holder who wants to send coins can step right through the door without paying a ransom.",
+   "source_ids": [
+    "producer:omarchy-1798715700-1798715281",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2609708e574a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627202s"
+  },
+  {
+   "ts": "2026-12-31T11:16:28Z",
+   "segment_id": "20261231T111501Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Nice to know a global network keeps a calmer line than my corner coffee shop during a light drizzle. Hand that adjuster to the guy steaming oat milk and my morning order would still be pending.",
+   "source_ids": [
+    "producer:omarchy-1798715700-1798715281",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:2609708e574a"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627214s"
   }
  ]
 }

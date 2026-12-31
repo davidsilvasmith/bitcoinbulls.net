@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T10:51:05Z.
+Last updated 2026-12-31T11:21:12Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 11:15Z — Beyond the Price
+
+- [11:15:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627129s) **Nova:** Hold on. Why does Bitcoin make the job harder whenever miners bring stronger machines, while somehow keeping the fee lane dirt cheap? _(sources: producer:omarchy-1798715700-1798715281, network.difficulty, network.fees, network.hashrate, topic:2609708e574a)_
+- [11:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627137s) **Max:** Step up to the board, Nova. Bitcoin's mining hash rate is about nine hundred twenty three exahashes per second, up two point two percent over the past month. _(sources: producer:omarchy-1798715700-1798715281, network.difficulty, network.fees, network.hashrate, topic:2609708e574a)_
+- [11:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627145s) **Nova:** Wait, nine hundred twenty three exahashes per second? That sounds like serious firepower, Max. Shouldn't more muscle make the whole thing stampede ahead? _(sources: producer:omarchy-1798715700-1798715281, network.difficulty, network.fees, network.hashrate, topic:2609708e574a)_
+- [11:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627155s) **Max:** The next difficulty adjustment is estimated at an increase of about four point nine percent, with one thousand three hundred seventy five blocks to go. It is an estimate and will move. The fee for the next block is about one satoshi per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798715700-1798715281, network.difficulty, network.fees, network.hashrate, topic:2609708e574a)_
+- [11:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627169s) **Miles:** Nova, it actually pushes upward? All that heavy computing muscle, an uphill estimate, and getting into the next block still barely costs pocket lint. Somebody built a very calm tollbooth. _(sources: producer:omarchy-1798715700-1798715281, network.difficulty, network.fees, network.hashrate, topic:2609708e574a)_
+- [11:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627181s) **Max:** Think of a carnival basketball game where the operator raises the hoop whenever the crowd keeps sinking shots. That way the game keeps its steady rhythm instead of turning into a runaway blowout, even when stronger shooters show up. _(sources: producer:omarchy-1798715700-1798715281, network.difficulty, network.fees, network.hashrate, topic:2609708e574a)_
+- [11:16:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627192s) **Miles:** Alright, Max, translate that for somebody folding socks on the couch. No roaring rig in the closet, no hard hat. Why should a normal holder care if the hoop drifts higher? _(sources: producer:omarchy-1798715700-1798715281, network.difficulty, network.fees, network.hashrate, topic:2609708e574a)_
+- [11:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627202s) **Max:** Picture peace of mind, Miles. That shifting hoop keeps the network's steady pace intact even when extra hardware piles in. Meanwhile, calm fees mean a holder who wants to send coins can step right through the door without paying a ransom. _(sources: producer:omarchy-1798715700-1798715281, network.difficulty, network.fees, network.hashrate, topic:2609708e574a)_
+- [11:16:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2627214s) **Miles:** Nice to know a global network keeps a calmer line than my corner coffee shop during a light drizzle. Hand that adjuster to the guy steaming oat milk and my morning order would still be pending. _(sources: producer:omarchy-1798715700-1798715281, network.difficulty, network.fees, network.hashrate, topic:2609708e574a)_
 
 ## 2026-12-31 10:45Z — Bitcoin Lounge
 
