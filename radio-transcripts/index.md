@@ -8,13 +8,19 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T19:21:27Z.
+Last updated 2026-12-31T19:31:24Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 19:30Z — Bitcoin Lounge
+
+- [19:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2656827s) **Victor:** How does one of the smartest people who ever lived get wrecked by a stock? _(sources: producer:omarchy-1798745400-1798744088, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [19:30:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2656832s) **Nova:** Wait, Victor, a genius gets wiped out by a stock? Let me guess, he lost his ledger under a sofa cushion and forgot to sell? _(sources: producer:omarchy-1798745400-1798744088, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
+- [19:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2656840s) **Victor:** No sofa cushions, Nova. In seventeen twenty, shares in Britain's South Sea Company soared and then collapsed. _(sources: producer:omarchy-1798745400-1798744088, money.newton_bubble.0, money.newton_bubble.1, money.newton_bubble.2, money.newton_bubble.3, money.newton_bubble.4, topic:9de6dcb98474)_
 
 ## 2026-12-31 19:15Z — Bitcoin Lounge
 

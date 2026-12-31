@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T19:21:27Z",
+ "generated": "2026-12-31T19:31:24Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -120255,6 +120255,57 @@
     "topic:8228698ec722"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655969s"
+  },
+  {
+   "ts": "2026-12-31T19:30:01Z",
+   "segment_id": "20261231T193000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How does one of the smartest people who ever lived get wrecked by a stock?",
+   "source_ids": [
+    "producer:omarchy-1798745400-1798744088",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2656827s"
+  },
+  {
+   "ts": "2026-12-31T19:30:06Z",
+   "segment_id": "20261231T193000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, a genius gets wiped out by a stock? Let me guess, he lost his ledger under a sofa cushion and forgot to sell?",
+   "source_ids": [
+    "producer:omarchy-1798745400-1798744088",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2656832s"
+  },
+  {
+   "ts": "2026-12-31T19:30:14Z",
+   "segment_id": "20261231T193000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No sofa cushions, Nova. In seventeen twenty, shares in Britain's South Sea Company soared and then collapsed.",
+   "source_ids": [
+    "producer:omarchy-1798745400-1798744088",
+    "money.newton_bubble.0",
+    "money.newton_bubble.1",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "money.newton_bubble.4",
+    "topic:9de6dcb98474"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2656840s"
   }
  ]
 }
