@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T01:31:09Z",
+ "generated": "2026-12-31T01:41:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -116156,6 +116156,54 @@
     "topic:5911f89f59b7"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592089s"
+  },
+  {
+   "ts": "2026-12-31T01:31:24Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Speedy Trial? That name sounds downright impatient! So miners basically raised their hands and signaled they were ready to march?",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592110s"
+  },
+  {
+   "ts": "2026-12-31T01:31:32Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Good ear, Nova, and I still cherish my Stump the Bull win on Speedy Trial! In my opinion, Taproot proves Bitcoin does not need a boardroom boss to evolve. When the rules stay sturdy and the crowd keeps moving, even cautious doubters have to step in line.",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592118s"
+  },
+  {
+   "ts": "2026-12-31T01:31:46Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Careful, Rocky, brag too loud and Victor will demand a marching band audit right behind his Parmesan weight audit. Turns out the wildest boss in Bitcoin is just stubborn strangers humming the same tune.",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592132s"
   }
  ]
 }

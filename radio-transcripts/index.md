@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T01:31:09Z.
+Last updated 2026-12-31T01:41:27Z.
 
 ## Sources and Credits
 
@@ -27,6 +27,9 @@ Last updated 2026-12-31T01:31:09Z.
 - [01:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592076s) **Miles:** It was the first major soft fork upgrade since SegWit four years earlier. _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
 - [01:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592081s) **Nova:** Soft fork? Miles, that name belongs in a picnic basket, not a software upgrade. Why wait four years after SegWit? _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
 - [01:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592089s) **Miles:** Picture a giant marching band with no drum major waving a stick. Nobody wants half the tuba section turning left while the snares march into a hedge. A soft fork lets new rules fit alongside old rules, yet everybody still has to coordinate the step. Activation used a method called Speedy Trial, in which miners signaled that they were ready. _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:31:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592110s) **Nova:** Speedy Trial? That name sounds downright impatient! So miners basically raised their hands and signaled they were ready to march? _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:31:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592118s) **Rocky:** Good ear, Nova, and I still cherish my Stump the Bull win on Speedy Trial! In my opinion, Taproot proves Bitcoin does not need a boardroom boss to evolve. When the rules stay sturdy and the crowd keeps moving, even cautious doubters have to step in line. _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:31:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592132s) **Miles:** Careful, Rocky, brag too loud and Victor will demand a marching band audit right behind his Parmesan weight audit. Turns out the wildest boss in Bitcoin is just stubborn strangers humming the same tune. _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
 
 ## 2026-12-31 01:15Z — Market Pulse
 
