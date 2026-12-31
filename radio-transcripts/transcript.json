@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T19:10:35Z",
+ "generated": "2026-12-31T19:21:27Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -120171,6 +120171,90 @@
     "topic:0f24b3d066c9"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655108s"
+  },
+  {
+   "ts": "2026-12-31T19:15:02Z",
+   "segment_id": "20261231T191500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Has Victor won another round without even setting down his teacup, or did Rocky's heavyweight finally wake up?",
+   "source_ids": [
+    "producer:omarchy-1798744500-1798744088",
+    "market.drift3h",
+    "market.price",
+    "topic:8228698ec722"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655928s"
+  },
+  {
+   "ts": "2026-12-31T19:15:08Z",
+   "segment_id": "20261231T191500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Before you ring the bell, Max, read the tape out loud so Rocky hears how gravity treated his comeback story.",
+   "source_ids": [
+    "producer:omarchy-1798744500-1798744088",
+    "market.drift3h",
+    "market.price",
+    "topic:8228698ec722"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655934s"
+  },
+  {
+   "ts": "2026-12-31T19:15:15Z",
+   "segment_id": "20261231T191500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Bitcoin's on chain price is about forty nine thousand one hundred forty four dollars. Three hours ago it was about forty nine thousand three hundred seventy five dollars, so it is down zero point five percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798744500-1798744088",
+    "market.drift3h",
+    "market.price",
+    "topic:8228698ec722"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655941s"
+  },
+  {
+   "ts": "2026-12-31T19:15:27Z",
+   "segment_id": "20261231T191500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Down a sliver! Alright, Victor, the round goes to your stamp album. Just remember nobody tacked extra zeros onto Bitcoin's supply while you sipped.",
+   "source_ids": [
+    "producer:omarchy-1798744500-1798744088",
+    "market.drift3h",
+    "market.price",
+    "topic:8228698ec722"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655953s"
+  },
+  {
+   "ts": "2026-12-31T19:15:36Z",
+   "segment_id": "20261231T191500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "That is the game show ruling: Victor gets the brief gloat on the mild pullback, and Rocky owns the loss with his chin up.",
+   "source_ids": [
+    "producer:omarchy-1798744500-1798744088",
+    "market.drift3h",
+    "market.price",
+    "topic:8228698ec722"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655962s"
+  },
+  {
+   "ts": "2026-12-31T19:15:43Z",
+   "segment_id": "20261231T191500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No windshield wiper audit or SegWit spelling audit needed. Give the spare ribbon to that crusty hall closet umbrella.",
+   "source_ids": [
+    "producer:omarchy-1798744500-1798744088",
+    "market.drift3h",
+    "market.price",
+    "topic:8228698ec722"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655969s"
   }
  ]
 }
