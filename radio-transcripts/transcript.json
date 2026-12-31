@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T00:11:34Z",
+ "generated": "2026-12-31T00:21:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -115239,6 +115239,227 @@
     "topic:ccbc6e3b37af"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586708s"
+  },
+  {
+   "ts": "2026-12-31T00:15:01Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Can one tourist crash the price of gold?",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587527s"
+  },
+  {
+   "ts": "2026-12-31T00:15:04Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, did a clumsy guy drop a suitcase full of shiny rings off a cruise ship deck?",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587530s"
+  },
+  {
+   "ts": "2026-12-31T00:15:10Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No cruise ship, Nova. In thirteen twenty four, Mansa Musa, the ruler of Mali, set out on a pilgrimage to Mecca with a huge caravan.",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587536s"
+  },
+  {
+   "ts": "2026-12-31T00:15:21Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "A huge caravan heading to Mecca? I love the scale! Forget packing light, that ruler brought the whole neighborhood along.",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587547s"
+  },
+  {
+   "ts": "2026-12-31T00:15:28Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh, let me guess! He charged tourists tolls for camel rides and ruined the local souvenir trade?",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587554s"
+  },
+  {
+   "ts": "2026-12-31T00:15:34Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Worse. He carried an enormous amount of gold and handed it out generously when he stopped in Cairo.",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587560s"
+  },
+  {
+   "ts": "2026-12-31T00:15:41Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on! He just gave it away? What a legend! Tipping like that turns a lunch stop into a festival!",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587567s"
+  },
+  {
+   "ts": "2026-12-31T00:15:47Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Did the shops in Cairo lock their doors and run out of figs before lunch?",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587573s"
+  },
+  {
+   "ts": "2026-12-31T00:15:52Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "He broke the math of generosity. A writer who visited Cairo about twelve years later reported that gold there had still not recovered its old value.",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587578s"
+  },
+  {
+   "ts": "2026-12-31T00:16:02Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Outrageous! About twelve years? That poor guy only tried to be a generous houseguest, and nobody even sent him a thank you card!",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587588s"
+  },
+  {
+   "ts": "2026-12-31T00:16:09Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "History sent a card. He later appeared on a famous medieval map, holding a gold coin.",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587595s"
+  },
+  {
+   "ts": "2026-12-31T00:16:16Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, that map explains why I cheer for Bitcoin's fixed rules. Nobody rolls into town with extra coins on camels and floods the whole ledger.",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587602s"
+  },
+  {
+   "ts": "2026-12-31T00:16:25Z",
+   "segment_id": "20261231T001500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, code stops a caravan flood, though I still admire the sheer audacity of wrecking your own tip jar on vacation.",
+   "source_ids": [
+    "producer:omarchy-1798676100-1798675697",
+    "money.mansa_musa.0",
+    "money.mansa_musa.1",
+    "money.mansa_musa.2",
+    "money.mansa_musa.3",
+    "money.mansa_musa.4",
+    "topic:81f75fe15f93"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2587611s"
   }
  ]
 }
