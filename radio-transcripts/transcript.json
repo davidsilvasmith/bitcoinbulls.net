@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T04:30:54Z",
+ "generated": "2026-12-31T04:40:46Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -117264,6 +117264,114 @@
     "topic:009daead068c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602870s"
+  },
+  {
+   "ts": "2026-12-31T04:30:59Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! New bench rule from chambers: whoever drags household wiring into this hearing must bow respectfully toward the hallway thermostat before speaking another word. Proceed, counselors.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602885s"
+  },
+  {
+   "ts": "2026-12-31T04:31:11Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Thermostat acknowledged, Your Honor. Still, a steady hum beats sudden cymbal crashes every time. You can warm dinner plates beside a rig shelf, Victor, whereas nobody ever dried damp socks on a snare drum.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602897s"
+  },
+  {
+   "ts": "2026-12-31T04:31:22Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Damp socks? What marvelous laundry logic. At least a drummer occasionally leaves for a gig at some dive tavern and gives the rafters a break. Your miner never packs a suitcase, never sleeps, and roars through summer heatwaves.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602908s"
+  },
+  {
+   "ts": "2026-12-31T04:31:38Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Leaves for a gig? Victor, then he drags sweaty bandmates home before sunrise to debate bass pedals on the sofa. My miner never begs me to help haul bulky speakers down narrow stairs in the pouring rain.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602924s"
+  },
+  {
+   "ts": "2026-12-31T04:31:50Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hauling speakers ends once the front door shuts, Rocky. Living with roaring fans means shouting grocery lists across the kitchen while the air tastes like toasted dust. Even neighborhood pigeons cover their ears.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602936s"
+  },
+  {
+   "ts": "2026-12-31T04:32:04Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold it! Fresh bench rule: any further mention of sleepless nights or rattled neighbors loses standing unless you thank the kitchen toaster for unwavering emotional support. Carry on.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602950s"
+  },
+  {
+   "ts": "2026-12-31T04:32:14Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Bless that brave toaster, Miles. Turn your own logic around, Victor: a drummer loses rhythm and wakes the whole block, while a humming rig holds steady tempo through the night like an obedient household campfire.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602960s"
+  },
+  {
+   "ts": "2026-12-31T04:32:25Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Respect to the toaster, and reject that campfire fantasy. Campfires belong outdoors, Rocky, not roasting the wallpaper behind the cereal cupboard while everyone sweats through bedsheets waiting for silence.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602971s"
+  },
+  {
+   "ts": "2026-12-31T04:32:39Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court adjourned. Both defendants escape the crown. The undisputed worst roommate is the hallway smoke detector that chirps before dawn, offers no heat, plays no rhythm, and bullies the whole apartment into climbing a chair for batteries.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602985s"
   }
  ]
 }
