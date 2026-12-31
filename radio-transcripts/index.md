@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T00:51:30Z.
+Last updated 2026-12-31T01:01:33Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 01:00Z — Bull vs Bear
+
+- [01:00:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590229s) **Miles:** Hear ye, the courtroom asks a grave question: would William Shakespeare have been a roaring bull or a gloomy bear? _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:00:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590236s) **Rocky:** A roaring bull, Your Honor! Nobody writes towering speeches full of fiery passion and bold destiny only to sit quietly hugging a timid cushion. _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590244s) **Victor:** Passion is lovely right before the poison cup arrives, Rocky. Almost everyone in his plays ends badly. Ghosts, daggers, shipwrecks, tragic weddings. He clearly read risk charts by candlelight. _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:00:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590258s) **Miles:** Order, interruption from the bench. New courtroom rule: anybody praising balconies or tragic candles must salute the soup ladle before speaking again. _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:00:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590267s) **Rocky:** Ladle saluted! And Victor just handed me the case. Even after shipwrecks and ghosts, people kept packing the theater chanting for more! That is stubborn conviction dressed in velvet tights! _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:00:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590277s) **Victor:** Packing a theater for bad endings does not make you a bull, Rocky. It means you brought snacks to watch a disaster unfold from the cheap bench while your neighbor drops his doublet in panic. _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590289s) **Miles:** Silence! Fresh bench decree: mentioning velvet tights or cheap benches triggers an immediate bow to the squeaky swivel chair beside the coat rack. _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590297s) **Rocky:** Swivel chair honored! Victor acts like Shakespeare only penned gloom, forgetting comedies where everyone dances out grinning! A man who loves triumphant finales never bets against a grand comeback! _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590308s) **Victor:** Comedies just end before the sequel, Rocky! Give the happy couples a long winter and the clowns immediately misplace the wedding ring, insult the duke, and trigger a sword fight over turnips. _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
 
 ## 2026-12-31 00:45Z — Bitcoin Lounge
 

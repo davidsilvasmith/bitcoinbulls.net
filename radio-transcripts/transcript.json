@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T00:51:30Z",
+ "generated": "2026-12-31T01:01:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -115824,6 +115824,114 @@
     "topic:45c75ba79327"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2589491s"
+  },
+  {
+   "ts": "2026-12-31T01:00:03Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hear ye, the courtroom asks a grave question: would William Shakespeare have been a roaring bull or a gloomy bear?",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590229s"
+  },
+  {
+   "ts": "2026-12-31T01:00:10Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A roaring bull, Your Honor! Nobody writes towering speeches full of fiery passion and bold destiny only to sit quietly hugging a timid cushion.",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590236s"
+  },
+  {
+   "ts": "2026-12-31T01:00:18Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Passion is lovely right before the poison cup arrives, Rocky. Almost everyone in his plays ends badly. Ghosts, daggers, shipwrecks, tragic weddings. He clearly read risk charts by candlelight.",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590244s"
+  },
+  {
+   "ts": "2026-12-31T01:00:32Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order, interruption from the bench. New courtroom rule: anybody praising balconies or tragic candles must salute the soup ladle before speaking again.",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590258s"
+  },
+  {
+   "ts": "2026-12-31T01:00:41Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Ladle saluted! And Victor just handed me the case. Even after shipwrecks and ghosts, people kept packing the theater chanting for more! That is stubborn conviction dressed in velvet tights!",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590267s"
+  },
+  {
+   "ts": "2026-12-31T01:00:51Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Packing a theater for bad endings does not make you a bull, Rocky. It means you brought snacks to watch a disaster unfold from the cheap bench while your neighbor drops his doublet in panic.",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590277s"
+  },
+  {
+   "ts": "2026-12-31T01:01:03Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Silence! Fresh bench decree: mentioning velvet tights or cheap benches triggers an immediate bow to the squeaky swivel chair beside the coat rack.",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590289s"
+  },
+  {
+   "ts": "2026-12-31T01:01:11Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Swivel chair honored! Victor acts like Shakespeare only penned gloom, forgetting comedies where everyone dances out grinning! A man who loves triumphant finales never bets against a grand comeback!",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590297s"
+  },
+  {
+   "ts": "2026-12-31T01:01:22Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Comedies just end before the sequel, Rocky! Give the happy couples a long winter and the clowns immediately misplace the wedding ring, insult the duke, and trigger a sword fight over turnips.",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590308s"
   }
  ]
 }
