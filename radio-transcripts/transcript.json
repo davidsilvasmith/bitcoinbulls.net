@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T21:51:10Z",
+ "generated": "2026-12-31T22:20:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -121164,6 +121164,204 @@
     "topic:b301e0f610d2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2665003s"
+  },
+  {
+   "ts": "2026-12-31T22:15:02Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Would you trade a house for a flower that has not bloomed yet?",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666728s"
+  },
+  {
+   "ts": "2026-12-31T22:15:05Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, does the flower come with a patio and a decent kitchen? Tell me nobody actually said yes to that.",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666731s"
+  },
+  {
+   "ts": "2026-12-31T22:15:12Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Oh, they did, Nova. In the sixteen thirties, Dutch buyers bid wildly for rare tulip bulbs, often through contracts signed in taverns.",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666738s"
+  },
+  {
+   "ts": "2026-12-31T22:15:21Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Tavern contracts! Now that is my kind of boardroom. Loud tables, bold bets, and no boring paperwork slowing down the room.",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666747s"
+  },
+  {
+   "ts": "2026-12-31T22:15:29Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hold that toast, Rocky. At the peak, a few of the rarest bulbs were priced like a fine house in Amsterdam.",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666755s"
+  },
+  {
+   "ts": "2026-12-31T22:15:36Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A fine house in Amsterdam! Let me guess how this blows up. A royal gardener slips in the mud, crushes the prize bulbs, and wrecks the whole market.",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666762s"
+  },
+  {
+   "ts": "2026-12-31T22:15:45Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No mud needed, Nova. In February sixteen thirty seven, buyers failed to show up at an auction in Haarlem, and the trade fell apart within days.",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666771s"
+  },
+  {
+   "ts": "2026-12-31T22:15:55Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "They skipped the auction? That burns me up! Forgetting house money for dirt, you never ghost the auctioneer. Did everybody lose their roof, and what made those petals so pricey?",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666781s"
+  },
+  {
+   "ts": "2026-12-31T22:16:04Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite ruined, Rocky. Modern historians say the famous tales of mass ruin were exaggerated by later writers. Best part? The most prized petals had flame like streaks, and we now know a virus was making those patterns.",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666790s"
+  },
+  {
+   "ts": "2026-12-31T22:16:20Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A virus! Folks traded houses for a sick flower! My opinion, Victor, that reminds me of Bitcoin hype whenever crowds chase flashy petals without checking what sits underneath.",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666806s"
+  },
+  {
+   "ts": "2026-12-31T22:16:31Z",
+   "segment_id": "20261231T221501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Nice shot at crowd fever, Nova. My take is different: nobody sneezes a virus into Bitcoin's code, so check the flower before you sign the tavern contract.",
+   "source_ids": [
+    "producer:omarchy-1798755300-1798754888",
+    "money.tulips.0",
+    "money.tulips.1",
+    "money.tulips.2",
+    "money.tulips.3",
+    "money.tulips.4",
+    "money.tulips.5",
+    "topic:1635c9192a66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2666817s"
   }
  ]
 }
