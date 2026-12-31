@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T22:31:17Z.
+Last updated 2026-12-31T22:40:47Z.
 
 ## Sources and Credits
 
@@ -27,6 +27,11 @@ Last updated 2026-12-31T22:31:17Z.
 - [22:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667680s) **Victor:** Fine, Judge. The hallway doormat handles muddy boots without complaining, which already shows more poise than a hollow porcelain pig guarding loose change. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
 - [22:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667689s) **Rocky:** Keep teasing Captain Snort, Victor, and you ignore his greatest triumph: a piggy bank never leaves me trapped on hold with elevator jazz while I ask where my lunch vanished. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
 - [22:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667700s) **Victor:** No elevator jazz, Rocky, just the cheerful rattle of your life savings rolling under the refrigerator whenever the cat sprints down the hall. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:31:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667709s) **Rocky:** At least I can lift Captain Snort and shake him for an instant audit! Try shaking a downtown bank branch and watch how friendly the lobby guard stays. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:31:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667717s) **Miles:** Stop the shaking! Another fresh courtroom rule: before anyone delivers a final plea, you must salute the lonely wooden spoon stuck behind the stove. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:31:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667726s) **Victor:** All hail the sticky wooden spoon. Now, if a savings plan fails the butter knife test and ends in porcelain dust, the real bank wins simply by staying intact. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:31:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667737s) **Rocky:** Salute to the fearless wooden spoon behind the stove! Judge, I pick a cheerful pig that looks me in the eye over a marble vault that eats fees while playing jazz. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
+- [22:32:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667746s) **Miles:** I have heard enough. Both pigs and marble vaults fail this court. Victory goes to an old zippered winter coat pocket discovered long after you stopped checking. _(sources: producer:omarchy-1798756200-1798754888, topic:75ef0f8b3683)_
 
 ## 2026-12-31 22:15Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T22:31:17Z",
+ "generated": "2026-12-31T22:40:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -121470,6 +121470,66 @@
     "topic:75ef0f8b3683"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667700s"
+  },
+  {
+   "ts": "2026-12-31T22:31:23Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "At least I can lift Captain Snort and shake him for an instant audit! Try shaking a downtown bank branch and watch how friendly the lobby guard stays.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667709s"
+  },
+  {
+   "ts": "2026-12-31T22:31:31Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Stop the shaking! Another fresh courtroom rule: before anyone delivers a final plea, you must salute the lonely wooden spoon stuck behind the stove.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667717s"
+  },
+  {
+   "ts": "2026-12-31T22:31:40Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "All hail the sticky wooden spoon. Now, if a savings plan fails the butter knife test and ends in porcelain dust, the real bank wins simply by staying intact.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667726s"
+  },
+  {
+   "ts": "2026-12-31T22:31:51Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Salute to the fearless wooden spoon behind the stove! Judge, I pick a cheerful pig that looks me in the eye over a marble vault that eats fees while playing jazz.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667737s"
+  },
+  {
+   "ts": "2026-12-31T22:32:00Z",
+   "segment_id": "20261231T223000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "I have heard enough. Both pigs and marble vaults fail this court. Victory goes to an old zippered winter coat pocket discovered long after you stopped checking.",
+   "source_ids": [
+    "producer:omarchy-1798756200-1798754888",
+    "topic:75ef0f8b3683"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2667746s"
   }
  ]
 }
