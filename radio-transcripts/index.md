@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T23:21:14Z.
+Last updated 2026-12-31T23:30:49Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 23:30Z — Bitcoin Lounge
+
+- [23:30:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2671229s) **Max:** How do you sell something you do not own, that everyone in the world can see? Opener: con man Victor Lustig tricked a dealer into paying for the right to haul away the Eiffel Tower. The buyer stayed quiet from embarrassment. What did Lustig try next? _(sources: producer:omarchy-1798759800-1798758489, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, story.dorian.0, story.dorian.1, story.dorian.3, story.dorian.4, topic:0bd90d74d865)_
+- [23:30:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2671250s) **Rocky:** Easy! He glued fake mustache disguises onto every pigeon in Paris and opened a souvenir booth underneath. _(sources: producer:omarchy-1798759800-1798758489, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, story.dorian.0, story.dorian.1, story.dorian.3, story.dorian.4, topic:0bd90d74d865)_
+- [23:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2671256s) **Victor:** Smashing given name on that rascal. He obviously strutted right back into Paris and tried to sell the tower all over again. _(sources: producer:omarchy-1798759800-1798758489, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, story.dorian.0, story.dorian.1, story.dorian.3, story.dorian.4, topic:0bd90d74d865)_
+- [23:30:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2671264s) **Max:** Victor takes the lead! The victim was reportedly too embarrassed to go to the police, so Lustig came back and tried to sell it again. He was later caught in America for counterfeiting and sent to Alcatraz. _(sources: producer:omarchy-1798759800-1798758489, money.eiffel_tower.0, money.eiffel_tower.1, money.eiffel_tower.3, money.eiffel_tower.4, money.eiffel_tower.5, money.templars.0, money.templars.1, money.templars.2, money.templars.3, money.templars.4, story.dorian.0, story.dorian.1, story.dorian.3, story.dorian.4, topic:0bd90d74d865)_
 
 ## 2026-12-31 23:15Z — Bitcoin Lounge
 

@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T23:21:14Z",
+ "generated": "2026-12-31T23:30:49Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -121717,6 +121717,110 @@
     "topic:47c368c96ece"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2670397s"
+  },
+  {
+   "ts": "2026-12-31T23:30:03Z",
+   "segment_id": "20261231T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "How do you sell something you do not own, that everyone in the world can see? Opener: con man Victor Lustig tricked a dealer into paying for the right to haul away the Eiffel Tower. The buyer stayed quiet from embarrassment. What did Lustig try next?",
+   "source_ids": [
+    "producer:omarchy-1798759800-1798758489",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:0bd90d74d865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2671229s"
+  },
+  {
+   "ts": "2026-12-31T23:30:24Z",
+   "segment_id": "20261231T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy! He glued fake mustache disguises onto every pigeon in Paris and opened a souvenir booth underneath.",
+   "source_ids": [
+    "producer:omarchy-1798759800-1798758489",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:0bd90d74d865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2671250s"
+  },
+  {
+   "ts": "2026-12-31T23:30:30Z",
+   "segment_id": "20261231T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Smashing given name on that rascal. He obviously strutted right back into Paris and tried to sell the tower all over again.",
+   "source_ids": [
+    "producer:omarchy-1798759800-1798758489",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:0bd90d74d865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2671256s"
+  },
+  {
+   "ts": "2026-12-31T23:30:38Z",
+   "segment_id": "20261231T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the lead! The victim was reportedly too embarrassed to go to the police, so Lustig came back and tried to sell it again. He was later caught in America for counterfeiting and sent to Alcatraz.",
+   "source_ids": [
+    "producer:omarchy-1798759800-1798758489",
+    "money.eiffel_tower.0",
+    "money.eiffel_tower.1",
+    "money.eiffel_tower.3",
+    "money.eiffel_tower.4",
+    "money.eiffel_tower.5",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:0bd90d74d865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2671264s"
   }
  ]
 }
