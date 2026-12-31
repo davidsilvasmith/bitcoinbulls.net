@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T19:31:24Z",
+ "generated": "2026-12-31T20:30:51Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -120306,6 +120306,132 @@
     "topic:9de6dcb98474"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2656840s"
+  },
+  {
+   "ts": "2026-12-31T20:30:01Z",
+   "segment_id": "20261231T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Who crumbles faster under tavern contracts, closed bank vaults, or a courtroom judge?",
+   "source_ids": [
+    "producer:omarchy-1798749000-1798747698",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "money.tulips.1",
+    "money.tulips.4",
+    "money.tulips.5",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:5a07af3ca9d6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2660427s"
+  },
+  {
+   "ts": "2026-12-31T20:30:06Z",
+   "segment_id": "20261231T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Rocky crumbles first, Max. Sure, he kept the crown earlier, yet my dry wit is taking it straight back.",
+   "source_ids": [
+    "producer:omarchy-1798749000-1798747698",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "money.tulips.1",
+    "money.tulips.4",
+    "money.tulips.5",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:5a07af3ca9d6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2660432s"
+  },
+  {
+   "ts": "2026-12-31T20:30:13Z",
+   "segment_id": "20261231T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Opener: during the Dutch tulip craze, rare bulbs showed prized flame like streaks. What actually made those patterns?",
+   "source_ids": [
+    "producer:omarchy-1798749000-1798747698",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "money.tulips.1",
+    "money.tulips.4",
+    "money.tulips.5",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:5a07af3ca9d6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2660439s"
+  },
+  {
+   "ts": "2026-12-31T20:30:27Z",
+   "segment_id": "20261231T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy! A sneaky guild of Amsterdam painters crept into gardens after dark with tiny brushes and fancy watercolor jars. Pure showmanship!",
+   "source_ids": [
+    "producer:omarchy-1798749000-1798747698",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "money.tulips.1",
+    "money.tulips.4",
+    "money.tulips.5",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:5a07af3ca9d6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2660453s"
+  },
+  {
+   "ts": "2026-12-31T20:30:36Z",
+   "segment_id": "20261231T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Tiny brushes, Rocky? Honestly. I say a virus inside the bulb made those streaks; nature loves slipping a glitch into a prized trophy.",
+   "source_ids": [
+    "producer:omarchy-1798749000-1798747698",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "money.tulips.1",
+    "money.tulips.4",
+    "money.tulips.5",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:5a07af3ca9d6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2660462s"
+  },
+  {
+   "ts": "2026-12-31T20:30:45Z",
+   "segment_id": "20261231T203000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the lead! In the sixteen thirties, Dutch buyers bid wildly for rare tulip bulbs, often through contracts signed in taverns. We now know a virus made those flame like streaks, though modern historians say later writers exaggerated the famous tales of mass ruin.",
+   "source_ids": [
+    "producer:omarchy-1798749000-1798747698",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "money.tulips.1",
+    "money.tulips.4",
+    "money.tulips.5",
+    "story.craig_wright.3",
+    "story.craig_wright.4",
+    "topic:5a07af3ca9d6"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2660471s"
   }
  ]
 }
