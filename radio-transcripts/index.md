@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T04:40:46Z.
+Last updated 2026-12-31T05:20:48Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 05:15Z — Bitcoin Lounge
+
+- [05:15:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605528s) **Max:** Who left a windshield wiper audit taped next to the scoreboard? Step up, gentlemen. Let's check our earlier calls against the tape. _(sources: producer:omarchy-1798694100-1798693699, market.drift3h, market.price, topic:17b72ba3a9e0)_
+- [05:15:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605534s) **Victor:** Right behind my Parmesan weight audit and salad oil recount, Max. I lost the tiebreaker, not my clipboard. Put the board up. _(sources: producer:omarchy-1798694100-1798693699, market.drift3h, market.price, topic:17b72ba3a9e0)_
+- [05:15:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605543s) **Max:** Alright, Victor, eyes on the board. Bitcoin's on chain price is about fifty one thousand two hundred ninety dollars. Three hours ago it was about fifty thousand seven hundred seventy five dollars, so it is up one percent since then. _(sources: producer:omarchy-1798694100-1798693699, market.drift3h, market.price, topic:17b72ba3a9e0)_
+- [05:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605555s) **Rocky:** Up one percent, baby! Hand me the gold star, Max. In my book, Bitcoin runs on code nobody can toss in a furnace, and nobody tacks extra zeros onto it either. After my Stump the Bull win, this feels like a victory lap. _(sources: producer:omarchy-1798694100-1798693699, market.drift3h, market.price, topic:17b72ba3a9e0)_
+- [05:15:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605568s) **Victor:** A victory lap over a polite jog? Take the gold star, Rocky. In my view, human rules and lawyers still tag along, and souvenir notes show trust matters more than loud numbers. I hate admitting it, yet the round is yours. _(sources: producer:omarchy-1798694100-1798693699, market.drift3h, market.price, topic:17b72ba3a9e0)_
+- [05:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605583s) **Max:** Save the confetti, Rocky. Victor just grabbed a fresh pen, and the scoreboard is next on his audit list. _(sources: producer:omarchy-1798694100-1798693699, market.drift3h, market.price, topic:17b72ba3a9e0)_
 
 ## 2026-12-31 04:30Z — Bull vs Bear
 

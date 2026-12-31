@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T04:40:46Z",
+ "generated": "2026-12-31T05:20:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -117372,6 +117372,90 @@
     "topic:009daead068c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602985s"
+  },
+  {
+   "ts": "2026-12-31T05:15:02Z",
+   "segment_id": "20261231T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Who left a windshield wiper audit taped next to the scoreboard? Step up, gentlemen. Let's check our earlier calls against the tape.",
+   "source_ids": [
+    "producer:omarchy-1798694100-1798693699",
+    "market.drift3h",
+    "market.price",
+    "topic:17b72ba3a9e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605528s"
+  },
+  {
+   "ts": "2026-12-31T05:15:08Z",
+   "segment_id": "20261231T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Right behind my Parmesan weight audit and salad oil recount, Max. I lost the tiebreaker, not my clipboard. Put the board up.",
+   "source_ids": [
+    "producer:omarchy-1798694100-1798693699",
+    "market.drift3h",
+    "market.price",
+    "topic:17b72ba3a9e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605534s"
+  },
+  {
+   "ts": "2026-12-31T05:15:17Z",
+   "segment_id": "20261231T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Alright, Victor, eyes on the board. Bitcoin's on chain price is about fifty one thousand two hundred ninety dollars. Three hours ago it was about fifty thousand seven hundred seventy five dollars, so it is up one percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798694100-1798693699",
+    "market.drift3h",
+    "market.price",
+    "topic:17b72ba3a9e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605543s"
+  },
+  {
+   "ts": "2026-12-31T05:15:29Z",
+   "segment_id": "20261231T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Up one percent, baby! Hand me the gold star, Max. In my book, Bitcoin runs on code nobody can toss in a furnace, and nobody tacks extra zeros onto it either. After my Stump the Bull win, this feels like a victory lap.",
+   "source_ids": [
+    "producer:omarchy-1798694100-1798693699",
+    "market.drift3h",
+    "market.price",
+    "topic:17b72ba3a9e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605555s"
+  },
+  {
+   "ts": "2026-12-31T05:15:42Z",
+   "segment_id": "20261231T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "A victory lap over a polite jog? Take the gold star, Rocky. In my view, human rules and lawyers still tag along, and souvenir notes show trust matters more than loud numbers. I hate admitting it, yet the round is yours.",
+   "source_ids": [
+    "producer:omarchy-1798694100-1798693699",
+    "market.drift3h",
+    "market.price",
+    "topic:17b72ba3a9e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605568s"
+  },
+  {
+   "ts": "2026-12-31T05:15:57Z",
+   "segment_id": "20261231T051500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Save the confetti, Rocky. Victor just grabbed a fresh pen, and the scoreboard is next on his audit list.",
+   "source_ids": [
+    "producer:omarchy-1798694100-1798693699",
+    "market.drift3h",
+    "market.price",
+    "topic:17b72ba3a9e0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2605583s"
   }
  ]
 }
