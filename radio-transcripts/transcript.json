@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T04:20:59Z",
+ "generated": "2026-12-31T04:30:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -117204,6 +117204,66 @@
     "topic:0bb2ce2d573e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602027s"
+  },
+  {
+   "ts": "2026-12-31T04:30:01Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court is now considering a burning household crisis: who is the worse roommate, a bitcoin miner or a drummer?",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602827s"
+  },
+  {
+   "ts": "2026-12-31T04:30:08Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Your Honor, the drummer is clearly worse. A miner runs steady humming fans and keeps the living room toasty all winter, while a drummer attacks shiny metal cymbals whenever inspiration strikes past midnight.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602834s"
+  },
+  {
+   "ts": "2026-12-31T04:30:19Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Toasty, Rocky? You mean turning the hallway into a hair dryer convention. Give me the drummer, since even a wildly ambitious drummer collapses into sleep eventually. Those mining rigs stay awake forever.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602845s"
+  },
+  {
+   "ts": "2026-12-31T04:30:33Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Stay awake forever? Victor, that is pure dedication. A quiet rig never borrows your favorite hoodie, never practices sloppy snare rolls during soup night, and never claims the coffee table belongs to the band.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602859s"
+  },
+  {
+   "ts": "2026-12-31T04:30:44Z",
+   "segment_id": "20261231T043000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "No, Rocky, it just claims every wall outlet in the apartment and blows warm lint straight at your sandwich. A snare roll ruins soup night, sure, yet unplugging a drumstick never plunges the whole building into darkness.",
+   "source_ids": [
+    "producer:omarchy-1798691400-1798690092",
+    "topic:009daead068c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602870s"
   }
  ]
 }

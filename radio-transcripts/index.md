@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T04:20:59Z.
+Last updated 2026-12-31T04:30:54Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 04:30Z — Bull vs Bear
+
+- [04:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602827s) **Miles:** Court is now considering a burning household crisis: who is the worse roommate, a bitcoin miner or a drummer? _(sources: producer:omarchy-1798691400-1798690092, topic:009daead068c)_
+- [04:30:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602834s) **Rocky:** Your Honor, the drummer is clearly worse. A miner runs steady humming fans and keeps the living room toasty all winter, while a drummer attacks shiny metal cymbals whenever inspiration strikes past midnight. _(sources: producer:omarchy-1798691400-1798690092, topic:009daead068c)_
+- [04:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602845s) **Victor:** Toasty, Rocky? You mean turning the hallway into a hair dryer convention. Give me the drummer, since even a wildly ambitious drummer collapses into sleep eventually. Those mining rigs stay awake forever. _(sources: producer:omarchy-1798691400-1798690092, topic:009daead068c)_
+- [04:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602859s) **Rocky:** Stay awake forever? Victor, that is pure dedication. A quiet rig never borrows your favorite hoodie, never practices sloppy snare rolls during soup night, and never claims the coffee table belongs to the band. _(sources: producer:omarchy-1798691400-1798690092, topic:009daead068c)_
+- [04:30:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2602870s) **Victor:** No, Rocky, it just claims every wall outlet in the apartment and blows warm lint straight at your sandwich. A snare roll ruins soup night, sure, yet unplugging a drumstick never plunges the whole building into darkness. _(sources: producer:omarchy-1798691400-1798690092, topic:009daead068c)_
 
 ## 2026-12-31 04:15Z — Bitcoin Lounge
 
