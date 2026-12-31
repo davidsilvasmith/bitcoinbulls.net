@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T12:20:51Z",
+ "generated": "2026-12-31T12:51:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -118598,6 +118598,126 @@
     "topic:a2d3d53c2789"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2630801s"
+  },
+  {
+   "ts": "2026-12-31T12:45:01Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Motion before the court: should your neighbors know you own bitcoin, or should that stay sealed tighter than a family gravy recipe?",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632527s"
+  },
+  {
+   "ts": "2026-12-31T12:45:08Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Be loud and proud, Judge Miles! Hang a banner across the mailbox, fire up the charcoal grill, and throw a full street party so the whole cul de sac knows who brings the optimism to block night.",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632534s"
+  },
+  {
+   "ts": "2026-12-31T12:45:19Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A banner across the mailbox, Rocky? That is basically an open invitation for every cousin with a leaky boat to knock during dinner. Never tell them. The correct answer is that you quietly collect stamps.",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632545s"
+  },
+  {
+   "ts": "2026-12-31T12:45:32Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Collect stamps? Victor, you want a grown man squinting at sticky paper magnifying glass in hand while the street smells my smoky brisket? If I throw a street party, the neighbors bring potato salad and borrow a good mood, not pliers.",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632558s"
+  },
+  {
+   "ts": "2026-12-31T12:45:45Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! Fresh bench rule effective instantly: before anyone speaks again, you must sincerely compliment the neighborhood's finest pothole craftsmanship.",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632571s"
+  },
+  {
+   "ts": "2026-12-31T12:45:54Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "That crater by the corner stop sign is truly sculpted like classical marble, Your Honor. Now, Rocky, potato salad turns suspicious when everybody thinks you own mystery treasure. Stamps make eyes glaze over so fast nobody even asks to borrow your lawnmower.",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632580s"
+  },
+  {
+   "ts": "2026-12-31T12:46:12Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "My hat is off to that majestic tire swallowing trench on Maple Lane, Judge. Hear me out, Victor: tell people you collect stamps and they assume you own a dusty safe stuffed with rare Victorian glue. That sounds way shadier than flipping burgers in bright daylight!",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632598s"
+  },
+  {
+   "ts": "2026-12-31T12:46:26Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold the gavel! Emergency bench rule: before this escalates into an upholstery feud, both sides owe a heartfelt apology to whichever plastic porch flamingo had to witness this testimony.",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632612s"
+  },
+  {
+   "ts": "2026-12-31T12:46:37Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I deeply regret dragging the brave flamingo into lawn politics. Still, nobody ever kicked in a front door demanding my mint condition lighthouse postcard, Rocky. Stamp collectors get left in peace with lukewarm tea.",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632623s"
+  },
+  {
+   "ts": "2026-12-31T12:46:52Z",
+   "segment_id": "20261231T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Rocky ducked the flamingo apology while Victor threatened us with lukewarm tea, so neither man wins this bench. The gavel crowns the sleepy neighborhood basset hound, who hears every cul de sac secret, tells nobody, and only negotiates in bacon.",
+   "source_ids": [
+    "producer:omarchy-1798721100-1798718891",
+    "topic:3991611fdd16"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632638s"
   }
  ]
 }

@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T12:20:51Z.
+Last updated 2026-12-31T12:51:06Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 12:45Z — Bull vs Bear
+
+- [12:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632527s) **Miles:** Motion before the court: should your neighbors know you own bitcoin, or should that stay sealed tighter than a family gravy recipe? _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
+- [12:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632534s) **Rocky:** Be loud and proud, Judge Miles! Hang a banner across the mailbox, fire up the charcoal grill, and throw a full street party so the whole cul de sac knows who brings the optimism to block night. _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
+- [12:45:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632545s) **Victor:** A banner across the mailbox, Rocky? That is basically an open invitation for every cousin with a leaky boat to knock during dinner. Never tell them. The correct answer is that you quietly collect stamps. _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
+- [12:45:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632558s) **Rocky:** Collect stamps? Victor, you want a grown man squinting at sticky paper magnifying glass in hand while the street smells my smoky brisket? If I throw a street party, the neighbors bring potato salad and borrow a good mood, not pliers. _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
+- [12:45:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632571s) **Miles:** Order! Fresh bench rule effective instantly: before anyone speaks again, you must sincerely compliment the neighborhood's finest pothole craftsmanship. _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
+- [12:45:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632580s) **Victor:** That crater by the corner stop sign is truly sculpted like classical marble, Your Honor. Now, Rocky, potato salad turns suspicious when everybody thinks you own mystery treasure. Stamps make eyes glaze over so fast nobody even asks to borrow your lawnmower. _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
+- [12:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632598s) **Rocky:** My hat is off to that majestic tire swallowing trench on Maple Lane, Judge. Hear me out, Victor: tell people you collect stamps and they assume you own a dusty safe stuffed with rare Victorian glue. That sounds way shadier than flipping burgers in bright daylight! _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
+- [12:46:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632612s) **Miles:** Hold the gavel! Emergency bench rule: before this escalates into an upholstery feud, both sides owe a heartfelt apology to whichever plastic porch flamingo had to witness this testimony. _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
+- [12:46:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632623s) **Victor:** I deeply regret dragging the brave flamingo into lawn politics. Still, nobody ever kicked in a front door demanding my mint condition lighthouse postcard, Rocky. Stamp collectors get left in peace with lukewarm tea. _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
+- [12:46:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2632638s) **Miles:** Rocky ducked the flamingo apology while Victor threatened us with lukewarm tea, so neither man wins this bench. The gavel crowns the sleepy neighborhood basset hound, who hears every cul de sac secret, tells nobody, and only negotiates in bacon. _(sources: producer:omarchy-1798721100-1798718891, topic:3991611fdd16)_
 
 ## 2026-12-31 12:15Z — Bitcoin Lounge
 
