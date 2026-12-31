@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T16:21:11Z",
+ "generated": "2026-12-31T16:31:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -119256,6 +119256,125 @@
     "topic:6513c4233b98"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2645175s"
+  },
+  {
+   "ts": "2026-12-31T16:30:03Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Suppose you pull off a colossal heist, and your master plan to stay invisible involves picking a stage name?",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646029s"
+  },
+  {
+   "ts": "2026-12-31T16:30:09Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a stage name? Who steals a mountain of money and thinks, you know what this plot needs, a spotlight?",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646035s"
+  },
+  {
+   "ts": "2026-12-31T16:30:17Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Pull up a chair, Nova. What happened to one hundred twenty thousand stolen bitcoin? In August two thousand sixteen, hackers stole about one hundred twenty thousand bitcoin from the exchange Bitfinex.",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646043s"
+  },
+  {
+   "ts": "2026-12-31T16:30:28Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "About one hundred twenty thousand bitcoin? From Bitfinex? How does anybody keep a haul that massive quiet?",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646054s"
+  },
+  {
+   "ts": "2026-12-31T16:30:35Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Quiet is a generous word, Nova. Nobody expected the trail to keep dragging forward until investigators finally showed up with a jaw dropper. In February two thousand twenty two, the Justice Department announced it had seized about ninety four thousand of those coins, then worth around three point six billion dollars.",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646061s"
+  },
+  {
+   "ts": "2026-12-31T16:30:54Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, Miles! About ninety four thousand coins, around three point six billion dollars? My brain just dropped its coffee mug.",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646080s"
+  },
+  {
+   "ts": "2026-12-31T16:31:02Z",
+   "segment_id": "20261231T163000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "A New York couple, Ilya Lichtenstein and Heather Morgan, were arrested, and Morgan had a side career as a rapper called Razzlekhan.",
+   "source_ids": [
+    "producer:omarchy-1798734600-1798733287",
+    "story.bitfinex_hack.0",
+    "story.bitfinex_hack.1",
+    "story.bitfinex_hack.2",
+    "story.bitfinex_hack.3",
+    "story.bitfinex_hack.4",
+    "topic:924738271b73"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646088s"
   }
  ]
 }

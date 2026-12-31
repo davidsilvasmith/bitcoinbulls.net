@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T16:21:11Z.
+Last updated 2026-12-31T16:31:07Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 16:30Z — Bitcoin Lounge
+
+- [16:30:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646029s) **Miles:** Suppose you pull off a colossal heist, and your master plan to stay invisible involves picking a stage name? _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [16:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646035s) **Nova:** Wait, Miles, a stage name? Who steals a mountain of money and thinks, you know what this plot needs, a spotlight? _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [16:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646043s) **Miles:** Pull up a chair, Nova. What happened to one hundred twenty thousand stolen bitcoin? In August two thousand sixteen, hackers stole about one hundred twenty thousand bitcoin from the exchange Bitfinex. _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [16:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646054s) **Nova:** About one hundred twenty thousand bitcoin? From Bitfinex? How does anybody keep a haul that massive quiet? _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [16:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646061s) **Miles:** Quiet is a generous word, Nova. Nobody expected the trail to keep dragging forward until investigators finally showed up with a jaw dropper. In February two thousand twenty two, the Justice Department announced it had seized about ninety four thousand of those coins, then worth around three point six billion dollars. _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [16:30:54](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646080s) **Nova:** Hold on, Miles! About ninety four thousand coins, around three point six billion dollars? My brain just dropped its coffee mug. _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
+- [16:31:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2646088s) **Miles:** A New York couple, Ilya Lichtenstein and Heather Morgan, were arrested, and Morgan had a side career as a rapper called Razzlekhan. _(sources: producer:omarchy-1798734600-1798733287, story.bitfinex_hack.0, story.bitfinex_hack.1, story.bitfinex_hack.2, story.bitfinex_hack.3, story.bitfinex_hack.4, topic:924738271b73)_
 
 ## 2026-12-31 16:15Z — Market Pulse
 
