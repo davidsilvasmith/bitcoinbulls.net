@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T01:41:27Z.
+Last updated 2026-12-31T01:50:47Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 01:45Z — Beyond the Price
+
+- [01:45:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592928s) **Nova:** Max, why does Bitcoin automatically crank up the resistance when miners push harder, yet leave the slow lane cheap for folks sending coins? _(sources: producer:omarchy-1798681500-1798679300, network.difficulty, network.fees, network.hashrate, topic:f1f636c83c11)_
+- [01:45:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592936s) **Max:** Bitcoin's mining hash rate is about nine hundred thirty seven exahashes per second, up three point seven percent over the past month. _(sources: producer:omarchy-1798681500-1798679300, network.difficulty, network.fees, network.hashrate, topic:f1f636c83c11)_
+- [01:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592944s) **Nova:** Nine hundred thirty seven exahashes per second sounds wild, Max. What stops all that extra power from blowing right past the schedule? _(sources: producer:omarchy-1798681500-1798679300, network.difficulty, network.fees, network.hashrate, topic:f1f636c83c11)_
+- [01:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592952s) **Max:** The next difficulty adjustment is estimated at an increase of about seven point one percent, with one thousand four hundred twenty six blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798681500-1798679300, network.difficulty, network.fees, network.hashrate, topic:f1f636c83c11)_
+- [01:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592962s) **Miles:** Wait, Max, why should a normal holder care if the puzzle gets tougher? Nobody bought Bitcoin to cheer for a sweaty math machine. _(sources: producer:omarchy-1798681500-1798679300, network.difficulty, network.fees, network.hashrate, topic:f1f636c83c11)_
+- [01:45:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592969s) **Max:** Picture a stubborn gym treadmill that tilts steeper whenever you run ahead of pace. Tougher math keeps new blocks arriving on an even rhythm instead of racing ahead, and your own transfer costs depend on how fast you want to go. The fee for the next block is about four satoshis per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798681500-1798679300, network.difficulty, network.fees, network.hashrate, topic:f1f636c83c11)_
+- [01:46:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592986s) **Miles:** So if you sprint into the next block, you pay extra, and if you stroll to the next hour, it drops down to pocket change. That makes this the only treadmill in history that rewards me for stopping to tie my shoe near the snack machine. _(sources: producer:omarchy-1798681500-1798679300, network.difficulty, network.fees, network.hashrate, topic:f1f636c83c11)_
 
 ## 2026-12-31 01:30Z — Bitcoin Lounge
 

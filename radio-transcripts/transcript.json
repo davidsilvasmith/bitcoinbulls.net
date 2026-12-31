@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T01:41:27Z",
+ "generated": "2026-12-31T01:50:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -116204,6 +116204,111 @@
     "topic:5911f89f59b7"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592132s"
+  },
+  {
+   "ts": "2026-12-31T01:45:02Z",
+   "segment_id": "20261231T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Max, why does Bitcoin automatically crank up the resistance when miners push harder, yet leave the slow lane cheap for folks sending coins?",
+   "source_ids": [
+    "producer:omarchy-1798681500-1798679300",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f1f636c83c11"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592928s"
+  },
+  {
+   "ts": "2026-12-31T01:45:10Z",
+   "segment_id": "20261231T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Bitcoin's mining hash rate is about nine hundred thirty seven exahashes per second, up three point seven percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798681500-1798679300",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f1f636c83c11"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592936s"
+  },
+  {
+   "ts": "2026-12-31T01:45:18Z",
+   "segment_id": "20261231T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Nine hundred thirty seven exahashes per second sounds wild, Max. What stops all that extra power from blowing right past the schedule?",
+   "source_ids": [
+    "producer:omarchy-1798681500-1798679300",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f1f636c83c11"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592944s"
+  },
+  {
+   "ts": "2026-12-31T01:45:26Z",
+   "segment_id": "20261231T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "The next difficulty adjustment is estimated at an increase of about seven point one percent, with one thousand four hundred twenty six blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798681500-1798679300",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f1f636c83c11"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592952s"
+  },
+  {
+   "ts": "2026-12-31T01:45:36Z",
+   "segment_id": "20261231T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Wait, Max, why should a normal holder care if the puzzle gets tougher? Nobody bought Bitcoin to cheer for a sweaty math machine.",
+   "source_ids": [
+    "producer:omarchy-1798681500-1798679300",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f1f636c83c11"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592962s"
+  },
+  {
+   "ts": "2026-12-31T01:45:43Z",
+   "segment_id": "20261231T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Picture a stubborn gym treadmill that tilts steeper whenever you run ahead of pace. Tougher math keeps new blocks arriving on an even rhythm instead of racing ahead, and your own transfer costs depend on how fast you want to go. The fee for the next block is about four satoshis per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798681500-1798679300",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f1f636c83c11"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592969s"
+  },
+  {
+   "ts": "2026-12-31T01:46:00Z",
+   "segment_id": "20261231T014500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So if you sprint into the next block, you pay extra, and if you stroll to the next hour, it drops down to pocket change. That makes this the only treadmill in history that rewards me for stopping to tie my shoe near the snack machine.",
+   "source_ids": [
+    "producer:omarchy-1798681500-1798679300",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:f1f636c83c11"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592986s"
   }
  ]
 }
