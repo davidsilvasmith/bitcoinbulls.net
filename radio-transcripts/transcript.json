@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T00:01:02Z",
+ "generated": "2026-12-31T00:11:34Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -115205,6 +115205,40 @@
     "topic:ccbc6e3b37af"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586684s"
+  },
+  {
+   "ts": "2026-12-31T00:01:11Z",
+   "segment_id": "20261231T000000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "In my opinion, Nova, that story says everything about staying power. You can stall the lobby door, fumble the hallway megaphone, and still end up watching a crowd of funds walk right onto the stock market.",
+   "source_ids": [
+    "producer:omarchy-1798675200-1798672090",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586697s"
+  },
+  {
+   "ts": "2026-12-31T00:01:22Z",
+   "segment_id": "20261231T000000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "After a whole decade in that waiting room, the fake spoiler still beat the real release out the door. Turns out the fastest way into Wall Street is just updating your password.",
+   "source_ids": [
+    "producer:omarchy-1798675200-1798672090",
+    "story.spot_etf.0",
+    "story.spot_etf.1",
+    "story.spot_etf.2",
+    "story.spot_etf.3",
+    "story.spot_etf.4",
+    "topic:ccbc6e3b37af"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586708s"
   }
  ]
 }

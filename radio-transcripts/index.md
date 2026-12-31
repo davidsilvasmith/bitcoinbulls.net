@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T00:01:02Z.
+Last updated 2026-12-31T00:11:34Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,8 @@ Last updated 2026-12-31T00:01:02Z.
 - [00:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586659s) **Miles:** Picture sitting in a dentist waiting room so long the magazines turn yellow and the receptionist retires. You hear the door creak, everybody leans forward, and then comes the wildest plot twist in financial hallway history. On January ninth, two thousand twenty four, the S E C's account on X was hacked and falsely announced that Bitcoin funds were approved. _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
 - [00:00:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586676s) **Nova:** No way! Hacked and falsely announced? Miles, tell me nobody actually bought champagne over a fake post from the referee's own account! _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
 - [00:00:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586684s) **Miles:** The real approval came the next day, January tenth, two thousand twenty four, for the first spot Bitcoin exchange traded funds in the United States. Eleven funds began trading on January eleventh. _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
+- [00:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586697s) **Rocky:** In my opinion, Nova, that story says everything about staying power. You can stall the lobby door, fumble the hallway megaphone, and still end up watching a crowd of funds walk right onto the stock market. _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
+- [00:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2586708s) **Miles:** After a whole decade in that waiting room, the fake spoiler still beat the real release out the door. Turns out the fastest way into Wall Street is just updating your password. _(sources: producer:omarchy-1798675200-1798672090, story.spot_etf.0, story.spot_etf.1, story.spot_etf.2, story.spot_etf.3, story.spot_etf.4, topic:ccbc6e3b37af)_
 
 ## 2026-12-30 23:30Z — Market Pulse
 
