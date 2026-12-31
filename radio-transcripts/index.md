@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T01:21:33Z.
+Last updated 2026-12-31T01:31:09Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 01:30Z — Bitcoin Lounge
+
+- [01:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592027s) **Miles:** How does Bitcoin upgrade itself without a boss? _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:30:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592032s) **Nova:** Wait, Miles, no boss at all? No corner office, no angry spreadsheet, no laptop demanding a restart before a big deadline? Then who pushes the button? _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:30:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592041s) **Miles:** Nobody gets a secret button, Nova. Usually when software changes, somebody in charge flips a switch and tells everybody else to deal with it. Try doing that on a network scattered across the planet with no headquarters and nobody signing your paycheck. _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592054s) **Nova:** That sounds chaotic. If nobody signs the paycheck, how on earth do they ever land a real change? _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592061s) **Miles:** Taproot, an upgrade for privacy and more flexible scripts, activated in November two thousand twenty one. _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592067s) **Nova:** Hold on, November two thousand twenty one? Privacy and flexible scripts sound useful, sure, yet I have a feeling that did not happen overnight. _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:30:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592076s) **Miles:** It was the first major soft fork upgrade since SegWit four years earlier. _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592081s) **Nova:** Soft fork? Miles, that name belongs in a picnic basket, not a software upgrade. Why wait four years after SegWit? _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
+- [01:31:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592089s) **Miles:** Picture a giant marching band with no drum major waving a stick. Nobody wants half the tuba section turning left while the snares march into a hedge. A soft fork lets new rules fit alongside old rules, yet everybody still has to coordinate the step. Activation used a method called Speedy Trial, in which miners signaled that they were ready. _(sources: producer:omarchy-1798680600-1798679300, story.taproot.0, story.taproot.1, story.taproot.2, story.taproot.3, topic:5911f89f59b7)_
 
 ## 2026-12-31 01:15Z — Market Pulse
 

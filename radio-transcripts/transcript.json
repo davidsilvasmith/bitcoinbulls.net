@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T01:21:33Z",
+ "generated": "2026-12-31T01:31:09Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -116012,6 +116012,150 @@
     "topic:3b77e3509862"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2591174s"
+  },
+  {
+   "ts": "2026-12-31T01:30:01Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How does Bitcoin upgrade itself without a boss?",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592027s"
+  },
+  {
+   "ts": "2026-12-31T01:30:06Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, no boss at all? No corner office, no angry spreadsheet, no laptop demanding a restart before a big deadline? Then who pushes the button?",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592032s"
+  },
+  {
+   "ts": "2026-12-31T01:30:15Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Nobody gets a secret button, Nova. Usually when software changes, somebody in charge flips a switch and tells everybody else to deal with it. Try doing that on a network scattered across the planet with no headquarters and nobody signing your paycheck.",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592041s"
+  },
+  {
+   "ts": "2026-12-31T01:30:28Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "That sounds chaotic. If nobody signs the paycheck, how on earth do they ever land a real change?",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592054s"
+  },
+  {
+   "ts": "2026-12-31T01:30:35Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Taproot, an upgrade for privacy and more flexible scripts, activated in November two thousand twenty one.",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592061s"
+  },
+  {
+   "ts": "2026-12-31T01:30:41Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, November two thousand twenty one? Privacy and flexible scripts sound useful, sure, yet I have a feeling that did not happen overnight.",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592067s"
+  },
+  {
+   "ts": "2026-12-31T01:30:50Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It was the first major soft fork upgrade since SegWit four years earlier.",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592076s"
+  },
+  {
+   "ts": "2026-12-31T01:30:55Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Soft fork? Miles, that name belongs in a picnic basket, not a software upgrade. Why wait four years after SegWit?",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592081s"
+  },
+  {
+   "ts": "2026-12-31T01:31:03Z",
+   "segment_id": "20261231T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Picture a giant marching band with no drum major waving a stick. Nobody wants half the tuba section turning left while the snares march into a hedge. A soft fork lets new rules fit alongside old rules, yet everybody still has to coordinate the step. Activation used a method called Speedy Trial, in which miners signaled that they were ready.",
+   "source_ids": [
+    "producer:omarchy-1798680600-1798679300",
+    "story.taproot.0",
+    "story.taproot.1",
+    "story.taproot.2",
+    "story.taproot.3",
+    "topic:5911f89f59b7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2592089s"
   }
  ]
 }
