@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T18:21:15Z",
+ "generated": "2026-12-31T19:00:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -119991,6 +119991,78 @@
     "topic:522ef55c6775"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2652369s"
+  },
+  {
+   "ts": "2026-12-31T19:00:00Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How did an argument about block size split Bitcoin in two?",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655026s"
+  },
+  {
+   "ts": "2026-12-31T19:00:07Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, people actually split Bitcoin in two over how big the blocks should be? Why couldn't they just shake hands on it?",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655033s"
+  },
+  {
+   "ts": "2026-12-31T19:00:14Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "From about two thousand fifteen to two thousand seventeen, Bitcoin's community fought over whether to make blocks bigger. Picture a family road trip where the trunk is filling up. One side yells, bolt on a wider trailer! The other side yells, pack smarter before we miss the highway! Nobody backs down, and the snacks get cold.",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655040s"
+  },
+  {
+   "ts": "2026-12-31T19:00:32Z",
+   "segment_id": "20261231T190000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So who even holds the steering wheel when nobody agrees? It's not like there's a boss upstairs to break the tie.",
+   "source_ids": [
+    "producer:omarchy-1798743600-1798740498",
+    "story.blocksize_war.0",
+    "story.blocksize_war.1",
+    "story.blocksize_war.2",
+    "story.blocksize_war.3",
+    "story.blocksize_war.4",
+    "story.blocksize_war.5",
+    "topic:0f24b3d066c9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655058s"
   }
  ]
 }

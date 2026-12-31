@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T18:21:15Z.
+Last updated 2026-12-31T19:00:37Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2026-12-31 19:00Z — Bitcoin Lounge
+
+- [19:00:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655026s) **Miles:** How did an argument about block size split Bitcoin in two? _(sources: producer:omarchy-1798743600-1798740498, story.blocksize_war.0, story.blocksize_war.1, story.blocksize_war.2, story.blocksize_war.3, story.blocksize_war.4, story.blocksize_war.5, topic:0f24b3d066c9)_
+- [19:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655033s) **Nova:** Wait, Miles, people actually split Bitcoin in two over how big the blocks should be? Why couldn't they just shake hands on it? _(sources: producer:omarchy-1798743600-1798740498, story.blocksize_war.0, story.blocksize_war.1, story.blocksize_war.2, story.blocksize_war.3, story.blocksize_war.4, story.blocksize_war.5, topic:0f24b3d066c9)_
+- [19:00:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655040s) **Miles:** From about two thousand fifteen to two thousand seventeen, Bitcoin's community fought over whether to make blocks bigger. Picture a family road trip where the trunk is filling up. One side yells, bolt on a wider trailer! The other side yells, pack smarter before we miss the highway! Nobody backs down, and the snacks get cold. _(sources: producer:omarchy-1798743600-1798740498, story.blocksize_war.0, story.blocksize_war.1, story.blocksize_war.2, story.blocksize_war.3, story.blocksize_war.4, story.blocksize_war.5, topic:0f24b3d066c9)_
+- [19:00:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2655058s) **Nova:** So who even holds the steering wheel when nobody agrees? It's not like there's a boss upstairs to break the tie. _(sources: producer:omarchy-1798743600-1798740498, story.blocksize_war.0, story.blocksize_war.1, story.blocksize_war.2, story.blocksize_war.3, story.blocksize_war.4, story.blocksize_war.5, topic:0f24b3d066c9)_
 
 ## 2026-12-31 18:15Z — Market Pulse
 
