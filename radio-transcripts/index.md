@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2026-12-31T01:01:33Z.
+Last updated 2026-12-31T01:11:15Z.
 
 ## Sources and Credits
 
@@ -27,6 +27,8 @@ Last updated 2026-12-31T01:01:33Z.
 - [01:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590289s) **Miles:** Silence! Fresh bench decree: mentioning velvet tights or cheap benches triggers an immediate bow to the squeaky swivel chair beside the coat rack. _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
 - [01:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590297s) **Rocky:** Swivel chair honored! Victor acts like Shakespeare only penned gloom, forgetting comedies where everyone dances out grinning! A man who loves triumphant finales never bets against a grand comeback! _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
 - [01:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590308s) **Victor:** Comedies just end before the sequel, Rocky! Give the happy couples a long winter and the clowns immediately misplace the wedding ring, insult the duke, and trigger a sword fight over turnips. _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:01:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590321s) **Rocky:** Sword fights over turnips still sell tickets, Victor! You are a bear haunting the balcony with a sour frown while the playwright keeps ringing the curtain bell for another encore! _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
+- [01:01:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590330s) **Miles:** The bench has heard enough tights and turnips. Shakespeare was neither bull nor bear: this court awards full custody of the quill to the rusty trapdoor beneath the stage, quietly opening whenever drama peaks. _(sources: producer:omarchy-1798678800-1798675697, topic:0691c41c85a2)_
 
 ## 2026-12-31 00:45Z — Bitcoin Lounge
 

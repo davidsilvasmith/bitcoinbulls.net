@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2026-12-31T01:01:33Z",
+ "generated": "2026-12-31T01:11:15Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -115932,6 +115932,30 @@
     "topic:0691c41c85a2"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590308s"
+  },
+  {
+   "ts": "2026-12-31T01:01:35Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Sword fights over turnips still sell tickets, Victor! You are a bear haunting the balcony with a sour frown while the playwright keeps ringing the curtain bell for another encore!",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590321s"
+  },
+  {
+   "ts": "2026-12-31T01:01:44Z",
+   "segment_id": "20261231T010000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "The bench has heard enough tights and turnips. Shakespeare was neither bull nor bear: this court awards full custody of the quill to the rusty trapdoor beneath the stage, quietly opening whenever drama peaks.",
+   "source_ids": [
+    "producer:omarchy-1798678800-1798675697",
+    "topic:0691c41c85a2"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2590330s"
   }
  ]
 }
