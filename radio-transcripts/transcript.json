@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T16:21:01Z",
+ "generated": "2027-01-01T16:30:57Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -126820,6 +126820,66 @@
     "topic:b0f0aade1902"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2731700s"
+  },
+  {
+   "ts": "2027-01-01T16:30:02Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Motion before this ridiculous court: what relic from our era belongs inside the future museum of money?",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732428s"
+  },
+  {
+   "ts": "2027-01-01T16:30:09Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Your Honor, it is obviously the plastic card, parked right beside the dinosaur skeleton! Future kids will stare at that shiny little rectangle and whisper that people waved it at glowing beeping boxes like magic wands.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732435s"
+  },
+  {
+   "ts": "2027-01-01T16:30:20Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A shiny rectangle? Please, Rocky. Future curators will sweep plastic straight into the gift shop bin. The real masterpiece is a faded password sticky note, framed quietly on velvet as primitive art.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732446s"
+  },
+  {
+   "ts": "2027-01-01T16:30:34Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Primitive art? Victor, a sticky note cannot even survive a breeze off an air vent! My plastic card survived washing machines, jammed wallets, and angry chip readers. That takes dinosaur stamina.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732460s"
+  },
+  {
+   "ts": "2027-01-01T16:30:46Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! New bench rule effective immediately: both debaters must soften their tone in deep respect for the crumpled parking stub trapped inside every winter coat pocket. Continue, counselor.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732472s"
   }
  ]
 }

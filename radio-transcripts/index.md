@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T16:21:01Z.
+Last updated 2027-01-01T16:30:57Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 16:30Z — Bull vs Bear
+
+- [16:30:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732428s) **Miles:** Motion before this ridiculous court: what relic from our era belongs inside the future museum of money? _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:30:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732435s) **Rocky:** Your Honor, it is obviously the plastic card, parked right beside the dinosaur skeleton! Future kids will stare at that shiny little rectangle and whisper that people waved it at glowing beeping boxes like magic wands. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732446s) **Victor:** A shiny rectangle? Please, Rocky. Future curators will sweep plastic straight into the gift shop bin. The real masterpiece is a faded password sticky note, framed quietly on velvet as primitive art. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732460s) **Rocky:** Primitive art? Victor, a sticky note cannot even survive a breeze off an air vent! My plastic card survived washing machines, jammed wallets, and angry chip readers. That takes dinosaur stamina. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732472s) **Miles:** Order! New bench rule effective immediately: both debaters must soften their tone in deep respect for the crumpled parking stub trapped inside every winter coat pocket. Continue, counselor. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
 
 ## 2027-01-01 16:15Z — Bitcoin Lounge
 
