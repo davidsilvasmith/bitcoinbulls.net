@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T13:21:16Z",
+ "generated": "2027-01-01T14:21:21Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -125652,6 +125652,132 @@
     "topic:231493a0c220"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720812s"
+  },
+  {
+   "ts": "2027-01-01T14:15:01Z",
+   "segment_id": "20270101T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Who actually enjoys digging through raw developer mailing lists just to keep up with Bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798812900-1798812483",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:66d86b81a00f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724327s"
+  },
+  {
+   "ts": "2027-01-01T14:15:06Z",
+   "segment_id": "20270101T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Nobody, Max. That sounds like reading tax code instead of eating breakfast. Do we really have to?",
+   "source_ids": [
+    "producer:omarchy-1798812900-1798812483",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:66d86b81a00f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724332s"
+  },
+  {
+   "ts": "2027-01-01T14:15:12Z",
+   "segment_id": "20270101T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "According to Bitcoin Optech, in a release dated December thirty first, the headline is: Bitcoin Optech Newsletter number four hundred thirty seven.",
+   "source_ids": [
+    "producer:omarchy-1798812900-1798812483",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:66d86b81a00f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724338s"
+  },
+  {
+   "ts": "2027-01-01T14:15:20Z",
+   "segment_id": "20270101T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Newsletter number four hundred thirty seven? Wait, Max, what does a technical bulletin like that actually mean for someone who just owns bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798812900-1798812483",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:66d86b81a00f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724346s"
+  },
+  {
+   "ts": "2027-01-01T14:15:29Z",
+   "segment_id": "20270101T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "In my read, it matters as a habit, not a firework. Holders who ignore the builders miss how software debates mature long before headlines ever scream about them.",
+   "source_ids": [
+    "producer:omarchy-1798812900-1798812483",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:66d86b81a00f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724355s"
+  },
+  {
+   "ts": "2027-01-01T14:15:38Z",
+   "segment_id": "20270101T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Easy with the drumroll, Max. A headline alone does not pay a grocery bill or move my coffee mug. Call me when someone reads past the cover page.",
+   "source_ids": [
+    "producer:omarchy-1798812900-1798812483",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:66d86b81a00f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724364s"
+  },
+  {
+   "ts": "2027-01-01T14:15:47Z",
+   "segment_id": "20270101T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Come on, Victor, you do not give it even a tiny nod for showing up on schedule?",
+   "source_ids": [
+    "producer:omarchy-1798812900-1798812483",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:66d86b81a00f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724373s"
+  },
+  {
+   "ts": "2027-01-01T14:15:53Z",
+   "segment_id": "20270101T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Fine, I respect steady paperwork. In my opinion, boring reliability beats loud hype every day, though I still want the actual pages before crowning it big news.",
+   "source_ids": [
+    "producer:omarchy-1798812900-1798812483",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:66d86b81a00f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724379s"
+  },
+  {
+   "ts": "2027-01-01T14:16:04Z",
+   "segment_id": "20270101T141500Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "That leaves the real thing to watch next: reading the full release itself and seeing which technical threads pick up steam from here.",
+   "source_ids": [
+    "producer:omarchy-1798812900-1798812483",
+    "news.1.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:66d86b81a00f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724390s"
   }
  ]
 }

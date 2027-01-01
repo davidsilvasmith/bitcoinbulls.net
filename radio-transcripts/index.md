@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T13:21:16Z.
+Last updated 2027-01-01T14:21:21Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 14:15Z — Beyond the Price
+
+- [14:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724327s) **Max:** Who actually enjoys digging through raw developer mailing lists just to keep up with Bitcoin? _(sources: producer:omarchy-1798812900-1798812483, news.1.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:66d86b81a00f)_
+- [14:15:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724332s) **Nova:** Nobody, Max. That sounds like reading tax code instead of eating breakfast. Do we really have to? _(sources: producer:omarchy-1798812900-1798812483, news.1.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:66d86b81a00f)_
+- [14:15:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724338s) **Max:** According to Bitcoin Optech, in a release dated December thirty first, the headline is: Bitcoin Optech Newsletter number four hundred thirty seven. _(sources: producer:omarchy-1798812900-1798812483, news.1.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:66d86b81a00f)_
+- [14:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724346s) **Nova:** Newsletter number four hundred thirty seven? Wait, Max, what does a technical bulletin like that actually mean for someone who just owns bitcoin? _(sources: producer:omarchy-1798812900-1798812483, news.1.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:66d86b81a00f)_
+- [14:15:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724355s) **Max:** In my read, it matters as a habit, not a firework. Holders who ignore the builders miss how software debates mature long before headlines ever scream about them. _(sources: producer:omarchy-1798812900-1798812483, news.1.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:66d86b81a00f)_
+- [14:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724364s) **Victor:** Easy with the drumroll, Max. A headline alone does not pay a grocery bill or move my coffee mug. Call me when someone reads past the cover page. _(sources: producer:omarchy-1798812900-1798812483, news.1.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:66d86b81a00f)_
+- [14:15:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724373s) **Nova:** Come on, Victor, you do not give it even a tiny nod for showing up on schedule? _(sources: producer:omarchy-1798812900-1798812483, news.1.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:66d86b81a00f)_
+- [14:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724379s) **Victor:** Fine, I respect steady paperwork. In my opinion, boring reliability beats loud hype every day, though I still want the actual pages before crowning it big news. _(sources: producer:omarchy-1798812900-1798812483, news.1.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:66d86b81a00f)_
+- [14:16:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724390s) **Max:** That leaves the real thing to watch next: reading the full release itself and seeing which technical threads pick up steam from here. _(sources: producer:omarchy-1798812900-1798812483, news.1.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:66d86b81a00f)_
 
 ## 2027-01-01 13:15Z — Bitcoin Lounge
 
