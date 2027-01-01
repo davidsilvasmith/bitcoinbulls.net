@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T19:21:17Z",
+ "generated": "2027-01-01T19:30:58Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -127813,6 +127813,126 @@
     "topic:2517d020483d"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2742409s"
+  },
+  {
+   "ts": "2027-01-01T19:30:01Z",
+   "segment_id": "20270101T193000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Which country issued an absurdly huge banknote that locals abandoned for foreign cash while collectors chased it as a souvenir?",
+   "source_ids": [
+    "producer:omarchy-1798831800-1798830485",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:57d669840525"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2743227s"
+  },
+  {
+   "ts": "2027-01-01T19:30:15Z",
+   "segment_id": "20270101T193000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! That has to be Atlantis. They probably printed ocean cash until mermaids started tipping with seashells.",
+   "source_ids": [
+    "producer:omarchy-1798831800-1798830485",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:57d669840525"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2743241s"
+  },
+  {
+   "ts": "2027-01-01T19:30:21Z",
+   "segment_id": "20270101T193000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Save the folklore for bedtime, Rocky. Give me Zimbabwe, where fancy banknotes make far better souvenirs than pocket change.",
+   "source_ids": [
+    "producer:omarchy-1798831800-1798830485",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:57d669840525"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2743247s"
+  },
+  {
+   "ts": "2027-01-01T19:30:30Z",
+   "segment_id": "20270101T193000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In early two thousand nine, Zimbabwe issued a banknote for one hundred trillion dollars. Prices rose so fast shops changed them several times in one day. Within weeks people used foreign money and abandoned the local currency that year. Collectors paid far more for the souvenir notes than they could buy in a shop.",
+   "source_ids": [
+    "producer:omarchy-1798831800-1798830485",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:57d669840525"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2743256s"
+  },
+  {
+   "ts": "2027-01-01T19:30:47Z",
+   "segment_id": "20270101T193000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor jumps ahead! Next round, when runaway prices hit Germany so fast workers dashed straight to the shops, what new currency arrived and stopped it?",
+   "source_ids": [
+    "producer:omarchy-1798831800-1798830485",
+    "money.trillion_note.1",
+    "money.trillion_note.2",
+    "money.trillion_note.3",
+    "money.trillion_note.4",
+    "money.weimar.1",
+    "money.weimar.2",
+    "money.weimar.3",
+    "money.weimar.4",
+    "money.weimar.5",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:57d669840525"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2743273s"
   }
  ]
 }
