@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T23:20:54Z",
+ "generated": "2027-01-01T23:30:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -129302,6 +129302,114 @@
     "topic:9230f6ec2c29"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2756806s"
+  },
+  {
+   "ts": "2027-01-01T23:30:01Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What happens when rich brothers decide to buy up all the silver they can grab?",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757627s"
+  },
+  {
+   "ts": "2027-01-01T23:30:06Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, all of it, Victor? Let me guess, they forge fancy cutlery for royalty and retire on a yacht?",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757632s"
+  },
+  {
+   "ts": "2027-01-01T23:30:13Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Close, if yachts run on arrogance. In the nineteen seventies, the Texas oil heirs Nelson Bunker Hunt and William Herbert Hunt began piling up an enormous amount of silver.",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757639s"
+  },
+  {
+   "ts": "2027-01-01T23:30:26Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on, I approve of that energy! Forget buying a silver spoon, why not try to own the whole shiny shelf?",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757652s"
+  },
+  {
+   "ts": "2027-01-01T23:30:32Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Until you hear the price tag, Rocky. Silver climbed to around fifty dollars an ounce in January nineteen eighty.",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757658s"
+  },
+  {
+   "ts": "2027-01-01T23:30:39Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Fifty dollars an ounce! Let me guess, everybody threw confetti and handed the brothers a shiny parade float?",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757665s"
   }
  ]
 }

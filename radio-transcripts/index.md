@@ -8,13 +8,22 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T23:20:54Z.
+Last updated 2027-01-01T23:30:43Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 23:30Z — Bitcoin Lounge
+
+- [23:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757627s) **Victor:** What happens when rich brothers decide to buy up all the silver they can grab? _(sources: producer:omarchy-1798846200-1798844891, money.silver_thursday.0, money.silver_thursday.1, money.silver_thursday.2, money.silver_thursday.3, money.silver_thursday.4, money.silver_thursday.5, topic:b0dbd984342e)_
+- [23:30:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757632s) **Nova:** Wait, all of it, Victor? Let me guess, they forge fancy cutlery for royalty and retire on a yacht? _(sources: producer:omarchy-1798846200-1798844891, money.silver_thursday.0, money.silver_thursday.1, money.silver_thursday.2, money.silver_thursday.3, money.silver_thursday.4, money.silver_thursday.5, topic:b0dbd984342e)_
+- [23:30:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757639s) **Victor:** Close, if yachts run on arrogance. In the nineteen seventies, the Texas oil heirs Nelson Bunker Hunt and William Herbert Hunt began piling up an enormous amount of silver. _(sources: producer:omarchy-1798846200-1798844891, money.silver_thursday.0, money.silver_thursday.1, money.silver_thursday.2, money.silver_thursday.3, money.silver_thursday.4, money.silver_thursday.5, topic:b0dbd984342e)_
+- [23:30:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757652s) **Rocky:** Hold on, I approve of that energy! Forget buying a silver spoon, why not try to own the whole shiny shelf? _(sources: producer:omarchy-1798846200-1798844891, money.silver_thursday.0, money.silver_thursday.1, money.silver_thursday.2, money.silver_thursday.3, money.silver_thursday.4, money.silver_thursday.5, topic:b0dbd984342e)_
+- [23:30:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757658s) **Victor:** Until you hear the price tag, Rocky. Silver climbed to around fifty dollars an ounce in January nineteen eighty. _(sources: producer:omarchy-1798846200-1798844891, money.silver_thursday.0, money.silver_thursday.1, money.silver_thursday.2, money.silver_thursday.3, money.silver_thursday.4, money.silver_thursday.5, topic:b0dbd984342e)_
+- [23:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757665s) **Nova:** Fifty dollars an ounce! Let me guess, everybody threw confetti and handed the brothers a shiny parade float? _(sources: producer:omarchy-1798846200-1798844891, money.silver_thursday.0, money.silver_thursday.1, money.silver_thursday.2, money.silver_thursday.3, money.silver_thursday.4, money.silver_thursday.5, topic:b0dbd984342e)_
 
 ## 2027-01-01 23:15Z — Bitcoin Lounge
 
