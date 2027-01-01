@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T11:21:02Z.
+Last updated 2027-01-01T11:30:52Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 11:30Z — Bitcoin Lounge
+
+- [11:30:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2714428s) **Max:** Can you become emperor of the United States just by saying so? In San Francisco, Joshua Norton tried to corner the market in a pantry staple and lost his fortune. Which staple was it? _(sources: producer:omarchy-1798803000-1798801685, money.cheese_bank.0, money.cheese_bank.1, money.cheese_bank.2, money.cheese_bank.3, money.cheese_bank.4, money.emperor_norton.0, money.emperor_norton.1, money.emperor_norton.2, money.emperor_norton.3, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:5c250dcaa326)_
+- [11:30:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2714445s) **Rocky:** Easy, Max. Rice. A man with royal ambition goes straight for the dinner bowl before anyone steals the crown. _(sources: producer:omarchy-1798803000-1798801685, money.cheese_bank.0, money.cheese_bank.1, money.cheese_bank.2, money.cheese_bank.3, money.cheese_bank.4, money.emperor_norton.0, money.emperor_norton.1, money.emperor_norton.2, money.emperor_norton.3, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:5c250dcaa326)_
+- [11:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2714451s) **Victor:** Nonsense, Rocky. Obviously gold dust. Nobody in San Francisco declares himself emperor over a pantry bag of starch. _(sources: producer:omarchy-1798803000-1798801685, money.cheese_bank.0, money.cheese_bank.1, money.cheese_bank.2, money.cheese_bank.3, money.cheese_bank.4, money.emperor_norton.0, money.emperor_norton.1, money.emperor_norton.2, money.emperor_norton.3, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:5c250dcaa326)_
+- [11:30:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2714459s) **Max:** Rocky jumps ahead! Joshua Norton lost his fortune in San Francisco trying to corner the market in rice. In eighteen fifty nine, he sent a notice to a newspaper declaring himself Emperor of the United States, then printed his own small banknotes that some shops and restaurants in the city accepted. _(sources: producer:omarchy-1798803000-1798801685, money.cheese_bank.0, money.cheese_bank.1, money.cheese_bank.2, money.cheese_bank.3, money.cheese_bank.4, money.emperor_norton.0, money.emperor_norton.1, money.emperor_norton.2, money.emperor_norton.3, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:5c250dcaa326)_
 
 ## 2027-01-01 11:15Z — Bitcoin Lounge
 
