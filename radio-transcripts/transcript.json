@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T10:51:24Z",
+ "generated": "2027-01-01T11:21:02Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -124545,6 +124545,166 @@
     "topic:8bb6640cbd54"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711801s"
+  },
+  {
+   "ts": "2027-01-01T11:15:01Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happens when an upgrade accidentally splits the network?",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713527s"
+  },
+  {
+   "ts": "2027-01-01T11:15:04Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Splits it? Wait, Miles, you mean there was suddenly more than a single Bitcoin running around? Who gets to keep the real receipt?",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713530s"
+  },
+  {
+   "ts": "2027-01-01T11:15:12Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Oh, it got tense fast, Nova. Picture folks bleary-eyed at their keyboards when it happened. In March two thousand thirteen, a software upgrade accidentally split the Bitcoin chain in two.",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713538s"
+  },
+  {
+   "ts": "2027-01-01T11:15:24Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A chain in two? That is my worst nightmare when I tap update on my phone, except nobody's savings are living on my flashlight app.",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713550s"
+  },
+  {
+   "ts": "2027-01-01T11:15:32Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Right, and nobody had a giant undo button taped to the monitor. Computers running the new version and the old version disagreed about one unusually large block.",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713558s"
+  },
+  {
+   "ts": "2027-01-01T11:15:41Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, an unusually large block? So some computers nodded right past it while the others slammed the door shut? How on earth do you glue that back together?",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713567s"
+  },
+  {
+   "ts": "2027-01-01T11:15:51Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Like chefs yelling over the same soup pot until somebody grabs the ladle. Developers and the largest mining pools agreed to fall back to the old version, and the split was resolved within hours.",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713577s"
+  },
+  {
+   "ts": "2027-01-01T11:16:02Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "And that right there is why I love a comeback story, Nova. In my opinion, catching a messy fork and lining everyone back up in hours proves Bitcoin bends without snapping. You take a hit, learn the lesson, and keep building.",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713588s"
+  },
+  {
+   "ts": "2027-01-01T11:16:14Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Okay, Rocky, that actually makes me feel weirdly braver. So they fixed it, everyone exhaled, and nobody ever rushed an upgrade again?",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713600s"
+  },
+  {
+   "ts": "2027-01-01T11:16:23Z",
+   "segment_id": "20270101T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Let's just say, Nova, nobody wrote a love song about falling back to the old software. Next time anyone brags about a painless update, pour some coffee and keep the soup ladle handy.",
+   "source_ids": [
+    "producer:omarchy-1798802100-1798801685",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:bf8ed9c55434"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2713609s"
   }
  ]
 }
