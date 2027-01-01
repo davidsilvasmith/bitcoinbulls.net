@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T20:21:25Z.
+Last updated 2027-01-01T21:21:16Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 21:15Z — Bitcoin Lounge
+
+- [21:15:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749528s) **Max:** Step up to the buzzer, gentlemen, the scoreboard never forgets what you claimed on a live microphone! _(sources: producer:omarchy-1798838100-1798837685, market.change, market.drift3h, market.price, topic:fee3a49e492b)_
+- [21:15:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749533s) **Rocky:** Hold on, Max! If Victor brings a ruler for my buzzer again, I am demanding a full glare inspection on his side of the desk. _(sources: producer:omarchy-1798838100-1798837685, market.change, market.drift3h, market.price, topic:fee3a49e492b)_
+- [21:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749540s) **Victor:** Relax, Rocky. You are already sweating over clean fingernails and hot bean soup. Let Max read the board before you invent another excuse. _(sources: producer:omarchy-1798838100-1798837685, market.change, market.drift3h, market.price, topic:fee3a49e492b)_
+- [21:15:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749549s) **Max:** Check the board. Bitcoin's on chain price is about forty eight thousand four hundred forty seven dollars, down one point two seven percent over the chart window, and down one point four percent since three hours ago when it was about forty nine thousand one hundred twenty five dollars. _(sources: producer:omarchy-1798838100-1798837685, market.change, market.drift3h, market.price, topic:fee3a49e492b)_
+- [21:15:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749564s) **Victor:** Aha! Remember my earlier view that code cannot lock panicked humans outside? Let me polish my imaginary trophy while the chart takes a nap. _(sources: producer:omarchy-1798838100-1798837685, market.change, market.drift3h, market.price, topic:fee3a49e492b)_
+- [21:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749574s) **Rocky:** All right, Victor, take the round and polish your trophy. It is a small dip, not a verdict on Bitcoin. My view still stands that nobody can overthrow math on a front porch. _(sources: producer:omarchy-1798838100-1798837685, market.change, market.drift3h, market.price, topic:fee3a49e492b)_
+- [21:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749583s) **Victor:** Gracious in defeat, Rocky. I will admit that coffee debate left me grumpy, and a little dip is hardly a reason to trade my mug for a shovel and a tomato hole. _(sources: producer:omarchy-1798838100-1798837685, market.change, market.drift3h, market.price, topic:fee3a49e492b)_
+- [21:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749593s) **Rocky:** You hear that, Max? Victor wins the round and still sounds like he wants to dig up a lawn. At least I get to skip the blisters. _(sources: producer:omarchy-1798838100-1798837685, market.change, market.drift3h, market.price, topic:fee3a49e492b)_
+- [21:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749600s) **Max:** Point to Victor on the skeptic board, clean fingernails intact for Rocky, and nobody touch the buzzer until the glare wears off! _(sources: producer:omarchy-1798838100-1798837685, market.change, market.drift3h, market.price, topic:fee3a49e492b)_
 
 ## 2027-01-01 20:15Z — Bull vs Bear
 
