@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T06:51:36Z",
+ "generated": "2027-01-01T07:51:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -124061,6 +124061,159 @@
     "topic:cda258fee8de"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697490s"
+  },
+  {
+   "ts": "2027-01-01T07:45:01Z",
+   "segment_id": "20270101T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "How do you fool some of the biggest names in finance with a tank of water?",
+   "source_ids": [
+    "producer:omarchy-1798789500-1798787281",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2700927s"
+  },
+  {
+   "ts": "2027-01-01T07:45:06Z",
+   "segment_id": "20270101T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A tank of water? Wait, Victor, did somebody bottle tap water, slap a fancy French label on it, and sell it to bankers as sparkling desk juice?",
+   "source_ids": [
+    "producer:omarchy-1798789500-1798787281",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2700932s"
+  },
+  {
+   "ts": "2027-01-01T07:45:16Z",
+   "segment_id": "20270101T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not desk juice, Nova. In the early nineteen sixties, a commodities trader named Tino De Angelis borrowed huge sums against tanks of salad oil in New Jersey.",
+   "source_ids": [
+    "producer:omarchy-1798789500-1798787281",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2700942s"
+  },
+  {
+   "ts": "2027-01-01T07:45:27Z",
+   "segment_id": "20270101T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on, salad oil in New Jersey? That takes serious nerve, Victor! Using pantry staples as loan collateral sounds wildly ambitious. Did he just lock the gates and refuse to let anyone peek inside?",
+   "source_ids": [
+    "producer:omarchy-1798789500-1798787281",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2700953s"
+  },
+  {
+   "ts": "2027-01-01T07:45:39Z",
+   "segment_id": "20270101T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Even simpler, Rocky. Many of the tanks were mostly water, with a layer of oil floating on top to fool the inspectors.",
+   "source_ids": [
+    "producer:omarchy-1798789500-1798787281",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2700965s"
+  },
+  {
+   "ts": "2027-01-01T07:45:47Z",
+   "segment_id": "20270101T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, oil floating on top? Nobody thought to poke deeper than the surface? Let me guess, when the scam broke, everybody shrugged, sold off the giant oil drums, and bought a lifetime supply of lettuce?",
+   "source_ids": [
+    "producer:omarchy-1798789500-1798787281",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2700973s"
+  },
+  {
+   "ts": "2027-01-01T07:45:59Z",
+   "segment_id": "20270101T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite a salad bar rescue, Nova. When it fell apart in November nineteen sixty three, the losses ran to well over one hundred million dollars. And here is the twist. American Express was badly hit, and a young investor named Warren Buffett bought its shares while others were running away.",
+   "source_ids": [
+    "producer:omarchy-1798789500-1798787281",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2700985s"
+  },
+  {
+   "ts": "2027-01-01T07:46:18Z",
+   "segment_id": "20270101T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Others ran away and he stepped right in? In my opinion, that is the same kind of contrarian nerve I admire in Bitcoin, even when crowds get jittery. Honestly though, I am still outraged nobody hauled in a truckload of croutons for those tanks.",
+   "source_ids": [
+    "producer:omarchy-1798789500-1798787281",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2701004s"
+  },
+  {
+   "ts": "2027-01-01T07:46:32Z",
+   "segment_id": "20270101T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Keep your croutons, Rocky. My take on Bitcoin is simple. Skip the shiny layer floating on top of somebody else's promise and measure all the way to the bottom of the tank yourself. Water never pays a bill.",
+   "source_ids": [
+    "producer:omarchy-1798789500-1798787281",
+    "money.salad_oil.0",
+    "money.salad_oil.1",
+    "money.salad_oil.2",
+    "money.salad_oil.3",
+    "money.salad_oil.4",
+    "topic:6ddcf83ebda7"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2701018s"
   }
  ]
 }
