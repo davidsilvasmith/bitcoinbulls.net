@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T12:51:08Z",
+ "generated": "2027-01-01T13:21:16Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -125465,6 +125465,193 @@
     "topic:e9f85b8273bf"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2719038s"
+  },
+  {
+   "ts": "2027-01-01T13:15:01Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "How does a giant crypto exchange collapse in about a week?",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720727s"
+  },
+  {
+   "ts": "2027-01-01T13:15:05Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, about a week? My laundry sits in the dryer longer than that. How does something called a giant vanish before the milk even turns sour?",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720731s"
+  },
+  {
+   "ts": "2027-01-01T13:15:15Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Oh, settle in, Nova. Milk had the better shelf life in this story. Picture a giant bouncy castle towering over a block party, everyone cheering at the vinyl spires while ignoring the little extension cord keeping the whole thing inflated. In November two thousand twenty two, the exchange FTX collapsed within about a week and filed for bankruptcy.",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720741s"
+  },
+  {
+   "ts": "2027-01-01T13:15:35Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "November two thousand twenty two, and bankruptcy within about a week? Miles, who was even running the thing when the walls gave out?",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720761s"
+  },
+  {
+   "ts": "2027-01-01T13:15:43Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Founder Sam Bankman Fried was convicted of fraud in November two thousand twenty three.",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720769s"
+  },
+  {
+   "ts": "2027-01-01T13:15:48Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Fraud! Well, that explains the sudden silence at the block party. Tell me the court did more than wag a finger at him.",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720774s"
+  },
+  {
+   "ts": "2027-01-01T13:15:55Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In March two thousand twenty four, he was sentenced to twenty five years in prison.",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720781s"
+  },
+  {
+   "ts": "2027-01-01T13:15:59Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Twenty five years in prison? Hold on, Miles, if an exchange that size blew up, didn't that take Bitcoin down with it?",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720785s"
+  },
+  {
+   "ts": "2027-01-01T13:16:07Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Here is the twist people keep mixing up, Nova. FTX traded many cryptocurrencies and was not part of the Bitcoin network itself.",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720793s"
+  },
+  {
+   "ts": "2027-01-01T13:16:14Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Let me jump in, Nova! I nailed FTX to win the Stump the Bull comeback crown, and in my opinion that line is everything. An exchange going bust is not the Bitcoin network breaking, and that difference gives me real conviction.",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720800s"
+  },
+  {
+   "ts": "2027-01-01T13:16:26Z",
+   "segment_id": "20270101T131501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Careful with that victory lap, Rocky, you might trip over the extension cord. Remember, Nova, bounce around if you like, just never confuse the inflatable castle with the pavement underneath it.",
+   "source_ids": [
+    "producer:omarchy-1798809300-1798808893",
+    "story.ftx.0",
+    "story.ftx.1",
+    "story.ftx.2",
+    "story.ftx.3",
+    "story.ftx.4",
+    "topic:231493a0c220"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720812s"
   }
  ]
 }

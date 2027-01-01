@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T12:51:08Z.
+Last updated 2027-01-01T13:21:16Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 13:15Z — Bitcoin Lounge
+
+- [13:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720727s) **Miles:** How does a giant crypto exchange collapse in about a week? _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720731s) **Nova:** Wait, Miles, about a week? My laundry sits in the dryer longer than that. How does something called a giant vanish before the milk even turns sour? _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:15:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720741s) **Miles:** Oh, settle in, Nova. Milk had the better shelf life in this story. Picture a giant bouncy castle towering over a block party, everyone cheering at the vinyl spires while ignoring the little extension cord keeping the whole thing inflated. In November two thousand twenty two, the exchange FTX collapsed within about a week and filed for bankruptcy. _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:15:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720761s) **Nova:** November two thousand twenty two, and bankruptcy within about a week? Miles, who was even running the thing when the walls gave out? _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720769s) **Miles:** Founder Sam Bankman Fried was convicted of fraud in November two thousand twenty three. _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:15:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720774s) **Nova:** Fraud! Well, that explains the sudden silence at the block party. Tell me the court did more than wag a finger at him. _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:15:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720781s) **Miles:** In March two thousand twenty four, he was sentenced to twenty five years in prison. _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:15:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720785s) **Nova:** Twenty five years in prison? Hold on, Miles, if an exchange that size blew up, didn't that take Bitcoin down with it? _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720793s) **Miles:** Here is the twist people keep mixing up, Nova. FTX traded many cryptocurrencies and was not part of the Bitcoin network itself. _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720800s) **Rocky:** Let me jump in, Nova! I nailed FTX to win the Stump the Bull comeback crown, and in my opinion that line is everything. An exchange going bust is not the Bitcoin network breaking, and that difference gives me real conviction. _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
+- [13:16:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2720812s) **Miles:** Careful with that victory lap, Rocky, you might trip over the extension cord. Remember, Nova, bounce around if you like, just never confuse the inflatable castle with the pavement underneath it. _(sources: producer:omarchy-1798809300-1798808893, story.ftx.0, story.ftx.1, story.ftx.2, story.ftx.3, story.ftx.4, topic:231493a0c220)_
 
 ## 2027-01-01 12:45Z — Bull vs Bear
 
