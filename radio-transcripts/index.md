@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T03:01:31Z.
+Last updated 2027-01-01T03:11:31Z.
 
 ## Sources and Credits
 
@@ -26,6 +26,10 @@ Last updated 2027-01-01T03:01:31Z.
 - [03:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683881s) **Victor:** My deepest salute to the wobbly salt shaker, Your Honor. Still, Rocky calls a drumroll rambling, yet Bitcoin fans burst out laughing every time a banker coughs. That is not timing, that is heckling from the balcony. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
 - [03:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683897s) **Rocky:** Heckling from the balcony beats hiding behind a clipboard, Victor! The folks printing funny green slips keep changing the punchline mid sentence and begging the crowd to clap anyway. Bitcoin just lets the room keep the joke straight. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
 - [03:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683908s) **Victor:** At least a clipboard reminds people who ordered soup, Rocky! When you laugh too loudly at the gag, you spill broth on your own shoes. I read the fine print precisely so nobody hands me an empty bowl for dessert. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:01:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683922s) **Miles:** Stop the presses, new bench rule! Any mention of spilled soup requires an immediate apology to the stubborn pickle jar lid sitting on the kitchen counter. Apologize and continue. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:01:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683933s) **Rocky:** Forgive us, stubborn pickle jar lid, we respect your grip! Listen, Judge Miles, Victor wants a contract signed in ink just to giggle at a shiny coin. Bitcoin walks onstage, raises an eyebrow, and gets the whole theater roaring. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:02:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683946s) **Victor:** Deepest apologies to the lid, Your Honor. Rocky thinks an eyebrow wins an argument, yet when the laughter stops somebody still has to verify the bar tab. Read the fine print, or tip the comedian with imaginary beans. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:02:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683960s) **Miles:** Court adjourns! Both jokesters lose. Real wealth belongs to the mysterious brass key in every kitchen junk drawer: nobody knows what it opens, nobody dares toss it, and everybody nods solemnly when it jingles. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
 
 ## 2027-01-01 02:15Z — Bitcoin Lounge
 

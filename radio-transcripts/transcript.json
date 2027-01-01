@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T03:01:31Z",
+ "generated": "2027-01-01T03:11:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -123091,6 +123091,54 @@
     "topic:6e254efe5fbd"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683908s"
+  },
+  {
+   "ts": "2027-01-01T03:01:36Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Stop the presses, new bench rule! Any mention of spilled soup requires an immediate apology to the stubborn pickle jar lid sitting on the kitchen counter. Apologize and continue.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683922s"
+  },
+  {
+   "ts": "2027-01-01T03:01:47Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Forgive us, stubborn pickle jar lid, we respect your grip! Listen, Judge Miles, Victor wants a contract signed in ink just to giggle at a shiny coin. Bitcoin walks onstage, raises an eyebrow, and gets the whole theater roaring.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683933s"
+  },
+  {
+   "ts": "2027-01-01T03:02:00Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Deepest apologies to the lid, Your Honor. Rocky thinks an eyebrow wins an argument, yet when the laughter stops somebody still has to verify the bar tab. Read the fine print, or tip the comedian with imaginary beans.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683946s"
+  },
+  {
+   "ts": "2027-01-01T03:02:14Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court adjourns! Both jokesters lose. Real wealth belongs to the mysterious brass key in every kitchen junk drawer: nobody knows what it opens, nobody dares toss it, and everybody nods solemnly when it jingles.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683960s"
   }
  ]
 }
