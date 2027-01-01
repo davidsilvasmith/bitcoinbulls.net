@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T18:30:43Z.
+Last updated 2027-01-01T18:40:45Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,14 @@ Last updated 2027-01-01T18:30:43Z.
 - [18:30:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739644s) **Victor:** Hot bean soup? Bold words from a man who treats chamomile like heavy artillery, Rocky. Drink the coffee. Nobody is polite, functional, or legally safe to stand beside without a mug. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
 - [18:30:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739656s) **Rocky:** That sounds like a hostage negotiation, Victor! You're admitting civilization collapses the moment your espresso machine sneezes? Future you deserves savings, not shaky hands and a stained collar. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
 - [18:30:41](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739667s) **Victor:** Future me only arrives intact if present me doesn't reply to an email in all caps, Rocky. Every mug you skip just funds a slightly wealthier grump. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
+- [18:30:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739677s) **Miles:** Gavel down! From this breath onward, court rule demands solemn respect for the flimsy wooden stir stick that splinters the moment it meets cold cream. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
+- [18:31:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739686s) **Rocky:** With deepest reverence to the fallen stir stick, Your Honor, Victor just proved my case! A wealthier grump can afford a porch, quiet mornings, and a blender that actually sounds calm. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
+- [18:31:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739697s) **Victor:** A calm blender? Rocky, nobody wakes up excited to stare at a savings jar while whispering encouragement to a sleepy brain. Coffee buys diplomacy. Without it, neighbors invent feuds over lawn sprinklers. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
+- [18:31:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739712s) **Rocky:** Neighbors already feud over sprinklers, Victor! Save that coffee money and future you can buy taller hedges, noise canceling headphones, and maybe a polite apology sign for your front walk. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
+- [18:31:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739722s) **Miles:** Freeze the lectern! Fresh bench mandate: both sides must tip an invisible hat to the clattering travel mug lost beneath a car passenger seat, rolling bravely at every brake tap. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
+- [18:31:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739733s) **Victor:** Tipping my invisible hat to the brave seat mug, Your Honor. Still, Rocky wants taller hedges funded by misery. Drink the cup, save the neighborhood, and spare future you from inheriting a dusty kettle. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
+- [18:32:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739747s) **Rocky:** My kettle won't be dusty, Victor, it'll be gleaming beside my emergency backup hoard! Future Rocky stays thirsty and solvent, waiting for the calmest morning of his life. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
+- [18:32:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739756s) **Miles:** This court rejects both champions and crowns the true winner: the scorched glass carafe abandoned on a humming office warmer since dawn, tasting faintly of cardboard and unbroken optimism. _(sources: producer:omarchy-1798828200-1798826897, topic:6e108fc1d677)_
 
 ## 2027-01-01 17:45Z — Bitcoin Lounge
 

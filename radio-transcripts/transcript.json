@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T18:30:43Z",
+ "generated": "2027-01-01T18:40:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -127519,6 +127519,102 @@
     "topic:6e108fc1d677"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739667s"
+  },
+  {
+   "ts": "2027-01-01T18:30:51Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Gavel down! From this breath onward, court rule demands solemn respect for the flimsy wooden stir stick that splinters the moment it meets cold cream.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739677s"
+  },
+  {
+   "ts": "2027-01-01T18:31:00Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "With deepest reverence to the fallen stir stick, Your Honor, Victor just proved my case! A wealthier grump can afford a porch, quiet mornings, and a blender that actually sounds calm.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739686s"
+  },
+  {
+   "ts": "2027-01-01T18:31:11Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A calm blender? Rocky, nobody wakes up excited to stare at a savings jar while whispering encouragement to a sleepy brain. Coffee buys diplomacy. Without it, neighbors invent feuds over lawn sprinklers.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739697s"
+  },
+  {
+   "ts": "2027-01-01T18:31:26Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Neighbors already feud over sprinklers, Victor! Save that coffee money and future you can buy taller hedges, noise canceling headphones, and maybe a polite apology sign for your front walk.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739712s"
+  },
+  {
+   "ts": "2027-01-01T18:31:36Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Freeze the lectern! Fresh bench mandate: both sides must tip an invisible hat to the clattering travel mug lost beneath a car passenger seat, rolling bravely at every brake tap.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739722s"
+  },
+  {
+   "ts": "2027-01-01T18:31:47Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Tipping my invisible hat to the brave seat mug, Your Honor. Still, Rocky wants taller hedges funded by misery. Drink the cup, save the neighborhood, and spare future you from inheriting a dusty kettle.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739733s"
+  },
+  {
+   "ts": "2027-01-01T18:32:01Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "My kettle won't be dusty, Victor, it'll be gleaming beside my emergency backup hoard! Future Rocky stays thirsty and solvent, waiting for the calmest morning of his life.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739747s"
+  },
+  {
+   "ts": "2027-01-01T18:32:10Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "This court rejects both champions and crowns the true winner: the scorched glass carafe abandoned on a humming office warmer since dawn, tasting faintly of cardboard and unbroken optimism.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739756s"
   }
  ]
 }
