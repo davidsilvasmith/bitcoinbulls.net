@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T04:20:58Z",
+ "generated": "2027-01-01T06:51:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -123731,6 +123731,336 @@
     "topic:5d963da38ccc"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688441s"
+  },
+  {
+   "ts": "2027-01-01T06:45:02Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Has bookkeeping ever burned down a palace? When workers burned England's old wooden tally sticks in furnaces under the House of Lords, which famous palace went up in flames?",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697328s"
+  },
+  {
+   "ts": "2027-01-01T06:45:18Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max. Buckingham Palace. I picture a stressed clerk trying to tidy the basement and roasting the chandeliers before afternoon tea.",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697344s"
+  },
+  {
+   "ts": "2027-01-01T06:45:25Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Buckingham survived just fine, Rocky. It was the Palace of Westminster. Never hand a government clerk a match and a mountain of receipts.",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697351s"
+  },
+  {
+   "ts": "2027-01-01T06:45:34Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the lead! In October eighteen thirty four, workers were told to burn cartloads of the old sticks in furnaces under the House of Lords. The furnaces overheated, and the fire destroyed most of the Palace of Westminster.",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697360s"
+  },
+  {
+   "ts": "2027-01-01T06:45:47Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor holds the lead! Next round. Is it counterfeit if the real printer made it? A forger tricked Waterlow and Sons into printing genuine Portuguese banknotes, so what clue finally got him arrested?",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697373s"
+  },
+  {
+   "ts": "2027-01-01T06:46:06Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Simple, Max. He probably spelled Portugal wrong on the invoice, or bragged to a tavern bartender while tossing fresh banknotes like confetti.",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697392s"
+  },
+  {
+   "ts": "2027-01-01T06:46:15Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wrong, Victor! Comeback time, Max. Even genuine paper betrays a greedy crook. Investigators spotted duplicate serial numbers on those bills!",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697401s"
+  },
+  {
+   "ts": "2027-01-01T06:46:22Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "We are tied! In the nineteen twenties, a Portuguese man named Artur Alves dos Reis forged papers saying he acted for the Bank of Portugal. In December nineteen twenty five, investigators noticed notes with duplicate serial numbers, and he was arrested.",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697408s"
+  },
+  {
+   "ts": "2027-01-01T06:46:36Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "All tied up for the finale! What happens when an upgrade accidentally splits the network? When a software upgrade forked the Bitcoin chain, what did the new and old versions disagree about?",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697422s"
+  },
+  {
+   "ts": "2027-01-01T06:46:53Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Belt stays mine, Max! My bold guess is a funny typo inside a block message, like somebody dropping a pizza emoji into the code.",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697439s"
+  },
+  {
+   "ts": "2027-01-01T06:47:00Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Emoji, Rocky? Please. Computers don't throw tantrums over snacks. They disagreed about an unusually large block, plain and simple.",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697446s"
+  },
+  {
+   "ts": "2027-01-01T06:47:10Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor wins! In March two thousand thirteen, a software upgrade accidentally split the Bitcoin chain in two. Computers on the new and old versions disagreed about one unusually large block. Developers and the largest mining pools agreed to fall back to the old version, resolving the split within hours.",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697456s"
+  },
+  {
+   "ts": "2027-01-01T06:47:28Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait a minute, Max! I demand an official tally stick audit and a fresh serial number recount. Victor clearly hid a cheat sheet under his teacup!",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697474s"
+  },
+  {
+   "ts": "2027-01-01T06:47:36Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No mulberry bark inspection or electricity meter recount saves you this time, Rocky. Keep your pizza jokes, I'll take the crown.",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697482s"
+  },
+  {
+   "ts": "2027-01-01T06:47:44Z",
+   "segment_id": "20270101T064500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor takes the crown! Rocky, keep the fire away from the wooden receipts. Folks at home, drop your score in the live chat and tell us if you beat the bull!",
+   "source_ids": [
+    "producer:omarchy-1798785900-1798783696",
+    "money.portugal_notes.0",
+    "money.portugal_notes.1",
+    "money.portugal_notes.4",
+    "money.tally_fire.0",
+    "money.tally_fire.3",
+    "money.tally_fire.4",
+    "story.fork_2013.0",
+    "story.fork_2013.1",
+    "story.fork_2013.2",
+    "story.fork_2013.3",
+    "topic:cda258fee8de"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2697490s"
   }
  ]
 }
