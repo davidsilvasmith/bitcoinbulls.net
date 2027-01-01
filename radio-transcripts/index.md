@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T07:51:31Z.
+Last updated 2027-01-01T09:51:33Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 09:45Z — Bitcoin Lounge
+
+- [09:45:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708126s) **Miles:** What was bitcoin worth before anyone traded it? _(sources: producer:omarchy-1798796700-1798794488, story.first_price.0, story.first_price.1, story.first_price.2, story.first_price.3, topic:402d2399ae8c)_
+- [09:45:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708129s) **Nova:** Wait, Miles, if nobody bought or sold it yet, how do you even slap a price tag on it? Did someone just guess? _(sources: producer:omarchy-1798796700-1798794488, story.first_price.0, story.first_price.1, story.first_price.2, story.first_price.3, topic:402d2399ae8c)_
+- [09:45:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708137s) **Miles:** In October two thousand nine, a site called New Liberty Standard published one of the first exchange rates for bitcoin. _(sources: producer:omarchy-1798796700-1798794488, story.first_price.0, story.first_price.1, story.first_price.2, story.first_price.3, topic:402d2399ae8c)_
+- [09:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708144s) **Nova:** New Liberty Standard? That sounds wonderfully serious. So how much was a coin back then? _(sources: producer:omarchy-1798796700-1798794488, story.first_price.0, story.first_price.1, story.first_price.2, story.first_price.3, topic:402d2399ae8c)_
+- [09:45:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708150s) **Miles:** Brace yourself, Nova. It valued one dollar at about one thousand three hundred nine bitcoin. _(sources: producer:omarchy-1798796700-1798794488, story.first_price.0, story.first_price.1, story.first_price.2, story.first_price.3, topic:402d2399ae8c)_
+- [09:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708155s) **Nova:** One thousand three hundred nine bitcoin for one dollar? Are you kidding me? Where did a number like that even come from? _(sources: producer:omarchy-1798796700-1798794488, story.first_price.0, story.first_price.1, story.first_price.2, story.first_price.3, topic:402d2399ae8c)_
+- [09:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708162s) **Miles:** The rate was based on the cost of the electricity needed to mine the coins. Picture pricing a garage band record strictly off the electric bill for the amplifier. No velvet ropes, just reading the meter on the wall. _(sources: producer:omarchy-1798796700-1798794488, story.first_price.0, story.first_price.1, story.first_price.2, story.first_price.3, topic:402d2399ae8c)_
+- [09:45:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708174s) **Rocky:** That's why I love this underdog story, Nova. In my opinion, Bitcoin still earns respect for staying tied to real electricity instead of flashy promises. Humble roots make a wild comeback. _(sources: producer:omarchy-1798796700-1798794488, story.first_price.0, story.first_price.1, story.first_price.2, story.first_price.3, topic:402d2399ae8c)_
+- [09:45:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708185s) **Miles:** Easy, Rocky. Keep praising electricity bills and Victor will storm in demanding that electricity meter recount. _(sources: producer:omarchy-1798796700-1798794488, story.first_price.0, story.first_price.1, story.first_price.2, story.first_price.3, topic:402d2399ae8c)_
 
 ## 2027-01-01 07:45Z — Bitcoin Lounge
 

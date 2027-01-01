@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T07:51:31Z",
+ "generated": "2027-01-01T09:51:33Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -124214,6 +124214,150 @@
     "topic:6ddcf83ebda7"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2701018s"
+  },
+  {
+   "ts": "2027-01-01T09:45:00Z",
+   "segment_id": "20270101T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What was bitcoin worth before anyone traded it?",
+   "source_ids": [
+    "producer:omarchy-1798796700-1798794488",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708126s"
+  },
+  {
+   "ts": "2027-01-01T09:45:03Z",
+   "segment_id": "20270101T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, if nobody bought or sold it yet, how do you even slap a price tag on it? Did someone just guess?",
+   "source_ids": [
+    "producer:omarchy-1798796700-1798794488",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708129s"
+  },
+  {
+   "ts": "2027-01-01T09:45:11Z",
+   "segment_id": "20270101T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "In October two thousand nine, a site called New Liberty Standard published one of the first exchange rates for bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798796700-1798794488",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708137s"
+  },
+  {
+   "ts": "2027-01-01T09:45:18Z",
+   "segment_id": "20270101T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "New Liberty Standard? That sounds wonderfully serious. So how much was a coin back then?",
+   "source_ids": [
+    "producer:omarchy-1798796700-1798794488",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708144s"
+  },
+  {
+   "ts": "2027-01-01T09:45:24Z",
+   "segment_id": "20270101T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Brace yourself, Nova. It valued one dollar at about one thousand three hundred nine bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798796700-1798794488",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708150s"
+  },
+  {
+   "ts": "2027-01-01T09:45:29Z",
+   "segment_id": "20270101T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "One thousand three hundred nine bitcoin for one dollar? Are you kidding me? Where did a number like that even come from?",
+   "source_ids": [
+    "producer:omarchy-1798796700-1798794488",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708155s"
+  },
+  {
+   "ts": "2027-01-01T09:45:36Z",
+   "segment_id": "20270101T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "The rate was based on the cost of the electricity needed to mine the coins. Picture pricing a garage band record strictly off the electric bill for the amplifier. No velvet ropes, just reading the meter on the wall.",
+   "source_ids": [
+    "producer:omarchy-1798796700-1798794488",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708162s"
+  },
+  {
+   "ts": "2027-01-01T09:45:48Z",
+   "segment_id": "20270101T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That's why I love this underdog story, Nova. In my opinion, Bitcoin still earns respect for staying tied to real electricity instead of flashy promises. Humble roots make a wild comeback.",
+   "source_ids": [
+    "producer:omarchy-1798796700-1798794488",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708174s"
+  },
+  {
+   "ts": "2027-01-01T09:45:59Z",
+   "segment_id": "20270101T094500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Easy, Rocky. Keep praising electricity bills and Victor will storm in demanding that electricity meter recount.",
+   "source_ids": [
+    "producer:omarchy-1798796700-1798794488",
+    "story.first_price.0",
+    "story.first_price.1",
+    "story.first_price.2",
+    "story.first_price.3",
+    "topic:402d2399ae8c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708185s"
   }
  ]
 }
