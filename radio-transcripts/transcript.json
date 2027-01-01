@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T22:20:56Z",
+ "generated": "2027-01-01T22:30:36Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -128930,6 +128930,82 @@
     "topic:2c2c480498dd"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2753184s"
+  },
+  {
+   "ts": "2027-01-01T22:30:02Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Which infamous weekday nickname sticks to the day Texas oil heirs watched silver collapse after exchanges changed their rules?",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754028s"
+  },
+  {
+   "ts": "2027-01-01T22:30:17Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Easy, Max! That has to be Shiny Sadness Saturday. I bet everybody walked around wearing sunglasses so nobody saw them crying over spoons.",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754043s"
+  },
+  {
+   "ts": "2027-01-01T22:30:25Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Put down the spoons, Rocky. I will take Silver Thursday, the day expensive metals learned that exchange committees hold a very big eraser.",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754051s"
+  },
+  {
+   "ts": "2027-01-01T22:30:34Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In the nineteen seventies, Texas oil heirs Nelson Bunker Hunt and William Herbert Hunt began piling up an enormous amount of silver. After the exchanges changed their rules, on March twenty seventh, now called Silver Thursday, the price collapsed to around eleven dollars.",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754060s"
   }
  ]
 }

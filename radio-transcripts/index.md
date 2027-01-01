@@ -8,13 +8,20 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T22:20:56Z.
+Last updated 2027-01-01T22:30:36Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 22:30Z — Bitcoin Lounge
+
+- [22:30:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754028s) **Max:** Which infamous weekday nickname sticks to the day Texas oil heirs watched silver collapse after exchanges changed their rules? _(sources: producer:omarchy-1798842600-1798841299, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.silver_thursday.1, money.silver_thursday.3, story.halvings.2, story.halvings.5, topic:7ed75c241b57)_
+- [22:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754043s) **Rocky:** Easy, Max! That has to be Shiny Sadness Saturday. I bet everybody walked around wearing sunglasses so nobody saw them crying over spoons. _(sources: producer:omarchy-1798842600-1798841299, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.silver_thursday.1, money.silver_thursday.3, story.halvings.2, story.halvings.5, topic:7ed75c241b57)_
+- [22:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754051s) **Victor:** Put down the spoons, Rocky. I will take Silver Thursday, the day expensive metals learned that exchange committees hold a very big eraser. _(sources: producer:omarchy-1798842600-1798841299, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.silver_thursday.1, money.silver_thursday.3, story.halvings.2, story.halvings.5, topic:7ed75c241b57)_
+- [22:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754060s) **Max:** In the nineteen seventies, Texas oil heirs Nelson Bunker Hunt and William Herbert Hunt began piling up an enormous amount of silver. After the exchanges changed their rules, on March twenty seventh, now called Silver Thursday, the price collapsed to around eleven dollars. _(sources: producer:omarchy-1798842600-1798841299, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, money.silver_thursday.1, money.silver_thursday.3, story.halvings.2, story.halvings.5, topic:7ed75c241b57)_
 
 ## 2027-01-01 22:15Z — Market Pulse
 
