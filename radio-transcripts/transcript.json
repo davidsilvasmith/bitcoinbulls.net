@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T15:20:35Z",
+ "generated": "2027-01-01T15:51:04Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -126248,6 +126248,210 @@
     "topic:698e63c7b865"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2728016s"
+  },
+  {
+   "ts": "2027-01-01T15:45:00Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What do people use for money when there is no money?",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729726s"
+  },
+  {
+   "ts": "2027-01-01T15:45:04Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Oh, easy, Victor. Smooth pebbles? Shiny bottle caps? Or maybe everyone trades terrible homemade poetry until lunch shows up?",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729730s"
+  },
+  {
+   "ts": "2027-01-01T15:45:12Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Admirable confidence, Nova, and impressively wrong. Nobody ever bought a clean collar with a rhyming couplet. Try something people could actually inhale. During the Second World War, prisoners in German camps received Red Cross parcels with food and cigarettes.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729738s"
+  },
+  {
+   "ts": "2027-01-01T15:45:29Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, so the trading currency was the chocolate? Or the canned meat? Tell me they picked the fanciest biscuit in the box to act like gold.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729755s"
+  },
+  {
+   "ts": "2027-01-01T15:45:37Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on, Victor, canned meat currency sounds tough! You can eat your savings in an emergency. That beats soggy paper notes any day.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729763s"
+  },
+  {
+   "ts": "2027-01-01T15:45:45Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Sadly for Rocky's pantry bank, the biscuits lost the election. Cigarettes turned into money, and even prisoners who did not smoke used them to trade for bread, jam and shirts.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729771s"
+  },
+  {
+   "ts": "2027-01-01T15:45:58Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Even non-smokers carried packs just to buy jam and shirts? Next you're going to tell me somebody tried burning their paycheck to warm up the room.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729784s"
+  },
+  {
+   "ts": "2027-01-01T15:46:06Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That part actually outrages me! Imagine ironing a brand new shirt you bought with smokes, and realizing your whole wallet smells like an ashtray.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729792s"
+  },
+  {
+   "ts": "2027-01-01T15:46:14Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "It gets even tidier for an arithmetic nerd, Nova. Here is where the economy goes up in smoke. Prices rose when a fresh delivery of cigarettes arrived and fell as they were smoked. And just so nobody thinks the whole thing went unrecorded: a former prisoner named R A Radford, an economist, described it all in a famous paper in nineteen forty five.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729800s"
+  },
+  {
+   "ts": "2027-01-01T15:46:37Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Victor, let me get this straight. People were literally inhaling the money supply, and prices fell while they did it? My jaw just hit the table.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729823s"
+  },
+  {
+   "ts": "2027-01-01T15:46:46Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Laugh all you want, Victor, in my opinion that is why I respect Bitcoin. Nobody drops a Red Cross crate on the network to flood the supply, and nobody can accidentally smoke their savings away.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729832s"
+  },
+  {
+   "ts": "2027-01-01T15:46:56Z",
+   "segment_id": "20270101T154500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Grudging nod, Rocky. In my opinion, Bitcoin definitely wins on lung health and predictable supply, even if it makes for a terrible substitute when someone runs out of matches.",
+   "source_ids": [
+    "producer:omarchy-1798818300-1798816094",
+    "money.cigarette_money.0",
+    "money.cigarette_money.1",
+    "money.cigarette_money.2",
+    "money.cigarette_money.3",
+    "money.cigarette_money.4",
+    "topic:756beb6e3006"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2729842s"
   }
  ]
 }
