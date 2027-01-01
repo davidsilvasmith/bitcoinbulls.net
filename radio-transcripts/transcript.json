@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T00:51:27Z",
+ "generated": "2027-01-01T01:20:29Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -122509,6 +122509,118 @@
     "topic:c840cfa65d03"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675853s"
+  },
+  {
+   "ts": "2027-01-01T01:15:01Z",
+   "segment_id": "20270101T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Ready to see who actually owes the scoreboard an apology?",
+   "source_ids": [
+    "producer:omarchy-1798766100-1798765689",
+    "market.drift3h",
+    "market.price",
+    "topic:294cf6f987bd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677527s"
+  },
+  {
+   "ts": "2027-01-01T01:15:05Z",
+   "segment_id": "20270101T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Before you touch that buzzer, Max, I am still waiting on my lunch receipt recount and my envelope glue audit from Rocky's Stump the Bull comeback crown.",
+   "source_ids": [
+    "producer:omarchy-1798766100-1798765689",
+    "market.drift3h",
+    "market.price",
+    "topic:294cf6f987bd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677531s"
+  },
+  {
+   "ts": "2027-01-01T01:15:14Z",
+   "segment_id": "20270101T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Hold the glue audit, Victor. Here is the scoreboard. Bitcoin's on chain price is about forty nine thousand one hundred ninety one dollars. Three hours ago it was about forty nine thousand four hundred seventy nine dollars, so it is down zero point six percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798766100-1798765689",
+    "market.drift3h",
+    "market.price",
+    "topic:294cf6f987bd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677540s"
+  },
+  {
+   "ts": "2027-01-01T01:15:28Z",
+   "segment_id": "20270101T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, that's barely a sneeze! Nobody throws confetti or calls a slump over a wiggle smaller than a tip jar shake.",
+   "source_ids": [
+    "producer:omarchy-1798766100-1798765689",
+    "market.drift3h",
+    "market.price",
+    "topic:294cf6f987bd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677554s"
+  },
+  {
+   "ts": "2027-01-01T01:15:34Z",
+   "segment_id": "20270101T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Small dip, yes, Rocky, still red on the board. My earlier line that embarrassment keeps bad promises alive longer than greed fits a calmer tape, right alongside verifying before wiring a deposit. Plus, I did tell you a piggy bank opened with a hammer is no vault.",
+   "source_ids": [
+    "producer:omarchy-1798766100-1798765689",
+    "market.drift3h",
+    "market.price",
+    "topic:294cf6f987bd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677560s"
+  },
+  {
+   "ts": "2027-01-01T01:15:53Z",
+   "segment_id": "20270101T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hey, I backed checking the actual chain too, not trusting some secret hotel pitch. And my opinion on the Craig Wright ruling stands for builders. Still, the board dipped a hair, so take your lap, Victor. My roaring flame bull energy waits for a louder round.",
+   "source_ids": [
+    "producer:omarchy-1798766100-1798765689",
+    "market.drift3h",
+    "market.price",
+    "topic:294cf6f987bd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677579s"
+  },
+  {
+   "ts": "2027-01-01T01:16:07Z",
+   "segment_id": "20270101T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I accept this modest trophy with the dignity of a bear who reads the recipe. Enjoy that comeback crown, Rocky, while I bask in quiet arithmetic.",
+   "source_ids": [
+    "producer:omarchy-1798766100-1798765689",
+    "market.drift3h",
+    "market.price",
+    "topic:294cf6f987bd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677593s"
+  },
+  {
+   "ts": "2027-01-01T01:16:18Z",
+   "segment_id": "20270101T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Don't polish that trophy too fast, Victor. On Miles's scoreboard, you both keep losing to a forgotten winter coat pocket and the neighborhood raccoon.",
+   "source_ids": [
+    "producer:omarchy-1798766100-1798765689",
+    "market.drift3h",
+    "market.price",
+    "topic:294cf6f987bd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677604s"
   }
  ]
 }

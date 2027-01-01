@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T00:51:27Z.
+Last updated 2027-01-01T01:20:29Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 01:15Z — Bitcoin Lounge
+
+- [01:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677527s) **Max:** Ready to see who actually owes the scoreboard an apology? _(sources: producer:omarchy-1798766100-1798765689, market.drift3h, market.price, topic:294cf6f987bd)_
+- [01:15:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677531s) **Victor:** Before you touch that buzzer, Max, I am still waiting on my lunch receipt recount and my envelope glue audit from Rocky's Stump the Bull comeback crown. _(sources: producer:omarchy-1798766100-1798765689, market.drift3h, market.price, topic:294cf6f987bd)_
+- [01:15:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677540s) **Max:** Hold the glue audit, Victor. Here is the scoreboard. Bitcoin's on chain price is about forty nine thousand one hundred ninety one dollars. Three hours ago it was about forty nine thousand four hundred seventy nine dollars, so it is down zero point six percent since then. _(sources: producer:omarchy-1798766100-1798765689, market.drift3h, market.price, topic:294cf6f987bd)_
+- [01:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677554s) **Rocky:** Wait, that's barely a sneeze! Nobody throws confetti or calls a slump over a wiggle smaller than a tip jar shake. _(sources: producer:omarchy-1798766100-1798765689, market.drift3h, market.price, topic:294cf6f987bd)_
+- [01:15:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677560s) **Victor:** Small dip, yes, Rocky, still red on the board. My earlier line that embarrassment keeps bad promises alive longer than greed fits a calmer tape, right alongside verifying before wiring a deposit. Plus, I did tell you a piggy bank opened with a hammer is no vault. _(sources: producer:omarchy-1798766100-1798765689, market.drift3h, market.price, topic:294cf6f987bd)_
+- [01:15:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677579s) **Rocky:** Hey, I backed checking the actual chain too, not trusting some secret hotel pitch. And my opinion on the Craig Wright ruling stands for builders. Still, the board dipped a hair, so take your lap, Victor. My roaring flame bull energy waits for a louder round. _(sources: producer:omarchy-1798766100-1798765689, market.drift3h, market.price, topic:294cf6f987bd)_
+- [01:16:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677593s) **Victor:** I accept this modest trophy with the dignity of a bear who reads the recipe. Enjoy that comeback crown, Rocky, while I bask in quiet arithmetic. _(sources: producer:omarchy-1798766100-1798765689, market.drift3h, market.price, topic:294cf6f987bd)_
+- [01:16:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677604s) **Max:** Don't polish that trophy too fast, Victor. On Miles's scoreboard, you both keep losing to a forgotten winter coat pocket and the neighborhood raccoon. _(sources: producer:omarchy-1798766100-1798765689, market.drift3h, market.price, topic:294cf6f987bd)_
 
 ## 2027-01-01 00:45Z — Bull vs Bear
 
