@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T16:30:57Z",
+ "generated": "2027-01-01T16:41:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -126880,6 +126880,90 @@
     "topic:af1100608390"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732472s"
+  },
+  {
+   "ts": "2027-01-01T16:30:58Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Quietly, Your Honor. A dinosaur died out, Rocky, which proves stamina is wildly overrated. Meanwhile, a yellow sticky note scribbled with crossed out symbols captures pure human honesty: nobody remembers anything.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732484s"
+  },
+  {
+   "ts": "2027-01-01T16:31:14Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Whispering respectfully here, Victor. Your sticky note screams sheer panic next to a glowing screen! Put the plastic card beside the dinosaur and visitors instantly see peak human optimism, gliding toward checkout counters without folding cash.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732500s"
+  },
+  {
+   "ts": "2027-01-01T16:31:27Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Peak optimism? That rectangle gets declined whenever a clerk sighs too hard. My sticky note hangs in silence under museum lights, radiating raw desperate mystery while scholars debate why a tiny square guarded somebody's entire bakery budget.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732513s"
+  },
+  {
+   "ts": "2027-01-01T16:31:43Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Halt the gavel, folks! Fresh bench rule: whoever insults stationery next must bow and apologize to the thick blue rubber band stubbornly hugging sad broccoli inside the crisper drawer. Final arguments, please.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732529s"
+  },
+  {
+   "ts": "2027-01-01T16:31:56Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "My apologies to the broccoli band. Still, museums honor monuments, Miles! People swipe plastic to buy coffee, plane seats, and giant patio umbrellas. Put that glossy survivor right beneath the dinosaur's roaring chin.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732542s"
+  },
+  {
+   "ts": "2027-01-01T16:32:09Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Sorry, rubber band, keep holding the line. History remembers confessions, Rocky, and nothing confesses modern helplessness like scribbled letters peeling off a monitor frame beside a cold mug.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732555s"
+  },
+  {
+   "ts": "2027-01-01T16:32:23Z",
+   "segment_id": "20270101T163000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict rendered! Both the plastic card and the sticky note lose custody. The museum centerpiece is the mystery charging cable coiled inside every junk drawer, lit softly behind glass, proving nobody ever threw away a wire that looked important.",
+   "source_ids": [
+    "producer:omarchy-1798821000-1798819691",
+    "topic:af1100608390"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732569s"
   }
  ]
 }

@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T16:30:57Z.
+Last updated 2027-01-01T16:41:06Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,13 @@ Last updated 2027-01-01T16:30:57Z.
 - [16:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732446s) **Victor:** A shiny rectangle? Please, Rocky. Future curators will sweep plastic straight into the gift shop bin. The real masterpiece is a faded password sticky note, framed quietly on velvet as primitive art. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
 - [16:30:34](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732460s) **Rocky:** Primitive art? Victor, a sticky note cannot even survive a breeze off an air vent! My plastic card survived washing machines, jammed wallets, and angry chip readers. That takes dinosaur stamina. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
 - [16:30:46](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732472s) **Miles:** Order! New bench rule effective immediately: both debaters must soften their tone in deep respect for the crumpled parking stub trapped inside every winter coat pocket. Continue, counselor. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:30:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732484s) **Victor:** Quietly, Your Honor. A dinosaur died out, Rocky, which proves stamina is wildly overrated. Meanwhile, a yellow sticky note scribbled with crossed out symbols captures pure human honesty: nobody remembers anything. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:31:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732500s) **Rocky:** Whispering respectfully here, Victor. Your sticky note screams sheer panic next to a glowing screen! Put the plastic card beside the dinosaur and visitors instantly see peak human optimism, gliding toward checkout counters without folding cash. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:31:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732513s) **Victor:** Peak optimism? That rectangle gets declined whenever a clerk sighs too hard. My sticky note hangs in silence under museum lights, radiating raw desperate mystery while scholars debate why a tiny square guarded somebody's entire bakery budget. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:31:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732529s) **Miles:** Halt the gavel, folks! Fresh bench rule: whoever insults stationery next must bow and apologize to the thick blue rubber band stubbornly hugging sad broccoli inside the crisper drawer. Final arguments, please. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:31:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732542s) **Rocky:** My apologies to the broccoli band. Still, museums honor monuments, Miles! People swipe plastic to buy coffee, plane seats, and giant patio umbrellas. Put that glossy survivor right beneath the dinosaur's roaring chin. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:32:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732555s) **Victor:** Sorry, rubber band, keep holding the line. History remembers confessions, Rocky, and nothing confesses modern helplessness like scribbled letters peeling off a monitor frame beside a cold mug. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
+- [16:32:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2732569s) **Miles:** Verdict rendered! Both the plastic card and the sticky note lose custody. The museum centerpiece is the mystery charging cable coiled inside every junk drawer, lit softly behind glass, proving nobody ever threw away a wire that looked important. _(sources: producer:omarchy-1798821000-1798819691, topic:af1100608390)_
 
 ## 2027-01-01 16:15Z — Bitcoin Lounge
 
