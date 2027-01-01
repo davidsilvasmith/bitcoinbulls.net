@@ -8,13 +8,30 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T00:20:46Z.
+Last updated 2027-01-01T00:51:27Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 00:45Z — Bull vs Bear
+
+- [00:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675727s) **Miles:** Order in the kitchen court: who wins a cooking show, a bull or a bear? _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:45:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675731s) **Rocky:** The bull takes the apron, Judge Miles! Big flavors, roaring flame, no fear of garlic, and the nerve to toss the measuring spoons straight across the studio. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:45:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675740s) **Victor:** Tossing the measuring spoons across the studio is not cooking, Rocky, it is a hardware store accident. The bear reads the recipe, preheats the oven, and respects the flour. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:45:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675751s) **Rocky:** Respects the flour? Victor, nobody applauds a bear hunched over a laminated card whispering about gentle folding. Television crowds crave smoke, sizzle, and a dramatic sauce flip! _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:45:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675762s) **Victor:** Your dramatic sauce flip just repainted the ceiling, Rocky. The bear uses a calm ladle, checks the simmer, and serves food people can chew without filing an insurance claim. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:45:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675773s) **Miles:** Bench interruption! New rule from the dais: any contestant who scorches a pan must thank the squeaky smoke detector for its honest culinary feedback. Proceed. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:45:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675783s) **Rocky:** Thank you, little ceiling screamer! Still, Victor, your cautious bear would stare at a hot skillet until the butter retired and moved to Florida. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:46:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675790s) **Victor:** At least my butter gets to retire intact, Rocky! Your bull dumps cayenne into whipped cream, calls it fearless passion, and dares the judges to blink. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:46:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675800s) **Rocky:** Cayenne whipped cream wakes up the soul, Victor! Meanwhile your bear guards the salt shaker with tweezers and whispers gentle apologies to the chopped onion. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:46:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675809s) **Miles:** Halt the whisks! Fresh courtroom mandate: both chefs must now issue a solemn apology to the lopsided plastic lid in the drawer that fits no bowl in existence. Continue. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:46:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675821s) **Victor:** My deepest regrets, lonely plastic lid. Now back to the bull, Miles: Rocky calls chaos passion, yet diners want dinner on a plate, not fireworks exploding in a gravy boat. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:46:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675833s) **Rocky:** Fireworks in a gravy boat would pack every booth on the block, Victor! Your bear plate looks neat, tastes polite, and puts the entire audience straight into deep winter hibernation. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:46:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675843s) **Victor:** Deep winter hibernation sounds blissful next to chewing charcoal while Rocky waves a blowtorch and yells about fearless bold energy, Judge Miles. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
+- [00:47:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2675853s) **Miles:** Enough. Neither beast deserves the crown. I disqualify the bull for arson, suspend the bear for whispering to onions, and award the golden trophy to the neighborhood raccoon already feasting behind the studio. _(sources: producer:omarchy-1798764300-1798762085, topic:c840cfa65d03)_
 
 ## 2027-01-01 00:15Z — Bitcoin Lounge
 
