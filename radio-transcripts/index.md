@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T14:21:21Z.
+Last updated 2027-01-01T14:31:01Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 14:30Z — Beyond the Price
+
+- [14:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725227s) **Max:** When was the last time a software version number actually made you sit up straight in your chair? _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
+- [14:30:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725232s) **Victor:** Never, Max. Version numbers are what I read when I want to fall asleep on the couch without paying for a movie. _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
+- [14:30:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725240s) **Max:** According to the Bitcoin Core project, in a release dated December twenty ninth, the headline is: Bitcoin Core thirty point six. _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
+- [14:30:21](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725247s) **Nova:** Thirty point six? Hold on, Max, what does that actually mean for someone sitting at home who just owns bitcoin? _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
+- [14:30:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725254s) **Max:** Here is my read. Bitcoin does not have a customer support hotline or a glossy marketing team, so steady releases from the Bitcoin Core project signal active care for the software underneath the network. _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
+- [14:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725265s) **Nova:** Okay, that makes me feel calmer. So quiet upkeep is the real story here, not fireworks? _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
+- [14:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725271s) **Victor:** Calm down, Nova. In my opinion, cheering a release headline alone is like praising a restaurant menu cover before checking whether the kitchen still serves soup. _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
+- [14:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725281s) **Max:** Still, Victor, you like knowing the kitchen actually has lights on and cooks still show up for shifts. _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
 
 ## 2027-01-01 14:15Z — Beyond the Price
 

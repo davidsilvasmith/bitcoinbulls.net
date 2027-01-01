@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T14:21:21Z",
+ "generated": "2027-01-01T14:31:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -125778,6 +125778,118 @@
     "topic:66d86b81a00f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2724390s"
+  },
+  {
+   "ts": "2027-01-01T14:30:01Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "When was the last time a software version number actually made you sit up straight in your chair?",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725227s"
+  },
+  {
+   "ts": "2027-01-01T14:30:06Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Never, Max. Version numbers are what I read when I want to fall asleep on the couch without paying for a movie.",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725232s"
+  },
+  {
+   "ts": "2027-01-01T14:30:14Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "According to the Bitcoin Core project, in a release dated December twenty ninth, the headline is: Bitcoin Core thirty point six.",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725240s"
+  },
+  {
+   "ts": "2027-01-01T14:30:21Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Thirty point six? Hold on, Max, what does that actually mean for someone sitting at home who just owns bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725247s"
+  },
+  {
+   "ts": "2027-01-01T14:30:28Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Here is my read. Bitcoin does not have a customer support hotline or a glossy marketing team, so steady releases from the Bitcoin Core project signal active care for the software underneath the network.",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725254s"
+  },
+  {
+   "ts": "2027-01-01T14:30:39Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Okay, that makes me feel calmer. So quiet upkeep is the real story here, not fireworks?",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725265s"
+  },
+  {
+   "ts": "2027-01-01T14:30:45Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Calm down, Nova. In my opinion, cheering a release headline alone is like praising a restaurant menu cover before checking whether the kitchen still serves soup.",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725271s"
+  },
+  {
+   "ts": "2027-01-01T14:30:55Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Still, Victor, you like knowing the kitchen actually has lights on and cooks still show up for shifts.",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725281s"
   }
  ]
 }
