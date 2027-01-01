@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T22:11:34Z",
+ "generated": "2027-01-01T22:20:56Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -128846,6 +128846,90 @@
     "topic:a571f51a2aae"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752337s"
+  },
+  {
+   "ts": "2027-01-01T22:15:05Z",
+   "segment_id": "20270101T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Whoa, did somebody spill cold water on the scoreboard? Gentlemen, the tape just took a sudden dive and I need reactions fast. Bitcoin's on chain price is about forty seven thousand seven hundred nineteen dollars. Three hours ago it was about forty eight thousand nine hundred forty six dollars, so it is down two point five percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798841700-1798841299",
+    "market.drift3h",
+    "market.price",
+    "topic:2c2c480498dd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2753131s"
+  },
+  {
+   "ts": "2027-01-01T22:15:22Z",
+   "segment_id": "20270101T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Cold water, Max? That is an ice bath for the bulls. Looks like gravity still remembers where Bitcoin lives, no matter how loudly Rocky cheers.",
+   "source_ids": [
+    "producer:omarchy-1798841700-1798841299",
+    "market.drift3h",
+    "market.price",
+    "topic:2c2c480498dd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2753148s"
+  },
+  {
+   "ts": "2027-01-01T22:15:33Z",
+   "segment_id": "20270101T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Ice bath? Please, Victor, in my opinion that is barely a puddle jump. Bitcoin takes a quick stumble and you already want to hang up the scoreboard.",
+   "source_ids": [
+    "producer:omarchy-1798841700-1798841299",
+    "market.drift3h",
+    "market.price",
+    "topic:2c2c480498dd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2753159s"
+  },
+  {
+   "ts": "2027-01-01T22:15:41Z",
+   "segment_id": "20270101T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Hold on, Rocky, the replay booth gives this round to Victor. Earlier he argued code cannot lock panicked humans outside, so bragging rights belong to the skeptic.",
+   "source_ids": [
+    "producer:omarchy-1798841700-1798841299",
+    "market.drift3h",
+    "market.price",
+    "topic:2c2c480498dd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2753167s"
+  },
+  {
+   "ts": "2027-01-01T22:15:50Z",
+   "segment_id": "20270101T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Thank you, Max. Put a gold star next to my name and save Rocky a seat in the calm down corner while the board cools off.",
+   "source_ids": [
+    "producer:omarchy-1798841700-1798841299",
+    "market.drift3h",
+    "market.price",
+    "topic:2c2c480498dd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2753176s"
+  },
+  {
+   "ts": "2027-01-01T22:15:58Z",
+   "segment_id": "20270101T221500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Enjoy the star, Victor, tape it right beside your grumble notebook. As I said before, nobody overthrows math on a front porch, so watch the next bell.",
+   "source_ids": [
+    "producer:omarchy-1798841700-1798841299",
+    "market.drift3h",
+    "market.price",
+    "topic:2c2c480498dd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2753184s"
   }
  ]
 }
