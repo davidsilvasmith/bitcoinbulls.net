@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T01:30:37Z",
+ "generated": "2027-01-01T01:41:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -122706,6 +122706,108 @@
     "topic:f913cc6c222f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678461s"
+  },
+  {
+   "ts": "2027-01-01T01:30:45Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "They chased his car just to watch him go to lunch? Why did nobody stop to ask how that could be the master plan of a secret genius?",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678471s"
+  },
+  {
+   "ts": "2027-01-01T01:30:52Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Nothing screams mastermind like trying to eat lunch while a whole crowd of reporters treats your rear bumper like a treasure map. Hold on for the plot twist, though. The sharpest line did not even come from Dorian. The next day an old forum account associated with Satoshi posted a short message: I am not Dorian Nakamoto.",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678478s"
+  },
+  {
+   "ts": "2027-01-01T01:31:11Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Stop! I am not Dorian Nakamoto! The internet's most famous ghost basically stepped out of the fog just to clear a stranger's lunch plans.",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678497s"
+  },
+  {
+   "ts": "2027-01-01T01:31:20Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Even better, there was a payoff. The Bitcoin community later raised donations in bitcoin for him.",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678506s"
+  },
+  {
+   "ts": "2027-01-01T01:31:26Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That's what I love about this place, Miles. In my opinion, the best thing about Bitcoin is that nobody gets to slap a nametag on the creator and run the show. The code stays open, the story corrects itself, and the community even looks after the guy caught in the middle.",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678512s"
+  },
+  {
+   "ts": "2027-01-01T01:31:40Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Newsweek chased a legend, found a guy heading to lunch, and got the bluntest review in internet history: I am not Dorian Nakamoto.",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678526s"
   }
  ]
 }
