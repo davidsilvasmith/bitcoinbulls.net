@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T02:21:23Z",
+ "generated": "2027-01-01T03:01:31Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -122995,6 +122995,102 @@
     "topic:4d59ca958a4e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681202s"
+  },
+  {
+   "ts": "2027-01-01T03:00:01Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in the comedy court! Motion on the floor: is all money just a joke we agreed not to laugh at?",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683827s"
+  },
+  {
+   "ts": "2027-01-01T03:00:07Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Guilty with a grin, Judge Miles! Yes, all money is a cosmic gag, and Bitcoin has the best timing in the whole room. Everyone else tells a rambling setup, loses the crowd, and drops the punchline late.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683833s"
+  },
+  {
+   "ts": "2027-01-01T03:00:18Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Timing means nothing without discipline, Rocky. Yes, money is a joke, and I am the only soul still reading the fine print on the back of the napkin. Everybody giggles until the waiter drops the check.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683844s"
+  },
+  {
+   "ts": "2027-01-01T03:00:32Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Reading the back of the napkin? Victor, nobody stands up at a comedy club and shouts for an asterisk footnote! Bitcoin delivers a crisp punchline right on the beat, no drumroll, no soggy footnote!",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683858s"
+  },
+  {
+   "ts": "2027-01-01T03:00:43Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Gavel down! New bench rule effective immediately: neither counsel may mock napkin footnotes without saluting the wobbly salt shaker at the diner. That humble glass cylinder holds society together.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683869s"
+  },
+  {
+   "ts": "2027-01-01T03:00:55Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "My deepest salute to the wobbly salt shaker, Your Honor. Still, Rocky calls a drumroll rambling, yet Bitcoin fans burst out laughing every time a banker coughs. That is not timing, that is heckling from the balcony.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683881s"
+  },
+  {
+   "ts": "2027-01-01T03:01:11Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Heckling from the balcony beats hiding behind a clipboard, Victor! The folks printing funny green slips keep changing the punchline mid sentence and begging the crowd to clap anyway. Bitcoin just lets the room keep the joke straight.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683897s"
+  },
+  {
+   "ts": "2027-01-01T03:01:22Z",
+   "segment_id": "20270101T030000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "At least a clipboard reminds people who ordered soup, Rocky! When you laugh too loudly at the gag, you spill broth on your own shoes. I read the fine print precisely so nobody hands me an empty bowl for dessert.",
+   "source_ids": [
+    "producer:omarchy-1798772400-1798769299",
+    "topic:6e254efe5fbd"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683908s"
   }
  ]
 }

@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T02:21:23Z.
+Last updated 2027-01-01T03:01:31Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 03:00Z — Bull vs Bear
+
+- [03:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683827s) **Miles:** Order in the comedy court! Motion on the floor: is all money just a joke we agreed not to laugh at? _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683833s) **Rocky:** Guilty with a grin, Judge Miles! Yes, all money is a cosmic gag, and Bitcoin has the best timing in the whole room. Everyone else tells a rambling setup, loses the crowd, and drops the punchline late. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:00:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683844s) **Victor:** Timing means nothing without discipline, Rocky. Yes, money is a joke, and I am the only soul still reading the fine print on the back of the napkin. Everybody giggles until the waiter drops the check. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:00:32](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683858s) **Rocky:** Reading the back of the napkin? Victor, nobody stands up at a comedy club and shouts for an asterisk footnote! Bitcoin delivers a crisp punchline right on the beat, no drumroll, no soggy footnote! _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:00:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683869s) **Miles:** Gavel down! New bench rule effective immediately: neither counsel may mock napkin footnotes without saluting the wobbly salt shaker at the diner. That humble glass cylinder holds society together. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:00:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683881s) **Victor:** My deepest salute to the wobbly salt shaker, Your Honor. Still, Rocky calls a drumroll rambling, yet Bitcoin fans burst out laughing every time a banker coughs. That is not timing, that is heckling from the balcony. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683897s) **Rocky:** Heckling from the balcony beats hiding behind a clipboard, Victor! The folks printing funny green slips keep changing the punchline mid sentence and begging the crowd to clap anyway. Bitcoin just lets the room keep the joke straight. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
+- [03:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2683908s) **Victor:** At least a clipboard reminds people who ordered soup, Rocky! When you laugh too loudly at the gag, you spill broth on your own shoes. I read the fine print precisely so nobody hands me an empty bowl for dessert. _(sources: producer:omarchy-1798772400-1798769299, topic:6e254efe5fbd)_
 
 ## 2027-01-01 02:15Z — Bitcoin Lounge
 
