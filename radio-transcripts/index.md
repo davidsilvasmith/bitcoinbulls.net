@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T14:40:37Z.
+Last updated 2027-01-01T15:01:13Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 15:00Z — Beyond the Price
+
+- [15:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727027s) **Max:** Quick gut check: who actually gets to force an update onto your Bitcoin software? _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:00:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727031s) **Nova:** Nobody? Wait, Max, my phone bullies me into restarting overnight just to keep working. Bitcoin does not do that? _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:00:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727039s) **Victor:** No bedtime popups, Nova. You only get peer pressure from nerds who love fresh software. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:00:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727045s) **Max:** According to the Bitcoin Core project, in a release dated December twenty ninth, the headline is: Bitcoin Core thirty one point four. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:00:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727052s) **Nova:** Bitcoin Core thirty one point four? Okay, Max, spell it out for me. What does that actually mean for someone who owns bitcoin? _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:00:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727059s) **Max:** My read is that a release headline is an invitation, not an order. People running Bitcoin software inspect the release and choose for themselves, with nobody flipping a master switch overnight. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:00:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727071s) **Victor:** Lovely theory, Max. In my opinion, though, most people do not inspect anything. They wait around like neighbors watching who tries the new crosswalk paint while the wet sign is still up. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:00:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727083s) **Nova:** Hey, guilty! I would happily stand on the curb and let the cautious folks test the crosswalk before I ruin my sneakers. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:01:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727091s) **Max:** And honestly, Nova, standing on the curb is kind of the perk. Nobody fines you for waiting until you feel ready. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
 
 ## 2027-01-01 14:30Z — Beyond the Price
 

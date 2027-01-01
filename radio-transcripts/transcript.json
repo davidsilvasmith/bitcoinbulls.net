@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T14:40:37Z",
+ "generated": "2027-01-01T15:01:13Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -125918,6 +125918,132 @@
     "topic:caa3f649f805"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725295s"
+  },
+  {
+   "ts": "2027-01-01T15:00:01Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Quick gut check: who actually gets to force an update onto your Bitcoin software?",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727027s"
+  },
+  {
+   "ts": "2027-01-01T15:00:05Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Nobody? Wait, Max, my phone bullies me into restarting overnight just to keep working. Bitcoin does not do that?",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727031s"
+  },
+  {
+   "ts": "2027-01-01T15:00:13Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "No bedtime popups, Nova. You only get peer pressure from nerds who love fresh software.",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727039s"
+  },
+  {
+   "ts": "2027-01-01T15:00:19Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "According to the Bitcoin Core project, in a release dated December twenty ninth, the headline is: Bitcoin Core thirty one point four.",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727045s"
+  },
+  {
+   "ts": "2027-01-01T15:00:26Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Bitcoin Core thirty one point four? Okay, Max, spell it out for me. What does that actually mean for someone who owns bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727052s"
+  },
+  {
+   "ts": "2027-01-01T15:00:33Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "My read is that a release headline is an invitation, not an order. People running Bitcoin software inspect the release and choose for themselves, with nobody flipping a master switch overnight.",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727059s"
+  },
+  {
+   "ts": "2027-01-01T15:00:45Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Lovely theory, Max. In my opinion, though, most people do not inspect anything. They wait around like neighbors watching who tries the new crosswalk paint while the wet sign is still up.",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727071s"
+  },
+  {
+   "ts": "2027-01-01T15:00:57Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Hey, guilty! I would happily stand on the curb and let the cautious folks test the crosswalk before I ruin my sneakers.",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727083s"
+  },
+  {
+   "ts": "2027-01-01T15:01:05Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "And honestly, Nova, standing on the curb is kind of the perk. Nobody fines you for waiting until you feel ready.",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727091s"
   }
  ]
 }
