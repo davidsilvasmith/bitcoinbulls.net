@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T17:50:57Z",
+ "generated": "2027-01-01T18:30:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -127459,6 +127459,66 @@
     "topic:b49ce5a8c7b6"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2737007s"
+  },
+  {
+   "ts": "2027-01-01T18:30:01Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Motion before this ridiculous court: should humanity skip the daily coffee and save the cash, or drink it and enjoy life?",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739627s"
+  },
+  {
+   "ts": "2027-01-01T18:30:09Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Your Honor, skip the cup and save! Future Rocky is thirsty too, staring down a dry horizon, begging present Rocky to quit paying baristas for hot bean soup.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739635s"
+  },
+  {
+   "ts": "2027-01-01T18:30:18Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Hot bean soup? Bold words from a man who treats chamomile like heavy artillery, Rocky. Drink the coffee. Nobody is polite, functional, or legally safe to stand beside without a mug.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739644s"
+  },
+  {
+   "ts": "2027-01-01T18:30:30Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "That sounds like a hostage negotiation, Victor! You're admitting civilization collapses the moment your espresso machine sneezes? Future you deserves savings, not shaky hands and a stained collar.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739656s"
+  },
+  {
+   "ts": "2027-01-01T18:30:41Z",
+   "segment_id": "20270101T183000Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Future me only arrives intact if present me doesn't reply to an email in all caps, Rocky. Every mug you skip just funds a slightly wealthier grump.",
+   "source_ids": [
+    "producer:omarchy-1798828200-1798826897",
+    "topic:6e108fc1d677"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2739667s"
   }
  ]
 }
