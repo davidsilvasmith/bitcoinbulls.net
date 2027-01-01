@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T11:40:32Z",
+ "generated": "2027-01-01T12:21:14Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -125095,6 +125095,244 @@
     "topic:5c250dcaa326"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2714595s"
+  },
+  {
+   "ts": "2027-01-01T12:15:00Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What is the tastiest thing a bank has ever locked in a vault?",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717126s"
+  },
+  {
+   "ts": "2027-01-01T12:15:04Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A vault snack? Let me guess, Victor. Solid chocolate gold bars so stressed bankers can bite through a rough afternoon without leaving the lobby?",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717130s"
+  },
+  {
+   "ts": "2027-01-01T12:15:13Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Close to lunch, Nova, nowhere near Italy. In northern Italy, a bank called Credito Emiliano takes wheels of Parmesan cheese as collateral for loans.",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717139s"
+  },
+  {
+   "ts": "2027-01-01T12:15:24Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wheels of Parmesan! Forget the brush inspection you demanded after missing that quiz tiebreaker, Victor, I respect this bank. Delicious collateral beats boring paper!",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717150s"
+  },
+  {
+   "ts": "2027-01-01T12:15:32Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, why cheese? Does the bank run an Italian restaurant downstairs, or do tellers panic and grate a wheel when a loan officer spills espresso?",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717158s"
+  },
+  {
+   "ts": "2027-01-01T12:15:42Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No bistro in the basement, Nova. The cheese ages for many months, so producers borrow against it while they wait.",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717168s"
+  },
+  {
+   "ts": "2027-01-01T12:15:50Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, if a bank keeps cheese for months, what happens to it? Do they shove wheels into steel deposit boxes and spray office air freshener down the hall?",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717176s"
+  },
+  {
+   "ts": "2027-01-01T12:15:59Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Even funnier. No steel boxes, Nova. The wheels sit in climate controlled warehouses, where they are turned, brushed and inspected.",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717185s"
+  },
+  {
+   "ts": "2027-01-01T12:16:08Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Turned, brushed and inspected! Now I am genuinely outraged. My own paycheck sits in a digital balance and nobody has brushed it nicely once.",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717194s"
+  },
+  {
+   "ts": "2027-01-01T12:16:17Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So the dairy gets spa treatment. Wait, if somebody stops paying, do the branch managers throw a giant office pizza party to clear the books?",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717203s"
+  },
+  {
+   "ts": "2027-01-01T12:16:26Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No pizza party, Nova. If a borrower cannot pay, the bank can sell the cheese, and thieves have been known to target the warehouses.",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717212s"
+  },
+  {
+   "ts": "2027-01-01T12:16:35Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Cheese bandits! Honestly, in my opinion, that heist risk is why I love Bitcoin. You do not need climate controlled warehouses or a brush crew just to guard your savings.",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717221s"
+  },
+  {
+   "ts": "2027-01-01T12:16:44Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Rocky, in my opinion, the funny part is how both make you wait. Cheese needs aging, and Bitcoin takes real patience, though nobody breaks into my kitchen for a seed phrase.",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717230s"
+  },
+  {
+   "ts": "2027-01-01T12:16:55Z",
+   "segment_id": "20270101T121500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my opinion, Bitcoin beats cheese on upkeep since nobody has to brush it. Still, if you skip dinner, Parmesan wins every audit.",
+   "source_ids": [
+    "producer:omarchy-1798805700-1798805300",
+    "money.cheese_bank.0",
+    "money.cheese_bank.1",
+    "money.cheese_bank.2",
+    "money.cheese_bank.3",
+    "money.cheese_bank.4",
+    "topic:365607abbe37"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717241s"
   }
  ]
 }
