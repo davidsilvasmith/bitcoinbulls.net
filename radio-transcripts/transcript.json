@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T21:50:43Z",
+ "generated": "2027-01-01T22:01:26Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -128608,6 +128608,193 @@
     "topic:550e95d12441"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751418s"
+  },
+  {
+   "ts": "2027-01-01T22:00:01Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What do you do when you have to change the world's money, but a hit cowboy show is on?",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752227s"
+  },
+  {
+   "ts": "2027-01-01T22:00:07Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy, Victor. You leave a sticky note on the bank door, tell everyone to come back after commercials, and hope nobody notices?",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752233s"
+  },
+  {
+   "ts": "2027-01-01T22:00:14Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wait, forget the money for a minute! You do not interrupt a cowboy show without warning people. That is how you lose a living room.",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752240s"
+  },
+  {
+   "ts": "2027-01-01T22:00:21Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Patience, Rocky. His team had worked it out over a secret weekend at Camp David.",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752247s"
+  },
+  {
+   "ts": "2027-01-01T22:00:26Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Whose team? A secret weekend at Camp David? Let me guess, they spent the whole time picking a new color for the bills and arguing over who makes coffee?",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752252s"
+  },
+  {
+   "ts": "2027-01-01T22:00:36Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Honestly, Victor, I am kind of impressed. A secret weekend at Camp David sounds way cooler than a boring hallway meeting.",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752262s"
+  },
+  {
+   "ts": "2027-01-01T22:00:43Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hardly arts and crafts, Nova. On Sunday, August fifteenth, nineteen seventy one, President Richard Nixon went on television to announce that foreign governments could no longer swap dollars for gold.",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752269s"
+  },
+  {
+   "ts": "2027-01-01T22:00:56Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, he told foreign governments no more gold on Sunday television? Let me guess, the big panic inside the room was about riots in the streets or diplomats flipping tables?",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752282s"
+  },
+  {
+   "ts": "2027-01-01T22:01:07Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite. One worry was that the speech would interrupt Bonanza, one of the most popular shows on television.",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752293s"
+  },
+  {
+   "ts": "2027-01-01T22:01:15Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Now that is the kind of crisis planning I respect! You can mess with gold later, just do not cut off Bonanza in the middle of a standoff.",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752301s"
+  },
+  {
+   "ts": "2027-01-01T22:01:22Z",
+   "segment_id": "20270101T220000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Here is the punchline that deserves its own plaque. He called the change temporary, and the dollar has not been convertible to gold since.",
+   "source_ids": [
+    "producer:omarchy-1798840800-1798837685",
+    "money.nixon_bonanza.0",
+    "money.nixon_bonanza.1",
+    "money.nixon_bonanza.2",
+    "money.nixon_bonanza.3",
+    "money.nixon_bonanza.4",
+    "topic:a571f51a2aae"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752308s"
   }
  ]
 }
