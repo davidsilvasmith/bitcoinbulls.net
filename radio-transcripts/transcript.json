@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T01:20:29Z",
+ "generated": "2027-01-01T01:30:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -122621,6 +122621,91 @@
     "topic:294cf6f987bd"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2677604s"
+  },
+  {
+   "ts": "2027-01-01T01:30:02Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happens when a magazine names the wrong man as the inventor of Bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678428s"
+  },
+  {
+   "ts": "2027-01-01T01:30:07Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a whole magazine pointed at the wrong guy? Did he get a parade, or did he instantly wish he had changed his last name?",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678433s"
+  },
+  {
+   "ts": "2027-01-01T01:30:17Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "No parade, Nova. In March two thousand fourteen, Newsweek published a cover story naming Dorian Nakamoto, a California engineer, as Bitcoin's creator.",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678443s"
+  },
+  {
+   "ts": "2027-01-01T01:30:27Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A cover story! Oh no. You wake up wanting a quiet morning and suddenly the newsstand says you built mysterious internet money.",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678453s"
+  },
+  {
+   "ts": "2027-01-01T01:30:35Z",
+   "segment_id": "20270101T013000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And it turned into the weirdest afternoon in tech history. He denied it, and a crowd of reporters followed his car as he went to lunch with an Associated Press reporter.",
+   "source_ids": [
+    "producer:omarchy-1798767000-1798765689",
+    "story.dorian.0",
+    "story.dorian.1",
+    "story.dorian.2",
+    "story.dorian.3",
+    "story.dorian.4",
+    "topic:f913cc6c222f"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678461s"
   }
  ]
 }

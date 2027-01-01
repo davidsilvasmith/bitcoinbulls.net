@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T01:20:29Z.
+Last updated 2027-01-01T01:30:37Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 01:30Z — Bitcoin Lounge
+
+- [01:30:02](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678428s) **Miles:** What happens when a magazine names the wrong man as the inventor of Bitcoin? _(sources: producer:omarchy-1798767000-1798765689, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [01:30:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678433s) **Nova:** Wait, Miles, a whole magazine pointed at the wrong guy? Did he get a parade, or did he instantly wish he had changed his last name? _(sources: producer:omarchy-1798767000-1798765689, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [01:30:17](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678443s) **Miles:** No parade, Nova. In March two thousand fourteen, Newsweek published a cover story naming Dorian Nakamoto, a California engineer, as Bitcoin's creator. _(sources: producer:omarchy-1798767000-1798765689, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [01:30:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678453s) **Nova:** A cover story! Oh no. You wake up wanting a quiet morning and suddenly the newsstand says you built mysterious internet money. _(sources: producer:omarchy-1798767000-1798765689, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
+- [01:30:35](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678461s) **Miles:** And it turned into the weirdest afternoon in tech history. He denied it, and a crowd of reporters followed his car as he went to lunch with an Associated Press reporter. _(sources: producer:omarchy-1798767000-1798765689, story.dorian.0, story.dorian.1, story.dorian.2, story.dorian.3, story.dorian.4, topic:f913cc6c222f)_
 
 ## 2027-01-01 01:15Z — Bitcoin Lounge
 
