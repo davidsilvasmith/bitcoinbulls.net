@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T23:30:43Z",
+ "generated": "2027-01-01T23:40:48Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -129410,6 +129410,132 @@
     "topic:b0dbd984342e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757665s"
+  },
+  {
+   "ts": "2027-01-01T23:30:45Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No parade, Nova. The exchanges changed their rules, and on March twenty seventh, now called Silver Thursday, the price collapsed to around eleven dollars.",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757671s"
+  },
+  {
+   "ts": "2027-01-01T23:30:56Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Eleven dollars? Oh, I am outraged! Right when the plot got spicy, the rulebook walked in and tipped over the card table?",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757682s"
+  },
+  {
+   "ts": "2027-01-01T23:31:03Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The board was already tilting. The brothers could not cover what they owed, and lenders arranged a rescue of more than one billion dollars to calm the markets.",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757689s"
+  },
+  {
+   "ts": "2027-01-01T23:31:13Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "More than one billion dollars! Surely the brothers cried into velvet napkins and swore off buying spoons forever, right?",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757699s"
+  },
+  {
+   "ts": "2027-01-01T23:31:20Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hardly, Nova. Asked about his losses, Bunker Hunt is remembered for saying that a billion dollars is not what it used to be.",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757706s"
+  },
+  {
+   "ts": "2027-01-01T23:31:28Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That line belongs in a museum! In my opinion, Silver Thursday shows why Bitcoin fans love rules no exchange committee can swap out midgame when a trade turns loud.",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757714s"
+  },
+  {
+   "ts": "2027-01-01T23:31:38Z",
+   "segment_id": "20270101T233000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, code keeps committees away from the rulebook, though human nerve rarely checks the math. You can write spotless software and still watch stubborn buyers trip over their own wallets.",
+   "source_ids": [
+    "producer:omarchy-1798846200-1798844891",
+    "money.silver_thursday.0",
+    "money.silver_thursday.1",
+    "money.silver_thursday.2",
+    "money.silver_thursday.3",
+    "money.silver_thursday.4",
+    "money.silver_thursday.5",
+    "topic:b0dbd984342e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757724s"
   }
  ]
 }
