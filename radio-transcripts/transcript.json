@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T21:21:16Z",
+ "generated": "2027-01-01T21:50:43Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -128416,6 +128416,198 @@
     "topic:fee3a49e492b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2749600s"
+  },
+  {
+   "ts": "2027-01-01T21:45:00Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What happened when a whole country made bitcoin legal tender?",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751326s"
+  },
+  {
+   "ts": "2027-01-01T21:45:04Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, a whole country, Miles? Did they just toss everyone a paper printout at the border and wish them luck at the grocery store?",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751330s"
+  },
+  {
+   "ts": "2027-01-01T21:45:11Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Close enough for government speed, Nova. In September two thousand twenty one, El Salvador became the first country to make bitcoin legal tender.",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751337s"
+  },
+  {
+   "ts": "2027-01-01T21:45:20Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, nobody else had tried that? That sounds like flipping a giant switch in a dark house. How do you get regular folks to even download the thing?",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751346s"
+  },
+  {
+   "ts": "2027-01-01T21:45:29Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "With a classic welcome gift wearing a neat suit. The government launched a wallet app called Chivo and offered citizens thirty dollars in bitcoin to sign up.",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751355s"
+  },
+  {
+   "ts": "2027-01-01T21:45:38Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Thirty dollars to sign up on Chivo? I have stood in a rainy line for a free keychain, so I cannot judge anybody for grabbing lunch money on an app.",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751364s"
+  },
+  {
+   "ts": "2027-01-01T21:45:48Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "It had big gym membership energy, Nova. Walk in for the free smoothie at the front desk, then stare at the heavy weights and wonder if you actually want to use them.",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751374s"
+  },
+  {
+   "ts": "2027-01-01T21:45:57Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So people took the smoothie. Did the whole place turn into a bitcoin wonderland, or did someone pull the fire alarm on the experiment?",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751383s"
+  },
+  {
+   "ts": "2027-01-01T21:46:05Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Plot twist time. In early two thousand twenty five, after a deal with the International Monetary Fund, lawmakers made accepting bitcoin voluntary.",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751391s"
+  },
+  {
+   "ts": "2027-01-01T21:46:13Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Voluntary? After making it legal tender, the International Monetary Fund shows up and suddenly it is a polite suggestion?",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751399s"
+  },
+  {
+   "ts": "2027-01-01T21:46:22Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Here is my opinion, Miles. El Salvador broke the seal as the first country to try it, and making it voluntary still leaves Bitcoin right on the table without a government forcing your hand.",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751408s"
+  },
+  {
+   "ts": "2027-01-01T21:46:32Z",
+   "segment_id": "20270101T214500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Spoken like a man who still keeps the free keychain, Rocky. Turns out even a nation can discover that Bitcoin runs better as a choice than a homework assignment.",
+   "source_ids": [
+    "producer:omarchy-1798839900-1798837685",
+    "story.el_salvador.0",
+    "story.el_salvador.1",
+    "story.el_salvador.2",
+    "story.el_salvador.3",
+    "topic:550e95d12441"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2751418s"
   }
  ]
 }
