@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T15:10:42Z",
+ "generated": "2027-01-01T15:20:35Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -126086,6 +126086,168 @@
     "topic:41f130100878"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727114s"
+  },
+  {
+   "ts": "2027-01-01T15:15:02Z",
+   "segment_id": "20270101T151500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why did Bitcoin's creator hide a newspaper headline inside the very first block?",
+   "source_ids": [
+    "producer:omarchy-1798816500-1798816094",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727928s"
+  },
+  {
+   "ts": "2027-01-01T15:15:07Z",
+   "segment_id": "20270101T151500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a newspaper? Like someone got bored waiting for a download and tucked a crossword puzzle into the starter code?",
+   "source_ids": [
+    "producer:omarchy-1798816500-1798816094",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727933s"
+  },
+  {
+   "ts": "2027-01-01T15:15:14Z",
+   "segment_id": "20270101T151500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Forget puzzles, Nova. Satoshi Nakamoto mined the first Bitcoin block, called the genesis block, on January third, two thousand nine. And instead of leaving initials in the corner, Satoshi slipped a newspaper sting right into the ledger. Embedded in it is a line from that day's Times of London: Chancellor on brink of second bailout for banks.",
+   "source_ids": [
+    "producer:omarchy-1798816500-1798816094",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727940s"
+  },
+  {
+   "ts": "2027-01-01T15:15:34Z",
+   "segment_id": "20270101T151500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on. Second bailout for banks? That is not a cute little time capsule, Miles. That is somebody leaving a note on the kitchen fridge in permanent marker.",
+   "source_ids": [
+    "producer:omarchy-1798816500-1798816094",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727960s"
+  },
+  {
+   "ts": "2027-01-01T15:15:44Z",
+   "segment_id": "20270101T151500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Oh, it pulls double duty. Think of it like pressing that morning's paper straight into wet cement when you pour a driveway. The headline works as a timestamp, proving the block was not created before that date. And it wasn't just neat bookkeeping either. Many people also read it as a statement about why Bitcoin was built, in the middle of the financial crisis.",
+   "source_ids": [
+    "producer:omarchy-1798816500-1798816094",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727970s"
+  },
+  {
+   "ts": "2027-01-01T15:16:05Z",
+   "segment_id": "20270101T151500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That is pure spine, Nova. In my opinion, baking a bailout headline straight into the opening block tells you why people still love rules nobody can bend during a panic.",
+   "source_ids": [
+    "producer:omarchy-1798816500-1798816094",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727991s"
+  },
+  {
+   "ts": "2027-01-01T15:16:14Z",
+   "segment_id": "20270101T151500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Okay, so whoever built it kept the payoff waiting inside that starter block, right? Like a shiny trophy coin sitting behind glass?",
+   "source_ids": [
+    "producer:omarchy-1798816500-1798816094",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2728000s"
+  },
+  {
+   "ts": "2027-01-01T15:16:22Z",
+   "segment_id": "20270101T151500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Here is the punchline Nova waited for. Because of a quirk in the code, the fifty bitcoin reward in the genesis block can never be spent.",
+   "source_ids": [
+    "producer:omarchy-1798816500-1798816094",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2728008s"
+  },
+  {
+   "ts": "2027-01-01T15:16:30Z",
+   "segment_id": "20270101T151500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Fifty bitcoin locked away forever? In my opinion, that beats any trophy on a shelf: nobody can ever spend the opening tip jar.",
+   "source_ids": [
+    "producer:omarchy-1798816500-1798816094",
+    "story.genesis_block.0",
+    "story.genesis_block.1",
+    "story.genesis_block.2",
+    "story.genesis_block.3",
+    "story.genesis_block.4",
+    "story.genesis_block.5",
+    "topic:698e63c7b865"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2728016s"
   }
  ]
 }
