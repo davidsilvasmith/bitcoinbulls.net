@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T03:21:33Z.
+Last updated 2027-01-01T03:51:11Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 03:45Z — Beyond the Price
+
+- [03:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686527s) **Nova:** Wait, how does a mining race get harder when the crowd of machines slows down over the past month? _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
+- [03:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686534s) **Max:** Look at the readout, Nova. Bitcoin's mining hash rate is about nine hundred eighty exahashes per second, down three point two percent over the past month. And yet the next difficulty adjustment is estimated at an increase of about eight point nine percent, with one thousand two hundred forty six blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
+- [03:45:26](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686552s) **Nova:** Hold on, Max. Less muscle on the track, and the hill might still get steeper? That sounds completely backwards. _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
+- [03:45:33](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686559s) **Max:** In everyday language, Bitcoin grades the race by block pace, not by counting machines. Think of a gym treadmill that checks your speed between markers and raises the incline when you run ahead of schedule. _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
+- [03:45:44](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686570s) **Miles:** So Bitcoin is basically that stubborn trainer who sees you gasp for air and cheerfully taps the incline button anyway. _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
+- [03:45:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686577s) **Max:** Meanwhile, check the fee readout. The fee for the next block is about one satoshi per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
+- [03:45:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686584s) **Miles:** Okay, Max, fun treadmill, but why should a normal holder care what an adjustment estimate does while sipping coffee? _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
+- [03:46:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686591s) **Max:** Nobody sits in a corner office turning a dial, Miles. The network checks its own pace, and the estimate keeps moving as new blocks arrive. _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
+- [03:46:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686598s) **Nova:** So that steeper hill might even flatten out before we get there, and the network just keeps rolling either way? _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
+- [03:46:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686605s) **Miles:** Count on it, Nova. Automatic pacing and low fees already beat my gym app. At least Bitcoin never emails my whole contact list to mock my slow jog. _(sources: producer:omarchy-1798775100-1798772899, network.difficulty, network.fees, network.hashrate, topic:2c5f2ac86032)_
 
 ## 2027-01-01 03:15Z — Bitcoin Lounge
 
