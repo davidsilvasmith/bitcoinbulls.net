@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T22:01:26Z.
+Last updated 2027-01-01T22:11:34Z.
 
 ## Sources and Credits
 
@@ -29,6 +29,9 @@ Last updated 2027-01-01T22:01:26Z.
 - [22:01:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752293s) **Victor:** Not quite. One worry was that the speech would interrupt Bonanza, one of the most popular shows on television. _(sources: producer:omarchy-1798840800-1798837685, money.nixon_bonanza.0, money.nixon_bonanza.1, money.nixon_bonanza.2, money.nixon_bonanza.3, money.nixon_bonanza.4, topic:a571f51a2aae)_
 - [22:01:15](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752301s) **Rocky:** Now that is the kind of crisis planning I respect! You can mess with gold later, just do not cut off Bonanza in the middle of a standoff. _(sources: producer:omarchy-1798840800-1798837685, money.nixon_bonanza.0, money.nixon_bonanza.1, money.nixon_bonanza.2, money.nixon_bonanza.3, money.nixon_bonanza.4, topic:a571f51a2aae)_
 - [22:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752308s) **Victor:** Here is the punchline that deserves its own plaque. He called the change temporary, and the dollar has not been convertible to gold since. _(sources: producer:omarchy-1798840800-1798837685, money.nixon_bonanza.0, money.nixon_bonanza.1, money.nixon_bonanza.2, money.nixon_bonanza.3, money.nixon_bonanza.4, topic:a571f51a2aae)_
+- [22:01:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752317s) **Nova:** Temporary? That feels like telling yourself you are just borrowing a friend's sweater for a weekend and keeping it for decades. In my opinion, that is why people keep eyeing Bitcoin's fixed rules. _(sources: producer:omarchy-1798840800-1798837685, money.nixon_bonanza.0, money.nixon_bonanza.1, money.nixon_bonanza.2, money.nixon_bonanza.3, money.nixon_bonanza.4, topic:a571f51a2aae)_
+- [22:01:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752328s) **Rocky:** In my opinion, Nova nailed the feeling. You cannot slip Bitcoin into a secret weekend meeting and announce that the rules are on pause until the cowboy show ends. _(sources: producer:omarchy-1798840800-1798837685, money.nixon_bonanza.0, money.nixon_bonanza.1, money.nixon_bonanza.2, money.nixon_bonanza.3, money.nixon_bonanza.4, topic:a571f51a2aae)_
+- [22:01:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2752337s) **Victor:** In my view, software beats a television schedule, though humans always find clever new ways to call a permanent habit temporary. Keep an eye on that word whenever anybody uses it around money. _(sources: producer:omarchy-1798840800-1798837685, money.nixon_bonanza.0, money.nixon_bonanza.1, money.nixon_bonanza.2, money.nixon_bonanza.3, money.nixon_bonanza.4, topic:a571f51a2aae)_
 
 ## 2027-01-01 21:45Z — Bitcoin Lounge
 
