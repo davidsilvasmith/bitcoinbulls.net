@@ -1,0 +1,161 @@
+{
+  "packet_id": "20261216-035101-run1",
+  "generated_at_utc": "2026-12-16T03:51:40Z",
+  "run_number": 1,
+  "cutoff_time": "2026-12-14T03:51:01Z",
+  "source_status": {
+    "mstr_filings": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 1002
+    },
+    "etf_filings": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 19
+    },
+    "miner_filings": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 60
+    },
+    "bitcoin_core": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 30
+    },
+    "lightning": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 90
+    },
+    "exchange_incidents": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 100
+    },
+    "mempool_space": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 1
+    }
+  },
+  "leads": [
+    {
+      "story_id": "sec-edgar:MSTR-8K:266a491de600",
+      "happened_at_utc": "2026-12-14T13:00:00Z",
+      "checked_at_utc": "2026-12-16T03:51:02Z",
+      "what_changed": "Strategy (MSTR) filed 8-K: purchased 500 BTC at $23/BTC",
+      "why_it_matters": "Strategy (MSTR) is the largest corporate Bitcoin holder; purchases signal institutional demand",
+      "verified": [
+        "Filing: 8-K filed 2026-12-14",
+        "Accession: 0001193125-26-495265",
+        "BTC purchased: 500 BTC",
+        "Purchase price: $23 per BTC",
+        "Total holdings: 2 BTC",
+        "Average cost basis: $23 per BTC",
+        "Funding: MSTR stock sales",
+        "Period: December 7, 2026 to December 13, 2026"
+      ],
+      "uncertain": [
+        "Market price at filing time may differ from purchase price",
+        "Future purchase plans not disclosed"
+      ],
+      "sources": [
+        {
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526495265/mstr-20261214.htm",
+          "type": "primary",
+          "title": "MSTR 8-K Filing",
+          "published_at_utc": "2026-12-14T13:00:00Z",
+          "org": "SEC EDGAR"
+        }
+      ],
+      "on_screen": "MSTR: +500 BTC (total: 2 BTC) @ $23 avg",
+      "fair_question": "Does this purchase reflect conviction or is MSTR overexposed to Bitcoin?",
+      "category": "filing",
+      "priority": 1,
+      "relevance_reason": "MSTR Bitcoin treasury filing",
+      "gdelt_hits": -1,
+      "gdelt_check": "GDELT error: HTTP 429: Too Many Requests"
+    },
+    {
+      "story_id": "lightning:cln:32c28cf916ab",
+      "happened_at_utc": "2026-12-15T16:00:26Z",
+      "checked_at_utc": "2026-12-16T03:51:04Z",
+      "what_changed": "Core Lightning security releases: v26.06.11, v26.12 with vulnerability fixes (backport available)",
+      "why_it_matters": "Core Lightning nodes should upgrade promptly; security fixes affect Lightning Network reliability",
+      "verified": [
+        "Releases: v26.06.11, v26.12",
+        "Date: 2026-12-15",
+        "Implementation: Core Lightning",
+        "Contains fixes for responsibly disclosed vulnerabilities",
+        "Security fixes included"
+      ],
+      "uncertain": [
+        "Full vulnerability details not yet public"
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ElementsProject/lightning/releases/tag/v26.06.11",
+          "type": "primary",
+          "title": "Core Lightning v26.06.11",
+          "published_at_utc": "2026-12-15T16:00:26Z",
+          "org": "Core Lightning"
+        },
+        {
+          "url": "https://github.com/ElementsProject/lightning/releases/tag/v26.12",
+          "type": "primary",
+          "title": "Core Lightning v26.12",
+          "published_at_utc": "2026-12-15T15:50:57Z",
+          "org": "Core Lightning"
+        }
+      ],
+      "on_screen": "Core Lightning security releases: v26.06.11, v26.12",
+      "fair_question": "How urgent is this upgrade and were user funds at risk before the fix?",
+      "category": "protocol",
+      "priority": 1,
+      "relevance_reason": "Core Lightning security release",
+      "gdelt_hits": -1,
+      "gdelt_check": "GDELT error: HTTP 429: Too Many Requests"
+    },
+    {
+      "story_id": "exchange:kraken-incident:f935b500ecaa",
+      "happened_at_utc": "2026-12-15T10:24:57Z",
+      "checked_at_utc": "2026-12-16T03:51:04Z",
+      "what_changed": "Kraken: Conflux network deposits and withdrawals temporarily suspended (resolved)",
+      "why_it_matters": "Kraken incident affecting trading or withdrawals impacts market access",
+      "verified": [
+        "Exchange: Kraken",
+        "Incident: Conflux network deposits and withdrawals temporarily suspended",
+        "Status: resolved",
+        "Impact: minor",
+        "Started: 2026-12-13T07:56:22Z",
+        "Resolved: 2026-12-15T10:24:57Z"
+      ],
+      "uncertain": [
+        "Full scope of affected users unknown"
+      ],
+      "sources": [
+        {
+          "url": "https://stspg.io/5by6mpjxsslr",
+          "type": "primary",
+          "title": "Kraken Incident",
+          "published_at_utc": "2026-12-15T10:24:57Z",
+          "org": "Kraken"
+        }
+      ],
+      "on_screen": "Kraken: Conflux network deposits and withdrawals temporari (resolved)",
+      "fair_question": "Should users diversify across exchanges to reduce outage risk?",
+      "category": "incident",
+      "priority": 2,
+      "relevance_reason": "Kraken incident",
+      "gdelt_hits": -1,
+      "gdelt_check": "GDELT error: HTTP 429: Too Many Requests"
+    }
+  ],
+  "dedupe_stats": {
+    "total_candidates": 3,
+    "filtered_as_duplicates": 0,
+    "new_leads": 3
+  }
+}

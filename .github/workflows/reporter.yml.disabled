@@ -1,0 +1,59 @@
+# Bitcoin Bulls Off-Air Reporter - GitHub Actions Workflow
+#
+# DISABLED by default. To enable:
+# 1. Rename this file to reporter.yml (remove .disabled)
+# 2. Push to the repository
+# 3. The workflow will run on schedule
+#
+# Note: GitHub Actions cron syntax is slightly different from standard cron
+# and runs in UTC time zone.
+
+name: Off-Air Reporter
+
+# To enable, uncomment the schedule trigger:
+# on:
+#   schedule:
+#     # Run every 2 hours at 15 minutes past the hour
+#     - cron: '15 */2 * * *'
+#   workflow_dispatch:  # Allow manual runs
+
+on:
+  workflow_dispatch:  # Only manual runs until enabled
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    
+    permissions:
+      contents: write  # To commit output files
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Run reporter
+        run: |
+          cd reporter
+          python3 reporter.py
+      
+      - name: Verify output
+        run: |
+          cat reporter/output/latest-rundown.md
+          python3 -c "import json; json.load(open('reporter/output/latest-packet.json'))"
+      
+      - name: Commit and push outputs
+        run: |
+          git config user.name "Bitcoin Bulls Reporter"
+          git config user.email "reporter@bitcoinbulls.local"
+          git add reporter/output/
+          git diff --staged --quiet || git commit -m "Reporter run: $(date -u +%Y%m%d-%H%M%S)"
+          git push
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

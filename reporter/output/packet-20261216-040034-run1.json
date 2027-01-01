@@ -1,0 +1,167 @@
+{
+  "packet_id": "20261216-040034-run1",
+  "generated_at_utc": "2026-12-16T04:01:24Z",
+  "run_number": 1,
+  "cutoff_time": "2026-12-14T04:00:34Z",
+  "source_status": {
+    "mstr_filings": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 1002
+    },
+    "etf_filings": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 19
+    },
+    "miner_filings": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 60
+    },
+    "bitcoin_core": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 30
+    },
+    "lightning": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 90
+    },
+    "exchange_incidents": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 100
+    },
+    "mempool_space": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 1
+    },
+    "inbox": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 7,
+      "files_processed": [
+        "x-packet-2026-12-16_437e.json"
+      ]
+    }
+  },
+  "leads": [
+    {
+      "story_id": "lightning:cln:32c28cf916ab",
+      "happened_at_utc": "2026-12-15T16:00:26Z",
+      "checked_at_utc": "2026-12-16T04:00:37Z",
+      "what_changed": "Core Lightning security releases: v26.06.11, v26.12 with vulnerability fixes (backport available)",
+      "why_it_matters": "Core Lightning nodes should upgrade promptly; security fixes affect Lightning Network reliability",
+      "verified": [
+        "Releases: v26.06.11, v26.12",
+        "Date: 2026-12-15",
+        "Implementation: Core Lightning",
+        "Contains fixes for responsibly disclosed vulnerabilities",
+        "Security fixes included"
+      ],
+      "uncertain": [
+        "Full vulnerability details not yet public"
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ElementsProject/lightning/releases/tag/v26.06.11",
+          "type": "primary",
+          "title": "Core Lightning v26.06.11",
+          "published_at_utc": "2026-12-15T16:00:26Z",
+          "org": "Core Lightning"
+        },
+        {
+          "url": "https://github.com/ElementsProject/lightning/releases/tag/v26.12",
+          "type": "primary",
+          "title": "Core Lightning v26.12",
+          "published_at_utc": "2026-12-15T15:50:57Z",
+          "org": "Core Lightning"
+        }
+      ],
+      "on_screen": "Core Lightning security releases: v26.06.11, v26.12",
+      "fair_question": "How urgent is this upgrade and were user funds at risk before the fix?",
+      "category": "protocol",
+      "priority": 1,
+      "relevance_reason": "Core Lightning security release",
+      "gdelt_hits": 0,
+      "gdelt_check": "GDELT: 0 article(s)"
+    },
+    {
+      "story_id": "exchange:kraken-incident:68770ef5d5ca",
+      "happened_at_utc": "2026-12-16T03:53:44Z",
+      "checked_at_utc": "2026-12-16T04:00:37Z",
+      "what_changed": "Kraken: Deposits and Withdrawals Delays (investigating)",
+      "why_it_matters": "Kraken incident affecting trading or withdrawals impacts market access",
+      "verified": [
+        "Exchange: Kraken",
+        "Incident: Deposits and Withdrawals Delays",
+        "Status: investigating",
+        "Impact: minor",
+        "Started: 2026-12-16T03:53:44Z"
+      ],
+      "uncertain": [
+        "Full scope of affected users unknown"
+      ],
+      "sources": [
+        {
+          "url": "https://stspg.io/ckxgpqnn0l1v",
+          "type": "primary",
+          "title": "Kraken Incident",
+          "published_at_utc": "2026-12-16T03:53:44Z",
+          "org": "Kraken"
+        }
+      ],
+      "on_screen": "Kraken: Deposits and Withdrawals Delays (investigating)",
+      "fair_question": "Should users diversify across exchanges to reduce outage risk?",
+      "category": "incident",
+      "priority": 2,
+      "relevance_reason": "Kraken incident",
+      "gdelt_hits": -1,
+      "gdelt_check": "GDELT error: URL Error: _ssl.c:983: The handshake operation timed out"
+    },
+    {
+      "story_id": "exchange:kraken-incident:a9bf56a3209a",
+      "happened_at_utc": "2026-12-15T13:09:09Z",
+      "checked_at_utc": "2026-12-16T04:00:37Z",
+      "what_changed": "Kraken: Peaq - (PEAQ) Funding Delays (resolved)",
+      "why_it_matters": "Kraken incident affecting trading or withdrawals impacts market access",
+      "verified": [
+        "Exchange: Kraken",
+        "Incident: Peaq - (PEAQ) Funding Delays",
+        "Status: resolved",
+        "Impact: minor",
+        "Started: 2026-12-14T03:51:52Z",
+        "Resolved: 2026-12-15T13:09:09Z"
+      ],
+      "uncertain": [
+        "Full scope of affected users unknown"
+      ],
+      "sources": [
+        {
+          "url": "https://stspg.io/5vl1rb3vsqph",
+          "type": "primary",
+          "title": "Kraken Incident",
+          "published_at_utc": "2026-12-15T13:09:09Z",
+          "org": "Kraken"
+        }
+      ],
+      "on_screen": "Kraken: Peaq - (PEAQ) Funding Delays (resolved)",
+      "fair_question": "Should users diversify across exchanges to reduce outage risk?",
+      "category": "incident",
+      "priority": 2,
+      "relevance_reason": "Kraken incident",
+      "gdelt_hits": -1,
+      "gdelt_check": "GDELT error: HTTP 429: Too Many Requests"
+    }
+  ],
+  "dedupe_stats": {
+    "total_candidates": 4,
+    "filtered_as_duplicates": 1,
+    "deduped_against_inbox": 1,
+    "inbox_events_seeded": 7,
+    "new_leads": 3
+  }
+}

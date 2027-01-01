@@ -1,0 +1,121 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Bitcoin Bulls Reporter Packet",
+  "description": "Off-air news packet for producer review",
+  "type": "object",
+  "required": ["packet_id", "generated_at_utc", "run_number", "source_status", "leads"],
+  "properties": {
+    "packet_id": {
+      "type": "string",
+      "description": "Unique packet identifier (YYYYMMDD-HHMMSS-runN)"
+    },
+    "generated_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "run_number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "source_status": {
+      "type": "object",
+      "description": "Status of each source type checked",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["checked", "status"],
+        "properties": {
+          "checked": {"type": "boolean"},
+          "status": {"type": "string", "enum": ["ok", "error", "empty", "unavailable", "rate_limited"]},
+          "items_found": {"type": "integer", "minimum": 0},
+          "error_message": {"type": "string"}
+        }
+      }
+    },
+    "leads": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["story_id", "happened_at_utc", "checked_at_utc", "what_changed", "why_it_matters", "verified", "uncertain", "sources", "on_screen", "fair_question"],
+        "properties": {
+          "story_id": {
+            "type": "string",
+            "description": "Deterministic ID from underlying event (source:type:identifier)"
+          },
+          "happened_at_utc": {
+            "type": "string",
+            "format": "date-time",
+            "description": "When the event occurred"
+          },
+          "checked_at_utc": {
+            "type": "string",
+            "format": "date-time",
+            "description": "When we verified this"
+          },
+          "what_changed": {
+            "type": "string",
+            "description": "One sentence summary of the change/event"
+          },
+          "why_it_matters": {
+            "type": "string",
+            "description": "Why this matters for a Bitcoin viewer"
+          },
+          "verified": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "List of verified facts with numbers, units, and time windows"
+          },
+          "uncertain": {
+            "type": "array",
+            "items": {"type": "string"},
+            "description": "What remains uncertain or unverified"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["url", "type"],
+              "properties": {
+                "url": {"type": "string", "format": "uri"},
+                "type": {"type": "string", "enum": ["primary", "secondary", "supporting"]},
+                "title": {"type": "string"},
+                "published_at_utc": {"type": "string", "format": "date-time"},
+                "org": {"type": "string"}
+              }
+            },
+            "minItems": 1
+          },
+          "on_screen": {
+            "type": "string",
+            "description": "One useful thing to show on screen"
+          },
+          "fair_question": {
+            "type": "string",
+            "description": "One fair question the hosts could disagree about"
+          },
+          "is_update_to": {
+            "type": "string",
+            "description": "If this is an update to a prior story, the prior story_id"
+          },
+          "category": {
+            "type": "string",
+            "enum": ["regulatory", "protocol", "market", "exchange", "filing", "incident", "governance", "other"]
+          },
+          "priority": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 10,
+            "description": "1 = highest priority"
+          }
+        }
+      }
+    },
+    "dedupe_stats": {
+      "type": "object",
+      "properties": {
+        "total_candidates": {"type": "integer"},
+        "filtered_as_duplicates": {"type": "integer"},
+        "new_leads": {"type": "integer"}
+      }
+    }
+  }
+}

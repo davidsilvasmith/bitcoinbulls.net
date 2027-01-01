@@ -1,0 +1,211 @@
+{
+  "packet_id": "20261216-041055-run1",
+  "generated_at_utc": "2026-12-16T04:11:44Z",
+  "run_number": 1,
+  "cutoff_time": "2026-12-14T04:10:55Z",
+  "source_status": {
+    "mstr_filings": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 1002
+    },
+    "etf_filings": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 19,
+      "reason": "Checked 19 filings from 5 issuers; no material 8-K/S-1 filings in window"
+    },
+    "miner_filings": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 60,
+      "reason": "Checked 60 filings from 6 miners; no 8-K production updates in window"
+    },
+    "sec_press_releases": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 25,
+      "reason": "Checked 25 releases, 2 crypto-relevant, 0 in window"
+    },
+    "cftc": {
+      "checked": true,
+      "status": "error",
+      "items_found": 0,
+      "error_message": "RSS: HTTP 403: Forbidden; HTML: HTTP 403: Forbidden"
+    },
+    "federal_reserve": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 20,
+      "reason": "Checked 20 releases, 0 crypto-relevant, 0 in window"
+    },
+    "occ": {
+      "checked": true,
+      "status": "error",
+      "items_found": 0,
+      "error_message": "RSS: HTTP 404: Not Found; HTML: HTTP 404: Not Found"
+    },
+    "treasury_ofac": {
+      "checked": true,
+      "status": "error",
+      "items_found": 0,
+      "error_message": "HTTP 404: Not Found"
+    },
+    "bitcoin_core": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 30,
+      "reason": "Checked 30 releases; no stable releases in window (rc/pre-releases excluded)"
+    },
+    "lightning": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 90
+    },
+    "bitcoin_optech": {
+      "checked": true,
+      "status": "empty",
+      "items_found": 10,
+      "reason": "Checked 10 entries, 0 newsletter issues in window"
+    },
+    "exchange_incidents": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 100,
+      "filtered_altcoin": 5
+    },
+    "mempool_space": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 1
+    },
+    "inbox": {
+      "checked": true,
+      "status": "ok",
+      "items_found": 7,
+      "files_processed": [
+        "x-packet-2026-12-16_437e.json"
+      ]
+    }
+  },
+  "leads": [
+    {
+      "story_id": "lightning:cln:32c28cf916ab",
+      "happened_at_utc": "2026-12-15T16:00:26Z",
+      "checked_at_utc": "2026-12-16T04:11:07Z",
+      "what_changed": "Core Lightning security releases: v26.06.11, v26.12 with vulnerability fixes (backport available)",
+      "why_it_matters": "Core Lightning nodes should upgrade promptly; fixes affect runes, clnrest, splicing (channel reserve",
+      "verified": [
+        "Releases: v26.06.11, v26.12",
+        "Date: 2026-12-15",
+        "Implementation: Core Lightning",
+        "Affected components (per release notes): runes, clnrest, splicing (channel reserve, amount, signature checks, no shutdown while a splice is unconfirmed), dual funding, the funder plugin",
+        "Severity indicators: remote crash possible, potential fund risk, HTLC handling affected, on-chain resolution affected, splice handling affected, watchtower affected"
+      ],
+      "uncertain": [
+        "No CVE IDs assigned yet"
+      ],
+      "sources": [
+        {
+          "url": "https://github.com/ElementsProject/lightning/releases/tag/v26.06.11",
+          "type": "primary",
+          "title": "Core Lightning v26.06.11",
+          "published_at_utc": "2026-12-15T16:00:26Z",
+          "org": "Core Lightning"
+        },
+        {
+          "url": "https://github.com/ElementsProject/lightning/releases/tag/v26.12",
+          "type": "primary",
+          "title": "Core Lightning v26.12",
+          "published_at_utc": "2026-12-15T15:50:57Z",
+          "org": "Core Lightning"
+        }
+      ],
+      "on_screen": "Core Lightning security releases: v26.06.11, v26.12",
+      "fair_question": "Given fixes in runes, clnrest, splicing (channel reserve, should node operators upgrade before accepting new channels?",
+      "category": "protocol",
+      "priority": 1,
+      "relevance_reason": "Core Lightning security release",
+      "gdelt_hits": 0,
+      "gdelt_check": "GDELT: 0 article(s)"
+    },
+    {
+      "story_id": "exchange:kraken-incident:68770ef5d5ca",
+      "happened_at_utc": "2026-12-16T03:53:44Z",
+      "checked_at_utc": "2026-12-16T04:11:08Z",
+      "what_changed": "Kraken: Deposits and Withdrawals Delays (investigating)",
+      "why_it_matters": "Kraken incident (may affect all assets (not asset-specific)) may impact BTC trading or custody",
+      "verified": [
+        "Exchange: Kraken",
+        "Incident: Deposits and Withdrawals Delays",
+        "Status: investigating",
+        "Impact: minor",
+        "Started: 2026-12-16T03:53:44Z",
+        "Relevance: may affect all assets (not asset-specific)"
+      ],
+      "uncertain": [
+        "Affected assets not specified; BTC may or may not be included",
+        "Full scope of affected users unknown"
+      ],
+      "sources": [
+        {
+          "url": "https://stspg.io/ckxgpqnn0l1v",
+          "type": "primary",
+          "title": "Kraken Incident",
+          "published_at_utc": "2026-12-16T03:53:44Z",
+          "org": "Kraken"
+        }
+      ],
+      "on_screen": "Kraken: Deposits and Withdrawals Delays (investigating)",
+      "fair_question": "Are Kraken BTC deposits/withdrawals affected, or only other assets?",
+      "category": "incident",
+      "priority": 2,
+      "relevance_reason": "Kraken incident (may affect all assets (not asset-specific))",
+      "gdelt_hits": null,
+      "gdelt_check": "unchecked (network error)"
+    },
+    {
+      "story_id": "exchange:kraken-incident:6c2597a5fe36",
+      "happened_at_utc": "2026-12-14T14:15:03Z",
+      "checked_at_utc": "2026-12-16T04:11:08Z",
+      "what_changed": "Kraken: USD Wire Funding - Cross River Bank Account Setup Issues (resolved)",
+      "why_it_matters": "Kraken incident (affects fiat on/off-ramps) may impact BTC trading or custody",
+      "verified": [
+        "Exchange: Kraken",
+        "Incident: USD Wire Funding - Cross River Bank Account Setup Issues",
+        "Status: resolved",
+        "Impact: minor",
+        "Started: 2026-12-11T09:52:03Z",
+        "Relevance: affects fiat on/off-ramps",
+        "Resolved: 2026-12-14T14:15:03Z"
+      ],
+      "uncertain": [
+        "Affected assets not specified; BTC may or may not be included",
+        "Full scope of affected users unknown"
+      ],
+      "sources": [
+        {
+          "url": "https://stspg.io/5ybzbw89fqwr",
+          "type": "primary",
+          "title": "Kraken Incident",
+          "published_at_utc": "2026-12-14T14:15:03Z",
+          "org": "Kraken"
+        }
+      ],
+      "on_screen": "Kraken: USD Wire Funding - Cross River Bank Account Setup  (resolved)",
+      "fair_question": "Should BTC traders wait for Kraken to fully resolve this before transacting?",
+      "category": "incident",
+      "priority": 2,
+      "relevance_reason": "Kraken incident (affects fiat on/off-ramps)",
+      "gdelt_hits": null,
+      "gdelt_check": "unchecked (network error)"
+    }
+  ],
+  "dedupe_stats": {
+    "total_candidates": 4,
+    "filtered_as_duplicates": 1,
+    "deduped_against_inbox": 1,
+    "inbox_events_seeded": 7,
+    "new_leads": 3
+  }
+}
