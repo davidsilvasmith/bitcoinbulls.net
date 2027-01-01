@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T01:41:12Z",
+ "generated": "2027-01-01T02:21:23Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -122808,6 +122808,193 @@
     "topic:f913cc6c222f"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2678526s"
+  },
+  {
+   "ts": "2027-01-01T02:15:01Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Who was the actual Ponzi in Ponzi scheme?",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681127s"
+  },
+  {
+   "ts": "2027-01-01T02:15:04Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Victor, was he a slick baker selling hollow cannoli? Tell me folks lined up for empty pastry shells.",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681130s"
+  },
+  {
+   "ts": "2027-01-01T02:15:11Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not a baker, Nova. In nineteen twenty, Charles Ponzi of Boston promised investors a fifty percent profit in forty five days.",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681137s"
+  },
+  {
+   "ts": "2027-01-01T02:15:20Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Fifty percent profit in forty five days? Forget the cannoli, Victor, that is pure nerve! Did he stash a magic stamp press?",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681146s"
+  },
+  {
+   "ts": "2027-01-01T02:15:28Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No magic press, Rocky. He said he was trading international postal reply coupons, buying them cheap overseas and cashing them in for more.",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681154s"
+  },
+  {
+   "ts": "2027-01-01T02:15:36Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Postal reply coupons? Wait, did the post office hand him a shiny medal for keeping the mail clerks busy?",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681162s"
+  },
+  {
+   "ts": "2027-01-01T02:15:43Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Hardly, Nova. In reality he was paying early investors with money from new ones.",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681169s"
+  },
+  {
+   "ts": "2027-01-01T02:15:49Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Paying early folks with new envelopes? Still bold hustle, Victor. Outrageous if slow mail clerks ruined his big moment.",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681175s"
+  },
+  {
+   "ts": "2027-01-01T02:15:56Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "It was not the clerks, Rocky. The Boston Post investigated him, the scheme collapsed that August, and the paper won a Pulitzer Prize for its reporting.",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681182s"
+  },
+  {
+   "ts": "2027-01-01T02:16:06Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "A Pulitzer Prize for busting a coupon hustle! In my opinion, that reminds me why Bitcoin skips flashy middlemen and keeps the ledger wide open.",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681192s"
+  },
+  {
+   "ts": "2027-01-01T02:16:16Z",
+   "segment_id": "20270101T021500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "My opinion? Scammers still recycle that Charles Ponzi routine around Bitcoin. Check the open chain, not the shiny flyer.",
+   "source_ids": [
+    "producer:omarchy-1798769700-1798769299",
+    "money.ponzi.0",
+    "money.ponzi.1",
+    "money.ponzi.2",
+    "money.ponzi.3",
+    "money.ponzi.4",
+    "topic:4d59ca958a4e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681202s"
   }
  ]
 }

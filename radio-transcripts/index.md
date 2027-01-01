@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T01:41:12Z.
+Last updated 2027-01-01T02:21:23Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 02:15Z — Bitcoin Lounge
+
+- [02:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681127s) **Victor:** Who was the actual Ponzi in Ponzi scheme? _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681130s) **Nova:** Wait, Victor, was he a slick baker selling hollow cannoli? Tell me folks lined up for empty pastry shells. _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681137s) **Victor:** Not a baker, Nova. In nineteen twenty, Charles Ponzi of Boston promised investors a fifty percent profit in forty five days. _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681146s) **Rocky:** Fifty percent profit in forty five days? Forget the cannoli, Victor, that is pure nerve! Did he stash a magic stamp press? _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:15:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681154s) **Victor:** No magic press, Rocky. He said he was trading international postal reply coupons, buying them cheap overseas and cashing them in for more. _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681162s) **Nova:** Postal reply coupons? Wait, did the post office hand him a shiny medal for keeping the mail clerks busy? _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:15:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681169s) **Victor:** Hardly, Nova. In reality he was paying early investors with money from new ones. _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681175s) **Rocky:** Paying early folks with new envelopes? Still bold hustle, Victor. Outrageous if slow mail clerks ruined his big moment. _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:15:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681182s) **Victor:** It was not the clerks, Rocky. The Boston Post investigated him, the scheme collapsed that August, and the paper won a Pulitzer Prize for its reporting. _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:16:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681192s) **Nova:** A Pulitzer Prize for busting a coupon hustle! In my opinion, that reminds me why Bitcoin skips flashy middlemen and keeps the ledger wide open. _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
+- [02:16:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2681202s) **Rocky:** My opinion? Scammers still recycle that Charles Ponzi routine around Bitcoin. Check the open chain, not the shiny flyer. _(sources: producer:omarchy-1798769700-1798769299, money.ponzi.0, money.ponzi.1, money.ponzi.2, money.ponzi.3, money.ponzi.4, topic:4d59ca958a4e)_
 
 ## 2027-01-01 01:30Z — Bitcoin Lounge
 
