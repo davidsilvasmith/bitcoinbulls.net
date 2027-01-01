@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T22:30:36Z",
+ "generated": "2027-01-01T22:40:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -129006,6 +129006,158 @@
     "topic:7ed75c241b57"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754060s"
+  },
+  {
+   "ts": "2027-01-01T22:30:48Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor moves ahead! Next round: when a divorcing couple in Las Vegas fought over Beanie Babies, how did the judge settle the split?",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754074s"
+  },
+  {
+   "ts": "2027-01-01T22:31:03Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Easy, Max. They handed the stuffed animals over to a grumpy bailiff who auctioned off the purple bears while everybody cried.",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754089s"
+  },
+  {
+   "ts": "2027-01-01T22:31:11Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Oh, I know this courtroom comedy! The judge dumped every toy onto the floor and made them take turns picking favorites like gym class kickball.",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754097s"
+  },
+  {
+   "ts": "2027-01-01T22:31:18Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In nineteen ninety nine, a divorcing couple in Las Vegas could not agree on dividing their collection, so the judge had them spread the toys on the courtroom floor and take turns picking them one at a time. The craze faded soon after, and most Beanie Babies are now worth very little. We are tied heading into the final round! Which month hosted Bitcoin's opening halving?",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754104s"
+  },
+  {
+   "ts": "2027-01-01T22:31:44Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Lock in November, Max! Cool sweater weather, pumpkin pie on the table, and mining rewards taking a clean slice right down the middle.",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754130s"
+  },
+  {
+   "ts": "2027-01-01T22:31:51Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Bold guess, Rocky. I will take July, since nothing says disciplined monetary schedule quite like fireworks and melted potato salad.",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754137s"
+  },
+  {
+   "ts": "2027-01-01T22:32:00Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The first halving was in November two thousand twelve, cutting the block reward from fifty to twenty five bitcoin. The schedule ends with a total supply of twenty one million coins, with the last ones expected around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754146s"
+  },
+  {
+   "ts": "2027-01-01T22:32:13Z",
+   "segment_id": "20270101T223000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky takes the crown, while Victor insists calendar months should count less than silver spoons and mutters about demanding a recount. Drop your own score in the live chat and tell us if you stumped the bull!",
+   "source_ids": [
+    "producer:omarchy-1798842600-1798841299",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "money.silver_thursday.1",
+    "money.silver_thursday.3",
+    "story.halvings.2",
+    "story.halvings.5",
+    "topic:7ed75c241b57"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754159s"
   }
  ]
 }
