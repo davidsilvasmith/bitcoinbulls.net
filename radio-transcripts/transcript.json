@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T19:41:19Z",
+ "generated": "2027-01-01T20:21:25Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -128149,6 +128149,138 @@
     "topic:57d669840525"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2743370s"
+  },
+  {
+   "ts": "2027-01-01T20:15:04Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court is called to settle a grave inheritance crisis: buried treasure with a map, or coins locked behind a password, which prize is more fun to inherit?",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2745930s"
+  },
+  {
+   "ts": "2027-01-01T20:15:13Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Your Honor, give me the password! A treasure map drags you into mosquito swamps while a rusty shovel snaps at your shins. A password turns inheritance into a classy riddle, Rocky style: crack the puzzle, unlock the prize, keep your fingernails clean.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2745939s"
+  },
+  {
+   "ts": "2027-01-01T20:15:28Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Keep your fingernails clean? Victor refuses to respect wealth that never builds calluses, Rocky. Honest inheritance demands blisters, mud on your boots, and digging under an oak tree while a baffled raccoon judges your posture. That map is paid exercise.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2745954s"
+  },
+  {
+   "ts": "2027-01-01T20:15:45Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Paid exercise? Victor, you're pitching a landscaping shift disguised as a pirate fantasy! Nobody reads a will hoping for lower back pain and a lawn full of craters. With a password, your mind does the lifting, and the neighbors never call zoning enforcement.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2745971s"
+  },
+  {
+   "ts": "2027-01-01T20:15:59Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order, counselors! New bench rule takes effect immediately: before anybody mentions raccoons or landscaping again, this court pauses to honor garden hoses coiled backwards that spray straight onto your ankles.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2745985s"
+  },
+  {
+   "ts": "2027-01-01T20:16:13Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Consider it saluted, Your Honor. Still, Rocky treats a blank login screen like romance. Nothing screams mystery less than squinting at a greasy receipt smudged with mustard, guessing whether your aunt tapped a capital letter or accidentally sneezed on the keyboard.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2745999s"
+  },
+  {
+   "ts": "2027-01-01T20:16:30Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Wait, you're mocking greasy receipts while defending a damp parchment drawn by somebody wearing an eyepatch? If rain hits your precious treasure map, suddenly your family estate lives near a soggy smiley face and a tree stump that moved long ago.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2746016s"
+  },
+  {
+   "ts": "2027-01-01T20:16:43Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "At least damp parchment has dignity, Rocky! If a tree stump disappears, you still leave with fresh air and a respectable hole for planting tomatoes. Lose a password and you inherit pure silence plus a migraine shaped like a blinking cursor.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2746029s"
+  },
+  {
+   "ts": "2027-01-01T20:17:00Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold your shovels! Fresh ruling from the bench: both sides must tip their hats to unlabeled cardboard boxes stacked in the garage marked miscellaneous in fading ink.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2746046s"
+  },
+  {
+   "ts": "2027-01-01T20:17:10Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Hats tipped, Your Honor! Hear me out: a password puzzle lets you brag at dinner about your brilliance while Victor rubs icy ointment on his sore shoulders and insists the buried chest must surely lie beneath his neighbor's tulip bed.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2746056s"
+  },
+  {
+   "ts": "2027-01-01T20:17:22Z",
+   "segment_id": "20270101T201501Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Silence! This court rejects both swamp blisters and blinking cursors. The rightful crown goes to a dented holiday cookie tin crammed with tangled thread and loose buttons: no instructions, endless suspense, and pure heartbreak when you open it craving butter cookies.",
+   "source_ids": [
+    "producer:omarchy-1798834500-1798834090",
+    "topic:5c65d088dff9"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2746068s"
   }
  ]
 }
