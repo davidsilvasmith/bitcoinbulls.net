@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T12:21:14Z",
+ "generated": "2027-01-01T12:51:08Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -125333,6 +125333,138 @@
     "topic:365607abbe37"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2717241s"
+  },
+  {
+   "ts": "2027-01-01T12:45:01Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Which nightmare belongs in the hall of horror: a haunted house, or losing your recovery phrase?",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718927s"
+  },
+  {
+   "ts": "2027-01-01T12:45:06Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Losing your recovery phrase wins in a landslide, Judge Miles. At least a ghost has the manners to show up and rattle a chain. A lost phrase just leaves you staring at a quiet screen forever.",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718932s"
+  },
+  {
+   "ts": "2027-01-01T12:45:16Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Absurd, Rocky. The haunted house is clearly scarier. I wrote my recovery phrase down neatly on paper like an adult and locked it up. Ghosts do not respect tidy filing cabinets.",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718942s"
+  },
+  {
+   "ts": "2027-01-01T12:45:29Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Oh, Victor and his precious filing cabinet! What happens when your haunted house ghost decides your neat paper looks like a napkin and wipes spaghetti sauce across those words?",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718955s"
+  },
+  {
+   "ts": "2027-01-01T12:45:38Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order in my courtroom! Fresh bench rule. Whenever either counsel blames a phantom or spectral mess, they must whisper a polite apology to the hallway thermostat nobody dares adjust.",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718964s"
+  },
+  {
+   "ts": "2027-01-01T12:45:50Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Fine, sorry thermostat. Now, Rocky, a ghost haunting your hallway might leave cold spots and spooky whispers, while a careful adult keeps spare paper somewhere dry. Nobody cries over a smudge unless they live inside a pasta bowl.",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718976s"
+  },
+  {
+   "ts": "2027-01-01T12:46:06Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Spooky whispers are free entertainment, Victor! You can charge admission and sell popcorn at a haunted house. Try selling tickets to watch a grown man ransack his own coat pockets hunting for missing words.",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718992s"
+  },
+  {
+   "ts": "2027-01-01T12:46:18Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Strike that popcorn scheme from the transcript! Brand new bench rule. Any counsel bragging about sensible adult handwriting has to swear on the cracked ice cube tray rattling around the back of the freezer.",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2719004s"
+  },
+  {
+   "ts": "2027-01-01T12:46:29Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "I swear on the cracked tray, Your Honor. Still, Rocky forgot that ghosts do not politely sit behind velvet ropes for ticket holders. Wait till a floating grandfather clock chases him past the snack stand.",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2719015s"
+  },
+  {
+   "ts": "2027-01-01T12:46:42Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "If a grandfather clock chases me, I run out the front door and laugh down the street. If my recovery phrase vanishes, nowhere on earth lets me run away from my own forehead.",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2719028s"
+  },
+  {
+   "ts": "2027-01-01T12:46:52Z",
+   "segment_id": "20270101T124500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Both cases are dismissed! True terror is neither a creaky attic phantom nor vanished words. It is an auto playing video screaming from an unknown browser tab when the whole quiet room glares straight at you. Court adjourned.",
+   "source_ids": [
+    "producer:omarchy-1798807500-1798805300",
+    "topic:e9f85b8273bf"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2719038s"
   }
  ]
 }

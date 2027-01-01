@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T12:21:14Z.
+Last updated 2027-01-01T12:51:08Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 12:45Z — Bull vs Bear
+
+- [12:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718927s) **Miles:** Which nightmare belongs in the hall of horror: a haunted house, or losing your recovery phrase? _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:45:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718932s) **Rocky:** Losing your recovery phrase wins in a landslide, Judge Miles. At least a ghost has the manners to show up and rattle a chain. A lost phrase just leaves you staring at a quiet screen forever. _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:45:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718942s) **Victor:** Absurd, Rocky. The haunted house is clearly scarier. I wrote my recovery phrase down neatly on paper like an adult and locked it up. Ghosts do not respect tidy filing cabinets. _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:45:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718955s) **Rocky:** Oh, Victor and his precious filing cabinet! What happens when your haunted house ghost decides your neat paper looks like a napkin and wipes spaghetti sauce across those words? _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:45:38](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718964s) **Miles:** Order in my courtroom! Fresh bench rule. Whenever either counsel blames a phantom or spectral mess, they must whisper a polite apology to the hallway thermostat nobody dares adjust. _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:45:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718976s) **Victor:** Fine, sorry thermostat. Now, Rocky, a ghost haunting your hallway might leave cold spots and spooky whispers, while a careful adult keeps spare paper somewhere dry. Nobody cries over a smudge unless they live inside a pasta bowl. _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:46:06](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2718992s) **Rocky:** Spooky whispers are free entertainment, Victor! You can charge admission and sell popcorn at a haunted house. Try selling tickets to watch a grown man ransack his own coat pockets hunting for missing words. _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2719004s) **Miles:** Strike that popcorn scheme from the transcript! Brand new bench rule. Any counsel bragging about sensible adult handwriting has to swear on the cracked ice cube tray rattling around the back of the freezer. _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:46:29](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2719015s) **Victor:** I swear on the cracked tray, Your Honor. Still, Rocky forgot that ghosts do not politely sit behind velvet ropes for ticket holders. Wait till a floating grandfather clock chases him past the snack stand. _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:46:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2719028s) **Rocky:** If a grandfather clock chases me, I run out the front door and laugh down the street. If my recovery phrase vanishes, nowhere on earth lets me run away from my own forehead. _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
+- [12:46:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2719038s) **Miles:** Both cases are dismissed! True terror is neither a creaky attic phantom nor vanished words. It is an auto playing video screaming from an unknown browser tab when the whole quiet room glares straight at you. Court adjourned. _(sources: producer:omarchy-1798807500-1798805300, topic:e9f85b8273bf)_
 
 ## 2027-01-01 12:15Z — Bitcoin Lounge
 
