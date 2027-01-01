@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T22:40:30Z",
+ "generated": "2027-01-01T23:20:54Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -129158,6 +129158,150 @@
     "topic:7ed75c241b57"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2754159s"
+  },
+  {
+   "ts": "2027-01-01T23:15:02Z",
+   "segment_id": "20270101T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why would a software network deliberately slash its own paycheck, right on schedule, while nobody in a suit holds a meeting about it?",
+   "source_ids": [
+    "producer:omarchy-1798845300-1798844891",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2756728s"
+  },
+  {
+   "ts": "2027-01-01T23:15:10Z",
+   "segment_id": "20270101T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, slash its own paycheck? If my boss tried that, I would already be boxing up my desk lamp. Why does Bitcoin even have a clock like that?",
+   "source_ids": [
+    "producer:omarchy-1798845300-1798844891",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2756736s"
+  },
+  {
+   "ts": "2027-01-01T23:15:20Z",
+   "segment_id": "20270101T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Picture a clock built out of blocks instead of hours. The reward for mining a block is cut in half every two hundred ten thousand blocks, roughly every four years.",
+   "source_ids": [
+    "producer:omarchy-1798845300-1798844891",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2756746s"
+  },
+  {
+   "ts": "2027-01-01T23:15:30Z",
+   "segment_id": "20270101T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "So every time that giant oven timer dings, the tray of fresh loaves gets smaller! When did the bakery yank that lever, Miles?",
+   "source_ids": [
+    "producer:omarchy-1798845300-1798844891",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2756756s"
+  },
+  {
+   "ts": "2027-01-01T23:15:38Z",
+   "segment_id": "20270101T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Back when most folks still thought a wallet had to fit in a back pocket. The first halving was in November two thousand twelve, cutting the block reward from fifty to twenty five bitcoin. Fast forward through the years and keep shrinking that loaf. The fourth halving, in April two thousand twenty four, cut it to three point one two five bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798845300-1798844891",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2756764s"
+  },
+  {
+   "ts": "2027-01-01T23:15:57Z",
+   "segment_id": "20270101T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, down to three point one two five bitcoin? Somebody at the bakery really hid the big pans! How long until the next trim, and does it ever stop?",
+   "source_ids": [
+    "producer:omarchy-1798845300-1798844891",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2756783s"
+  },
+  {
+   "ts": "2027-01-01T23:16:08Z",
+   "segment_id": "20270101T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Here is the payoff, Nova. The next halving is expected around two thousand twenty eight. The schedule ends with a total supply of twenty one million coins, with the last ones expected around the year twenty one forty.",
+   "source_ids": [
+    "producer:omarchy-1798845300-1798844891",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2756794s"
+  },
+  {
+   "ts": "2027-01-01T23:16:20Z",
+   "segment_id": "20270101T231500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Miles, that is why I stay bullish! In my opinion, while people argue over calendars and print fresh cash whenever nerves flare up, Bitcoin sticks to a strict recipe nobody can secretly rewrite. Try arguing with a clock that refuses to take lunch breaks.",
+   "source_ids": [
+    "producer:omarchy-1798845300-1798844891",
+    "story.halvings.0",
+    "story.halvings.1",
+    "story.halvings.2",
+    "story.halvings.3",
+    "story.halvings.4",
+    "story.halvings.5",
+    "topic:9230f6ec2c29"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2756806s"
   }
  ]
 }
