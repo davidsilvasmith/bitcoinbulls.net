@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T09:51:33Z",
+ "generated": "2027-01-01T10:51:24Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -124358,6 +124358,193 @@
     "topic:402d2399ae8c"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2708185s"
+  },
+  {
+   "ts": "2027-01-01T10:45:01Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What do you do when your country's coins weigh more than your dog?",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711727s"
+  },
+  {
+   "ts": "2027-01-01T10:45:04Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "More than my dog, Victor? Easy. I'll buy a bigger dog and pray the cashier's got a ramp.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711730s"
+  },
+  {
+   "ts": "2027-01-01T10:45:10Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In the sixteen forties, Sweden had plenty of copper and began making money out of giant copper plates.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711736s"
+  },
+  {
+   "ts": "2027-01-01T10:45:18Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Honestly, Victor, I love the hustle. Nobody's stealing a giant copper plate from your back pocket, and every grocery run turns into arm day.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711744s"
+  },
+  {
+   "ts": "2027-01-01T10:45:26Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The biggest, a ten daler plate, weighed nearly twenty kilograms, more than forty pounds.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711752s"
+  },
+  {
+   "ts": "2027-01-01T10:45:32Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, more than forty pounds? What happened next, Victor? Don't tell me they handed out tiny wooden wagons for pocket change.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711758s"
+  },
+  {
+   "ts": "2027-01-01T10:45:40Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In sixteen sixty one, a Stockholm bank run by Johan Palmstruch began issuing Europe's first proper banknotes, so people could leave the plates behind.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711766s"
+  },
+  {
+   "ts": "2027-01-01T10:45:50Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hold on, Johan Palmstruch let people leave the plates behind for paper banknotes? Build that banker a statue, Victor! No wagon needed.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711776s"
+  },
+  {
+   "ts": "2027-01-01T10:45:58Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "The bank printed too many notes, people lined up for their copper, and Palmstruch ended up in prison.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711784s"
+  },
+  {
+   "ts": "2027-01-01T10:46:05Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Cancel the statue, Nova, and hand me back that wagon. In my opinion, that whole mess is the pitch for Bitcoin. It's light enough to skip the cart without trusting a bank not to print extra notes.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711791s"
+  },
+  {
+   "ts": "2027-01-01T10:46:15Z",
+   "segment_id": "20270101T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I hate siding with Rocky, so keep it quiet. In my opinion, Bitcoin skips both the cart and the prison risk of extra printed notes, though it makes a terrible doorstop.",
+   "source_ids": [
+    "producer:omarchy-1798800300-1798798100",
+    "money.copper_plates.0",
+    "money.copper_plates.1",
+    "money.copper_plates.2",
+    "money.copper_plates.3",
+    "money.copper_plates.4",
+    "topic:8bb6640cbd54"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2711801s"
   }
  ]
 }
