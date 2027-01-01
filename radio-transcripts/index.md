@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T14:31:01Z.
+Last updated 2027-01-01T14:40:37Z.
 
 ## Sources and Credits
 
@@ -26,6 +26,8 @@ Last updated 2027-01-01T14:31:01Z.
 - [14:30:39](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725265s) **Nova:** Okay, that makes me feel calmer. So quiet upkeep is the real story here, not fireworks? _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
 - [14:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725271s) **Victor:** Calm down, Nova. In my opinion, cheering a release headline alone is like praising a restaurant menu cover before checking whether the kitchen still serves soup. _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
 - [14:30:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725281s) **Max:** Still, Victor, you like knowing the kitchen actually has lights on and cooks still show up for shifts. _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
+- [14:31:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725287s) **Victor:** Grudgingly, yes. Open doors beat a boarded window. I just refuse to throw confetti until I see the soup. _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
+- [14:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725295s) **Max:** Then watch what lands next: the detailed release notes for Bitcoin Core thirty point six and whether node operators rush to adopt it or sit tight. _(sources: producer:omarchy-1798813800-1798812483, news.2.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:caa3f649f805)_
 
 ## 2027-01-01 14:15Z — Beyond the Price
 

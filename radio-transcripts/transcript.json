@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T14:31:01Z",
+ "generated": "2027-01-01T14:40:37Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -125890,6 +125890,34 @@
     "topic:caa3f649f805"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725281s"
+  },
+  {
+   "ts": "2027-01-01T14:31:01Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Grudgingly, yes. Open doors beat a boarded window. I just refuse to throw confetti until I see the soup.",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725287s"
+  },
+  {
+   "ts": "2027-01-01T14:31:09Z",
+   "segment_id": "20270101T143000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Then watch what lands next: the detailed release notes for Bitcoin Core thirty point six and whether node operators rush to adopt it or sit tight.",
+   "source_ids": [
+    "producer:omarchy-1798813800-1798812483",
+    "news.2.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:caa3f649f805"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2725295s"
   }
  ]
 }
