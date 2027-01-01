@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T15:01:13Z",
+ "generated": "2027-01-01T15:10:42Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -126044,6 +126044,48 @@
     "topic:41f130100878"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727091s"
+  },
+  {
+   "ts": "2027-01-01T15:01:11Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "victor",
+   "text": "Fine, voluntary patience beats forced restarts. Still, I am not calling a headline monumental until the release details are sitting right in front of my glasses.",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727097s"
+  },
+  {
+   "ts": "2027-01-01T15:01:22Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Alright, Victor. So between checking the notes and watching who upgrades, what should we keep an eye on?",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727108s"
+  },
+  {
+   "ts": "2027-01-01T15:01:28Z",
+   "segment_id": "20270101T150000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Watch the official release notes and whether independent node operators actually choose to run Bitcoin Core thirty one point four.",
+   "source_ids": [
+    "producer:omarchy-1798815600-1798812483",
+    "news.3.headline",
+    "gdelt:weblegacy-ngram:20270101140100:9",
+    "topic:41f130100878"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727114s"
   }
  ]
 }

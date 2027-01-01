@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T15:01:13Z.
+Last updated 2027-01-01T15:10:42Z.
 
 ## Sources and Credits
 
@@ -27,6 +27,9 @@ Last updated 2027-01-01T15:01:13Z.
 - [15:00:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727071s) **Victor:** Lovely theory, Max. In my opinion, though, most people do not inspect anything. They wait around like neighbors watching who tries the new crosswalk paint while the wet sign is still up. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
 - [15:00:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727083s) **Nova:** Hey, guilty! I would happily stand on the curb and let the cautious folks test the crosswalk before I ruin my sneakers. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
 - [15:01:05](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727091s) **Max:** And honestly, Nova, standing on the curb is kind of the perk. Nobody fines you for waiting until you feel ready. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:01:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727097s) **Victor:** Fine, voluntary patience beats forced restarts. Still, I am not calling a headline monumental until the release details are sitting right in front of my glasses. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727108s) **Nova:** Alright, Victor. So between checking the notes and watching who upgrades, what should we keep an eye on? _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
+- [15:01:28](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2727114s) **Max:** Watch the official release notes and whether independent node operators actually choose to run Bitcoin Core thirty one point four. _(sources: producer:omarchy-1798815600-1798812483, news.3.headline, gdelt:weblegacy-ngram:20270101140100:9, topic:41f130100878)_
 
 ## 2027-01-01 14:30Z — Beyond the Price
 
