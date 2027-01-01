@@ -8,13 +8,26 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T03:51:11Z.
+Last updated 2027-01-01T04:20:58Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-01 04:15Z — Bull vs Bear
+
+- [04:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688327s) **Miles:** Court is standing for the solemn motion before us: is bitcoin a great wedding gift? _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
+- [04:15:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688333s) **Rocky:** Yes, Judge Miles! Nothing shouts forever quite like bitcoin, while a wedding toaster mostly shouts burned bagel and closet clutter. You unwrap bitcoin and hand the happy couple a lifelong adventure instead of a crumb tray. _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
+- [04:15:19](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688345s) **Victor:** A crumb tray never triggers a divorce over a missing scrap of paper, Rocky. A toaster plugs in, pops out warm bread, and never asks a sobbing groom for a secret recovery phrase while the cake melts. _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
+- [04:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688357s) **Rocky:** Oh, so warm bread is peak romance now, Victor? Imagine carving your vows beside an appliance that retires when the lever snaps! A recovery phrase is pure teamwork, forcing them to keep secrets together instead of blaming each other for burnt rye. _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
+- [04:15:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688371s) **Miles:** Hold everything, Rocky! New bench rule effective immediately: neither lawyer may slander burnt rye without saluting the lonely spare button sewn inside every wedding suit jacket. Carry on. _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
+- [04:15:58](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688384s) **Victor:** Salute noted, Judge. Teamwork sounds lovely until the wedding trip ends, the spouse swaps phones, and Rocky's lifelong adventure turns into a kitchen table meltdown over whose handwriting looks like scrambled spaghetti. A toaster dial stays loyal. _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
+- [04:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688400s) **Rocky:** Scrambled spaghetti handwriting builds character, Victor! Your loyal toaster dial only promises crispy sadness, whereas handing them bitcoin sparks real dinner conversation. Every anniversary they argue over who hid the backup notebook better. _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
+- [04:16:27](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688413s) **Miles:** Stop the press! Another instant bench rule: praise for anniversary arguments is banned unless you politely nod at the cousin who drags an extra folding chair across the lawn without anyone asking. Final shots, gentlemen. _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
+- [04:16:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688426s) **Victor:** Nod given, Judge. If Rocky calls a frantic midnight hunt for a hidden backup notebook romance, I hope he wraps a flashlight too. Until then, hand me a gleaming chrome toaster that only fails when the circuit breaker naps. _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
+- [04:16:55](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688441s) **Miles:** Verdict rendered! Both the lifelong adventure and the gleaming chrome toaster are tossed straight out of the reception hall. The winning wedding gift is a velvet ring box stuffed with tiny furniture allen wrenches, holding every wobbly dining chair and marriage upright. _(sources: producer:omarchy-1798776900-1798776485, topic:5d963da38ccc)_
 
 ## 2027-01-01 03:45Z — Beyond the Price
 

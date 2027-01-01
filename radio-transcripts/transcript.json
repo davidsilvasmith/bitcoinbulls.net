@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T03:51:11Z",
+ "generated": "2027-01-01T04:20:58Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -123611,6 +123611,126 @@
     "topic:2c5f2ac86032"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2686605s"
+  },
+  {
+   "ts": "2027-01-01T04:15:01Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court is standing for the solemn motion before us: is bitcoin a great wedding gift?",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688327s"
+  },
+  {
+   "ts": "2027-01-01T04:15:07Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Yes, Judge Miles! Nothing shouts forever quite like bitcoin, while a wedding toaster mostly shouts burned bagel and closet clutter. You unwrap bitcoin and hand the happy couple a lifelong adventure instead of a crumb tray.",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688333s"
+  },
+  {
+   "ts": "2027-01-01T04:15:19Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "A crumb tray never triggers a divorce over a missing scrap of paper, Rocky. A toaster plugs in, pops out warm bread, and never asks a sobbing groom for a secret recovery phrase while the cake melts.",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688345s"
+  },
+  {
+   "ts": "2027-01-01T04:15:31Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Oh, so warm bread is peak romance now, Victor? Imagine carving your vows beside an appliance that retires when the lever snaps! A recovery phrase is pure teamwork, forcing them to keep secrets together instead of blaming each other for burnt rye.",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688357s"
+  },
+  {
+   "ts": "2027-01-01T04:15:45Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Hold everything, Rocky! New bench rule effective immediately: neither lawyer may slander burnt rye without saluting the lonely spare button sewn inside every wedding suit jacket. Carry on.",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688371s"
+  },
+  {
+   "ts": "2027-01-01T04:15:58Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Salute noted, Judge. Teamwork sounds lovely until the wedding trip ends, the spouse swaps phones, and Rocky's lifelong adventure turns into a kitchen table meltdown over whose handwriting looks like scrambled spaghetti. A toaster dial stays loyal.",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688384s"
+  },
+  {
+   "ts": "2027-01-01T04:16:14Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Scrambled spaghetti handwriting builds character, Victor! Your loyal toaster dial only promises crispy sadness, whereas handing them bitcoin sparks real dinner conversation. Every anniversary they argue over who hid the backup notebook better.",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688400s"
+  },
+  {
+   "ts": "2027-01-01T04:16:27Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Stop the press! Another instant bench rule: praise for anniversary arguments is banned unless you politely nod at the cousin who drags an extra folding chair across the lawn without anyone asking. Final shots, gentlemen.",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688413s"
+  },
+  {
+   "ts": "2027-01-01T04:16:40Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Nod given, Judge. If Rocky calls a frantic midnight hunt for a hidden backup notebook romance, I hope he wraps a flashlight too. Until then, hand me a gleaming chrome toaster that only fails when the circuit breaker naps.",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688426s"
+  },
+  {
+   "ts": "2027-01-01T04:16:55Z",
+   "segment_id": "20270101T041500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Verdict rendered! Both the lifelong adventure and the gleaming chrome toaster are tossed straight out of the reception hall. The winning wedding gift is a velvet ring box stuffed with tiny furniture allen wrenches, holding every wobbly dining chair and marriage upright.",
+   "source_ids": [
+    "producer:omarchy-1798776900-1798776485",
+    "topic:5d963da38ccc"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2688441s"
   }
  ]
 }
