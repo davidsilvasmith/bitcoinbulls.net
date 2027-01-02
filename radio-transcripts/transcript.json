@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T10:50:30Z",
+ "generated": "2027-01-02T11:21:10Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -131375,6 +131375,227 @@
     "topic:9e2c2d8e3a98"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798226s"
+  },
+  {
+   "ts": "2027-01-02T11:15:01Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Why would a king arrest his own bankers on a Friday the thirteenth?",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799927s"
+  },
+  {
+   "ts": "2027-01-02T11:15:05Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Easy, Victor. Somebody bounced a royal payment for a moat renovation and tried blaming the drawbridge inspector?",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799931s"
+  },
+  {
+   "ts": "2027-01-02T11:15:12Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite, Nova. Long before plastic cards, the Knights Templar let pilgrims leave money in one place and collect it in another, using written letters of credit.",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799938s"
+  },
+  {
+   "ts": "2027-01-02T11:15:23Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Armor, swords, and travel banking? Now that is a startup pitch I can rally behind!",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799949s"
+  },
+  {
+   "ts": "2027-01-02T11:15:29Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, pilgrims traveled with written letters of credit instead of heavy bags of coins? Did the knights charge extra for folding the paper into tiny castles?",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799955s"
+  },
+  {
+   "ts": "2027-01-02T11:15:38Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Forget the origami, Nova. Their network of castles and houses made them bankers to nobles and kings.",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799964s"
+  },
+  {
+   "ts": "2027-01-02T11:15:45Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Castles as bank branches! Imagine telling the teller you left your helmet at home.",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799971s"
+  },
+  {
+   "ts": "2027-01-02T11:15:50Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Big vaults draw awkward customers, Rocky. King Philip the Fourth of France owed the Templars a great deal of money.",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799976s"
+  },
+  {
+   "ts": "2027-01-02T11:15:57Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Ooh, let me guess. Philip baked them a giant thank you cake and traded them a slightly damp vineyard to call it even?",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799983s"
+  },
+  {
+   "ts": "2027-01-02T11:16:05Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "No cake, Nova. On Friday, October thirteenth, thirteen hundred seven, he had the Templars in France arrested, and within a few years the order was dissolved.",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2799991s"
+  },
+  {
+   "ts": "2027-01-02T11:16:16Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Arrested his own bankers and dissolved the order? Forget the unpaid debt, Victor, I am furious he ruined Fridays for everybody!",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800002s"
+  },
+  {
+   "ts": "2027-01-02T11:16:23Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "In my view, Rocky, that arrest reminds me why Bitcoin avoids putting a royal borrower in charge of the ledger. Nobody wants the guy owing money holding the handcuffs.",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800009s"
+  },
+  {
+   "ts": "2027-01-02T11:16:33Z",
+   "segment_id": "20270102T111500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "My opinion? Guard your own keys. Nothing wrecks a balance sheet faster than a broke monarch with a spare dungeon.",
+   "source_ids": [
+    "producer:omarchy-1798888500-1798888089",
+    "money.templars.0",
+    "money.templars.1",
+    "money.templars.2",
+    "money.templars.3",
+    "money.templars.4",
+    "topic:87f5f4013e23"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800019s"
   }
  ]
 }
