@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T03:21:17Z",
+ "generated": "2027-01-02T04:01:19Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -130214,6 +130214,150 @@
     "topic:fd24afbc0433"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771197s"
+  },
+  {
+   "ts": "2027-01-02T04:00:02Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Forget the textbook! Which big mistake did Isaac Newton make right after selling his South Sea Company shares early for a handsome profit?",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773828s"
+  },
+  {
+   "ts": "2027-01-02T04:00:15Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "He got cocky, tried to pay his landlord in shiny orchard apples, and got chased off the estate before supper.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773841s"
+  },
+  {
+   "ts": "2027-01-02T04:00:22Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Classic human nerve. He watched rivals celebrate, bought right back in near the top, and stepped straight through the trapdoor.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773848s"
+  },
+  {
+   "ts": "2027-01-02T04:00:30Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Isaac Newton, who also ran the Royal Mint, owned shares, sold early and made a handsome profit. Then he bought back in near the top, and he is widely reported to have lost around twenty thousand pounds, a fortune at the time.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773856s"
+  },
+  {
+   "ts": "2027-01-02T04:00:43Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor jumps ahead! Next up, when a dispute shut the main banks in Ireland, people kept passing around cheques nobody could cash. Who stepped in as the judges of who could be trusted?",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773869s"
+  },
+  {
+   "ts": "2027-01-02T04:01:01Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Easy. Local accountants with fancy ledgers and stern glasses, marching down the street to stamp every piece of paper.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773887s"
+  },
+  {
+   "ts": "2027-01-02T04:01:09Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Forget accountants, Victor! I am betting on neighborhood pubs and shops, where the owners actually knew every regular who walked through the door.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773895s"
+  },
+  {
+   "ts": "2027-01-02T04:01:16Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "In May nineteen seventy, a dispute shut the main banks in Ireland, and they stayed closed for about six months. Pubs and shops became the judges of who could be trusted, because the owners knew their customers.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773902s"
   }
  ]
 }
