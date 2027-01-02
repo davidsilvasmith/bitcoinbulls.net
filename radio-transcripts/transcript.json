@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-01T23:40:48Z",
+ "generated": "2027-01-02T00:21:12Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -129536,6 +129536,76 @@
     "topic:b0dbd984342e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2757724s"
+  },
+  {
+   "ts": "2027-01-02T00:15:04Z",
+   "segment_id": "20270102T001500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Did someone yank the brake cable on the rollercoaster while Rocky was waving both arms? Bitcoin's on chain price is about forty seven thousand one hundred eighty two dollars. Three hours ago it was about forty eight thousand four hundred nineteen dollars, so it is down two point six percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798848900-1798848489",
+    "market.drift3h",
+    "market.price",
+    "topic:c8ed64205d66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760330s"
+  },
+  {
+   "ts": "2027-01-02T00:15:20Z",
+   "segment_id": "20270102T001500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Yank the cable? I call that gravity collecting rent, Max. In my view, stubborn buyers keep tripping over their own wallets while Rocky stares at the clouds.",
+   "source_ids": [
+    "producer:omarchy-1798848900-1798848489",
+    "market.drift3h",
+    "market.price",
+    "topic:c8ed64205d66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760346s"
+  },
+  {
+   "ts": "2027-01-02T00:15:31Z",
+   "segment_id": "20270102T001500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "rocky",
+   "text": "Collecting rent, Victor? Please, in my opinion that is a quick dip off the high dive, not a funeral. Nobody overthrows math on a front porch over one rough stretch.",
+   "source_ids": [
+    "producer:omarchy-1798848900-1798848489",
+    "market.drift3h",
+    "market.price",
+    "topic:c8ed64205d66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760357s"
+  },
+  {
+   "ts": "2027-01-02T00:15:40Z",
+   "segment_id": "20270102T001500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "max",
+   "text": "Hold the microphone, Rocky. The judge's card goes to Victor again. He warned that human nerve rarely checks the math, and this slide just stamped his notebook.",
+   "source_ids": [
+    "producer:omarchy-1798848900-1798848489",
+    "market.drift3h",
+    "market.price",
+    "topic:c8ed64205d66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760366s"
+  },
+  {
+   "ts": "2027-01-02T00:15:49Z",
+   "segment_id": "20270102T001500Z-market_pulse",
+   "segment": "market_pulse",
+   "host": "victor",
+   "text": "Put a check mark in ink, Max. Rocky can keep his diving board, I am keeping the scoreboard until the bulls remember where the stairs are.",
+   "source_ids": [
+    "producer:omarchy-1798848900-1798848489",
+    "market.drift3h",
+    "market.price",
+    "topic:c8ed64205d66"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760375s"
   }
  ]
 }

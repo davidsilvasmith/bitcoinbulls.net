@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-01T23:40:48Z.
+Last updated 2027-01-02T00:21:12Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-02 00:15Z — Market Pulse
+
+- [00:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760330s) **Max:** Did someone yank the brake cable on the rollercoaster while Rocky was waving both arms? Bitcoin's on chain price is about forty seven thousand one hundred eighty two dollars. Three hours ago it was about forty eight thousand four hundred nineteen dollars, so it is down two point six percent since then. _(sources: producer:omarchy-1798848900-1798848489, market.drift3h, market.price, topic:c8ed64205d66)_
+- [00:15:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760346s) **Victor:** Yank the cable? I call that gravity collecting rent, Max. In my view, stubborn buyers keep tripping over their own wallets while Rocky stares at the clouds. _(sources: producer:omarchy-1798848900-1798848489, market.drift3h, market.price, topic:c8ed64205d66)_
+- [00:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760357s) **Rocky:** Collecting rent, Victor? Please, in my opinion that is a quick dip off the high dive, not a funeral. Nobody overthrows math on a front porch over one rough stretch. _(sources: producer:omarchy-1798848900-1798848489, market.drift3h, market.price, topic:c8ed64205d66)_
+- [00:15:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760366s) **Max:** Hold the microphone, Rocky. The judge's card goes to Victor again. He warned that human nerve rarely checks the math, and this slide just stamped his notebook. _(sources: producer:omarchy-1798848900-1798848489, market.drift3h, market.price, topic:c8ed64205d66)_
+- [00:15:49](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760375s) **Victor:** Put a check mark in ink, Max. Rocky can keep his diving board, I am keeping the scoreboard until the bulls remember where the stairs are. _(sources: producer:omarchy-1798848900-1798848489, market.drift3h, market.price, topic:c8ed64205d66)_
 
 ## 2027-01-01 23:30Z — Bitcoin Lounge
 
