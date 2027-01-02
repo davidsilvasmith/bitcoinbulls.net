@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-02T11:21:10Z.
+Last updated 2027-01-02T11:31:07Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-02 11:30Z — Bitcoin Lounge
+
+- [11:30:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800827s) **Max:** What actually made the prized flame like streaks on the rarest Dutch tulip petals? _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:30:12](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800838s) **Victor:** Easy, Max. Dutch merchants clearly brushed them with spiced candle soot behind the tavern counter to impress city buyers. _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:30:20](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800846s) **Rocky:** Call me crazy, Max, my gut says a sneaky virus! _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:30:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800851s) **Max:** Points go to Rocky! The most prized petals had flame like streaks, and we now know a virus was making those patterns. Rocky jumps ahead on the board. Next up, knights banking trivia. What written tool did the Knights Templar hand pilgrims so they could leave money behind and collect it somewhere else? _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800873s) **Rocky:** Wax stamped treasure maps drawn on sheepskin, tucked neatly inside a lucky gauntlet. _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800878s) **Victor:** Put the gauntlet down, Rocky. They used written letters of credit. Crisp paperwork, no sheepskin required. _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:31:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800886s) **Max:** Victor pulls even and ties us up! The Knights Templar let pilgrims leave money in one place and collect it in another, using written letters of credit. All square! Tiebreaker! Before Mount Gox handled the majority of Bitcoin trading worldwide, what did that website originally start out trading? _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
 
 ## 2027-01-02 11:15Z — Bitcoin Lounge
 

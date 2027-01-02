@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T11:21:10Z",
+ "generated": "2027-01-02T11:31:07Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -131596,6 +131596,118 @@
     "topic:87f5f4013e23"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800019s"
+  },
+  {
+   "ts": "2027-01-02T11:30:01Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "What actually made the prized flame like streaks on the rarest Dutch tulip petals?",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800827s"
+  },
+  {
+   "ts": "2027-01-02T11:30:12Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Easy, Max. Dutch merchants clearly brushed them with spiced candle soot behind the tavern counter to impress city buyers.",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800838s"
+  },
+  {
+   "ts": "2027-01-02T11:30:20Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Call me crazy, Max, my gut says a sneaky virus!",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800846s"
+  },
+  {
+   "ts": "2027-01-02T11:30:25Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Points go to Rocky! The most prized petals had flame like streaks, and we now know a virus was making those patterns. Rocky jumps ahead on the board. Next up, knights banking trivia. What written tool did the Knights Templar hand pilgrims so they could leave money behind and collect it somewhere else?",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800851s"
+  },
+  {
+   "ts": "2027-01-02T11:30:47Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wax stamped treasure maps drawn on sheepskin, tucked neatly inside a lucky gauntlet.",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800873s"
+  },
+  {
+   "ts": "2027-01-02T11:30:52Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Put the gauntlet down, Rocky. They used written letters of credit. Crisp paperwork, no sheepskin required.",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800878s"
+  },
+  {
+   "ts": "2027-01-02T11:31:00Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Victor pulls even and ties us up! The Knights Templar let pilgrims leave money in one place and collect it in another, using written letters of credit. All square! Tiebreaker! Before Mount Gox handled the majority of Bitcoin trading worldwide, what did that website originally start out trading?",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800886s"
   }
  ]
 }
