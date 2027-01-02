@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T09:20:32Z",
+ "generated": "2027-01-02T10:50:30Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -131171,6 +131171,210 @@
     "topic:9d8481882fd0"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792823s"
+  },
+  {
+   "ts": "2027-01-02T10:45:01Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Why would a business software company put its cash into bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798127s"
+  },
+  {
+   "ts": "2027-01-02T10:45:05Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, a software company? Usually corporate cash pays for office snacks, swivel chairs, and giant binders nobody opens. Why swap plain cash for bitcoin?",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798131s"
+  },
+  {
+   "ts": "2027-01-02T10:45:16Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Pull up a stool, Nova. Here is where the script flips sideways. In August two thousand twenty, the software company MicroStrategy announced it had bought twenty one thousand four hundred fifty four bitcoin for two hundred fifty million dollars.",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798142s"
+  },
+  {
+   "ts": "2027-01-02T10:45:30Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Hold on, twenty one thousand four hundred fifty four bitcoin for two hundred fifty million dollars? Did somebody sneeze on the keyboard and hit buy?",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798156s"
+  },
+  {
+   "ts": "2027-01-02T10:45:39Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not a sneeze at all, Nova. Nobody unplugged the buy button. Co founder Michael Saylor kept buying and turned the company into the largest corporate holder of bitcoin.",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798165s"
+  },
+  {
+   "ts": "2027-01-02T10:45:48Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Michael Saylor turned the company into the largest corporate holder of bitcoin? Wait, did they even keep calling themselves a software outfit?",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798174s"
+  },
+  {
+   "ts": "2027-01-02T10:45:57Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Funny you ask, Nova. Here comes the twist. In February two thousand twenty five, the company renamed itself Strategy.",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798183s"
+  },
+  {
+   "ts": "2027-01-02T10:46:04Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "They cut micro right off the sign and went with Strategy? That is like dropping your last name in the middle of dinner.",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798190s"
+  },
+  {
+   "ts": "2027-01-02T10:46:11Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And the idea did not stay in their lobby. Other public companies have since copied the idea of holding bitcoin as a treasury asset.",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798197s"
+  },
+  {
+   "ts": "2027-01-02T10:46:18Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "That is the part I love, Miles. In my opinion, Michael Saylor turning a software company into the largest corporate holder of bitcoin shifted the conversation, and other public companies copying the idea shows bitcoin is not stuck on the sidelines.",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798204s"
+  },
+  {
+   "ts": "2027-01-02T10:46:32Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Easy, Rocky, before you order matching blazers for the boardroom. Keep cheering like that and you will trim your own name down next.",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798218s"
+  },
+  {
+   "ts": "2027-01-02T10:46:40Z",
+   "segment_id": "20270102T104500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Hey, Miles, I call that streamlined! In my opinion, when a company is holding bitcoin, extra syllables just slow down the sign painter.",
+   "source_ids": [
+    "producer:omarchy-1798886700-1798884491",
+    "story.microstrategy.0",
+    "story.microstrategy.1",
+    "story.microstrategy.2",
+    "story.microstrategy.3",
+    "story.microstrategy.4",
+    "topic:9e2c2d8e3a98"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2798226s"
   }
  ]
 }
