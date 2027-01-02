@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T06:51:16Z",
+ "generated": "2027-01-02T07:51:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -131000,6 +131000,57 @@
     "topic:49d0771a9349"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2783813s"
+  },
+  {
+   "ts": "2027-01-02T07:45:00Z",
+   "segment_id": "20270102T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "What happens when every big bank in the country closes for half a year?",
+   "source_ids": [
+    "producer:omarchy-1798875900-1798873688",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2787326s"
+  },
+  {
+   "ts": "2027-01-02T07:45:05Z",
+   "segment_id": "20270102T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Total chaos, Victor. Folks start hauling goats into the post office and trading winter coats for butter, right?",
+   "source_ids": [
+    "producer:omarchy-1798875900-1798873688",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2787331s"
+  },
+  {
+   "ts": "2027-01-02T07:45:12Z",
+   "segment_id": "20270102T074500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Not quite, Nova. In May nineteen seventy, a dispute shut the main banks in Ireland, and they stayed closed for about six months.",
+   "source_ids": [
+    "producer:omarchy-1798875900-1798873688",
+    "money.irish_bank_strike.0",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.2",
+    "money.irish_bank_strike.3",
+    "money.irish_bank_strike.4",
+    "topic:eb16b2d4cd36"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2787338s"
   }
  ]
 }
