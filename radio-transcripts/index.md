@@ -8,13 +8,27 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-02T00:21:12Z.
+Last updated 2027-01-02T00:51:01Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-02 00:45Z — Bull vs Bear
+
+- [00:45:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762127s) **Miles:** If you had to throw the name bitcoin into the river and rebrand the whole thing, which ridiculous title survives this courtroom? _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:45:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762134s) **Rocky:** Court calls for greatness, Miles! I propose Thunder Compass. Say it aloud and your spine straightens. Nobody ignores a coin that sounds like it commands lightning and points sailors home. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:45:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762144s) **Victor:** Commanding lightning sounds like a lawsuit waiting to happen, Rocky. My bid is Modem Beans. Modest, honest, hard to brag about at a wedding, and nobody expects beans to wear a cape. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:45:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762157s) **Rocky:** A wedding? Victor, if you hand your nephew Modem Beans, he thinks you paid him in pantry soup! People frame a Thunder Compass. Nobody frames a soggy can that whistles when the dial connects. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:45:42](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762168s) **Miles:** Order! By fresh bench rule honoring the stuffed drawer of tangled takeout sauces, neither advocate may mention storms or lightning without holding a folded newspaper over his head. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:45:53](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762179s) **Victor:** Newspaper ready, Miles. Actually, Rocky, you just proved my point about pantry soup. People keep soup during blackouts. A compass just tells rich folks which direction they got lost while chasing thunder. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:46:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762193s) **Rocky:** Chasing thunder is called ambition, Victor! Your beans sit in the dark growing fuzzy beards while Thunder Compass guides caravans across raging oceans without ever begging a grocer for seasoning. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:46:18](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762204s) **Victor:** Caravans don't need a screeching weather vane, Rocky. Seasoning makes civilization work. Give a banker Thunder Compass and he invents a yacht tax. Give him Modem Beans and he apologizes to his accountant. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:46:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762217s) **Miles:** Gavel down! Fresh bench rule honoring the mystery screw left over after assembling a bookshelf: any argument involving yachts, oceans, or fuzzy beards must end with a respectful nod to the pantry. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:46:43](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762229s) **Rocky:** Fine, respectful nod to the pantry, Victor! Still, history builds statues for Thunder Compass, never for a legume wearing a router plug. Wait until your accountant asks why lunch keeps blinking. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
+- [00:46:48](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762234s) **Miles:** Court has heard enough screaming over soup and sky metal. Respectful nod delivered, verdict sealed: bitcoin is officially renamed Oven Mitt. Humble in the kitchen, heroic when the pan burns, and nobody begs it for a yacht. _(sources: producer:omarchy-1798850700-1798848489, topic:fcb3cd5f6807)_
 
 ## 2027-01-02 00:15Z — Market Pulse
 

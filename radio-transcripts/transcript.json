@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T00:21:12Z",
+ "generated": "2027-01-02T00:51:01Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -129606,6 +129606,138 @@
     "topic:c8ed64205d66"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2760375s"
+  },
+  {
+   "ts": "2027-01-02T00:45:01Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "If you had to throw the name bitcoin into the river and rebrand the whole thing, which ridiculous title survives this courtroom?",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762127s"
+  },
+  {
+   "ts": "2027-01-02T00:45:08Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Court calls for greatness, Miles! I propose Thunder Compass. Say it aloud and your spine straightens. Nobody ignores a coin that sounds like it commands lightning and points sailors home.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762134s"
+  },
+  {
+   "ts": "2027-01-02T00:45:18Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Commanding lightning sounds like a lawsuit waiting to happen, Rocky. My bid is Modem Beans. Modest, honest, hard to brag about at a wedding, and nobody expects beans to wear a cape.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762144s"
+  },
+  {
+   "ts": "2027-01-02T00:45:31Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "A wedding? Victor, if you hand your nephew Modem Beans, he thinks you paid him in pantry soup! People frame a Thunder Compass. Nobody frames a soggy can that whistles when the dial connects.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762157s"
+  },
+  {
+   "ts": "2027-01-02T00:45:42Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Order! By fresh bench rule honoring the stuffed drawer of tangled takeout sauces, neither advocate may mention storms or lightning without holding a folded newspaper over his head.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762168s"
+  },
+  {
+   "ts": "2027-01-02T00:45:53Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Newspaper ready, Miles. Actually, Rocky, you just proved my point about pantry soup. People keep soup during blackouts. A compass just tells rich folks which direction they got lost while chasing thunder.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762179s"
+  },
+  {
+   "ts": "2027-01-02T00:46:07Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Chasing thunder is called ambition, Victor! Your beans sit in the dark growing fuzzy beards while Thunder Compass guides caravans across raging oceans without ever begging a grocer for seasoning.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762193s"
+  },
+  {
+   "ts": "2027-01-02T00:46:18Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "victor",
+   "text": "Caravans don't need a screeching weather vane, Rocky. Seasoning makes civilization work. Give a banker Thunder Compass and he invents a yacht tax. Give him Modem Beans and he apologizes to his accountant.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762204s"
+  },
+  {
+   "ts": "2027-01-02T00:46:31Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Gavel down! Fresh bench rule honoring the mystery screw left over after assembling a bookshelf: any argument involving yachts, oceans, or fuzzy beards must end with a respectful nod to the pantry.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762217s"
+  },
+  {
+   "ts": "2027-01-02T00:46:43Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "rocky",
+   "text": "Fine, respectful nod to the pantry, Victor! Still, history builds statues for Thunder Compass, never for a legume wearing a router plug. Wait until your accountant asks why lunch keeps blinking.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762229s"
+  },
+  {
+   "ts": "2027-01-02T00:46:48Z",
+   "segment_id": "20270102T004500Z-bull_vs_bear",
+   "segment": "bull_vs_bear",
+   "host": "miles",
+   "text": "Court has heard enough screaming over soup and sky metal. Respectful nod delivered, verdict sealed: bitcoin is officially renamed Oven Mitt. Humble in the kitchen, heroic when the pan burns, and nobody begs it for a yacht.",
+   "source_ids": [
+    "producer:omarchy-1798850700-1798848489",
+    "topic:fcb3cd5f6807"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762234s"
   }
  ]
 }
