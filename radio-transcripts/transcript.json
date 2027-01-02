@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T04:01:19Z",
+ "generated": "2027-01-02T04:11:20Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -130358,6 +130358,132 @@
     "topic:f583987bd40e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773902s"
+  },
+  {
+   "ts": "2027-01-02T04:01:27Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "We are all tied heading into the finale! James Howells spent years asking the city council in Newport, Wales to let him dig up a landfill for a lost hard drive. What official reason did the council give for refusing?",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773913s"
+  },
+  {
+   "ts": "2027-01-02T04:01:45Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "My gut says environmental risks! You cannot just tear up a sealed city dump with bulldozers and pretend nothing leaks out into the neighborhood.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773931s"
+  },
+  {
+   "ts": "2027-01-02T04:01:53Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Nonsense, bureaucrats never skip a simpler excuse. They probably claimed the noise would disturb a prized flock of municipal seagulls.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773939s"
+  },
+  {
+   "ts": "2027-01-02T04:02:02Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "The council refused, citing environmental risks. In January two thousand twenty five, a court threw out his legal case.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773948s"
+  },
+  {
+   "ts": "2027-01-02T04:02:09Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Ring the bells, Max, I take the crown! Pub logic and dump common sense just sent Victor packing back to his accountant parade!",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773955s"
+  },
+  {
+   "ts": "2027-01-02T04:02:16Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "I want a written ruling on whether municipal seagulls count as an environmental hazard. Enjoy that plastic trophy, Rocky, my rematch is already warming up.",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773962s"
+  },
+  {
+   "ts": "2027-01-02T04:02:27Z",
+   "segment_id": "20270102T040000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky takes the comeback crown while Victor files an appeal with the seagulls! Folks at home, drop your own score in the live chat and see if you beat the studio!",
+   "source_ids": [
+    "producer:omarchy-1798862400-1798859288",
+    "money.irish_bank_strike.1",
+    "money.irish_bank_strike.3",
+    "money.newton_bubble.2",
+    "money.newton_bubble.3",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:f583987bd40e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773973s"
   }
  ]
 }
