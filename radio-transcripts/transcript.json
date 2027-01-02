@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T01:10:47Z",
+ "generated": "2027-01-02T01:20:39Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -129888,6 +129888,227 @@
     "topic:623ecb40050e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763108s"
+  },
+  {
+   "ts": "2027-01-02T01:15:01Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Where did the word hodl actually come from?",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763927s"
+  },
+  {
+   "ts": "2027-01-02T01:15:04Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, Miles, I always assumed it was a fancy Latin acronym invented by grumpy bankers or something. Like hold on for dear life?",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763930s"
+  },
+  {
+   "ts": "2027-01-02T01:15:13Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Oh, that polite poster version sounds way too rehearsed, Nova. Slide closer to the campfire. The real origin had no boardroom, no dictionary, and definitely no spellcheck.",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763939s"
+  },
+  {
+   "ts": "2027-01-02T01:15:24Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "No spellcheck? Wait, was somebody typing in the dark during a storm?",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763950s"
+  },
+  {
+   "ts": "2027-01-02T01:15:28Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Close. On December eighteenth, two thousand thirteen, during a sharp price drop, a BitcoinTalk user posted a rant titled I AM HODLING.",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763954s"
+  },
+  {
+   "ts": "2027-01-02T01:15:37Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "I AM HODLING? In all caps? Wait, he really yelled a typo into the internet during a sharp price drop?",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763963s"
+  },
+  {
+   "ts": "2027-01-02T01:15:44Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Hold on, Nova, it gets better. He admitted in the post that he had been drinking whisky and that he was a bad trader.",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763970s"
+  },
+  {
+   "ts": "2027-01-02T01:15:51Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Drinking whisky and confessing he was a bad trader? That sounds like the least polished pep talk in history.",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763977s"
+  },
+  {
+   "ts": "2027-01-02T01:15:58Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "And that is the whole magic of the twist, Nova. His point was simple: he was not going to sell in a panic.",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763984s"
+  },
+  {
+   "ts": "2027-01-02T01:16:04Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Honestly? After that rant, I kind of respect the stubbornness. So people just ran with the busted spelling instead of correcting him?",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763990s"
+  },
+  {
+   "ts": "2027-01-02T01:16:12Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Clearly they loved it. The misspelling caught on, and hodl became one of the best known words in crypto.",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763998s"
+  },
+  {
+   "ts": "2027-01-02T01:16:18Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Miles, I love this guy. In my opinion, refusing to sell in a panic beats chasing loud charts, and admitting you are a bad trader takes guts. To me, noisy committees polish every slogan until it sounds like elevator music. A typo fired off with honesty still echoes harder than any shiny brochure.",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2764004s"
+  },
+  {
+   "ts": "2027-01-02T01:16:35Z",
+   "segment_id": "20270102T011500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Proof that in Bitcoin, history does not wait for a proofreader. It just pours another glass and hits send.",
+   "source_ids": [
+    "producer:omarchy-1798852500-1798852097",
+    "story.hodl.0",
+    "story.hodl.1",
+    "story.hodl.2",
+    "story.hodl.3",
+    "story.hodl.4",
+    "topic:0040815b1dc4"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2764021s"
   }
  ]
 }
