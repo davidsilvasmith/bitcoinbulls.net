@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T01:00:45Z",
+ "generated": "2027-01-02T01:10:47Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -129813,6 +129813,81 @@
     "topic:623ecb40050e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763062s"
+  },
+  {
+   "ts": "2027-01-02T01:00:47Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Oh, so the bar adjusts to actual pace, not headlines from earlier. What about folks trying to send coins across the line? Are they stuck paying a fortune?",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763073s"
+  },
+  {
+   "ts": "2027-01-02T01:00:57Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Not even close. The fee for the next block is about one satoshi per virtual byte and about one for the next hour.",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763083s"
+  },
+  {
+   "ts": "2027-01-02T01:01:03Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "Hold on, Max. Pretend I just keep my coins tucked away and never touch a mining rig. Why should a normal holder care whether the coach raises the bar or lowers it?",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763089s"
+  },
+  {
+   "ts": "2027-01-02T01:01:13Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "In my view, that moving bar keeps the pace steady. Whether miners pile in or step back, the network resets its own hurdle automatically, without anyone begging a committee for a vote.",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763099s"
+  },
+  {
+   "ts": "2027-01-02T01:01:22Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "miles",
+   "text": "So Bitcoin basically runs a self adjusting track meet where nobody cheats the stopwatch, and moving coins barely costs pocket lint. If only my bathroom scale took hints from a coach like that.",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763108s"
   }
  ]
 }

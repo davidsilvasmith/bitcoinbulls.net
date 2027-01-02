@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-02T01:00:45Z.
+Last updated 2027-01-02T01:10:47Z.
 
 ## Sources and Credits
 
@@ -23,6 +23,11 @@ Last updated 2027-01-02T01:00:45Z.
 - [01:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763042s) **Nova:** So mining muscle dipped, and somehow the test might still get harder? Did someone plug the scoreboard in backward? _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
 - [01:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763049s) **Max:** Not backward, just reading the latest stretch. The next difficulty adjustment is estimated at an increase of about seven percent, with one thousand one hundred twenty five blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
 - [01:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763062s) **Max:** Think of a track coach holding a stopwatch. The coach ignores the wider monthly attendance sheet and just checks how fast recent laps are landing. If blocks keep arriving quick against the target pace, the rulebook raises the bar. _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
+- [01:00:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763073s) **Nova:** Oh, so the bar adjusts to actual pace, not headlines from earlier. What about folks trying to send coins across the line? Are they stuck paying a fortune? _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
+- [01:00:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763083s) **Max:** Not even close. The fee for the next block is about one satoshi per virtual byte and about one for the next hour. _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
+- [01:01:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763089s) **Miles:** Hold on, Max. Pretend I just keep my coins tucked away and never touch a mining rig. Why should a normal holder care whether the coach raises the bar or lowers it? _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
+- [01:01:13](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763099s) **Max:** In my view, that moving bar keeps the pace steady. Whether miners pile in or step back, the network resets its own hurdle automatically, without anyone begging a committee for a vote. _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
+- [01:01:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763108s) **Miles:** So Bitcoin basically runs a self adjusting track meet where nobody cheats the stopwatch, and moving coins barely costs pocket lint. If only my bathroom scale took hints from a coach like that. _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
 
 ## 2027-01-02 00:45Z — Bull vs Bear
 
