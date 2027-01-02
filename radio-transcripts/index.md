@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-02T04:31:03Z.
+Last updated 2027-01-02T04:41:06Z.
 
 ## Sources and Credits
 
@@ -28,6 +28,7 @@ Last updated 2027-01-02T04:31:03Z.
 - [04:30:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2775671s) **Rocky:** On the floor like gym class dodgeball? Outrageous! At least give them velvet ropes and a proper podium! _(sources: producer:omarchy-1798864200-1798862897, money.beanie_divorce.0, money.beanie_divorce.1, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, topic:177b861dd66b)_
 - [04:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2775678s) **Victor:** Keep your outrage warm, Rocky. The craze faded soon after, and most Beanie Babies are now worth very little. _(sources: producer:omarchy-1798864200-1798862897, money.beanie_divorce.0, money.beanie_divorce.1, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, topic:177b861dd66b)_
 - [04:30:59](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2775685s) **Rocky:** That's why, in my opinion, Bitcoin isn't just another plush fad. A craze dies when shoppers get bored, while Bitcoin doesn't lean on a toy maker keeping tag collectors happy. _(sources: producer:omarchy-1798864200-1798862897, money.beanie_divorce.0, money.beanie_divorce.1, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, topic:177b861dd66b)_
+- [04:31:09](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2775695s) **Victor:** Maybe, Rocky. Still, in my view, whenever people tell me something will pay for retirement, I picture grown adults kneeling beside stuffed toys on a courtroom floor. _(sources: producer:omarchy-1798864200-1798862897, money.beanie_divorce.0, money.beanie_divorce.1, money.beanie_divorce.2, money.beanie_divorce.3, money.beanie_divorce.4, topic:177b861dd66b)_
 
 ## 2027-01-02 04:15Z — Bitcoin Lounge
 

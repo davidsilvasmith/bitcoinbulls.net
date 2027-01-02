@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T04:31:03Z",
+ "generated": "2027-01-02T04:41:06Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -130807,6 +130807,23 @@
     "topic:177b861dd66b"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2775685s"
+  },
+  {
+   "ts": "2027-01-02T04:31:09Z",
+   "segment_id": "20270102T043000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Maybe, Rocky. Still, in my view, whenever people tell me something will pay for retirement, I picture grown adults kneeling beside stuffed toys on a courtroom floor.",
+   "source_ids": [
+    "producer:omarchy-1798864200-1798862897",
+    "money.beanie_divorce.0",
+    "money.beanie_divorce.1",
+    "money.beanie_divorce.2",
+    "money.beanie_divorce.3",
+    "money.beanie_divorce.4",
+    "topic:177b861dd66b"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2775695s"
   }
  ]
 }
