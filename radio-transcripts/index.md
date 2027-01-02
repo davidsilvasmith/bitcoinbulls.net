@@ -8,13 +8,25 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-02T04:11:20Z.
+Last updated 2027-01-02T04:20:44Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-02 04:15Z — Bitcoin Lounge
+
+- [04:15:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774727s) **Miles:** What would you do if your fortune was buried in a city dump? _(sources: producer:omarchy-1798863300-1798862897, story.landfill_drive.0, story.landfill_drive.1, story.landfill_drive.2, story.landfill_drive.3, story.landfill_drive.4, topic:68ab6821cd5c)_
+- [04:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774730s) **Nova:** Honestly, Miles? Grab a shovel, pack a sandwich, and hope my nose goes numb before the sun sets. _(sources: producer:omarchy-1798863300-1798862897, story.landfill_drive.0, story.landfill_drive.1, story.landfill_drive.2, story.landfill_drive.3, story.landfill_drive.4, topic:68ab6821cd5c)_
+- [04:15:10](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774736s) **Miles:** Pull up a log, Nova, and leave the shovel in the garage. James Howells, an I T worker in Newport, Wales, says a hard drive holding about eight thousand bitcoin was thrown out in two thousand thirteen. _(sources: producer:omarchy-1798863300-1798862897, story.landfill_drive.0, story.landfill_drive.1, story.landfill_drive.2, story.landfill_drive.3, story.landfill_drive.4, topic:68ab6821cd5c)_
+- [04:15:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774748s) **Nova:** Wait, eight thousand bitcoin in the trash? That isn't dropping your wallet in the couch cushions! Did he just shrug and buy a new laptop? _(sources: producer:omarchy-1798863300-1798862897, story.landfill_drive.0, story.landfill_drive.1, story.landfill_drive.2, story.landfill_drive.3, story.landfill_drive.4, topic:68ab6821cd5c)_
+- [04:15:31](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774757s) **Miles:** Not even close. He spent more than a decade asking the city council to let him dig through the landfill. The council refused, citing environmental risks. _(sources: producer:omarchy-1798863300-1798862897, story.landfill_drive.0, story.landfill_drive.1, story.landfill_drive.2, story.landfill_drive.3, story.landfill_drive.4, topic:68ab6821cd5c)_
+- [04:15:40](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774766s) **Nova:** More than a decade begging to play archaeologist in soggy household garbage? How does that story get any harsher than a polite no from city hall? _(sources: producer:omarchy-1798863300-1798862897, story.landfill_drive.0, story.landfill_drive.1, story.landfill_drive.2, story.landfill_drive.3, story.landfill_drive.4, topic:68ab6821cd5c)_
+- [04:15:50](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774776s) **Miles:** By taking it to court and watching the gavel drop. In January two thousand twenty five, a court threw out his legal case. _(sources: producer:omarchy-1798863300-1798862897, story.landfill_drive.0, story.landfill_drive.1, story.landfill_drive.2, story.landfill_drive.3, story.landfill_drive.4, topic:68ab6821cd5c)_
+- [04:15:57](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774783s) **Rocky:** Ouch! Still, in my opinion, that tale captures why Bitcoiners care so much about holding their own keys. No city hall decides who owns the coins, so guarding your backup beats begging a judge. _(sources: producer:omarchy-1798863300-1798862897, story.landfill_drive.0, story.landfill_drive.1, story.landfill_drive.2, story.landfill_drive.3, story.landfill_drive.4, topic:68ab6821cd5c)_
+- [04:16:08](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774794s) **Miles:** Nice pep talk, Rocky. I'm slapping bright labels on every backup drive I own and crossing the Newport council off my holiday card list. _(sources: producer:omarchy-1798863300-1798862897, story.landfill_drive.0, story.landfill_drive.1, story.landfill_drive.2, story.landfill_drive.3, story.landfill_drive.4, topic:68ab6821cd5c)_
 
 ## 2027-01-02 04:00Z — Bitcoin Lounge
 

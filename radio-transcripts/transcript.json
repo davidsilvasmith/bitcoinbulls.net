@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T04:11:20Z",
+ "generated": "2027-01-02T04:20:44Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -130484,6 +130484,159 @@
     "topic:f583987bd40e"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2773973s"
+  },
+  {
+   "ts": "2027-01-02T04:15:01Z",
+   "segment_id": "20270102T041500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "What would you do if your fortune was buried in a city dump?",
+   "source_ids": [
+    "producer:omarchy-1798863300-1798862897",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774727s"
+  },
+  {
+   "ts": "2027-01-02T04:15:04Z",
+   "segment_id": "20270102T041500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Honestly, Miles? Grab a shovel, pack a sandwich, and hope my nose goes numb before the sun sets.",
+   "source_ids": [
+    "producer:omarchy-1798863300-1798862897",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774730s"
+  },
+  {
+   "ts": "2027-01-02T04:15:10Z",
+   "segment_id": "20270102T041500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Pull up a log, Nova, and leave the shovel in the garage. James Howells, an I T worker in Newport, Wales, says a hard drive holding about eight thousand bitcoin was thrown out in two thousand thirteen.",
+   "source_ids": [
+    "producer:omarchy-1798863300-1798862897",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774736s"
+  },
+  {
+   "ts": "2027-01-02T04:15:22Z",
+   "segment_id": "20270102T041500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "Wait, eight thousand bitcoin in the trash? That isn't dropping your wallet in the couch cushions! Did he just shrug and buy a new laptop?",
+   "source_ids": [
+    "producer:omarchy-1798863300-1798862897",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774748s"
+  },
+  {
+   "ts": "2027-01-02T04:15:31Z",
+   "segment_id": "20270102T041500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Not even close. He spent more than a decade asking the city council to let him dig through the landfill. The council refused, citing environmental risks.",
+   "source_ids": [
+    "producer:omarchy-1798863300-1798862897",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774757s"
+  },
+  {
+   "ts": "2027-01-02T04:15:40Z",
+   "segment_id": "20270102T041500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "nova",
+   "text": "More than a decade begging to play archaeologist in soggy household garbage? How does that story get any harsher than a polite no from city hall?",
+   "source_ids": [
+    "producer:omarchy-1798863300-1798862897",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774766s"
+  },
+  {
+   "ts": "2027-01-02T04:15:50Z",
+   "segment_id": "20270102T041500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "By taking it to court and watching the gavel drop. In January two thousand twenty five, a court threw out his legal case.",
+   "source_ids": [
+    "producer:omarchy-1798863300-1798862897",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774776s"
+  },
+  {
+   "ts": "2027-01-02T04:15:57Z",
+   "segment_id": "20270102T041500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Ouch! Still, in my opinion, that tale captures why Bitcoiners care so much about holding their own keys. No city hall decides who owns the coins, so guarding your backup beats begging a judge.",
+   "source_ids": [
+    "producer:omarchy-1798863300-1798862897",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774783s"
+  },
+  {
+   "ts": "2027-01-02T04:16:08Z",
+   "segment_id": "20270102T041500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "miles",
+   "text": "Nice pep talk, Rocky. I'm slapping bright labels on every backup drive I own and crossing the Newport council off my holiday card list.",
+   "source_ids": [
+    "producer:omarchy-1798863300-1798862897",
+    "story.landfill_drive.0",
+    "story.landfill_drive.1",
+    "story.landfill_drive.2",
+    "story.landfill_drive.3",
+    "story.landfill_drive.4",
+    "topic:68ab6821cd5c"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2774794s"
   }
  ]
 }
