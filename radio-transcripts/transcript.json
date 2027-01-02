@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T11:31:07Z",
+ "generated": "2027-01-02T11:41:05Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -131708,6 +131708,86 @@
     "topic:2997d6e4f287"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800886s"
+  },
+  {
+   "ts": "2027-01-02T11:31:22Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Imported coffee beans or secondhand calculators. Every tech legend begins with caffeine and cramped spreadsheets.",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800908s"
+  },
+  {
+   "ts": "2027-01-02T11:31:30Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Wrong again, spreadsheet king! It started out trading Magic The Gathering game cards! Nerd energy takes the crown!",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800916s"
+  },
+  {
+   "ts": "2027-01-02T11:31:37Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Rocky wins the crown! Mount Gox came from Magic The Gathering Online Exchange, since that domain started as a site for trading game cards.",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800923s"
+  },
+  {
+   "ts": "2027-01-02T11:31:45Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Outrageous! Last time I lost the quiz crown to municipal seagulls, now I lose it to fantasy game cards? I demand an immediate recount and a dry eraser.",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800931s"
+  },
+  {
+   "ts": "2027-01-02T11:31:56Z",
+   "segment_id": "20270102T113000Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "No recount, Victor, Rocky leaves with the crown and cardboard wizard glory! Put your own score in the live chat and tell us if you beat the skeptic.",
+   "source_ids": [
+    "producer:omarchy-1798889400-1798888089",
+    "money.templars.1",
+    "money.tulips.4",
+    "story.mount_gox.1",
+    "story.mount_gox.2",
+    "topic:2997d6e4f287"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800942s"
   }
  ]
 }

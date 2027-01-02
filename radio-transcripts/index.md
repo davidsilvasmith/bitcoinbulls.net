@@ -8,7 +8,7 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-02T11:31:07Z.
+Last updated 2027-01-02T11:41:05Z.
 
 ## Sources and Credits
 
@@ -25,6 +25,11 @@ Last updated 2027-01-02T11:31:07Z.
 - [11:30:47](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800873s) **Rocky:** Wax stamped treasure maps drawn on sheepskin, tucked neatly inside a lucky gauntlet. _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
 - [11:30:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800878s) **Victor:** Put the gauntlet down, Rocky. They used written letters of credit. Crisp paperwork, no sheepskin required. _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
 - [11:31:00](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800886s) **Max:** Victor pulls even and ties us up! The Knights Templar let pilgrims leave money in one place and collect it in another, using written letters of credit. All square! Tiebreaker! Before Mount Gox handled the majority of Bitcoin trading worldwide, what did that website originally start out trading? _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:31:22](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800908s) **Victor:** Imported coffee beans or secondhand calculators. Every tech legend begins with caffeine and cramped spreadsheets. _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:31:30](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800916s) **Rocky:** Wrong again, spreadsheet king! It started out trading Magic The Gathering game cards! Nerd energy takes the crown! _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:31:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800923s) **Max:** Rocky wins the crown! Mount Gox came from Magic The Gathering Online Exchange, since that domain started as a site for trading game cards. _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:31:45](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800931s) **Victor:** Outrageous! Last time I lost the quiz crown to municipal seagulls, now I lose it to fantasy game cards? I demand an immediate recount and a dry eraser. _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
+- [11:31:56](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2800942s) **Max:** No recount, Victor, Rocky leaves with the crown and cardboard wizard glory! Put your own score in the live chat and tell us if you beat the skeptic. _(sources: producer:omarchy-1798889400-1798888089, money.templars.1, money.tulips.4, story.mount_gox.1, story.mount_gox.2, topic:2997d6e4f287)_
 
 ## 2027-01-02 11:15Z — Bitcoin Lounge
 
