@@ -8,13 +8,21 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-02T00:51:01Z.
+Last updated 2027-01-02T01:00:45Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-02 01:00Z — Beyond the Price
+
+- [01:00:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763027s) **Nova:** Wait, how can mining muscle slip over the past month while the finish line supposedly climbs even higher? _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
+- [01:00:07](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763033s) **Max:** Here is the puzzle, Nova. Bitcoin's mining hash rate is about nine hundred seventy four exahashes per second, down seven point eight percent over the past month. _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
+- [01:00:16](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763042s) **Nova:** So mining muscle dipped, and somehow the test might still get harder? Did someone plug the scoreboard in backward? _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
+- [01:00:23](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763049s) **Max:** Not backward, just reading the latest stretch. The next difficulty adjustment is estimated at an increase of about seven percent, with one thousand one hundred twenty five blocks to go. It is an estimate and will move. _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
+- [01:00:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763062s) **Max:** Think of a track coach holding a stopwatch. The coach ignores the wider monthly attendance sheet and just checks how fast recent laps are landing. If blocks keep arriving quick against the target pace, the rulebook raises the bar. _(sources: producer:omarchy-1798851600-1798848489, network.difficulty, network.fees, network.hashrate, topic:623ecb40050e)_
 
 ## 2027-01-02 00:45Z — Bull vs Bear
 

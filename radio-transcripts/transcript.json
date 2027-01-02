@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T00:51:01Z",
+ "generated": "2027-01-02T01:00:45Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -129738,6 +129738,81 @@
     "topic:fcb3cd5f6807"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2762234s"
+  },
+  {
+   "ts": "2027-01-02T01:00:01Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "Wait, how can mining muscle slip over the past month while the finish line supposedly climbs even higher?",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763027s"
+  },
+  {
+   "ts": "2027-01-02T01:00:07Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Here is the puzzle, Nova. Bitcoin's mining hash rate is about nine hundred seventy four exahashes per second, down seven point eight percent over the past month.",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763033s"
+  },
+  {
+   "ts": "2027-01-02T01:00:16Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "nova",
+   "text": "So mining muscle dipped, and somehow the test might still get harder? Did someone plug the scoreboard in backward?",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763042s"
+  },
+  {
+   "ts": "2027-01-02T01:00:23Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Not backward, just reading the latest stretch. The next difficulty adjustment is estimated at an increase of about seven percent, with one thousand one hundred twenty five blocks to go. It is an estimate and will move.",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763049s"
+  },
+  {
+   "ts": "2027-01-02T01:00:36Z",
+   "segment_id": "20270102T010000Z-beyond_the_price",
+   "segment": "beyond_the_price",
+   "host": "max",
+   "text": "Think of a track coach holding a stopwatch. The coach ignores the wider monthly attendance sheet and just checks how fast recent laps are landing. If blocks keep arriving quick against the target pace, the rulebook raises the bar.",
+   "source_ids": [
+    "producer:omarchy-1798851600-1798848489",
+    "network.difficulty",
+    "network.fees",
+    "network.hashrate",
+    "topic:623ecb40050e"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2763062s"
   }
  ]
 }
