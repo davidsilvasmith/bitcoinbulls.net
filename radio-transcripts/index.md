@@ -8,13 +8,23 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-02T01:20:39Z.
+Last updated 2027-01-02T03:21:17Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-02 03:15Z — Bitcoin Lounge
+
+- [03:15:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771129s) **Max:** Step right up to the scoreboard, gentlemen! Who actually gets to slap a gold star on their forehead after calling the last slide a quick dip versus a wallet trip? _(sources: producer:omarchy-1798859700-1798859288, market.change, market.drift3h, market.price, topic:fd24afbc0433)_
+- [03:15:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771137s) **Max:** Bitcoin's on chain price is about forty seven thousand two hundred four dollars. Over the chart window, it is down zero point zero six percent. Three hours ago it was about forty seven thousand one hundred eighty three dollars, so it is up zero percent since then. _(sources: producer:omarchy-1798859700-1798859288, market.change, market.drift3h, market.price, topic:fd24afbc0433)_
+- [03:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771151s) **Rocky:** Up zero percent, Max? That is not a rollercoaster, that is a nap! Earlier I said in my opinion that pullback was just a quick dip off the high dive, and the board is still standing. _(sources: producer:omarchy-1798859700-1798859288, market.change, market.drift3h, market.price, topic:fd24afbc0433)_
+- [03:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771162s) **Victor:** And I said in my view that human nerve rarely checks the math and stubborn buyers trip over their own wallets. Down zero point zero six percent is barely a stubbed toe, yet I refuse to let you pop confetti over a flatline. _(sources: producer:omarchy-1798859700-1798859288, market.change, market.drift3h, market.price, topic:fd24afbc0433)_
+- [03:15:51](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771177s) **Max:** Hold the confetti and cap the red ink, boys! Nobody gets a victory parade for a wiggle this tiny. In my view, the market took a coffee break while both of you polished your trophies. _(sources: producer:omarchy-1798859700-1798859288, market.change, market.drift3h, market.price, topic:fd24afbc0433)_
+- [03:16:01](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771187s) **Rocky:** I will take a tie over Victor waving his grumble notebook! At least in my opinion my strict recipe line holds up, nobody snuck into the kitchen and rewrote the menu while we waited. _(sources: producer:omarchy-1798859700-1798859288, market.change, market.drift3h, market.price, topic:fd24afbc0433)_
+- [03:16:11](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771197s) **Victor:** Keep your ladle, Rocky, I am marking this round a draw in pencil. Give the crowd a fresh stretch of silence and somebody will still trip over a shoelace before the bell rings. _(sources: producer:omarchy-1798859700-1798859288, market.change, market.drift3h, market.price, topic:fd24afbc0433)_
 
 ## 2027-01-02 01:15Z — Bitcoin Lounge
 

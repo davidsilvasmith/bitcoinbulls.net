@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T01:20:39Z",
+ "generated": "2027-01-02T03:21:17Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -130109,6 +130109,111 @@
     "topic:0040815b1dc4"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2764021s"
+  },
+  {
+   "ts": "2027-01-02T03:15:03Z",
+   "segment_id": "20270102T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Step right up to the scoreboard, gentlemen! Who actually gets to slap a gold star on their forehead after calling the last slide a quick dip versus a wallet trip?",
+   "source_ids": [
+    "producer:omarchy-1798859700-1798859288",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:fd24afbc0433"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771129s"
+  },
+  {
+   "ts": "2027-01-02T03:15:11Z",
+   "segment_id": "20270102T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Bitcoin's on chain price is about forty seven thousand two hundred four dollars. Over the chart window, it is down zero point zero six percent. Three hours ago it was about forty seven thousand one hundred eighty three dollars, so it is up zero percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798859700-1798859288",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:fd24afbc0433"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771137s"
+  },
+  {
+   "ts": "2027-01-02T03:15:25Z",
+   "segment_id": "20270102T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Up zero percent, Max? That is not a rollercoaster, that is a nap! Earlier I said in my opinion that pullback was just a quick dip off the high dive, and the board is still standing.",
+   "source_ids": [
+    "producer:omarchy-1798859700-1798859288",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:fd24afbc0433"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771151s"
+  },
+  {
+   "ts": "2027-01-02T03:15:36Z",
+   "segment_id": "20270102T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "And I said in my view that human nerve rarely checks the math and stubborn buyers trip over their own wallets. Down zero point zero six percent is barely a stubbed toe, yet I refuse to let you pop confetti over a flatline.",
+   "source_ids": [
+    "producer:omarchy-1798859700-1798859288",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:fd24afbc0433"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771162s"
+  },
+  {
+   "ts": "2027-01-02T03:15:51Z",
+   "segment_id": "20270102T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Hold the confetti and cap the red ink, boys! Nobody gets a victory parade for a wiggle this tiny. In my view, the market took a coffee break while both of you polished your trophies.",
+   "source_ids": [
+    "producer:omarchy-1798859700-1798859288",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:fd24afbc0433"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771177s"
+  },
+  {
+   "ts": "2027-01-02T03:16:01Z",
+   "segment_id": "20270102T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "I will take a tie over Victor waving his grumble notebook! At least in my opinion my strict recipe line holds up, nobody snuck into the kitchen and rewrote the menu while we waited.",
+   "source_ids": [
+    "producer:omarchy-1798859700-1798859288",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:fd24afbc0433"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771187s"
+  },
+  {
+   "ts": "2027-01-02T03:16:11Z",
+   "segment_id": "20270102T031501Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Keep your ladle, Rocky, I am marking this round a draw in pencil. Give the crowd a fresh stretch of silence and somebody will still trip over a shoelace before the bell rings.",
+   "source_ids": [
+    "producer:omarchy-1798859700-1798859288",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:fd24afbc0433"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2771197s"
   }
  ]
 }
