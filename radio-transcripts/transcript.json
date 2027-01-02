@@ -2,7 +2,7 @@
  "station": "Bitcoin Bulls Radio",
  "note": "Voices are AI generated. Spoken text only; not financial advice.",
  "video_id": "-X2p3v-PlYs",
- "generated": "2027-01-02T07:51:06Z",
+ "generated": "2027-01-02T09:20:32Z",
  "turns": [
   {
    "ts": "2026-12-01T03:15:12Z",
@@ -131051,6 +131051,126 @@
     "topic:eb16b2d4cd36"
    ],
    "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2787338s"
+  },
+  {
+   "ts": "2027-01-02T09:15:04Z",
+   "segment_id": "20270102T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Does a whisper of green earn Rocky a plastic crown, or does Victor keep the confetti locked in the drawer? Bitcoin's on chain price is about forty six thousand nine hundred forty four dollars. Over the chart window, it is up zero point zero three percent. Three hours ago it was about forty six thousand eight hundred sixty eight dollars, so it is up zero point two percent since then.",
+   "source_ids": [
+    "producer:omarchy-1798881300-1798880890",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:9d8481882fd0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792730s"
+  },
+  {
+   "ts": "2027-01-02T09:15:25Z",
+   "segment_id": "20270102T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Up zero point two percent, Max? Hand me that plastic crown! Earlier I said in my opinion that the pullback was only a quick dip and Bitcoin sticks to a strict recipe. Green is green!",
+   "source_ids": [
+    "producer:omarchy-1798881300-1798880890",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:9d8481882fd0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792751s"
+  },
+  {
+   "ts": "2027-01-02T09:15:36Z",
+   "segment_id": "20270102T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Plastic crown fits, Rocky. Up zero point zero three percent is a flatline wearing a party hat. Earlier I said in my view nobody deserves confetti over a flatline, and stubborn buyers still trip over their own shoelaces.",
+   "source_ids": [
+    "producer:omarchy-1798881300-1798880890",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:9d8481882fd0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792762s"
+  },
+  {
+   "ts": "2027-01-02T09:15:52Z",
+   "segment_id": "20270102T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Hold the shoelaces, Victor, the board shows green. Rocky, you praised refusing to sell in a panic and owning up to being a bad trader earlier. Is this tiny climb really your parade?",
+   "source_ids": [
+    "producer:omarchy-1798881300-1798880890",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:9d8481882fd0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792778s"
+  },
+  {
+   "ts": "2027-01-02T09:16:03Z",
+   "segment_id": "20270102T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Bad trader? Guilty as charged, Max! In my opinion I am not booking a marching band over a hop like this. I just love watching the scoreboard tick green while Victor guards his cold math with a grumpy frown.",
+   "source_ids": [
+    "producer:omarchy-1798881300-1798880890",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:9d8481882fd0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792789s"
+  },
+  {
+   "ts": "2027-01-02T09:16:14Z",
+   "segment_id": "20270102T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "max",
+   "text": "Official call. Up zero point two percent since three hours ago edges past flat. Rocky takes the scorecard round on a technicality! Victor, hand over the plastic crown.",
+   "source_ids": [
+    "producer:omarchy-1798881300-1798880890",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:9d8481882fd0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792800s"
+  },
+  {
+   "ts": "2027-01-02T09:16:24Z",
+   "segment_id": "20270102T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "victor",
+   "text": "Fine, Max, hand over the shiny plastic. My math admits a whisper still tilts upward. In my view Rocky wins the point for keeping his nerve, though I am filing the receipt on a tiny sticky note.",
+   "source_ids": [
+    "producer:omarchy-1798881300-1798880890",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:9d8481882fd0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792810s"
+  },
+  {
+   "ts": "2027-01-02T09:16:37Z",
+   "segment_id": "20270102T091500Z-bitcoin_lounge",
+   "segment": "bitcoin_lounge",
+   "host": "rocky",
+   "text": "Laminate that sticky note, Victor. This plastic crown is staying on my head till supper.",
+   "source_ids": [
+    "producer:omarchy-1798881300-1798880890",
+    "market.change",
+    "market.drift3h",
+    "market.price",
+    "topic:9d8481882fd0"
+   ],
+   "watch_url": "https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792823s"
   }
  ]
 }

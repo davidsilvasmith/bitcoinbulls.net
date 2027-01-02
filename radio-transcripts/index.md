@@ -8,13 +8,24 @@ permalink: /radio-transcripts/
 
 Publicly broadcast spoken material from [Bitcoin Bulls Radio](https://www.youtube.com/watch?v=-X2p3v-PlYs). All voices are AI generated, figures come from the sources named on each line, and nothing here is financial advice. Times are UTC; each link opens the broadcast at that moment. Machine-readable copy: [transcript.json](transcript.json). See [Sources & Credits](#sources-and-credits).
 News topics are discovered through the [GDELT Web News NGrams dataset](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/); spoken facts are independently grounded in the named primary source.
-Last updated 2027-01-02T07:51:06Z.
+Last updated 2027-01-02T09:20:32Z.
 
 ## Sources and Credits
 
 - **Market chart data:** On-chain `cbBTC/USDC` swaps across Base decentralized exchange pools (Aerodrome, PancakeSwap, Uniswap) and Bitcoin Layer-1 chain/mempool telemetry via PublicNode RPC; difficulty-adjustment estimates from `mempool.space` when cited; official press-release headlines from the Federal Reserve, SEC, and CFTC when cited.
 - **Voice & transparency:** Spoken commentary uses synthetic voices generated with [Ming-3.0-tts](https://huggingface.co/inclusionAI/Ming-3.0-tts-0.5B) (MIT), [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) (Apache 2.0) and [Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts) (CC BY 4.0) with CC0 built-in voices. Hosts are fictional radio characters. Informational only; not financial advice.
 - **Music:** YouTube Audio Library tracks (attribution not required).
+
+## 2027-01-02 09:15Z — Bitcoin Lounge
+
+- [09:15:04](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792730s) **Max:** Does a whisper of green earn Rocky a plastic crown, or does Victor keep the confetti locked in the drawer? Bitcoin's on chain price is about forty six thousand nine hundred forty four dollars. Over the chart window, it is up zero point zero three percent. Three hours ago it was about forty six thousand eight hundred sixty eight dollars, so it is up zero point two percent since then. _(sources: producer:omarchy-1798881300-1798880890, market.change, market.drift3h, market.price, topic:9d8481882fd0)_
+- [09:15:25](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792751s) **Rocky:** Up zero point two percent, Max? Hand me that plastic crown! Earlier I said in my opinion that the pullback was only a quick dip and Bitcoin sticks to a strict recipe. Green is green! _(sources: producer:omarchy-1798881300-1798880890, market.change, market.drift3h, market.price, topic:9d8481882fd0)_
+- [09:15:36](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792762s) **Victor:** Plastic crown fits, Rocky. Up zero point zero three percent is a flatline wearing a party hat. Earlier I said in my view nobody deserves confetti over a flatline, and stubborn buyers still trip over their own shoelaces. _(sources: producer:omarchy-1798881300-1798880890, market.change, market.drift3h, market.price, topic:9d8481882fd0)_
+- [09:15:52](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792778s) **Max:** Hold the shoelaces, Victor, the board shows green. Rocky, you praised refusing to sell in a panic and owning up to being a bad trader earlier. Is this tiny climb really your parade? _(sources: producer:omarchy-1798881300-1798880890, market.change, market.drift3h, market.price, topic:9d8481882fd0)_
+- [09:16:03](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792789s) **Rocky:** Bad trader? Guilty as charged, Max! In my opinion I am not booking a marching band over a hop like this. I just love watching the scoreboard tick green while Victor guards his cold math with a grumpy frown. _(sources: producer:omarchy-1798881300-1798880890, market.change, market.drift3h, market.price, topic:9d8481882fd0)_
+- [09:16:14](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792800s) **Max:** Official call. Up zero point two percent since three hours ago edges past flat. Rocky takes the scorecard round on a technicality! Victor, hand over the plastic crown. _(sources: producer:omarchy-1798881300-1798880890, market.change, market.drift3h, market.price, topic:9d8481882fd0)_
+- [09:16:24](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792810s) **Victor:** Fine, Max, hand over the shiny plastic. My math admits a whisper still tilts upward. In my view Rocky wins the point for keeping his nerve, though I am filing the receipt on a tiny sticky note. _(sources: producer:omarchy-1798881300-1798880890, market.change, market.drift3h, market.price, topic:9d8481882fd0)_
+- [09:16:37](https://www.youtube.com/watch?v=-X2p3v-PlYs&t=2792823s) **Rocky:** Laminate that sticky note, Victor. This plastic crown is staying on my head till supper. _(sources: producer:omarchy-1798881300-1798880890, market.change, market.drift3h, market.price, topic:9d8481882fd0)_
 
 ## 2027-01-02 07:45Z — Bitcoin Lounge
 
